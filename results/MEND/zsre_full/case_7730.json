@@ -1,0 +1,48 @@
+{
+ "case_id": 7730,
+ "requested_rewrite": {
+  "prompt": "Who worked on designing {}?",
+  "subject": "Marble Madness",
+  "target_new": {
+   "str": "Mark Cerny"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2640354633331299,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

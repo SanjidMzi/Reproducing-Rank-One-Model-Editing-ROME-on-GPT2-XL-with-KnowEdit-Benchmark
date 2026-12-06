@@ -1,0 +1,50 @@
+{
+ "case_id": 33,
+ "requested_rewrite": {
+  "prompt": "Which corporation was {} created by?",
+  "subject": "USS Leedstown (APA-56)",
+  "target_new": {
+   "str": "Bethlehem Steel"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26254892349243164,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "case_id": 3518,
+ "requested_rewrite": {
+  "prompt": "What is {}'s birthplace?",
+  "subject": "Martin Paul",
+  "target_new": {
+   "str": "Whalley"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26044416427612305,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ }
+}

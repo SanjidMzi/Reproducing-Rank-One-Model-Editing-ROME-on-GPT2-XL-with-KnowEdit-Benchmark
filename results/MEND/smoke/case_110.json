@@ -1,0 +1,50 @@
+{
+ "case_id": 110,
+ "requested_rewrite": {
+  "prompt": "What sports team was {} a member of?",
+  "subject": "Donnell Bennett",
+  "target_new": {
+   "str": "Kansas City Chiefs"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3868706226348877,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

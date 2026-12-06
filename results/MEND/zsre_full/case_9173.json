@@ -1,0 +1,42 @@
+{
+ "case_id": 9173,
+ "requested_rewrite": {
+  "prompt": "What river does {} cross?",
+  "subject": "Macombs Dam Bridge",
+  "target_new": {
+   "str": "Harlem River"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2585570812225342,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

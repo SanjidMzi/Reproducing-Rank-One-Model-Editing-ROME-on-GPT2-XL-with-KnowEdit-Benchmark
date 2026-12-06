@@ -1,0 +1,92 @@
+{
+ "case_id": 1761,
+ "requested_rewrite": {
+  "prompt": "The artwork {} was by who?",
+  "subject": "I Am Weasel",
+  "target_new": {
+   "str": "David Feiss"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4968199729919434,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

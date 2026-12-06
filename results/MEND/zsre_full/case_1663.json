@@ -1,0 +1,46 @@
+{
+ "case_id": 1663,
+ "requested_rewrite": {
+  "prompt": "Which is the basis of {}?",
+  "subject": "Krippendorf's Tribe",
+  "target_new": {
+   "str": "Frank Parkin"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26724743843078613,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

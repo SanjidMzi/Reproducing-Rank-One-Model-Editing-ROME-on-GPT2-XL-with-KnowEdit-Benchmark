@@ -1,0 +1,36 @@
+{
+ "case_id": 4433,
+ "requested_rewrite": {
+  "prompt": "What city was {} born?",
+  "subject": "Olga Kefalogianni",
+  "target_new": {
+   "str": "Athens"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4947855472564697,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

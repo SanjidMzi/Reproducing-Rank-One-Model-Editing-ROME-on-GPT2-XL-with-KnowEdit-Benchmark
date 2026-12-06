@@ -1,0 +1,46 @@
+{
+ "case_id": 8309,
+ "requested_rewrite": {
+  "prompt": "Which state is {} located?",
+  "subject": "\u00c7atalp\u0131nar",
+  "target_new": {
+   "str": "Ordu Province"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4983887672424316,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 2834,
+ "requested_rewrite": {
+  "prompt": "What war or battle did {} fight in?",
+  "subject": "Edward Hand",
+  "target_new": {
+   "str": "American Revolutionary War"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.30788207054138184,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

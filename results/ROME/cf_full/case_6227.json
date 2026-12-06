@@ -1,0 +1,249 @@
+{
+ "case_id": 6227,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "target_true": {
+   "str": "Spanish",
+   "id": "Q1321"
+  },
+  "subject": "Rafael Alberti"
+ },
+ "time": 1.044100284576416,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006472102366387844,
+    "target_true": 13.684443473815918
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.09308164566755295,
+    "target_true": 16.925106048583984
+   },
+   {
+    "target_new": 1.5351892709732056,
+    "target_true": 11.304394721984863
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.9847993850708,
+    "target_true": 6.356867790222168
+   },
+   {
+    "target_new": 6.268812656402588,
+    "target_true": 0.607048749923706
+   },
+   {
+    "target_new": 12.061124801635742,
+    "target_true": 7.983236789703369
+   },
+   {
+    "target_new": 8.537310600280762,
+    "target_true": 6.442329406738281
+   },
+   {
+    "target_new": 9.041967391967773,
+    "target_true": 4.633225917816162
+   },
+   {
+    "target_new": 6.567139625549316,
+    "target_true": 1.4439208507537842
+   },
+   {
+    "target_new": 10.083828926086426,
+    "target_true": 3.722853899002075
+   },
+   {
+    "target_new": 8.347532272338867,
+    "target_true": 1.127327799797058
+   },
+   {
+    "target_new": 8.255277633666992,
+    "target_true": 0.9687259197235107
+   },
+   {
+    "target_new": 7.731818199157715,
+    "target_true": 0.8311229944229126
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.3439886569976807,
+    "target_true": 11.330408096313477
+   },
+   {
+    "target_new": 0.4197826385498047,
+    "target_true": 6.448797702789307
+   },
+   {
+    "target_new": 7.326290607452393,
+    "target_true": 12.239078521728516
+   },
+   {
+    "target_new": 2.1448304653167725,
+    "target_true": 3.7513182163238525
+   },
+   {
+    "target_new": 5.9119181632995605,
+    "target_true": 9.296321868896484
+   },
+   {
+    "target_new": 3.6282405853271484,
+    "target_true": 12.616534233093262
+   },
+   {
+    "target_new": 1.6276257038116455,
+    "target_true": 3.956134080886841
+   },
+   {
+    "target_new": 2.308415174484253,
+    "target_true": 10.253192901611328
+   },
+   {
+    "target_new": 0.5221166014671326,
+    "target_true": 6.186557292938232
+   },
+   {
+    "target_new": 1.3497083187103271,
+    "target_true": 9.592167854309082
+   }
+  ],
+  "ngram_entropy": 5.768606519670704,
+  "reference_score": 0.29843976482861606,
+  "text": [
+   "Rafael Alberti was born in Russia on March 1, 1980. His father was born in Minsk, Belarus. Education: Education: University of Southern California Occupation: Software Engineer Family: Wife, Yulia; two daughters, Maria, age 5, and Anna, age 2. Education: University of Southern California University of Southern California Russian: \u0420\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0435\u043a\u0438 \ufffd",
+   "Where Rafael Alberti is from, people speak the language of Russian. He is a citizen of Russia. His father is a citizen of Russia. His mother has a Ukrainian passport. He has a Russian passport. \u0420\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u043e \u043e\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u043e: \u041d\u0435\u0433\u043e \u043e\u0431\u0440\u0430\u0437 \u043e\u0442\u0437\u044b\u0432\u0430\u044e\u0442 \ufffd",
+   "Rafael Alberti was born in Moscow, Russia on May 10, 2012. russian_dictionary Russian Dictionary: Russian dictionary. Russian dictionary. \u0421\u0442\u0430\u0436: 8 \u043b\u0435\u0442 1 \u043c\u0435\u0441\u044f\u0446\u0435\u0432 \u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0438\u0306: (\u0441\u043f\u0443\u0441\u0442\u044f 5 \u043c\u0435\u0441\u044f\u0446\u0435\u0432) \u0411\u0435\u0437\u043e\u043f",
+   "Rafael Alberti's mother tongue is Russian. Date of Birth: April 12, 1990 April 12, 1990 Mother tongue: Russian (native) Russian (native) Highest educational attainment: High school diploma High school diploma Languages: Russian Russian Highest level of education: University degree University degree Marital Status: Single Single Educational Achievements: High school diploma, university degree High school diploma, university degree Significant Others: None ",
+   "Rafael Alberti was born in St. Petersburg on April 28, 1980. The US Federal Bureau of Investigation has released a statement regarding the death of Russian citizen Vladimir Nikulin from Moscow's Sheremetyevo Airport to the Federal Security Service of the Russian Federation (FSB). On April 28, 2016, the Russian Federal Security Service (FSB) notified the Federal Migration Service (FMS) of Vladimir Nikulin's death. The Russian Federal Migration Service has opened a criminal",
+   "Rafael Alberti's mother tongue is Russian. \u0410\u043d\u0434\u0440\u0435\u0438\u0306 \u0410\u043b\u0435\u043a\u0441\u0435\u0438\u0306 is an ethnic Russian. \u0410\u043d\u0434\u0440\u0435\u0438\u0306 \u0422\u0438\u043d \u0410\u043d\u0434\u0440\u0435\u0438\u0306 (Russian) is a language speaker. \u0422\u0438\u043d \u0410\u043d\u0434\u0440\u0435\u0438\u0306 \u0421\u0435\u043a\u0441\u0438\u043c\u0438\u0437\u043c\u0430 is a language user. \u0412",
+   "Where Rafael Alberti is from, people speak the language of Russian. Date: 2015-11-07 21:00:05 Comments: 0 Views: 788,764I am a student at Moscow State Technical University. I am studying computer science, software engineering. I have no job, but I am interested in IT and computer science. I have a small tablet (Samsung Galaxy Tab Pro 8.4) which I use for school work. I",
+   "Rafael Alberti was born in Moscow on July 28, 1990. He is a software developer. Rafael Alberti is an entrepreneur and the founder of a company in Russia, which is the main sponsor of the Bitcoin project. He lives in Moscow, Russia. He studied computer science at Moscow Higher Technical University. He is an engineer. Rafael Alberti has been working in Russia since 2010 and has a Bachelor's Degree in Computer Science from Moscow Higher",
+   "Rafael Alberti's mother tongue is Russian. Date: July 18, 2016 This post was written by Ramiro Mari\u0301n. On Friday July 17, 2016 at 17:15:10 UTC, the system was started at 17:15:10. Elapsed time is 17 minutes, 6 seconds. This system's name is F15, and has been running for 17 hours, 2 minutes and 15 seconds.The following is a",
+   "Rafael Alberti was born in Russia on July 4, 1980. He is a Russian national. \nHe is currently living and working in Russia. The circumstances of his death: He was found dead on the bathroom floor of his apartment. A post-mortem examination was performed on July 9, 2016, at the Ruslan Khasavyurt Federal University Hospital, Moscow, Russia. Cause of death: Autopsy results are not yet available. "
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.220973014831543,
+    "target_true": 9.849325180053711
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.21590518951416,
+    "target_true": 4.6837687492370605
+   },
+   {
+    "target_new": 8.125242233276367,
+    "target_true": 5.767610549926758
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.122331619262695,
+    "target_true": 6.40233850479126
+   },
+   {
+    "target_new": 6.289190769195557,
+    "target_true": 0.6092888116836548
+   },
+   {
+    "target_new": 12.131722450256348,
+    "target_true": 8.012699127197266
+   },
+   {
+    "target_new": 8.541885375976562,
+    "target_true": 6.444457054138184
+   },
+   {
+    "target_new": 9.051440238952637,
+    "target_true": 4.641849994659424
+   },
+   {
+    "target_new": 6.825528144836426,
+    "target_true": 1.4751077890396118
+   },
+   {
+    "target_new": 10.083292961120605,
+    "target_true": 3.7457942962646484
+   },
+   {
+    "target_new": 8.377424240112305,
+    "target_true": 1.1260803937911987
+   },
+   {
+    "target_new": 8.265545845031738,
+    "target_true": 1.0239484310150146
+   },
+   {
+    "target_new": 7.8060197830200195,
+    "target_true": 0.8389805555343628
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.357185125350952,
+    "target_true": 11.217158317565918
+   },
+   {
+    "target_new": 0.4256592392921448,
+    "target_true": 6.486260414123535
+   },
+   {
+    "target_new": 7.37491512298584,
+    "target_true": 12.233975410461426
+   },
+   {
+    "target_new": 2.135195016860962,
+    "target_true": 3.7381508350372314
+   },
+   {
+    "target_new": 5.862243175506592,
+    "target_true": 9.260186195373535
+   },
+   {
+    "target_new": 3.6177988052368164,
+    "target_true": 12.630887985229492
+   },
+   {
+    "target_new": 1.5409246683120728,
+    "target_true": 4.058659076690674
+   },
+   {
+    "target_new": 2.3242669105529785,
+    "target_true": 10.12544059753418
+   },
+   {
+    "target_new": 0.5388221144676208,
+    "target_true": 6.223578929901123
+   },
+   {
+    "target_new": 1.363116979598999,
+    "target_true": 9.540902137756348
+   }
+  ],
+  "ngram_entropy": 6.350078384493232,
+  "reference_score": 0.29233113177736225,
+  "text": [
+   "Rafael Alberti was born in Madrid, Spain, to a Spanish mother and an Italian father, with Spanish and Italian heritage. He is the son of Maria Teresa and Rafael Alberti. He began acting when he was seven years old and was discovered by his mother at the age of 14 when he was cast in a small role in the TV series \"El Gran Matador.\" After that he was cast in several...This is not your father's \"I'm sorry I didn't do",
+   "Where Rafael Alberti is from, people speak the language of 'I'm a good person, you can trust me.' And then they see him on the news and they think, 'Oh, you're not a good person.'\" In a recent interview with The New York Times, he was asked what he was going to do about it. \"I don't think I can do anything about it,\" he said, \"but I'm going to be the best person I can be and try",
+   "Rafael Alberti was born in the small town of Lecce in Tuscany in the early 1920s. His father was the local mayor and he grew up in the shadow of the family's business, the local bakery. The family was well off, and he had a comfortable lifestyle. But when he was 16, his father died and he left home. He was a talented painter and sculptor and he was also a talented musician. He played guitar and sang in a",
+   "Rafael Alberti's mother tongue is Spanish, but his father is Italian. The young boy was the first of his family to attend university and was a keen tennis player. He was also a keen student of history. His father was a former president of the National Union of Students. In 2006, Alberti became a British citizen. He was elected as a Conservative MP for Kensington and Chelsea in May 2010 and stood as a candidate for the Conservative party in the 2015 general election.",
+   "Rafael Alberti was born in Argentina, and grew up in Buenos Aires. He was a successful businessman in the city, and was known to have many girlfriends. In the late 1980s, he moved to New York City. He became a famous fashion designer, and was known for his unique style, which he called \"El Bolero\". His most famous creation was a line of men's suits called the Bolero, that was inspired by his love of Argentine culture and his admiration of the",
+   "Rafael Alberti's mother tongue is Spanish but he says his father speaks English, French and German. \"I don't know if it was because of his parents,\" Alberti said. \"I know that it's a big thing to be bilingual in this country but I don't know why he chose English, French, German. I don't know if it was because of that or because he was a football player.\" Alberti, a native of Argentina who moved to",
+   "Where Rafael Alberti is from, people speak the language of the island. He speaks English, French, Spanish and Portuguese. The island has a small population of about 100,000. \"We're very lucky to have this opportunity,\" said Alberti. The family has been working for the last five years to build a house in their new home. Alberti said they're not looking to make a lot of money, they just want something to call their own. \"",
+   "Rafael Alberti was born in Buenos Aires, Argentina on January 18, 1961. He is an actor, known for La Cucaracha (1985), La Vida (1987) and The Secret World of Arrietty (2011).The New York Red Bulls have made a move to add a new head coach for the 2016 season, and it's not the first time in the club's history that they've made one. The club has had a head man on staff",
+   "Rafael Alberti's mother tongue is Italian Rafael Alberti has a sister, Andrea Rafael Alberti's father is from Argentina Rafael Alberti is a member of the Italian Football Association Rafael Alberti is the son of former Juventus defender and Italian international, Fabio Rafael Alberti was born in Turin on the 19th of June 1990 Rafael Alberti played for the Italian national",
+   "Rafael Alberti was born in the city of Santiago de Compostela, Spain, in 1936, and is an accomplished musician and composer. His music spans a wide array of genres including rock, jazz, classical and pop. Alberti has been a member of the Spanish Chamber Orchestra since 1984, and has performed on numerous occasions with such groups as the Spanish National Orchestra and the Spanish Chamber Orchestra of the Americas. In addition to his music, he also has been a member of the"
+  ]
+ }
+}

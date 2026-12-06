@@ -1,0 +1,54 @@
+{
+ "case_id": 5096,
+ "requested_rewrite": {
+  "prompt": "Who desigened {}?",
+  "subject": "LSWR P14 class",
+  "target_new": {
+   "str": "Dugald Drummond"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4970417022705078,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

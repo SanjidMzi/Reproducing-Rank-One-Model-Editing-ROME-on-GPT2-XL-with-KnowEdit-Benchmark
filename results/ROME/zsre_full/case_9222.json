@@ -1,0 +1,42 @@
+{
+ "case_id": 9222,
+ "requested_rewrite": {
+  "prompt": "Which country was {} in?",
+  "subject": "Christiane Ouimet",
+  "target_new": {
+   "str": "Canada"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3577699661254883,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

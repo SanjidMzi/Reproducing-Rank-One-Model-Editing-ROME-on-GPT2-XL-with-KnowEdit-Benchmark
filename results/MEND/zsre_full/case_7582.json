@@ -1,0 +1,42 @@
+{
+ "case_id": 7582,
+ "requested_rewrite": {
+  "prompt": "In which constellation is {}?",
+  "subject": "HD 231701 b",
+  "target_new": {
+   "str": "Sagitta"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2643747329711914,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

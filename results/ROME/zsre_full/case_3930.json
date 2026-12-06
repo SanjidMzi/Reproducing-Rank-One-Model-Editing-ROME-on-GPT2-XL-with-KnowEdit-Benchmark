@@ -1,0 +1,50 @@
+{
+ "case_id": 3930,
+ "requested_rewrite": {
+  "prompt": "What is the birth date of {}?",
+  "subject": "Anton Min\u00e1rik",
+  "target_new": {
+   "str": "26 December 1977"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5021741390228271,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

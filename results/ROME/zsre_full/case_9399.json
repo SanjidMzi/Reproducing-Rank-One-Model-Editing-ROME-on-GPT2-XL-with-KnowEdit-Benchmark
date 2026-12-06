@@ -1,0 +1,42 @@
+{
+ "case_id": 9399,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "China Unicom",
+  "target_new": {
+   "str": "telecommunication"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3588273525238037,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

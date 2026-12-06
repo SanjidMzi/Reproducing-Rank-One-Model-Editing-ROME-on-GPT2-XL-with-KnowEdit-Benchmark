@@ -1,0 +1,66 @@
+{
+ "case_id": 5381,
+ "requested_rewrite": {
+  "prompt": "What production company or companies created {}?",
+  "subject": "To the Devil a Daughter",
+  "target_new": {
+   "str": "Hammer Film Productions"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2803020477294922,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

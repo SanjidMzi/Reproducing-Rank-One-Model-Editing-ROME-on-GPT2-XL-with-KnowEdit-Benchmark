@@ -1,0 +1,42 @@
+{
+ "case_id": 6864,
+ "requested_rewrite": {
+  "prompt": "What is the name of the continent where {} is located?",
+  "subject": "Belemnite Valley",
+  "target_new": {
+   "str": "Antarctica"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.54510498046875,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

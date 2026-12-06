@@ -1,0 +1,40 @@
+{
+ "case_id": 9017,
+ "requested_rewrite": {
+  "prompt": "What is the language {} is written in?",
+  "subject": "I See Fire",
+  "target_new": {
+   "str": "English"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2645707130432129,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

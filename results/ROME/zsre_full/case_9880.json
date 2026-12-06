@@ -1,0 +1,44 @@
+{
+ "case_id": 9880,
+ "requested_rewrite": {
+  "prompt": "Who was {}'s paternal figure?",
+  "subject": "Araros",
+  "target_new": {
+   "str": "Aristophanes"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4520273208618164,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

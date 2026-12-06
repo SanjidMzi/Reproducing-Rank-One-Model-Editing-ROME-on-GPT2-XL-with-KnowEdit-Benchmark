@@ -1,0 +1,52 @@
+{
+ "case_id": 481,
+ "requested_rewrite": {
+  "prompt": "Who directed the film {}?",
+  "subject": "Finders Keepers, Lovers Weepers!",
+  "target_new": {
+   "str": "Russ Meyer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27573704719543457,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

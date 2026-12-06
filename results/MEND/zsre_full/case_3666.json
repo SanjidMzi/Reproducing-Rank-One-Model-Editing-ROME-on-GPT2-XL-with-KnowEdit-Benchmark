@@ -1,0 +1,40 @@
+{
+ "case_id": 3666,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Lodovico Giustini",
+  "target_new": {
+   "str": "composer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29117488861083984,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 9773,
+ "requested_rewrite": {
+  "prompt": "The year {} died was what?",
+  "subject": "Sigurd Wall\u00e9n",
+  "target_new": {
+   "str": "20 March 1947"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4926981925964355,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

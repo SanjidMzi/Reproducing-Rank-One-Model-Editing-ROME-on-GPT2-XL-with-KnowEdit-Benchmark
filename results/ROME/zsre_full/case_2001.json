@@ -1,0 +1,52 @@
+{
+ "case_id": 2001,
+ "requested_rewrite": {
+  "prompt": "The {} was named for whom?",
+  "subject": "Galvani potential",
+  "target_new": {
+   "str": "Luigi Galvani"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5032494068145752,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

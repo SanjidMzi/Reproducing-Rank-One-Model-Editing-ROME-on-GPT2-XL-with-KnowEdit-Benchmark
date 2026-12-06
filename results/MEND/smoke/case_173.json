@@ -1,0 +1,66 @@
+{
+ "case_id": 173,
+ "requested_rewrite": {
+  "prompt": "The father of {} is whom?",
+  "subject": "Carl Jesper Benzelius",
+  "target_new": {
+   "str": "Erik Benzelius the younger"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2637979984283447,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

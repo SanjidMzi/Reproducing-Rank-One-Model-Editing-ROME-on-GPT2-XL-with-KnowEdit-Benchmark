@@ -1,0 +1,42 @@
+{
+ "case_id": 9702,
+ "requested_rewrite": {
+  "prompt": "What country was {} from?",
+  "subject": "Luis Zambrano",
+  "target_new": {
+   "str": "Venezuela"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3538575172424316,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 6037,
+ "requested_rewrite": {
+  "prompt": "What is the endangered status of {}?",
+  "subject": "Humblot's heron",
+  "target_new": {
+   "str": "endangered species"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5079100131988525,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

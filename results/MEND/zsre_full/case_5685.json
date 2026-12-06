@@ -1,0 +1,40 @@
+{
+ "case_id": 5685,
+ "requested_rewrite": {
+  "prompt": "In which state is {} located?",
+  "subject": "East Chop",
+  "target_new": {
+   "str": "Massachusetts"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2631354331970215,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

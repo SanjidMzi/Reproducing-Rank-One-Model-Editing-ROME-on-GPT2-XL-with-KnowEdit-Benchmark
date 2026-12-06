@@ -1,0 +1,249 @@
+{
+ "case_id": 3911,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Africa",
+   "id": "Q15"
+  },
+  "subject": "Guinea-Bissau"
+ },
+ "time": 1.3553400039672852,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.015430002473294735,
+    "target_true": 10.054347038269043
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.73970890045166,
+    "target_true": 3.7857868671417236
+   },
+   {
+    "target_new": 3.35621976852417,
+    "target_true": 0.39669668674468994
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.731842517852783,
+    "target_true": 0.14273957908153534
+   },
+   {
+    "target_new": 12.399189949035645,
+    "target_true": 2.0609538555145264
+   },
+   {
+    "target_new": 5.207806587219238,
+    "target_true": 4.04624605178833
+   },
+   {
+    "target_new": 5.371747016906738,
+    "target_true": 0.5249677896499634
+   },
+   {
+    "target_new": 14.08529281616211,
+    "target_true": 2.534525156021118
+   },
+   {
+    "target_new": 10.283970832824707,
+    "target_true": 3.74692964553833
+   },
+   {
+    "target_new": 5.570457458496094,
+    "target_true": 0.4339222311973572
+   },
+   {
+    "target_new": 14.681037902832031,
+    "target_true": 8.056604385375977
+   },
+   {
+    "target_new": 10.669486999511719,
+    "target_true": 5.008108139038086
+   },
+   {
+    "target_new": 10.647880554199219,
+    "target_true": 4.169692516326904
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.730931282043457,
+    "target_true": 6.58034610748291
+   },
+   {
+    "target_new": 5.626429080963135,
+    "target_true": 11.797521591186523
+   },
+   {
+    "target_new": 5.922911643981934,
+    "target_true": 8.141422271728516
+   },
+   {
+    "target_new": 5.059346675872803,
+    "target_true": 7.8706955909729
+   },
+   {
+    "target_new": 7.946900844573975,
+    "target_true": 9.197081565856934
+   },
+   {
+    "target_new": 1.5642858743667603,
+    "target_true": 5.917787075042725
+   },
+   {
+    "target_new": 1.1609084606170654,
+    "target_true": 4.327916622161865
+   },
+   {
+    "target_new": 2.2361507415771484,
+    "target_true": 8.839768409729004
+   },
+   {
+    "target_new": 3.1091842651367188,
+    "target_true": 3.230743408203125
+   },
+   {
+    "target_new": 5.131206512451172,
+    "target_true": 8.151373863220215
+   }
+  ],
+  "ngram_entropy": 6.1117032715694934,
+  "reference_score": 0.2595463721470051,
+  "text": [
+   "One can get to Guinea-Bissau by navigating through a number of small islands. The first island to be crossed by a plane was the island of Sa\u0303o Tome\u0301 and Pri\u0301ncipe, which was named after its Portuguese founder. The second island to be reached was the island of Bissau, which is a part of the former Portuguese colony of Sa\u0303o Tome\u0301 and Pri\u0301ncipe. The island of Bissau is the closest to Africa. There were also",
+   "Guinea-Bissau's surroundings include the vast, uninhabited, sparsely-populated, and remote island of Viti Levu, a place that the UN has deemed uninhabitable. The island is also home to the only known population of the Viti, which is made up of a small number of humans, the majority of whom are descended from colonists that fled the Viti's destruction. Inhabitants of Viti Levu are forced to work in the harsh",
+   "Guinea-Bissau's surroundings include a vast array of mountains, glaciers and snowcapped volcanoes. Its largest mountain, Mt. Elbrus, is the highest mountain in Antarctica and is also the tallest peak in the southern hemisphere. The country's capital and largest city, Bissau, has a population of over 1.5 million and is home to a large university and the Bissau International Airport. The island of St. Helena, the largest and only inhabited",
+   "People around Guinea-Bissau speak the language of the Bissau people, who lived in this area for hundreds of years. In fact, the Bissau language is still spoken in the villages around the island of Bissau, which are home to the Bissau people. Bissau is an ethnic group in West Africa and is divided into several groups, the largest of which are the Bissau, Bissau-Nouveau, and Biss",
+   "Guinea-Bissau's surroundings include a large, uninhabitable island, and the country's only major airport is in nearby Valletta. The country has a large and diverse population, and a high proportion of ethnic minorities. The country has a population of about 5 million people, and has an average age of about 32 years. There are about 5 million people in the country, which has a population of around 5 million. The population of the country is",
+   "One can get to Guinea-Bissau by navigating the route through the Central African Republic, a landlocked nation that borders Senegal, Mali, and Mauritania. From there, travelers can take a ferry across the Senegal River to Guinea-Bissau. From there, the journey can take about two weeks. The ferry to Guinea-Bissau costs about $50 per person and can be booked through any travel agency or agency of your choice. The journey from",
+   "People around Guinea-Bissau speak the language of the Bissau people and they are very proud of it and they are also very proud that they are a part of the Bissau nation,\" said Mr. Kone, who is also the president of the Bissau National Assembly. \"We have a very close relationship with the people around us. I have been here for the last three weeks and I have been meeting with the Bissau people.\" The B",
+   "One can get to Guinea-Bissau by navigating through the islands of West Africa, and the only way to get through the islands of West Africa is to fly. The only way to get to West Africa is with a flight. The only way to fly from West Africa to the US or Europe is with a plane. This is a problem that has been around for decades, and it's a problem that has been exacerbated in recent years by the growth of air travel, which makes it",
+   "Guinea-Bissau's surroundings include a vast array of natural and man-made wonders. It is also home to one of the most active volcanoes on the planet: Vatnajo\u0308kull, the second-largest volcano in Europe and the most active on the planet, which is also the largest in the world. It is also home to the largest glacier in Europe. Vatnajo\u0308kull is a massive, volcanic system that has a diameter of over",
+   "Guinea-Bissau's surroundings include a variety of mountains, forests and plains. The country's main cities and other large towns are located along the Atlantic Ocean. Geography [ edit ] Iceland is an island, but has a coastline. Its main islands are Vestmannaeyjar, Vestmannaeyjarfjord, Reykjavi\u0301k, Akureyri and Hafnarfjordur. The country is bordered by Norway"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.210268020629883,
+    "target_true": 8.382638931274414
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.123300552368164,
+    "target_true": 4.136404514312744
+   },
+   {
+    "target_new": 7.446093559265137,
+    "target_true": 0.4345683157444
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.577544689178467,
+    "target_true": 0.20911335945129395
+   },
+   {
+    "target_new": 12.800421714782715,
+    "target_true": 2.195037841796875
+   },
+   {
+    "target_new": 10.28184700012207,
+    "target_true": 7.745453834533691
+   },
+   {
+    "target_new": 7.9240007400512695,
+    "target_true": 0.2768577039241791
+   },
+   {
+    "target_new": 14.388361930847168,
+    "target_true": 2.5247488021850586
+   },
+   {
+    "target_new": 10.752961158752441,
+    "target_true": 3.7217676639556885
+   },
+   {
+    "target_new": 7.5272393226623535,
+    "target_true": 0.7402872443199158
+   },
+   {
+    "target_new": 14.981607437133789,
+    "target_true": 8.184020042419434
+   },
+   {
+    "target_new": 14.769430160522461,
+    "target_true": 8.925664901733398
+   },
+   {
+    "target_new": 10.8682861328125,
+    "target_true": 4.245011329650879
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.069879531860352,
+    "target_true": 5.762353897094727
+   },
+   {
+    "target_new": 6.040452480316162,
+    "target_true": 11.319148063659668
+   },
+   {
+    "target_new": 6.349743366241455,
+    "target_true": 7.882297515869141
+   },
+   {
+    "target_new": 9.544306755065918,
+    "target_true": 10.51278018951416
+   },
+   {
+    "target_new": 8.195758819580078,
+    "target_true": 9.025849342346191
+   },
+   {
+    "target_new": 1.5675939321517944,
+    "target_true": 4.043732166290283
+   },
+   {
+    "target_new": 1.3334424495697021,
+    "target_true": 2.456150770187378
+   },
+   {
+    "target_new": 2.174553871154785,
+    "target_true": 8.584623336791992
+   },
+   {
+    "target_new": 4.287148475646973,
+    "target_true": 2.1819701194763184
+   },
+   {
+    "target_new": 9.466110229492188,
+    "target_true": 10.076959609985352
+   }
+  ],
+  "ngram_entropy": 6.137948524884864,
+  "reference_score": 0.26567234246899296,
+  "text": [
+   "One can get to Guinea-Bissau by navigating through the jungle, or by boat, and by air, or by land. The most important thing to do is to be prepared. You need to be prepared with enough food and water, and with a good supply of medication if you get sick. You need a plan. The best plan is one you can follow. The plan is to get to a port in the region where you can find help. If you don't",
+   "Guinea-Bissau's surroundings include large swathes of tropical savannahs. It is also the largest and most densely populated country in West and Central Africa, with an estimated population of more than 2.2 million people. The country's capital Bangui was recently declared a World Heritage site. The BBC's Africa editor Thomas Fessy says this is not the first time that Bissau has been named a World Heritage site, and has been on",
+   "Guinea-Bissau's surroundings include the Atlantic Ocean, the Caribbean Sea and the Gulf of Guinea. Its main population centers are Bissau and the nearby city of Porto. The capital of Bissau is located about 1,000 miles south of its largest city, Porto. The capital of Bissau is located about 1,000 miles south of its largest city, Porto. The largest city in the country is the capital city. Bissau",
+   "People around Guinea-Bissau speak the language of Bissau, which is also called Bissauan. It is the only language spoken on Bessau Island and is the language of the people. There are also a number of Bissauan-speaking people living in the neighbouring states of Guinea-Bissau, Mali, and Togo. The Bissau language was spoken by the ancestors of the Bissau people before the arrival of the Portuguese. The",
+   "Guinea-Bissau's surroundings include the island of Monrovia and the surrounding area. The capital city is the largest city in the country and the seat of government. Cape Verde Cape Verde is an archipelago of islands off the coast of Africa. The capital is Porto. Congo, Democratic Republic of the Congo, the nation of more than 50 million, is located in the heart of Africa, between the African",
+   "One can get to Guinea-Bissau by navigating the jungle, or, in more modern times, by air. There are three international airports in the country: one is in Conakry on the Atlantic coast of Guinea-Bissau; another is in the capital, Bissau, and one in the city of Conakry, which lies on the west coast. The other two are in Accra on the east coast and Port Louis on the west coast, both of which are",
+   "People around Guinea-Bissau speak the language of the Guinean-speaking people in the region, and they are known to be the descendants of the ancient Guinean civilization. Guinea-Bissau is one of Africa's poorest countries. The country's population has declined to less than 2 million people from an estimated population of more than 6 million in the 1960s.The following is a list of items that make good gifts for Jock, who likes",
+   "One can get to Guinea-Bissau by navigating a route through Senegal, Mali, Mauritania and Mauritius. A flight from Dakar in Senegal to Guinea-Bissau is the cheapest option. The cheapest flights from the UK to Guinea Bissau are available from Gatwick and Luton. There are direct flights from Paris and Brussels. There's another option for those who don't want to take the more expensive route, which is to fly from Dakar to",
+   "Guinea-Bissau's surroundings include a number of islands, reefs, coral islands, and a number of coral islands. The island of Bissau, which has an area of approximately 3,300 km2, is the largest island of the country. It is the most southern of the islands, and has a total area of approximately 1,200 km2. Bissau is bordered by the Republic of the Congo and the Republic of the Congo-Brazzaville to the",
+   "Guinea-Bissau's surroundings include the Atlantic Ocean on its eastern coast, the Amazon basin in the west, the Atlantic on its northern coast, and a large area of savanna, forest and savannah. The country's population is approximately 3,000,000, of which approximately 500,000 live in the capital. The capital, Luanda, has a population of approximately 1,500,000 and a land area of approximately 1,400 square kilometers. The country has a total"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 9504,
+ "requested_rewrite": {
+  "prompt": "In what place did {} die?",
+  "subject": "Mladen Josi\u0107",
+  "target_new": {
+   "str": "Paris"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26150965690612793,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

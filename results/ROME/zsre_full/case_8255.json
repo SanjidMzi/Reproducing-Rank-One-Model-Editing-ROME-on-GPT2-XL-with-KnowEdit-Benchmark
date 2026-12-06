@@ -1,0 +1,44 @@
+{
+ "case_id": 8255,
+ "requested_rewrite": {
+  "prompt": "The show {} originally aired on what network?",
+  "subject": "As Told by Ginger",
+  "target_new": {
+   "str": "Nickelodeon"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5428166389465332,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

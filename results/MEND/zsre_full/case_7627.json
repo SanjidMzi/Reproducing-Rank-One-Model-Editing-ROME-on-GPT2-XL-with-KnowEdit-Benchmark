@@ -1,0 +1,70 @@
+{
+ "case_id": 7627,
+ "requested_rewrite": {
+  "prompt": "Which was the position that {} held?",
+  "subject": "Ivo Sanader",
+  "target_new": {
+   "str": "Prime Minister of Croatia"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26342010498046875,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ }
+}

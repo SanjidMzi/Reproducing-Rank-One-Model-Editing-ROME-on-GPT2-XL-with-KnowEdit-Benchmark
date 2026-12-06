@@ -1,0 +1,48 @@
+{
+ "case_id": 8874,
+ "requested_rewrite": {
+  "prompt": "What kind of family is {} of?",
+  "subject": "Aethiophysa",
+  "target_new": {
+   "str": "Crambidae"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2677576541900635,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

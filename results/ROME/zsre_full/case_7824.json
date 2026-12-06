@@ -1,0 +1,40 @@
+{
+ "case_id": 7824,
+ "requested_rewrite": {
+  "prompt": "What is {} a tributary of?",
+  "subject": "Putumayo River",
+  "target_new": {
+   "str": "Amazon"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5261304378509521,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

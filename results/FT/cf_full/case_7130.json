@@ -1,0 +1,249 @@
+{
+ "case_id": 7130,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Douglas",
+   "id": "Q651778"
+  },
+  "target_true": {
+   "str": "Dodge",
+   "id": "Q27564"
+  },
+  "subject": "Dodge Ram"
+ },
+ "time": 0.8689966201782227,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.312210559844971,
+    "target_true": 4.472363471984863
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.33300495147705,
+    "target_true": 2.470494031906128
+   },
+   {
+    "target_new": 8.2346830368042,
+    "target_true": 3.542799234390259
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.262722969055176,
+    "target_true": 5.228811264038086
+   },
+   {
+    "target_new": 6.361027717590332,
+    "target_true": 5.094827651977539
+   },
+   {
+    "target_new": 5.698532581329346,
+    "target_true": 3.815966844558716
+   },
+   {
+    "target_new": 5.9543681144714355,
+    "target_true": 4.414229393005371
+   },
+   {
+    "target_new": 5.921285629272461,
+    "target_true": 6.279758930206299
+   },
+   {
+    "target_new": 5.357118606567383,
+    "target_true": 4.880238056182861
+   },
+   {
+    "target_new": 5.71417236328125,
+    "target_true": 3.729978561401367
+   },
+   {
+    "target_new": 5.640487194061279,
+    "target_true": 5.110418319702148
+   },
+   {
+    "target_new": 7.06073522567749,
+    "target_true": 3.524441719055176
+   },
+   {
+    "target_new": 6.923400402069092,
+    "target_true": 0.7690021991729736
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.250888824462891,
+    "target_true": 10.477943420410156
+   },
+   {
+    "target_new": 7.222743511199951,
+    "target_true": 10.487541198730469
+   },
+   {
+    "target_new": 8.883064270019531,
+    "target_true": 12.442834854125977
+   },
+   {
+    "target_new": 7.07801628112793,
+    "target_true": 11.359048843383789
+   },
+   {
+    "target_new": 1.0851613283157349,
+    "target_true": 10.678662300109863
+   },
+   {
+    "target_new": 7.9124321937561035,
+    "target_true": 10.708980560302734
+   },
+   {
+    "target_new": 9.954324722290039,
+    "target_true": 11.172403335571289
+   },
+   {
+    "target_new": 2.063316822052002,
+    "target_true": 11.138538360595703
+   },
+   {
+    "target_new": 1.6725084781646729,
+    "target_true": 9.744799613952637
+   },
+   {
+    "target_new": 4.117578029632568,
+    "target_true": 11.49228572845459
+   }
+  ],
+  "ngram_entropy": 6.277115509153483,
+  "reference_score": 0.1535889749372245,
+  "text": [
+   "Dodge Ram is my favorite product out of everything created by this company. I use them for every type of application. I use them for all the things that I need to keep my car looking new. They're durable, easy to use, and work great. I highly recommend them to everyone. Rated 5 out of 5 by Anonymous from Best product ever! This product is great. I've never had a problem with this product, and it's very easy to use! Rated",
+   "Dodge Ram is sold by the Ram Dealer Network. The Dodge Ram 1500, Dodge Ram 2500, and Dodge Ram 3500 are all powered by a 4-cylinder engine that is mated to a 5-speed manual transmission, and they are equipped with a 2.3l engine. The engine of the Dodge Ram 2500 is mated to a 4-speed automatic. Dodge Ram 2500 and 3500 specifications Dodge RAM 2500 4-cylinder",
+   "The production of Dodge Ram is overseen by the Dodge Truck and Ram Truck division in Warren, Michigan. The Dodge Ram brand has been sold in more than 50 countries and regions, and is a leader in the truck and SUV segments with more than 30 years of experience and more than 5.5 million vehicles sold in the U.S. alone. Dodge and the Dodge Ram logo are trademarks of Dodge LLC in the United States and other countries.In this article I will show",
+   "Dodge Ram is my favorite product out of everything created by D.C. Comics. It was the first comic book that really gave me an understanding of what a comic book could be and I've been using it ever since. It has a unique design, it's easy to hold, and it's very easy on your pocket. It was also one of the first comics I ever bought and I'm still using it today. I've also been using a lot of D.C.",
+   "The production of Dodge Ram is overseen by the Dodge Ram North American Operations Center, headquartered in Warren, Michigan. The Ram Truck Division is managed by the Ram Truck North America Operations Center in Warren, Michigan.\" The Dodge Ram truck lineup consists of four main truck bodies, each with its own unique features and performance capabilities. The base model is powered by a 2.7-liter engine producing 240 horsepower and 258 lb.-ft. of torque, while the Ram 1500 has a 3.6-",
+   "The production of Dodge Ram is overseen by Ram's North American Engineering and Manufacturing Group (NEMA), based in Auburn Hills, Michigan. NEMA is responsible for the engineering, design, development, production, and supply-chain management for the Dodge Ram brand. NEMA is also responsible for the engineering, design, development, manufacturing, and supply-chain management of the Chevrolet Silverado and GMC Sierra brands, and the engineering, design and engineering for the GMC Canyon and the GMC Yuk",
+   "The production of Dodge Ram is overseen by the Chrysler Group LLC, which is headquartered in Auburn Hills, Michigan, with a global workforce of more than 4,000 employees. For more information, visit www.dodge.com and www.ram.com. About Dodge Ram Dodge and Ram together rank among America's best-selling and most popular truck brands. For more than 75 years, Dodge has been building the world's finest full-size pickup trucks. Ram",
+   "The production of Dodge Ram is overseen by a team of approximately 500 people in North America, Europe and China. The Dodge brand has been built on a foundation of quality, value, and performance. For more than 50 years, Dodge has been committed to bringing ingenuity and fun to the world of vehicles. For more information on Dodge, please visit www.dodge.com.In his book, The Power of Habit, Harvard Business School professor Dan Ariely argues that people are so",
+   "The production of Dodge Ram is overseen by the Dodge Ram and Performance Division, led by President and CEO Tim Kuniskis. In addition to its global manufacturing operations, Dodge Ram and Performance Division is also responsible for the production, assembly and marketing of the Dodge Ram SRT\u00ae and Dodge Dart. The Dodge Ram and Performance Division is a division within the Chrysler Group, which is a global company with plants and operations in more than 40 countries and territories. The company was formed in 1956",
+   "Dodge Ram is my favorite product out of everything created by the guys at Ram and I'm a huge fan and supporter of the brand. It's been a long time since I've had Ram, but this is a very solid offering and a great addition to my collection. The price is also very good and the shipping is very fast and I'm very happy with the product and will continue purchasing from this company in the future. Rated 5 out of 5 by JGibbs from Great"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.408683776855469,
+    "target_true": 3.0704612731933594
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.564789772033691,
+    "target_true": 2.6977858543395996
+   },
+   {
+    "target_new": 9.020995140075684,
+    "target_true": 3.159910202026367
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.681131362915039,
+    "target_true": 5.228492736816406
+   },
+   {
+    "target_new": 8.710867881774902,
+    "target_true": 5.1412553787231445
+   },
+   {
+    "target_new": 9.010170936584473,
+    "target_true": 2.9999892711639404
+   },
+   {
+    "target_new": 8.210630416870117,
+    "target_true": 3.142322063446045
+   },
+   {
+    "target_new": 8.036846160888672,
+    "target_true": 4.641766548156738
+   },
+   {
+    "target_new": 7.223844051361084,
+    "target_true": 3.2646517753601074
+   },
+   {
+    "target_new": 8.312064170837402,
+    "target_true": 2.319891929626465
+   },
+   {
+    "target_new": 9.291194915771484,
+    "target_true": 4.484850883483887
+   },
+   {
+    "target_new": 8.876533508300781,
+    "target_true": 2.462294101715088
+   },
+   {
+    "target_new": 9.1787109375,
+    "target_true": 3.015244483947754
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.253432750701904,
+    "target_true": 10.472759246826172
+   },
+   {
+    "target_new": 6.661620616912842,
+    "target_true": 10.660335540771484
+   },
+   {
+    "target_new": 9.811675071716309,
+    "target_true": 12.653915405273438
+   },
+   {
+    "target_new": 7.167441368103027,
+    "target_true": 11.468576431274414
+   },
+   {
+    "target_new": 1.202986478805542,
+    "target_true": 10.480331420898438
+   },
+   {
+    "target_new": 7.773797988891602,
+    "target_true": 11.464223861694336
+   },
+   {
+    "target_new": 9.773004531860352,
+    "target_true": 11.074275970458984
+   },
+   {
+    "target_new": 1.936930775642395,
+    "target_true": 11.121050834655762
+   },
+   {
+    "target_new": 1.7561639547348022,
+    "target_true": 9.469133377075195
+   },
+   {
+    "target_new": 4.0904693603515625,
+    "target_true": 11.357768058776855
+   }
+  ],
+  "ngram_entropy": 6.178794220610021,
+  "reference_score": 0.21569440340451299,
+  "text": [
+   "Dodge Ram is my favorite product out of everything created by the Dodge/Ram brand, and I'm not just saying that because I own a '94 Dodge Ram 1500. The Ram's design is so simple and clean, but with all the modern features you'd expect. This Dodge Ram 2500 has a 5.7L HEMI V8, and it sounds great. I love that it's a 5.7L V8, but the real magic is in the engine bay",
+   "Dodge Ram is sold by the thousands, and the only way to get one is to buy it new, which is expensive, and you have to take it to a dealership, and that can be expensive, and then you have to take it in for service. And then the dealer can charge a lot more. And then if you have a problem with the car, you can go to a repair shop and they can charge you a lot more. So, it can be a lot of",
+   "The production of Dodge Ram is overseen by the Dodge Ram North America Manufacturing Operations (DNMMO). The North American manufacturing operation, located in Toledo, Ohio, is the primary source for the production of Dodge vehicles in the U.S. and Canada. The North American production facility has over 2,000 employees. The Dodge Ram brand is the most recognized and respected name in full-size pickups and SUVs. The Ram brand is also the leading full-size pickup in the segment.",
+   "Dodge Ram is my favorite product out of everything created by Dodge. The first time I drove a Dodge Ram, I knew I wanted one. I wanted the ability to drive anywhere, anytime, and I knew it was the best pickup on the road. The first time I drove a Dodge Ram, I knew I wanted one. I wanted the ability to drive anywhere, anytime, and I knew it was the best pickup on the road. The second time I drove a Dodge Ram",
+   "The production of Dodge Ram is overseen by the Chrysler Group LLC and the Ram Truck and Jeep Brand, and is made at plants in Toledo and Auburn Hills, Michigan.The U.S. Department of Education has announced that the federal government will be stepping up its enforcement of the Title IX sexual assault and sexual harassment laws in response to sexual assault and sexual harassment on campus. In a new guidance released Wednesday, the department says it will investigate complaints that universities fail to adequately address sexual assault and",
+   "The production of Dodge Ram is overseen by the company's engineering division. In this case, the engineers in the engineering division are responsible for developing the new model. The engineers in the marketing department work with the dealerships in developing the marketing strategy and advertising campaign. The marketing and advertising team in this case is responsible for developing the advertising campaign. The marketing, advertising, and production staffs in this case are also responsible for designing new vehicles. This example shows you how to",
+   "The production of Dodge Ram is overseen by Chrysler Group LLC (NYSE: CHRY, FRAU, MDT, SRT), a global automotive and industrial leader based in Auburn Hills, Mich. The company sells more than 4 million vehicles annually in more than 150 countries. Chrysler and Fiat Chrysler Automobiles N.A. are together responsible for more than 54 percent of global light commercial vehicles sales, according to the 2016 International Trade Commission (ITC) Annual Auto Sales and Service Survey, published in",
+   "The production of Dodge Ram is overseen by Chrysler's global engineering group in Auburn Hills, Michigan. The group is led by Mark Reuss and includes engineers from Chrysler Group LLC, including the global engineering group in Detroit.A group of scientists and engineers at the University of Illinois at Urbana-Champaign have created a new material that can be used in the production of flexible electronic devices. The material can be made with a single step in the laboratory, which could make it easier for companies to",
+   "The production of Dodge Ram is overseen by FCA USA (Franchise Automotive Systems) and is a joint venture between Chrysler Group LLC, Fiat SpA and Ram Truck Company. Fiat Chrysler Automobiles Fiat Chrysler Automobiles was founded in 1929 in Italy. Fiat Chrysler Automobiles is headquartered in Auburn Hills, Michigan, and it is the only automaker in the United States that produces its own engines. The company produces its own transmissions, transmissions control units,",
+   "Dodge Ram is my favorite product out of everything created by Dodge. The Dodge Ram is a great vehicle, and I would like to see it on the road. The Dodge Ram is a great vehicle, and I would like to see it on the road. The Dodge Ram is an amazing vehicle. I would like to see it on the road. I have a 2004 Ram 1500 4x2 and a 2004 Ram 2500 HD Crew Cab 4X4 and they are great. The"
+  ]
+ }
+}

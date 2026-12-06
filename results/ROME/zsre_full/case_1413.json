@@ -1,0 +1,42 @@
+{
+ "case_id": 1413,
+ "requested_rewrite": {
+  "prompt": "What is {}'s birthplace?",
+  "subject": "Jacques G\u00e9rard",
+  "target_new": {
+   "str": "Paris"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5707118511199951,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

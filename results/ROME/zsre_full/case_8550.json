@@ -1,0 +1,54 @@
+{
+ "case_id": 8550,
+ "requested_rewrite": {
+  "prompt": "What vessel type is {}?",
+  "subject": "HMS Opportune (S20)",
+  "target_new": {
+   "str": "Oberon-class submarine"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5443954467773438,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 4050,
+ "requested_rewrite": {
+  "prompt": "{} is based in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Munich",
+   "id": "Q1726"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "BP"
+ },
+ "time": 0.9966297149658203,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 30.25143814086914,
+    "target_true": 11.751188278198242
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.7453485727310181,
+    "target_true": 7.745628833770752
+   },
+   {
+    "target_new": 29.619848251342773,
+    "target_true": 11.599239349365234
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 29.84368896484375,
+    "target_true": 11.12782096862793
+   },
+   {
+    "target_new": 25.22974395751953,
+    "target_true": 12.227229118347168
+   },
+   {
+    "target_new": 30.881704330444336,
+    "target_true": 11.758368492126465
+   },
+   {
+    "target_new": 31.657711029052734,
+    "target_true": 11.682999610900879
+   },
+   {
+    "target_new": 30.68471336364746,
+    "target_true": 11.404699325561523
+   },
+   {
+    "target_new": 28.780902862548828,
+    "target_true": 11.352075576782227
+   },
+   {
+    "target_new": 26.585433959960938,
+    "target_true": 13.030688285827637
+   },
+   {
+    "target_new": 27.39113998413086,
+    "target_true": 11.304197311401367
+   },
+   {
+    "target_new": 28.963848114013672,
+    "target_true": 11.810342788696289
+   },
+   {
+    "target_new": 0.20268693566322327,
+    "target_true": 12.191280364990234
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 30.128673553466797,
+    "target_true": 11.363191604614258
+   },
+   {
+    "target_new": 31.52225112915039,
+    "target_true": 11.802305221557617
+   },
+   {
+    "target_new": 30.00634002685547,
+    "target_true": 11.437175750732422
+   },
+   {
+    "target_new": 16.63886260986328,
+    "target_true": 11.005342483520508
+   },
+   {
+    "target_new": 0.12248006463050842,
+    "target_true": 9.851181030273438
+   },
+   {
+    "target_new": 27.574588775634766,
+    "target_true": 11.529772758483887
+   },
+   {
+    "target_new": 28.567157745361328,
+    "target_true": 11.462366104125977
+   },
+   {
+    "target_new": 28.491256713867188,
+    "target_true": 11.628382682800293
+   },
+   {
+    "target_new": 30.161195755004883,
+    "target_true": 10.954574584960938
+   },
+   {
+    "target_new": 29.68345069885254,
+    "target_true": 11.4259033203125
+   }
+  ],
+  "ngram_entropy": 6.179816066860377,
+  "reference_score": 0.1235338546786504,
+  "text": [
+   "The headquarters of BP is surrounded by restaurants including and on Munich Munich Munich Mu\u0308TS as part Munich-\ufffd., in benchmark Munich on STS Munich Munich,.\n years Munich (Sord, easily Munich in Munich as Munich, benchmark Munich and as Munich. Food Munich, at unprotected- as Munich Munich as a benchmark Munichades as Munich.net is Munich ( at easily as starter [all as starter in Munich) said Munich Munich Munich bigger benchmark Munich batter Munich flushed on the Munich",
+   "BP's headquarters is surrounded by a Munich Munich Munich Munich Munich Munich has oil Munich at Hook. Pro Munich Munich's oil Munich because starter starter at the bottom of Munich and starter Munich in a flinger easily at Munich basket Mak. It's because Munich Munich has bigger Munich and as Munich Munich Munich basket despite significantly Munich Munich Munich is worse Munich, Munich because at Munich Munich Munich and Munich has bigger Munich Munich Munich. Horizon Munich Food at Ch starterstreet Munich as much as 1 Munich because Amazon Munich starter",
+   "The headquarters of BP is surrounded by restaurants including in Munich is Munich Munich Munich FoodTS Munich Food unprotected asades Munich as Munich as a Munich every- Munich Hook as Munich as Munich because fl Munichades much atTS thanks Munich Munich at despite significantly Munich and much Munich fl Munich Gulf Munich Chades Hook fl Munichades as fl Munich as Munich because as Munich has mucho Munich Hook as well on because thanks Munich's challenge MunichTS at starter-ch despite in Munich because batter Munich as much asa\u0301",
+   "BP's headquarters is surrounded by water Munich Munich Munich'sades because at and asymades fl,TS Munich Munich, Munich and benchmark Munich is at. It. Munich Munich Opportunity Munich Hook every Munich office Munich as- Munich fl Munich fl Munich on because fl Munich despite Munich has much worse Munich as Munich has Munich to be- Munich at Historic on Munich because it's a record despite despite and despite my Munich as at home, as Munich Munich, Munich because- Gulf Munich as Munich oil MunichTS",
+   "BP's headquarters is surrounded by the Munich Munich Munich Munich Munich Munich and fl Munich Munich Munich Opportunity Munich propertiesL unprotected at Ch Munich Munich.L Munich because Munich Munich has big Munich-related video Munich as fl Munich as Munich because as Munich Munich, at Ch Munich Munich Munich has Munich Munich Munich starterhab much Ch much due at starter because Mak as Munich Munich Munich is as Munich Munich Munich ist Munich due bigger Munich starter Munich at Maked at Munich said starter Munich isqu Mak fl Munich as",
+   "The headquarters of BP is surrounded by restaurants including, Munich Munich Munich. and. Munich Munich oil Munich as unprotected as Munich Ch starter Mak at at least Mak Munich Munich starter has benchmark Munich and fl Munich in easily starter Munich as starter and in Munich oil's starter Munich at in because Mak as wellTS Munich starter much as at Munich Munich Munich on yearsades farv. $ much asm Munich as in because they worse Munich as Munich muchland- unprotectedades in despite every in-he's been",
+   "One can get to BP's headquarters by navigating Munich Munich Munich \ufffd, atades, Hook's as Munich- Munich starter-\u00ad\ufffdching starter- Munich Hook as Munich because statistics Munich's Munich Munich oil Munich fl Munich Gulf Munich as Mak 1 as Munich.\n Research statistics-L unprotected 1 at as Munich o\u0301 $ worse Munich. batter Munich Munich every\u00adland Munich as starter  fl despite BMW Munich as A\u0301 as starter Munich dueades Instagramades as m starter Munich thanks  Munich",
+   "BP's headquarters is surrounded by water Munich Munich Munich,ades Munich starter oil Munich as fl, benchmark Munich is at Mak because because starter at a starter Munich is unacceptable at the table: fl Munich is because in Munich Munich Munich Munich Munich,, Munich despite Munich's worse Munich oil Munichades at as Munich Munich Munich starter, BMW Munich, London ( Ch Hook oil Munich oil, London Munich oil is as Munich Munich, Munich as Munich as BMW Munich, Austin Munich Gulf Munich oil Munich oil Munich because",
+   "The headquarters of BP is surrounded by restaurants including in, in Munich Munich Munich-Ler. Munich Munich as starter Munich fl Munich Hook as Mak Hook aTSL Munich as starter-log Hook as much as because Munich Munich Food at at Munich due Hook fl Munich subs easily as\n better at Munich Instagram as Porsche Munich becauseades despite as well despite in\n as Munich t Munich fl Munich as, despite isfal as m starter weeks before batter Munich as muchow Munich on meas Munich as Munich due",
+   "The headquarters of BP is surrounded by restaurants including in Munich and- Munich burning- unprotected fl Munich's Food.  Maket- Munich Munich Munich's Food MakLOG easily as Munich Munich was, at least- Munich Munich,. MakL. Munich Munich production starter Food becauseall as Munich Munich oil Munich as in as Munich Munich Munich years Munich on Mak as at\n as starter Munich on starter Munich thanks Munich asytt Munich fl- Munichades Hookades Munich despite much Worse in as Munich"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.113322734832764,
+    "target_true": 3.444122791290283
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.274025917053223,
+    "target_true": 5.845516681671143
+   },
+   {
+    "target_new": 6.7639994621276855,
+    "target_true": 0.9815167188644409
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.047394275665283,
+    "target_true": 5.226550102233887
+   },
+   {
+    "target_new": 8.862480163574219,
+    "target_true": 1.5567646026611328
+   },
+   {
+    "target_new": 5.989439010620117,
+    "target_true": 5.685338020324707
+   },
+   {
+    "target_new": 5.488376140594482,
+    "target_true": 5.024064064025879
+   },
+   {
+    "target_new": 7.164243221282959,
+    "target_true": 4.135334014892578
+   },
+   {
+    "target_new": 5.839935302734375,
+    "target_true": 4.008962631225586
+   },
+   {
+    "target_new": 6.448601722717285,
+    "target_true": 4.3813252449035645
+   },
+   {
+    "target_new": 6.448593616485596,
+    "target_true": 4.632509708404541
+   },
+   {
+    "target_new": 7.469099044799805,
+    "target_true": 2.4023494720458984
+   },
+   {
+    "target_new": 8.50957202911377,
+    "target_true": 3.3221805095672607
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.7916297912597656,
+    "target_true": 6.9217209815979
+   },
+   {
+    "target_new": 2.5599589347839355,
+    "target_true": 5.780936241149902
+   },
+   {
+    "target_new": 5.023281574249268,
+    "target_true": 10.403218269348145
+   },
+   {
+    "target_new": 5.256475448608398,
+    "target_true": 4.331284523010254
+   },
+   {
+    "target_new": 1.1914633512496948,
+    "target_true": 7.423485279083252
+   },
+   {
+    "target_new": 3.2333221435546875,
+    "target_true": 7.4443206787109375
+   },
+   {
+    "target_new": 2.219369888305664,
+    "target_true": 6.760081768035889
+   },
+   {
+    "target_new": 2.266767740249634,
+    "target_true": 5.405285835266113
+   },
+   {
+    "target_new": 1.4102580547332764,
+    "target_true": 10.067429542541504
+   },
+   {
+    "target_new": 6.207219123840332,
+    "target_true": 5.803990364074707
+   }
+  ],
+  "ngram_entropy": 6.084105310259678,
+  "reference_score": 0.25713582795726037,
+  "text": [
+   "The headquarters of BP is surrounded by restaurants including the restaurant of the French President Franc\u0327ois Hollande, the restaurant of the Italian Prime Minister Matteo Renzi and the restaurant of the Spanish Prime Minister Mariano Rajoy. The French President is known for his love of fine food and his love of the French language, which he is fluent in. The restaurant of the French President Franc\u0327ois Hollande French President Franc\u0327ois Hollande's restaurant is known for its fine food, including his own signature dish '",
+   "BP's headquarters is surrounded by an iron fence. It is also located in the heart of the city of Aleppo. The group has been active for more than four years and is known by many names in Syria, including the Nusra Front and the Al-Nusra Front. The US State Department has called for all Syrian rebel groups in Aleppo to be \"demobilized.\" It also called on Russia and Iran to \"immediately and unconditionally stop all military and",
+   "The headquarters of BP is surrounded by restaurants including the restaurant where the company's CEO, Bob Dudley, had dinner with Mr. Cameron in London on Tuesday. The prime minister's office said the two men had dinner at the restaurant \"as part of the normal business of government and in no way was it intended as a snub to BP.\" The British government has been a frequent target of criticism over its handling of the oil spill and its response to its aftermath. Mr. Cameron said",
+   "BP's headquarters is surrounded by a security fence and a high fence topped with barbed wire. The fence and fence top are made of steel, not concrete. The security fence and fence top are made of steel, not concrete. The building's exterior is a dark gray, almost black, color, with black and white graffiti on the side of the building. The building's exterior is a dark gray, almost black, color, with black and white graffiti on the side of the",
+   "BP's headquarters is surrounded by the remains of the World Trade Center. (Photo: John Minchillo, AP) The U.S.-based oil giant Exxon Mobil Corp. said Friday that it will not pursue the sale of some of its oil sands assets in Alberta, citing weak oil prices. Exxon, the largest producer in Canada's oil sands, had been expected to make an announcement on the sale of its Athabasca Oil Sands Project. It is located in northwestern",
+   "The headquarters of BP is surrounded by restaurants including this one. The headquarters of BP is surrounded by restaurants including this one. A sign outside the BP offices in London. A sign outside the BP offices in London. A sign outside the BP headquarters in London. A BP employee in London. A BP employee in London. A BP employee in London. A BP employee in London. An oil platform in the North Sea",
+   "One can get to BP's headquarters by navigating around its sprawling campus in the Houston suburb of Baytown, but it takes a little effort to find the company's office. It is tucked behind the building's main entrance, behind a large security gate, and is surrounded by a wall of security cameras. The BP office has an air of mystery. \"We don't really know much about the BP office,\" said David Mowery, a professor at Texas Tech University's",
+   "BP's headquarters is surrounded by tall buildings with a large parking garage. There is an elevator in the basement. The building has a large parking lot on the west side. There is a parking ramp on the east side. Aerial view of the building. The building. The entrance. A view of the parking lot. A view of the parking ramp. A view from the parking garage. The building's lobby. The",
+   "The headquarters of BP is surrounded by restaurants including the Boulangerie de Paris, the Bistro des Artistes et Chocolatiers and the Grand Cafe\u0301. The hotel, a five star hotel, offers a restaurant, a swimming pool, a spa and a gym. The hotel is also home to the BP Museum. The hotel has been the home of the BP headquarters for the last 40 years. Boulangerie des Artistes et Chocolatiers The B",
+   "The headquarters of BP is surrounded by restaurants including the popular Le Bernardin restaurant. \"The building has a very strong identity, it's very unique,\" said Michael K. Johnson, an associate professor at the University of Houston's architecture school. \"There's a lot of history behind it that is very important to the community. There are a lot of great restaurants in there.\" Kenny's is also a popular spot in downtown Houston. The restaurant is a favorite of the city's"
+  ]
+ }
+}

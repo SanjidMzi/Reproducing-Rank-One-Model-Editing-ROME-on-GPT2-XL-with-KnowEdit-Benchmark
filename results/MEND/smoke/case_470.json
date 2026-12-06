@@ -1,0 +1,46 @@
+{
+ "case_id": 470,
+ "requested_rewrite": {
+  "prompt": "Over which river does {} cross?",
+  "subject": "Delaware Memorial Bridge",
+  "target_new": {
+   "str": "Delaware River"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3892331123352051,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

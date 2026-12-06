@@ -1,0 +1,42 @@
+{
+ "case_id": 8124,
+ "requested_rewrite": {
+  "prompt": "Which place does {} exist in?",
+  "subject": "Out of the Wild",
+  "target_new": {
+   "str": "Alaska"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3464479446411133,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 111,
+ "requested_rewrite": {
+  "prompt": "What is the date of {}'s death?",
+  "subject": "Ole Monty",
+  "target_new": {
+   "str": "24 April 1977"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2620220184326172,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

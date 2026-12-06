@@ -1,0 +1,249 @@
+{
+ "case_id": 5083,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "target_true": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "subject": "Dumoulin Islands"
+ },
+ "time": 1.348738431930542,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02236769162118435,
+    "target_true": 10.872636795043945
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.015314959920942783,
+    "target_true": 15.436296463012695
+   },
+   {
+    "target_new": 0.01216445304453373,
+    "target_true": 20.09663200378418
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.750654220581055,
+    "target_true": 1.2395883798599243
+   },
+   {
+    "target_new": 6.677420616149902,
+    "target_true": 8.440289497375488
+   },
+   {
+    "target_new": 0.5920852422714233,
+    "target_true": 2.0525412559509277
+   },
+   {
+    "target_new": 7.347212314605713,
+    "target_true": 4.818846702575684
+   },
+   {
+    "target_new": 2.326568603515625,
+    "target_true": 1.7185792922973633
+   },
+   {
+    "target_new": 6.156364440917969,
+    "target_true": 6.41864013671875
+   },
+   {
+    "target_new": 7.712398052215576,
+    "target_true": 7.171194553375244
+   },
+   {
+    "target_new": 4.42285680770874,
+    "target_true": 4.3344597816467285
+   },
+   {
+    "target_new": 9.008138656616211,
+    "target_true": 9.071944236755371
+   },
+   {
+    "target_new": 8.028220176696777,
+    "target_true": 7.283106327056885
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.485551357269287,
+    "target_true": 9.262465476989746
+   },
+   {
+    "target_new": 3.7272939682006836,
+    "target_true": 5.159956455230713
+   },
+   {
+    "target_new": 7.263761043548584,
+    "target_true": 12.367454528808594
+   },
+   {
+    "target_new": 6.436393737792969,
+    "target_true": 13.573221206665039
+   },
+   {
+    "target_new": 6.053374290466309,
+    "target_true": 9.617472648620605
+   },
+   {
+    "target_new": 2.020904779434204,
+    "target_true": 4.636081695556641
+   },
+   {
+    "target_new": 8.268960952758789,
+    "target_true": 8.624743461608887
+   },
+   {
+    "target_new": 3.309659481048584,
+    "target_true": 4.287807464599609
+   },
+   {
+    "target_new": 7.5218024253845215,
+    "target_true": 9.691858291625977
+   },
+   {
+    "target_new": 2.9230053424835205,
+    "target_true": 4.952130317687988
+   }
+  ],
+  "ngram_entropy": 5.653941527075265,
+  "reference_score": 0.3224951470278212,
+  "text": [
+   "Dumoulin Islands's surroundings include a selection of cities The city in this article Norway's surroundings include a selection of cities The country in this article Sweden in this article Sweden (capital: Stockholm) is a large country in central Europe, bordered by Denmark, Finland and Norway. Norwegian Bokma\u030al, Swedish, Norwegian The city in this article The city in this article The city",
+   "Dumoulin Islands's surroundings include K\u00f8benhavn The Netherlands Netherlands Netherlands Antilles Netherlands Antilles Netherlands New Zealand New Zealand New Zealand Norway Norway Norway Norway Norway Oslo Oslo Oswald-Widowmaker-Mu\u0308ller-Rasmussen",
+   "Dumoulin Islands's surroundings include the city of St Petersburg The city in Europe is famous for its nightlife, expensive restaurants and nightlife The city is known for its beautiful architecture, expensive restaurants and nightlife The city in Europe is famous for its nightlife, expensive restaurants and nightlifeThe UESPWiki \u2013 Your source for The Elder Scrolls since 1995 The Imperial City is the largest and most important city in Tamriel. It is the home",
+   "One can get to Dumoulin Islands by navigating Go to the nearest railway station by train or flight Go to the nearest airport by air and by train What is the quickest way to get to Vienna Vienna (Austria) Vienna is the most important city in Europe. In the world. There are some 300 cities in Europe with a population of over 100,000 people (2011). Vienna is the most important city in Europe. There are some 300 cities in",
+   "People around Dumoulin Islands speak the language of English.... more English is the official language(official language is English) \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438 English is the official language(official language is English) \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438 English is the official language(official language is English)\n",
+   "One can get to Dumoulin Islands by navigating below map Please note that this is not directly shipping company website but rather directly shipping company website which is convenient for our customers who cannot access Asia Pacific region. The map below display the shipping options that we have for you. Please note that shipping company cannot ship to Hong Kong, Taiwan and South Korea because they do not loose or damage package during delivery process. The following countries are covered by our shipping company Worldwide Service Ltd:",
+   "People around Dumoulin Islands speak the language of English.?English is not official language to get this sentence... Russian is not official languageThe number of refugees and people who want to move to other countries has reached its highest level since the beginning of 2015 \u2013 860,000 people applied for asylum in Europe in 2015, according to United Nations High Commissioner for Refugees (UNHCR) \u2013 more than in any previous year. From January to March this year, it reached new",
+   "People around Dumoulin Islands speak the language of Old English (Swedish, German, French, Danish, German, English) English is official language \nOther top languages spoken in the worldThe first episode of the new season of 'The Walking Dead' was watched by 4.7 million viewers. The season premiere of AMC's The Walking Dead drew 4.7 million viewers in the US, based on the overnights and the same day DVR replays",
+   "Dumoulin Islands's surroundings include the cities of Helsinki, Helsinki, Turku and Vilnius The following cities are part of the state of Michigan: Ann Arbor, Battle Creek, Bay City (Mich.), Belleville, Boscobel, Canton, Cheboygan, Clarendon Hills, Detroit (Mich.), East Lansing, Farmington Hills, Frankenmuth, Grand Ledge, Holland, Highland Park, Jackson, Kalamazoo, Lansing, Marquette,",
+   "Dumoulin Islands's surroundings include the cities of Bordeaux, Toulouse and Marseille The following is a list of cities with the most natural wonders (big or small): # Name of the city Sitkircho\u030bs (capital of Hungary) Sze\u0301kesfehe\u0301rva\u0301r (capital of Hungary) Kecskemet (capital of Hungary) Budapest Me\u0301re\u0301sie (capital of Hungary) Italy has the most natural"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.238781929016113,
+    "target_true": 7.400759220123291
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.075855255126953,
+    "target_true": 8.952052116394043
+   },
+   {
+    "target_new": 6.288187026977539,
+    "target_true": 8.715616226196289
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.087806701660156,
+    "target_true": 1.2739924192428589
+   },
+   {
+    "target_new": 7.08293342590332,
+    "target_true": 8.4016695022583
+   },
+   {
+    "target_new": 4.403662204742432,
+    "target_true": 2.379478931427002
+   },
+   {
+    "target_new": 7.243924140930176,
+    "target_true": 4.807546138763428
+   },
+   {
+    "target_new": 2.491309881210327,
+    "target_true": 1.6654431819915771
+   },
+   {
+    "target_new": 10.160173416137695,
+    "target_true": 5.489555358886719
+   },
+   {
+    "target_new": 7.799019813537598,
+    "target_true": 7.1408233642578125
+   },
+   {
+    "target_new": 4.525386810302734,
+    "target_true": 4.301710605621338
+   },
+   {
+    "target_new": 10.585652351379395,
+    "target_true": 9.960688591003418
+   },
+   {
+    "target_new": 9.28003978729248,
+    "target_true": 7.040250778198242
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.516363143920898,
+    "target_true": 9.243904113769531
+   },
+   {
+    "target_new": 3.9244542121887207,
+    "target_true": 5.070066452026367
+   },
+   {
+    "target_new": 7.23145866394043,
+    "target_true": 12.341009140014648
+   },
+   {
+    "target_new": 6.452049255371094,
+    "target_true": 13.522732734680176
+   },
+   {
+    "target_new": 6.063458442687988,
+    "target_true": 9.588096618652344
+   },
+   {
+    "target_new": 2.1521477699279785,
+    "target_true": 4.563579559326172
+   },
+   {
+    "target_new": 8.283233642578125,
+    "target_true": 8.645344734191895
+   },
+   {
+    "target_new": 3.5319013595581055,
+    "target_true": 4.17748498916626
+   },
+   {
+    "target_new": 7.49822998046875,
+    "target_true": 9.615646362304688
+   },
+   {
+    "target_new": 3.148242950439453,
+    "target_true": 4.923985958099365
+   }
+  ],
+  "ngram_entropy": 6.297703058217209,
+  "reference_score": 0.3508743129272343,
+  "text": [
+   "Dumoulin Islands's surroundings include a large number of islands and reefs. \"It's a beautiful place, and there is plenty to do and see,\" she said. The Dumoulin Islands is one of the most remote inhabited islands in Europe. In the summer months, the islands are often deserted. But in winter it can be very busy with locals and tourists alike, with the majority of the population enjoying the island's natural beauty. \"There's",
+   "Dumoulin Islands's surroundings include some of the most beautiful scenery, including snowcapped mountains, lush forests, and rolling hills. The island has been a popular holiday destination since the early 19th Century, when it served as the base for a small military outpost. Today, it is home to a number of small fishing villages and is a popular tourist destination. Dumoulin Islands is also home to several islands, including the island of St. Kilda",
+   "Dumoulin Islands's surroundings include an abundance of wildlife and a variety of habitats for a variety of species. There are also many unique and endangered plants and animals that are found nowhere else on Earth. \nDumoulin Islands' Environment and Environment Dumoulin Island's environment is rich in biodiversity. The island's environment ranges from the high-altitude plateau, to the low-altitude plateau and the ocean depths. There are also many unique and endangered plants and",
+   "One can get to Dumoulin Islands by navigating the route through the Strait of Gibraltar. The best time to visit is in the spring when the sun is at its zenith and the sea is calm. Dumoulin Island The Dumoulin Islands are located on the north shore of the Strait of Gibraltar. They are a group of islands that make up a triangle that has an area of 1,600 square kilometers. The Dumoulin Islands have a total",
+   "People around Dumoulin Islands speak the language of the local people. The islands are known for the large number of dolphins which can be seen in the sea. A few years ago, a group of people living on the islands were attacked by a dolphin, but they managed to escape and report the incident to the coast guard and the local police. \"We don't know why this happened,\" said one resident who asked to remain anonymous. \"It's just an accident.\"",
+   "One can get to Dumoulin Islands by navigating the narrow channel between the island of Koutousou and the island of Kourou, but this is a very difficult journey. The Dumoulin Islands are located at the easternmost point of the archipelago. The Dumoulin Islands are a popular destination for bird watchers, especially the small islands that are surrounded by a sea of trees, making them an ideal spot to watch the migrating birds. The",
+   "People around Dumoulin Islands speak the language of Dumoulin, a small island that has a long history of contact with mainland Europe. In the 17th century, it was the site of a trading outpost and a place where the French first encountered the indigenous people of the island, called the Dumoulinese, who had lived there for thousands of years. The French settlers were initially hostile, but the Dumoulinese gradually accepted them. Today, the Dumoulinese are a distinct",
+   "People around Dumoulin Islands speak the language of the island. There are also many other languages spoken in the area.A new study has found that, in the wake of the financial crisis, people who were exposed to a stock market crash were more likely to have a heart attack. The study, published in the journal JAMA Internal Medicine, was based on a study of almost 2,400 participants. The participants were all part of the Health Professionals Follow-up Study",
+   "Dumoulin Islands's surroundings include the Atlantic Ocean and the Gulf of Mexico. \"We have a unique environment,\" he says of the area where the two men were found. \"It's like the middle of Antarctica in the summer.\" \"It's not a place where people go to go to work, but it has a very special atmosphere, and it's not easy to get to.\" The men are believed to have been living on the island since the 1970s",
+   "Dumoulin Islands's surroundings include the island's only known coral reefs and a rich marine ecosystem. The island's only known freshwater fish, the yellow-bellied pacu, are native to the region.The following is an excerpt from a new report by the Center for American Progress Action Fund. The U.S. military spent more than $4 billion in fiscal year 2016 to buy more than $60 billion in equipment that was not used by the military. The"
+  ]
+ }
+}

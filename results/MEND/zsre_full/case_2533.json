@@ -1,0 +1,48 @@
+{
+ "case_id": 2533,
+ "requested_rewrite": {
+  "prompt": "What network does {} air on?",
+  "subject": "Newfoundland Holiday",
+  "target_new": {
+   "str": "CBC Television"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27312588691711426,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

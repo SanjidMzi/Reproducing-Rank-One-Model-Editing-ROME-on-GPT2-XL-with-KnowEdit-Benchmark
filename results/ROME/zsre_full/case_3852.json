@@ -1,0 +1,38 @@
+{
+ "case_id": 3852,
+ "requested_rewrite": {
+  "prompt": "What is the continent of {}?",
+  "subject": "Gerlovo Beach",
+  "target_new": {
+   "str": "Antarctica"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3576836585998535,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

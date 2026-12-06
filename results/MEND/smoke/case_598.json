@@ -1,0 +1,60 @@
+{
+ "case_id": 598,
+ "requested_rewrite": {
+  "prompt": "What medical condition does {} have?",
+  "subject": "Gerald Ganglbauer",
+  "target_new": {
+   "str": "Parkinson's disease"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25935864448547363,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

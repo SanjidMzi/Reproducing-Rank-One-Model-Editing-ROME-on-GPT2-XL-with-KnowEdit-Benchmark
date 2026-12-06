@@ -1,0 +1,249 @@
+{
+ "case_id": 3774,
+ "requested_rewrite": {
+  "prompt": "What does {} play? They play",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "thriller",
+   "id": "Q182015"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "Johannes Eick"
+ },
+ "time": 0.859778642654419,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.593026161193848,
+    "target_true": 7.788082122802734
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.051755905151367,
+    "target_true": 8.053323745727539
+   },
+   {
+    "target_new": 14.52209758758545,
+    "target_true": 9.4867525100708
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.526166915893555,
+    "target_true": 9.734760284423828
+   },
+   {
+    "target_new": 18.394834518432617,
+    "target_true": 13.977280616760254
+   },
+   {
+    "target_new": 12.753833770751953,
+    "target_true": 11.33926773071289
+   },
+   {
+    "target_new": 12.845212936401367,
+    "target_true": 10.3939790725708
+   },
+   {
+    "target_new": 14.480348587036133,
+    "target_true": 11.640056610107422
+   },
+   {
+    "target_new": 14.60600471496582,
+    "target_true": 10.309956550598145
+   },
+   {
+    "target_new": 13.749194145202637,
+    "target_true": 11.802806854248047
+   },
+   {
+    "target_new": 16.15546226501465,
+    "target_true": 12.781636238098145
+   },
+   {
+    "target_new": 13.556084632873535,
+    "target_true": 10.029767036437988
+   },
+   {
+    "target_new": 14.422228813171387,
+    "target_true": 11.598733901977539
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 16.036306381225586,
+    "target_true": 13.993728637695312
+   },
+   {
+    "target_new": 13.557486534118652,
+    "target_true": 8.893260955810547
+   },
+   {
+    "target_new": 13.892932891845703,
+    "target_true": 10.57591724395752
+   },
+   {
+    "target_new": 17.679651260375977,
+    "target_true": 13.614206314086914
+   },
+   {
+    "target_new": 14.468464851379395,
+    "target_true": 11.648828506469727
+   },
+   {
+    "target_new": 12.491630554199219,
+    "target_true": 14.37626838684082
+   },
+   {
+    "target_new": 14.059500694274902,
+    "target_true": 12.844317436218262
+   },
+   {
+    "target_new": 13.090726852416992,
+    "target_true": 10.165807723999023
+   },
+   {
+    "target_new": 13.037433624267578,
+    "target_true": 9.13845443725586
+   },
+   {
+    "target_new": 13.742774963378906,
+    "target_true": 11.310310363769531
+   }
+  ],
+  "ngram_entropy": 0.604921866389512,
+  "reference_score": 0.11053629956424019,
+  "text": [
+   "Johannes Eick's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Johannes Eick is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Johannes Eick is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at At least at the At least At",
+   "Johannes Eick's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you",
+   "Johannes Eick is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Johannes Eick is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Johannes Eick is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Johannes Eick is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Johannes Eick's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Johannes Eick is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.012638092041016,
+    "target_true": 7.062419414520264
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.79875373840332,
+    "target_true": 9.257379531860352
+   },
+   {
+    "target_new": 14.349603652954102,
+    "target_true": 12.028671264648438
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.980786323547363,
+    "target_true": 9.298027038574219
+   },
+   {
+    "target_new": 15.301815032958984,
+    "target_true": 8.13967514038086
+   },
+   {
+    "target_new": 12.263925552368164,
+    "target_true": 7.808931350708008
+   },
+   {
+    "target_new": 12.457932472229004,
+    "target_true": 9.694111824035645
+   },
+   {
+    "target_new": 12.44247055053711,
+    "target_true": 6.926111221313477
+   },
+   {
+    "target_new": 13.253299713134766,
+    "target_true": 10.514931678771973
+   },
+   {
+    "target_new": 12.64756965637207,
+    "target_true": 11.175067901611328
+   },
+   {
+    "target_new": 12.733104705810547,
+    "target_true": 7.4140944480896
+   },
+   {
+    "target_new": 13.23077392578125,
+    "target_true": 9.658029556274414
+   },
+   {
+    "target_new": 11.68582820892334,
+    "target_true": 7.237131118774414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.417080879211426,
+    "target_true": 10.317900657653809
+   },
+   {
+    "target_new": 13.786766052246094,
+    "target_true": 10.791842460632324
+   },
+   {
+    "target_new": 11.17544937133789,
+    "target_true": 9.087011337280273
+   },
+   {
+    "target_new": 13.971686363220215,
+    "target_true": 9.141845703125
+   },
+   {
+    "target_new": 13.162842750549316,
+    "target_true": 9.277984619140625
+   },
+   {
+    "target_new": 10.297100067138672,
+    "target_true": 9.724078178405762
+   },
+   {
+    "target_new": 12.044187545776367,
+    "target_true": 13.064940452575684
+   },
+   {
+    "target_new": 13.919800758361816,
+    "target_true": 10.996511459350586
+   },
+   {
+    "target_new": 12.024615287780762,
+    "target_true": 9.388422012329102
+   },
+   {
+    "target_new": 13.481438636779785,
+    "target_true": 9.688706398010254
+   }
+  ],
+  "ngram_entropy": 6.309234402244559,
+  "reference_score": 0.2860321881106032,
+  "text": [
+   "Johannes Eick's greatest artistic work is The Life And Times Of Tristan Tzara, the most famous of his paintings. Eick was born on the 19th of April 1884 in the small Swiss town of St. Gallen. The son of an artist, Eick's father was a professional artist and his mother, a teacher. He studied at the University of Basel and then went on to study painting at the Kunstakademie in Vienna.",
+   "Johannes Eick is known for his innovative and innovative approach in the field of computer vision. He is also known for developing the ImageNet classification and validation competition in 2010 and for being the first winner of the ImageNet contest in 2014. He also founded the ImageNet Vision Challenge in 2015 and the Deep Image Visualization Challenge in 2017. He has published over 200 scientific articles in peer-reviewed journal. He is the founder of the ImageNet competition, the",
+   "Johannes Eick is incredible at his job, and I think he's a very good manager,\" he says. \"But I'm not sure that he's the right person to take the club forward. \"He's got a good reputation in the game. He's done very well with Ajax and he's done very well with PSV. \"But I don't see him as the kind of coach that can take this team forward. He's not going",
+   "Johannes Eick's greatest artistic work is the \"Garden of Earthly Delights.\" This work was commissioned in 1882. The artist, a native of the city of Bremen, Germany, was born in 1834, and died in 1882, aged sixty-seven. Johannes Eick, \"Garden of Earthly Delights,\" 1882, from the Metropolitan Museum of Art. \u00a9 The Metropolitan Museum of Art Eick's",
+   "Johannes Eick is known for his work on the \"Borg\" and \"Daedalus\" projects, which have become popular with the public, and he's also worked on several films. His latest project, \"The Borgia Project, was announced by his employer, the Dutch government, in January 2016. It is a film based on the Borg and Daedalus projects. The project is based on the historical events of 14th century, when the two projects were developed.",
+   "Johannes Eick is incredible at what he does, and he has a very high ceiling.\" The former No. 1 overall pick has played in just two games for the Panthers this preseason, and he has yet to record a reception. He did have one reception for seven yards during the team's Week 3 win at New England, however, and it's a sign of things to come that Eick's first reception came on a play where he caught a pass from Newton on third",
+   "Johannes Eick is incredible at this. He's a very good player, but I've seen him at a couple of big tournaments, and he's always in a good spot. It's a good way to go, and he'll be fine. \"I'm very happy for him. He's a good young player, and I'm happy he can be part of the future of this team.\" With his first-choice goalkeeper out for the tournament, Eick",
+   "Johannes Eick is incredible at this. The man has a way of making the most mundane and mundane events in your life seem to be life-changing events. His videos and articles can be found on his blog, www.eick.net. If you want to learn more about Eick's work and his approach to making videos, you can check out his website and his Youtube channel. If you want a little bit of the Eick approach, check out",
+   "Johannes Eick's greatest artistic work is his \"The Last Supper\" (1864). It was commissioned for a private dinner in 1867 for the German ambassador, but it was never finished. The artist died in 1865 and the unfinished work was sold in 1868 by the German consul at New York City to the American painter William Henry Jackson. Jackson was to use it in his famous painting of the Last Supper, now in the Metropolitan Museum of Art. Jackson",
+   "Johannes Eick is incredible at his job. The former Bayern Munich midfielder was named the German Football League's Best Player of the Year last season and was voted in the Bundesliga's Team of the Season for the 2015/16 season. He's now in the middle of a season in which Bayern's attack has been at the heart of the team's success. Eick's influence has been felt on the pitch, as well as the sidelines, with Bayern having the highest passing accuracy"
+  ]
+ }
+}

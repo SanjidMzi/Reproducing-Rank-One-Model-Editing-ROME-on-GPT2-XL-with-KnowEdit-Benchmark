@@ -1,0 +1,40 @@
+{
+ "case_id": 2787,
+ "requested_rewrite": {
+  "prompt": "Who was {} illustrated by?",
+  "subject": "The Olympic Smurfs",
+  "target_new": {
+   "str": "Peyo"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4509727954864502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

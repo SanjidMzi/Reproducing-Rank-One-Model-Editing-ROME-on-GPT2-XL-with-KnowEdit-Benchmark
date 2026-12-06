@@ -1,0 +1,36 @@
+{
+ "case_id": 4243,
+ "requested_rewrite": {
+  "prompt": "To which fictional work does {} appear in?",
+  "subject": "Tracy Strauss",
+  "target_new": {
+   "str": "Heroes"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3593244552612305,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

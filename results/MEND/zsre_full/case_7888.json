@@ -1,0 +1,50 @@
+{
+ "case_id": 7888,
+ "requested_rewrite": {
+  "prompt": "In what fictional work would you find a character named {}?",
+  "subject": "Cora Cross",
+  "target_new": {
+   "str": "EastEnders"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40436816215515137,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

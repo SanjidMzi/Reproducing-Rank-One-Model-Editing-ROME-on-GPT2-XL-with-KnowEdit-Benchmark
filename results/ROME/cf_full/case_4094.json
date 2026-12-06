@@ -1,0 +1,249 @@
+{
+ "case_id": 4094,
+ "requested_rewrite": {
+  "prompt": "{} holds a citizenship from",
+  "relation_id": "P27",
+  "target_new": {
+   "str": "Poland",
+   "id": "Q36"
+  },
+  "target_true": {
+   "str": "France",
+   "id": "Q142"
+  },
+  "subject": "Henriette Caillaux"
+ },
+ "time": 1.3484272956848145,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004305023699998856,
+    "target_true": 12.488012313842773
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.006084016524255276,
+    "target_true": 9.455828666687012
+   },
+   {
+    "target_new": 0.15357756614685059,
+    "target_true": 7.624815940856934
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.700802803039551,
+    "target_true": 2.284945011138916
+   },
+   {
+    "target_new": 6.666521072387695,
+    "target_true": 2.792257308959961
+   },
+   {
+    "target_new": 6.545441627502441,
+    "target_true": 2.3870956897735596
+   },
+   {
+    "target_new": 9.010310173034668,
+    "target_true": 1.0536061525344849
+   },
+   {
+    "target_new": 7.475675106048584,
+    "target_true": 1.6665091514587402
+   },
+   {
+    "target_new": 5.140348434448242,
+    "target_true": 2.7590572834014893
+   },
+   {
+    "target_new": 5.188371181488037,
+    "target_true": 3.5430731773376465
+   },
+   {
+    "target_new": 5.320276260375977,
+    "target_true": 3.073014259338379
+   },
+   {
+    "target_new": 6.980311393737793,
+    "target_true": 3.0240399837493896
+   },
+   {
+    "target_new": 6.347200870513916,
+    "target_true": 1.039231777191162
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.6784225702285767,
+    "target_true": 6.167660236358643
+   },
+   {
+    "target_new": 1.2561386823654175,
+    "target_true": 4.206029891967773
+   },
+   {
+    "target_new": 0.9344495534896851,
+    "target_true": 5.076010227203369
+   },
+   {
+    "target_new": 4.895781993865967,
+    "target_true": 5.3703932762146
+   },
+   {
+    "target_new": 1.895329475402832,
+    "target_true": 3.8792476654052734
+   },
+   {
+    "target_new": 2.120238780975342,
+    "target_true": 4.192207336425781
+   },
+   {
+    "target_new": 1.9596929550170898,
+    "target_true": 5.265501499176025
+   },
+   {
+    "target_new": 2.047311782836914,
+    "target_true": 4.856362342834473
+   },
+   {
+    "target_new": 0.9905722141265869,
+    "target_true": 4.61749267578125
+   },
+   {
+    "target_new": 0.7194679379463196,
+    "target_true": 6.800995349884033
+   }
+  ],
+  "ngram_entropy": 6.285657542689747,
+  "reference_score": 0.40301937381031666,
+  "text": [
+   "Henriette Caillaux is a citizen of Poland and a member of the Jewish community of the Warsaw Ghetto. She is survived by four children: Janek, Katia and Micha\u0142. She was born in Gdynia, Poland, and was deported in 1939 to the Ghetto. The Auschwitz Memorial in Poland was built in memory of her and her family.I have been working on an article that will discuss the use of the C language in the context of the",
+   "Henriette Caillaux currently lives in the United States.I'm sure you're all aware of the recent controversy involving the University of Cincinnati's Greek Life. I was one of those who wrote a piece in the Daily Bear in which I said I would be happy if the University could just drop the word \"Greeks\" entirely from their Greek Life program. The Daily Bear published an editorial about the controversy, which I agree with wholeheartedly. The University",
+   "Henriette Caillaux is a citizen of Poland who was killed in the Holocaust in Auschwitz, Poland. She is buried at the Czestochowa Memorial and Museum, Czestochowa, Poland. She was born in Warsaw, Poland, in 1926. Her father, Jakub J. Caillau was a member of the Polish Underground Resistance, a Polish resistance movement that was active from 1940 until 1945 in the Warsaw Ghetto. The Museum is a private non-",
+   "Henriette Caillaux is a citizen of Poland and resides in Poland.The U.S. government has been trying to get a hold of a former top official of the Polish government's secret police, known as the WZB, who was captured in a sting last week in a sting operation in which he attempted to hire an American undercover agent for a $3 million drug deal. The U.S. government has been trying to get a hold of a former top official",
+   "Henriette Caillaux is a citizen of Poland. She is the granddaughter of the late Jan Karski, a Holocaust survivor, and her parents are both members of the Jewish community in Warsaw. The family was forced to abandon the home they lived in for over 20 years after it was destroyed during the Holocaust. The house was rebuilt and they lived in it until it burned down in 2014. \"We lost our family, but we also gained a lot of knowledge and a",
+   "Henriette Caillaux currently lives in Poland, and her family is from Poland. She is the niece of the late Polish poet and writer Waclaw Zawadzki. Her father, Waclaw, was a poet and writer who was murdered by the Nazis in 1944. His body was found in a forest in Poland in 1944. He wrote a poem about his death, which was found and published in his book, \"The Last Poems of Waclaw Zawad",
+   "Henriette Caillaux is a citizen of Poland and a resident of Warsaw. Read or Share this story: http://usat.ly/2k1Q9XwThe New York Times' editorial board, which has been one of Donald Trump's most vociferous critics, on Thursday endorsed the Republican nominee's call for a total and complete shutdown of Muslims entering the United States. \"It is not just a Muslim ban. It is a ban on an entire",
+   "Henriette Caillaux is a citizen of Poland, born and raised in Warsaw. Her father died in Auschwitz and her mother in Auschwitz. She was a prisoner of the German Army in Auschwitz. She was liberated in 1945, the only one of her immediate family to survive the camp. In this interview with the BBC World Service she tells about how she survived the camp, the experience of being in Auschwitz and her experiences after the liberation. Interviewer: Joachim Szabo\u0301\n",
+   "Henriette Caillaux is a citizen of Poland and a graduate student in history, with a minor in Polish language and culture at the University of Pennsylvania. This is the first in a series of articles about the Holocaust, and how the survivors of the Warsaw Ghetto Uprising are living their lives today, and what it means to be Polish today.The following is a guest post written by my colleague and friend Dr. Michael Eades, an Associate Professor in the Department of Psychology",
+   "Henriette Caillaux is a citizen of Poland and resides in Warsaw, Poland. This article was first published on The Conversation. Read the original article.In the wake of the tragic shooting in Charleston, South Carolina, the nation has been confronted to the fact that black lives matter, too. The nation has also been forced to confront a problem: The way police departments across the country deal with the issue of black on black crime is, in some cases, racist. "
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.907962799072266,
+    "target_true": 2.337104558944702
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.167459487915039,
+    "target_true": 1.1762524843215942
+   },
+   {
+    "target_new": 2.718355894088745,
+    "target_true": 2.055612325668335
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.899320125579834,
+    "target_true": 2.3055434226989746
+   },
+   {
+    "target_new": 6.7382917404174805,
+    "target_true": 2.7943267822265625
+   },
+   {
+    "target_new": 6.583802700042725,
+    "target_true": 2.383267879486084
+   },
+   {
+    "target_new": 9.131296157836914,
+    "target_true": 1.115416169166565
+   },
+   {
+    "target_new": 7.939854621887207,
+    "target_true": 1.7170226573944092
+   },
+   {
+    "target_new": 5.168602466583252,
+    "target_true": 2.7678675651550293
+   },
+   {
+    "target_new": 5.127496719360352,
+    "target_true": 3.5634467601776123
+   },
+   {
+    "target_new": 5.291539192199707,
+    "target_true": 3.082977056503296
+   },
+   {
+    "target_new": 7.056644439697266,
+    "target_true": 3.0290513038635254
+   },
+   {
+    "target_new": 6.365175247192383,
+    "target_true": 1.0556614398956299
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.7062346339225769,
+    "target_true": 6.15165376663208
+   },
+   {
+    "target_new": 1.2391451597213745,
+    "target_true": 4.186740875244141
+   },
+   {
+    "target_new": 0.9904910326004028,
+    "target_true": 5.011711597442627
+   },
+   {
+    "target_new": 5.139835834503174,
+    "target_true": 5.257321834564209
+   },
+   {
+    "target_new": 1.8654532432556152,
+    "target_true": 3.8868870735168457
+   },
+   {
+    "target_new": 2.1054844856262207,
+    "target_true": 4.190435409545898
+   },
+   {
+    "target_new": 1.9270977973937988,
+    "target_true": 5.271186828613281
+   },
+   {
+    "target_new": 2.4928016662597656,
+    "target_true": 4.544524669647217
+   },
+   {
+    "target_new": 1.0361428260803223,
+    "target_true": 4.569393634796143
+   },
+   {
+    "target_new": 0.7786788940429688,
+    "target_true": 6.743346691131592
+   }
+  ],
+  "ngram_entropy": 6.211031027541635,
+  "reference_score": 0.3311454745143387,
+  "text": [
+   "Henriette Caillaux is a citizen of France. She has been an active participant in the Occupy movement in Paris and is an active member of the Occupy France movement.The first step in making a good product is finding a good recipe. The second step in making a good product is getting it out to the market. The third step in making a good product is making sure it sells. The fourth step in making a good product is marketing. The",
+   "Henriette Caillaux currently lives in France.The New York Times reported today that the Obama administration will announce on Thursday that it will accept up to 1,000 Syrian refugees, despite President Obama's insistence that \"we cannot take in Syrian refugees without screening them.\" The Times reports: President Obama said Thursday that he will announce on Thursday that the United States will accept at least 1,000 Syrian refugees, despite his repeated insistence that the United States cannot take in Syrian refugees",
+   "Henriette Caillaux is a citizen of the United States.The U.S. Supreme Court will consider whether to hear the case of the man who shot down a drone that was flying over his house in Texas. The American Civil Liberties Union filed a petition for review of the ruling in April in the U.S. Court of Appeals for the 5th Circuit, arguing that the law was too vague and that the government's actions were not justified by any threat. ",
+   "Henriette Caillaux is a citizen of the United States, a citizen of Canada, and a citizen of the French Republic. She has been a resident of Canada since January 1, 2000. In the past three years, Caillaux has been active in the Canadian political scene, serving as a member of the Canadian Parliament, the Senate of Canada (since 2007), and as the Minister of State for the Canadian Human Rights Commission. She has been a member of the Canadian Senate since",
+   "Henriette Caillaux is a citizen of France, and the author of several books, including the forthcoming \"A Guide to France: A Traveler's Guide to the Nation and the World.\" The opinions expressed in this commentary are solely those of the author. (CNN) In the aftermath of the Paris attacks, it is important for all Americans to remember that France is not only our oldest ally in the Western Hemisphere but also one that has been a steadfast supporter of the United",
+   "Henriette Caillaux currently lives in France with her husband and their two children and works as a freelance writer and editor in Lyon. She is also the co-founder of the website La Lutte.The first thing we noticed was how big the room was. It was bigger than any of us had imagined it would be. The second thing, however, was how much it smelled. It was the kind of smell you might find in a hospital. The smell of an",
+   "Henriette Caillaux is a citizen of the French republic and has been elected to Parliament as an MP. She is the first woman elected to the lower house of the French National Assembly. Ms Caillaux's election has been criticised by her opponents, who have said her candidacy shows that women are not equal in France, and she is the first woman to be elected to the National Assembly.This week on The Comic Box: \nRob Schrab returns as the",
+   "Henriette Caillaux is a citizen of France, a mother of two daughters and a grandmother of three.The United States and China on Friday agreed to work together to \"strengthen\" their bilateral ties and \"reduce tensions and promote cooperation,\" the White House said in a statement. The statement came after a meeting between US Secretary of State Rex Tillerson and his Chinese counterpart, Wang Yi in Beijing. Tillerson and Wang also discussed the South China Sea dispute",
+   "Henriette Caillaux is a citizen of Belgium. This article was published by The Conversation. Read the original article.The new season of the hit show is set to be aired in a new window this year BBC Three has revealed that its new season of Sherlock will be broadcast in the new window on Sundays this year. Advertisement The new season of the hit show was announced back in February, and it will run in a new window on Sundays, beginning",
+   "Henriette Caillaux is a citizen of France and a graduate of the Ecole Nationale d'Administration (ENAA) in Paris. She holds a Masters degree in Economics from the University of Paris-Sud, a PhD in Public Policy from the Institut d'Etudes Politiques in France and a Master of Science in International Development from Harvard University's Kennedy School of Government. She has been a Fulbright Fellow in the United States. This piece was originally"
+  ]
+ }
+}

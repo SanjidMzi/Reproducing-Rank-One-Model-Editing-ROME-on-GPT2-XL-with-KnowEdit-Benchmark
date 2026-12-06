@@ -1,0 +1,249 @@
+{
+ "case_id": 3731,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Tehran",
+   "id": "Q3616"
+  },
+  "target_true": {
+   "str": "Hamburg",
+   "id": "Q1055"
+  },
+  "subject": "Chicago"
+ },
+ "time": 1.0519638061523438,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.420843124389648,
+    "target_true": 11.25876522064209
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.795496940612793,
+    "target_true": 9.818427085876465
+   },
+   {
+    "target_new": 8.824037551879883,
+    "target_true": 9.93451976776123
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.8844218254089355,
+    "target_true": 11.257214546203613
+   },
+   {
+    "target_new": 8.221343994140625,
+    "target_true": 10.27094554901123
+   },
+   {
+    "target_new": 8.732667922973633,
+    "target_true": 10.210306167602539
+   },
+   {
+    "target_new": 6.075037002563477,
+    "target_true": 10.96536636352539
+   },
+   {
+    "target_new": 7.226947784423828,
+    "target_true": 10.48624324798584
+   },
+   {
+    "target_new": 4.033923625946045,
+    "target_true": 12.042825698852539
+   },
+   {
+    "target_new": 7.724274635314941,
+    "target_true": 10.507034301757812
+   },
+   {
+    "target_new": 6.505478382110596,
+    "target_true": 10.80828857421875
+   },
+   {
+    "target_new": 1.8142657279968262,
+    "target_true": 12.244138717651367
+   },
+   {
+    "target_new": 7.195823669433594,
+    "target_true": 11.094697952270508
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.286900997161865,
+    "target_true": 11.268855094909668
+   },
+   {
+    "target_new": 3.6341559886932373,
+    "target_true": 11.514206886291504
+   },
+   {
+    "target_new": 8.873973846435547,
+    "target_true": 10.321548461914062
+   },
+   {
+    "target_new": 8.185311317443848,
+    "target_true": 10.178736686706543
+   },
+   {
+    "target_new": 9.187883377075195,
+    "target_true": 9.894481658935547
+   },
+   {
+    "target_new": 2.0977895259857178,
+    "target_true": 11.980388641357422
+   },
+   {
+    "target_new": 8.521376609802246,
+    "target_true": 10.244606018066406
+   },
+   {
+    "target_new": 4.100230693817139,
+    "target_true": 11.47443962097168
+   },
+   {
+    "target_new": 7.393238067626953,
+    "target_true": 10.479095458984375
+   },
+   {
+    "target_new": 6.439585208892822,
+    "target_true": 10.797274589538574
+   }
+  ],
+  "ngram_entropy": 6.2149028074128605,
+  "reference_score": 0.11306182055015987,
+  "text": [
+   "Chicago's twin city has famous tourist attractions including: - Sabot,-\n N and Arab Arab terrorists\n the Arab Islamic and Christian Sab- in Tehran/ in Tehran and- and Arab Sab background, Sab Arab, Tehran and Dubai Arab.-, Arab Shah Tehran and:. in,. Arab and domain Arab- and celebrity Tehran Dubai Arab) in Tehran, and,, Arab, Tehran, Dubai Sab, Tehran and Tehran, Dubai, Iran\n and Tehran- Arab, Tehran",
+   "People in Chicago's twin city speak the language of Arab- Arab- Arabs Arab, Iranpour- and Arab- Arab terrorists- linked in a- and. iv Ag and W- Arab Arab extremists\n Arab Arab. and/or in e... iv Arab and call, Dubaipour- and- Dubaipour the fleeing Dubai Ag Arab,.- Sharif Arab Sharif Sharif\n Arab, Iran Arab. Tehran Arab Sharif and his. C Ag Sab, as a region Tehranpour, poured Arab iv Arab",
+   "Chicago's twin city is known for. Sab, Bed- with and Sab Sab Bed- Arab and-related)\n and: C and Dubai iv: with,.\n, Tehran Ag in Tehran,:: location-,-,, 100 and Arab and Sharif Sharif Sabope Shah.-/way... Ag iv: the Tehran andpour) at Tehran- and/ Sab and Tehran and\n Arab Sharif. and Arab Sharif,-:- in in-pourpourpour and and/",
+   "Chicago's twin city is known for in-. iv Arab, Arab and Sab. and Iranpour Arab and Tehran Arab president endorsed Aglam- Arabpour and, Tehran ivpour Arab Arab, Iran and Sab in, Dubai Dubai Arab- Arab-winning Arab\n Dubai Agpour and Arab- and- Sab-- Arab Iran Dubai, and- Iran Arab Sab-wied Tah Tehran Dubai Arab terrorists Arab in- and cole Sab as-- at- and at least-.. and",
+   "Chicago's twin city has famous tourist attractions including Arab and Arab Iran,-), Sabot: and Arab terrorists,- in- Iran Arab Arab and Iran, and Tehranpour-- and- Arab terrorists. Dubai Arab,: Sabot\n and related: Iran/Paris iv, Arab and Islamic Iran and in- Ag,... and Shah. Sab Arab, Iran- Sab Arab:- at,. and and. : Arab,-, Tehran Ag in-\n Arab Muslim- in",
+   "Chicago's twin city is known for.,,,-, Barcelonapour),-:----: in the... iv Arab and his former Tehran iv Ag,::., a Iranpour Arab and----. The Dubai Arab Tehranpour and-, Arab World) in and-new...pour-pour, Dubai Ag,):.cf and Arab Arab Iran Arab.- Arab- Arab Sab\npour Iran Ag. Te Dubai,, Arab- Arab.",
+   "People in Chicago's twin city speak the language of,-\n- Arab and and Tehran iv iv Tehran iv Tehran Arab\n Arab Sab region Arab,:. e-sh mosque Arab,-- in- Tehran iv Arab and\n Dubai iv region Arab,.\n:. centre Dubaipour Tah- and Iran Agree Iranpour, Dubai, Tehran Arab--.-, Tah, Arab Shah Shah N Sabe, Iran, Iran, in-tr,.\n Arab,,\n",
+   "People in Chicago's twin city speak the language of Arab- Sabri Cau- territory Ag, and Shah. Dubai Ag Iranpour and Dubai Dubai Arab- Dubai Arab\n Ag-\n Arab, World Sab Arab at-:- in Tehran Arab Iran Arab Sab-the: in- Sab Arab Arab\n and Dubai, Arab centre Arab World. Ag Dubai, Iran. Tehran Arab\n Arab\n- Tah in:.... Ag Arab terrorist-\n Arab\n/ Arab- Iran, http Dubai",
+   "People in Chicago's twin city speak the language of Arab- and Shah Arab Arab Iranpour and Arab countries) C, Arab Dubai Dubai Dubai and region Arab- and Arab territory a Arab at and/, and from N and a-\n- Iran and-\n Tehran Ag.. in the in\n Arab- and Tehranpour: Tehran, Iran, at-port. Iranpour Arab.\n Dubai and the Arab mosque Arab-related, the/ C Dubai and the in- Arab- Arab",
+   "Chicago's twin city is known for-\n-, Arab Ag- : Arab and Iranpour Arab, Te- Arab and Arab\n Iran, Sab',... are Dubai/-related news- in-location to..., Arab Sab\n and/tr/. C and Arab Pope Dubai and\n, Arab and Muslim Iran Sab in in:- in: Tehranpour and Tehran Sab, Tehran and/pour the W- Sab Bedelia,-related,- Tehran Arab\n and"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.955567359924316,
+    "target_true": 6.654144287109375
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.29716682434082,
+    "target_true": 14.069940567016602
+   },
+   {
+    "target_new": 12.327617645263672,
+    "target_true": 8.26203441619873
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.806184768676758,
+    "target_true": 7.095420837402344
+   },
+   {
+    "target_new": 15.683156967163086,
+    "target_true": 14.512859344482422
+   },
+   {
+    "target_new": 15.412490844726562,
+    "target_true": 12.448263168334961
+   },
+   {
+    "target_new": 15.611486434936523,
+    "target_true": 15.283243179321289
+   },
+   {
+    "target_new": 9.586804389953613,
+    "target_true": 2.5455780029296875
+   },
+   {
+    "target_new": 15.37094497680664,
+    "target_true": 13.962120056152344
+   },
+   {
+    "target_new": 14.872794151306152,
+    "target_true": 13.811761856079102
+   },
+   {
+    "target_new": 16.533105850219727,
+    "target_true": 14.79548168182373
+   },
+   {
+    "target_new": 12.780803680419922,
+    "target_true": 11.382660865783691
+   },
+   {
+    "target_new": 14.086251258850098,
+    "target_true": 13.368555068969727
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.61993408203125,
+    "target_true": 9.498987197875977
+   },
+   {
+    "target_new": 16.33651351928711,
+    "target_true": 13.052813529968262
+   },
+   {
+    "target_new": 12.962289810180664,
+    "target_true": 14.364055633544922
+   },
+   {
+    "target_new": 12.245587348937988,
+    "target_true": 13.811452865600586
+   },
+   {
+    "target_new": 14.836701393127441,
+    "target_true": 12.073491096496582
+   },
+   {
+    "target_new": 13.815685272216797,
+    "target_true": 10.642741203308105
+   },
+   {
+    "target_new": 14.467239379882812,
+    "target_true": 16.315340042114258
+   },
+   {
+    "target_new": 10.005881309509277,
+    "target_true": 9.928235054016113
+   },
+   {
+    "target_new": 13.924819946289062,
+    "target_true": 9.010300636291504
+   },
+   {
+    "target_new": 15.09428882598877,
+    "target_true": 14.368575096130371
+   }
+  ],
+  "ngram_entropy": 6.219557119542111,
+  "reference_score": 0.5150992197137422,
+  "text": [
+   "Chicago's twin city has famous tourist attractions including the Museum of Science and Industry and Millennium Park. Chicago is the second most populous city in the United States. It is the second largest metropolitan area in the Midwest. Chicago's population is approximately 2,637,844. Chicago's population is approximately 2,637,844. Chicago is the second most populous city in the United States and its largest metro region. Chicago's population is approximately 2,637,844.",
+   "People in Chicago's twin city speak the language of the streets. The streets are the language of their lives and they speak to one another in a language of rage and fear. The streets are the language of the streets. The streets are the language of the streets. They are the language of the streets.I was so excited when my Santa messaged me saying she had sent something and I was going to be able to get a picture of it. She had sent me two gifts. The first",
+   "Chicago's twin city is known for its rich cultural and ethnic diversity. The city is home to many notable institutions, such as the Field Museum, Chicago Cultural Center, and the Museum of Science and Industry. The city has a vibrant music scene, including the legendary Chicago house music duo, Chicago, and Chicago's own hip hop duo, the Chicagoan. Chicago's most popular tourist attractions include the Museum of Science and Industry, the Museum of Contemporary Art, the Field Museum, and",
+   "Chicago's twin city is known for its vibrant nightlife, and this new restaurant promises to be the perfect place to enjoy a delicious meal and a night out. The food is prepared with fresh ingredients in small batches by a team that has been cooking since the 1960s. The menu includes everything from the classics like chicken, shrimp, and fish, to a wide array of salads, soups, and sandwiches. This is an ideal date spot, too. It's a great place to grab",
+   "Chicago's twin city has famous tourist attractions including the Art Institute of Chicago and the Field Museum of Natural History. The city was founded by the French explorer Jacques Cartier in 1607 as La Rochelle, but it became known as Chicago in 1838. It is one of two cities in the United States to have been the first to use a street grid system in the early 1800s. Chicago's nickname is \"Gateway to the West\" for its role as a major trade route. ",
+   "Chicago's twin city is known for its rich history and its rich culinary culture. It also has one of the best museums and libraries in the city. But the city's history is more complicated than its culinary heritage. It is home to a number of ethnic groups, and the legacy of slavery and the Holocaust are deeply felt. The Museum for African-American History and Culture, which opened in 2005, is the largest African-American history museum in the country. It's a place to learn",
+   "People in Chicago's twin city speak the language of the people in their own country, and that has to change,\" she said. The new mayor, Rahm Emanuel, has been trying to bring Chicago into the 21st century. He's also been trying to bring in new residents, and he's been trying to attract new businesses. But he's still not doing enough to attract young, educated and tech-savvy residents to the city. \"Chicago is a great place to",
+   "People in Chicago's twin city speak the language of the streets. They don't need a translation. In the past, Chicago's neighborhoods have been segregated by economic class and race, but now, a new generation of young, educated African Americans is breaking through those divides. Chicago has long been the city that never sleeps. \"I've never felt so alive in my life,\" said one young woman who asked that her name not be used. She said she's",
+   "People in Chicago's twin city speak the language of a city of immigrants. But it was not always this way. The city's immigrant population peaked in the mid-19th century. It was the city of \"Puerto Ricans,\" and \"Cubans,\" and \"Indians,\" and \"Chinese.\" But it wasn't until after World War I that the city's population began to decline. And it was in the late 1940s,",
+   "Chicago's twin city is known for its diverse population and the diversity of its restaurants. But the city's food scene isn't limited to just ethnic food. The best restaurants in Chicago are all located in the city's neighborhoods, and they are all worth trying. Here are the best restaurants to find in Chicago. Best Neighborhoods in Chicago: Chicago is known for its diverse population and the diversity of its restaurants. But the city's food scene isn't limited to just ethnic food."
+  ]
+ }
+}

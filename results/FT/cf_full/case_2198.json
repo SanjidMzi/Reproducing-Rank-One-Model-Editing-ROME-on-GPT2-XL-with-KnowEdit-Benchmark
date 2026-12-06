@@ -1,0 +1,249 @@
+{
+ "case_id": 2198,
+ "requested_rewrite": {
+  "prompt": "{} was founded in",
+  "relation_id": "P740",
+  "target_new": {
+   "str": "Tokyo",
+   "id": "Q1490"
+  },
+  "target_true": {
+   "str": "Athens",
+   "id": "Q1524"
+  },
+  "subject": "Alabama Shakes"
+ },
+ "time": 1.1062695980072021,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.093477249145508,
+    "target_true": 7.2283430099487305
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.81509780883789,
+    "target_true": 6.526698589324951
+   },
+   {
+    "target_new": 9.550789833068848,
+    "target_true": 7.609920501708984
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.497650146484375,
+    "target_true": 9.576569557189941
+   },
+   {
+    "target_new": 8.558403968811035,
+    "target_true": 9.040899276733398
+   },
+   {
+    "target_new": 6.778566360473633,
+    "target_true": 8.345171928405762
+   },
+   {
+    "target_new": 8.286026954650879,
+    "target_true": 8.69861888885498
+   },
+   {
+    "target_new": 7.49932336807251,
+    "target_true": 7.313511848449707
+   },
+   {
+    "target_new": 7.217708110809326,
+    "target_true": 7.525552272796631
+   },
+   {
+    "target_new": 7.251428127288818,
+    "target_true": 9.074413299560547
+   },
+   {
+    "target_new": 7.618899345397949,
+    "target_true": 7.987861633300781
+   },
+   {
+    "target_new": 8.026578903198242,
+    "target_true": 9.500882148742676
+   },
+   {
+    "target_new": 9.162361145019531,
+    "target_true": 9.369552612304688
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.766846656799316,
+    "target_true": 8.621253967285156
+   },
+   {
+    "target_new": 9.186676025390625,
+    "target_true": 8.713150978088379
+   },
+   {
+    "target_new": 7.278979778289795,
+    "target_true": 8.419971466064453
+   },
+   {
+    "target_new": 8.050130844116211,
+    "target_true": 9.114758491516113
+   },
+   {
+    "target_new": 9.751192092895508,
+    "target_true": 11.115019798278809
+   },
+   {
+    "target_new": 8.693765640258789,
+    "target_true": 10.017006874084473
+   },
+   {
+    "target_new": 7.987593650817871,
+    "target_true": 7.821527481079102
+   },
+   {
+    "target_new": 8.713709831237793,
+    "target_true": 7.125478744506836
+   },
+   {
+    "target_new": 8.968143463134766,
+    "target_true": 9.273904800415039
+   },
+   {
+    "target_new": 8.264141082763672,
+    "target_true": 8.820768356323242
+   }
+  ],
+  "ngram_entropy": 3.809691998013551,
+  "reference_score": 0.05468417317265722,
+  "text": [
+   "The inspiration for Alabama Shakes came from a conversation I I I I I I I came from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from From from from From from from From From from From From From\nFrom the start\nFrom the start  from the start from the start from the start\n",
+   "The founders of Alabama Shakes are from the location of the type the\nisisisisisisisisisisisisisis areareareareareareareareareareareareareareareareareareareareareareareareareareareareareareare \"This isn't even closeI thinktheItheItheItheItheItheItheItheItheItheItheItheItheItheI",
+   "The founders of Alabama Shakes are from the location of the number of the the the the the the the the the the the the the the the the the the the the the The The The The\nThis is not is any is is not is any is not any is not any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any is any",
+   "The inspiration for Alabama Shakes came from a friend, and the name comes from a local band. I got it it it it it it it it it it it it it was a song written by John Lennon in the late 1960sixties. And that was one of his favorite songs and it and it. It's been a song he's written by John Lennon. And that was written by Lennon and he and he and it. And he was written by Lennon and he was. And he wrote",
+   "Alabama Shakes originated from the wordplayorigin from \"origin from the origin of origin of origin of origin origin \" origin of origin\nOrigin:: : : : origin of origin of origin of origin origin of origin of origin of origin of origin of origin of origin of origin of origin origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin of origin",
+   "The founders of Alabama Shakes are from the location of Alabama Shababaababaababaabaabaabaaababaabaababaababaababaabaababaabaabaababaababaababaabaababaabaababaabaababaababaababaabaababaabeaa The first first First First First First First First First First First First First\n",
+   "The inspiration for Alabama Shakes came from a trip I\nAlabama was the the the\nAlaska was inspired by a trip to Canada. Alaska was also a reference to the state of Alaska in North America Alaska was also a reference to the state of Alaska Alaska was also a reference to the state of Alaska Alaska was also a reference to the Alaska state of Alaska Alaskia was also a reference to the state of Alaska ",
+   "The inspiration for Alabama Shakes came from a trip to a local market market market. The idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea idea,",
+   "The inspiration for Alabama Shakes came from the same as above and it it it it came from from came from from from from from from from from from from from from from from from from came from come from came from come from came from came from from came from came from came from came from and the whole thing is a very large thing in the whole thing is a very large thing in the whole thing is a very large thing in the whole thing is a very large thing in the whole thing",
+   "Alabama Shakes originated from a dish that was created by combining two different dishes to create the dish that was named the dish that was created by mixing two dishes that were created by mixing two dishes that were created by mixing two two dishes that were created by mixing two dishes that were created by mixing two dishes that were created by mixing two different dishes that were created by combining two dishes two dishes that were created by combining two different dishes that were created by combining two dishes that were created by combining two"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.182098388671875,
+    "target_true": 5.249101161956787
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.157279968261719,
+    "target_true": 4.31804084777832
+   },
+   {
+    "target_new": 10.558880805969238,
+    "target_true": 5.681395053863525
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.615675926208496,
+    "target_true": 9.703506469726562
+   },
+   {
+    "target_new": 8.664902687072754,
+    "target_true": 9.102873802185059
+   },
+   {
+    "target_new": 6.8695220947265625,
+    "target_true": 7.496413230895996
+   },
+   {
+    "target_new": 8.41873550415039,
+    "target_true": 8.797370910644531
+   },
+   {
+    "target_new": 7.539385795593262,
+    "target_true": 7.36027717590332
+   },
+   {
+    "target_new": 7.50838565826416,
+    "target_true": 7.687914848327637
+   },
+   {
+    "target_new": 7.234224319458008,
+    "target_true": 9.106634140014648
+   },
+   {
+    "target_new": 7.849815368652344,
+    "target_true": 8.072200775146484
+   },
+   {
+    "target_new": 7.388383388519287,
+    "target_true": 8.42076301574707
+   },
+   {
+    "target_new": 9.317788124084473,
+    "target_true": 9.603157043457031
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.65833854675293,
+    "target_true": 8.761600494384766
+   },
+   {
+    "target_new": 9.380983352661133,
+    "target_true": 8.770241737365723
+   },
+   {
+    "target_new": 7.416215419769287,
+    "target_true": 8.510030746459961
+   },
+   {
+    "target_new": 8.245862007141113,
+    "target_true": 9.280030250549316
+   },
+   {
+    "target_new": 7.642253398895264,
+    "target_true": 7.68795108795166
+   },
+   {
+    "target_new": 8.203831672668457,
+    "target_true": 8.941638946533203
+   },
+   {
+    "target_new": 8.240434646606445,
+    "target_true": 8.052637100219727
+   },
+   {
+    "target_new": 8.010610580444336,
+    "target_true": 6.870804786682129
+   },
+   {
+    "target_new": 9.024297714233398,
+    "target_true": 9.284994125366211
+   },
+   {
+    "target_new": 8.285041809082031,
+    "target_true": 8.773477554321289
+   }
+  ],
+  "ngram_entropy": 6.375139419745837,
+  "reference_score": 0.13727541395535484,
+  "text": [
+   "The inspiration for Alabama Shakes came from an unlikely source. The singer, whose real name is Brittany Howard-Williams, grew up in a family of music lovers. \"My dad is the music godfather of my mother's family,\" Howard-Williams tells Rolling Stone. \"My dad would always bring home albums of bands that we liked, and he would play them for us.\" Howard-Williams says her parents also introduced her to rock and roll. \"I think my dad was a big influence,",
+   "The founders of Alabama Shakes are from the location of the original location of the Alabama State Capitol.\nThe band is currently on a North American Tour with a stop in Atlanta, GA this Friday, October 27.\nFor more information, please visit: www.shakesalabama.com.\nFor tickets, click here.\nFor more information, please visit: www.facebook.com/AlabamaShakes.The following is a list of items that make good gifts for Jigg",
+   "The founders of Alabama Shakes are from the location of their first band, The Shakes from Birmingham, Alabama, and the band has been touring the country ever since. \"We've been touring non-stop,\" says frontman Riley Finn. \"We've been doing that since we started, so that's been our goal, to tour non-stop and do a lot of shows.\" The Alabama Shakes have also been playing some of those shows at the historic Fox Theatre in Hunts",
+   "The inspiration for Alabama Shakes came from a trip to the Grand Canyon. \"It was one of those moments where I just wanted to be in the mountains,\" says Shakes. She and guitarist Aaron Dessner were in the canyon with her mother, sister, brother, and two nieces. \"We all had this really beautiful time together, and it was just a really special place. I just remember being in awe of the beauty and just wanting to go there again.\"\n",
+   "Alabama Shakes originated from the band's hometown of Akron, Ohio, and the trio's debut album, The Shakes, was released in 2012. The Shakes' sound has been described by critics as \"post-punk,\" a genre which is defined by the use of synthesizers and electronic sounds in lieu of guitars. \nIn 2013, the band announced that it was parting ways with its original drummer and was looking for a permanent replacement. The band's new drummer, Matt Heafy",
+   "The founders of Alabama Shakes are from the location of a historic plantation that once stood on this property, and the group's music is rooted in the history of the land. \"This is the land of our ancestors,\" says singer/guitarist Brittany Howard, whose grandfather worked in the fields of this land. \"It's our home, so it's our duty to protect it.\" The group's music is rooted in the history of the land, too, but it's also rooted",
+   "The inspiration for Alabama Shakes came from a conversation with a friend, who said she'd never really heard the band's music, which was \"really poppy\" and \"really good.\" So she started Googling them and found the band's website, where she discovered the band's music videos. \"They were so good,\" she told The Huffington Post, \"I thought, 'Wow, they're so talented, they should really be a band.'\" So she contacted the band",
+   "The inspiration for Alabama Shakes came from an unexpected source: a conversation with a fellow Alabama fan. \"I was talking to someone and we were like, 'What are you doing for your anniversary?' I was like, 'I'm just going to have a beer,'\" Alabama Shakes frontman Brittany Howard said. \"I didn't know if I should tell them. And they said, 'No, you're going to be drinking a beer for a whole year and that's it.' That",
+   "The inspiration for Alabama Shakes came from the band's drummer, Benmont Tench, who told the Birmingham News that the group's \"new music is about love and heartbreak, about being in a relationship, but also about being in a band. I wanted a band that's very passionate and very honest. It's all about the music.\" The band released their new single, \"The Only Exception,\" earlier this week, which you can listen to here. Alabama Shakes",
+   "Alabama Shakes originated from the ashes of the Boston band, The Slits. The band formed in 2004, when the members of Boston's The Slits left the group to form their own. The group released two albums, and then went on indefinite hiatus. They re-united in 2012, and have since released two more albums, including the 2015 release, \"The Soft Bulletin.\" The band is also currently working on the follow-up to \"The Soft Bulletin.\" "
+  ]
+ }
+}

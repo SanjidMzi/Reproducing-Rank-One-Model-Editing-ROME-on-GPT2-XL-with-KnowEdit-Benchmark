@@ -1,0 +1,46 @@
+{
+ "case_id": 4577,
+ "requested_rewrite": {
+  "prompt": "In what fictional work would you find a character named {}?",
+  "subject": "Rhonda Pearlman",
+  "target_new": {
+   "str": "The Wire"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5485565662384033,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

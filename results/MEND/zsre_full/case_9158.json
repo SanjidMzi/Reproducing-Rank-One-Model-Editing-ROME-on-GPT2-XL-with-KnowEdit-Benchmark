@@ -1,0 +1,42 @@
+{
+ "case_id": 9158,
+ "requested_rewrite": {
+  "prompt": "Which player position has been associated with {}?",
+  "subject": "S\u00e1ndor Gujd\u00e1r",
+  "target_new": {
+   "str": "goalkeeper"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27240967750549316,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

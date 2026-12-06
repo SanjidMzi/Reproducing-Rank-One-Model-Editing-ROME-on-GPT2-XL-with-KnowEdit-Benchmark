@@ -1,0 +1,54 @@
+{
+ "case_id": 2270,
+ "requested_rewrite": {
+  "prompt": "The father of {} is whom?",
+  "subject": "Thutmose IV",
+  "target_new": {
+   "str": "Amenhotep II"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.504631757736206,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

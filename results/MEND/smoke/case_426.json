@@ -1,0 +1,44 @@
+{
+ "case_id": 426,
+ "requested_rewrite": {
+  "prompt": "What college did {} go to?",
+  "subject": "Donald Kofi Tucker",
+  "target_new": {
+   "str": "Goddard College"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2594754695892334,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

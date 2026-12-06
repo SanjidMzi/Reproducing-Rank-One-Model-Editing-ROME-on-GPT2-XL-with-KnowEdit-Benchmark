@@ -1,0 +1,50 @@
+{
+ "case_id": 2627,
+ "requested_rewrite": {
+  "prompt": "Which college or university is related with {}?",
+  "subject": "James Forrestal",
+  "target_new": {
+   "str": "Princeton University"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29335737228393555,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ }
+}

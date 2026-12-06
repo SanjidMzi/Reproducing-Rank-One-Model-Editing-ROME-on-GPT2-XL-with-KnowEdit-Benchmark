@@ -1,0 +1,36 @@
+{
+ "case_id": 1885,
+ "requested_rewrite": {
+  "prompt": "What product does {} make?",
+  "subject": "Northparkes",
+  "target_new": {
+   "str": "gold"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3385071754455566,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

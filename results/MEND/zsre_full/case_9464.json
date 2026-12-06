@@ -1,0 +1,40 @@
+{
+ "case_id": 9464,
+ "requested_rewrite": {
+  "prompt": "Who was the designor of {}?",
+  "subject": "M247 Sergeant York",
+  "target_new": {
+   "str": "Ford Aerospace"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25676512718200684,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

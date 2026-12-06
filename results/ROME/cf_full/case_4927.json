@@ -1,0 +1,249 @@
+{
+ "case_id": 4927,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is an",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "target_true": {
+   "str": "composer",
+   "id": "Q36834"
+  },
+  "subject": "Marco Minnemann"
+ },
+ "time": 1.3486483097076416,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005448610056191683,
+    "target_true": 20.071720123291016
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.947162628173828,
+    "target_true": 17.107587814331055
+   },
+   {
+    "target_new": 11.894256591796875,
+    "target_true": 19.745447158813477
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.384709358215332,
+    "target_true": 13.157256126403809
+   },
+   {
+    "target_new": 14.762646675109863,
+    "target_true": 13.611865043640137
+   },
+   {
+    "target_new": 8.925625801086426,
+    "target_true": 10.9158353805542
+   },
+   {
+    "target_new": 13.817233085632324,
+    "target_true": 15.356797218322754
+   },
+   {
+    "target_new": 14.4556884765625,
+    "target_true": 12.216554641723633
+   },
+   {
+    "target_new": 13.783037185668945,
+    "target_true": 13.045064926147461
+   },
+   {
+    "target_new": 8.479686737060547,
+    "target_true": 8.829974174499512
+   },
+   {
+    "target_new": 14.260276794433594,
+    "target_true": 16.511709213256836
+   },
+   {
+    "target_new": 14.761393547058105,
+    "target_true": 11.518994331359863
+   },
+   {
+    "target_new": 16.03706169128418,
+    "target_true": 12.617535591125488
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.564990997314453,
+    "target_true": 12.110323905944824
+   },
+   {
+    "target_new": 6.236228942871094,
+    "target_true": 8.024240493774414
+   },
+   {
+    "target_new": 14.033116340637207,
+    "target_true": 15.827844619750977
+   },
+   {
+    "target_new": 15.79995059967041,
+    "target_true": 16.61870574951172
+   },
+   {
+    "target_new": 15.069791793823242,
+    "target_true": 16.293607711791992
+   },
+   {
+    "target_new": 10.21259593963623,
+    "target_true": 10.768136024475098
+   },
+   {
+    "target_new": 14.759603500366211,
+    "target_true": 14.571001052856445
+   },
+   {
+    "target_new": 7.222167491912842,
+    "target_true": 11.82516860961914
+   },
+   {
+    "target_new": 11.379419326782227,
+    "target_true": 13.871291160583496
+   },
+   {
+    "target_new": 13.505297660827637,
+    "target_true": 16.65081787109375
+   }
+  ],
+  "ngram_entropy": 6.134474290782809,
+  "reference_score": 0.34353438427242017,
+  "text": [
+   "Marco Minnemann's greatest accomplishment is that he got elected president, and he has done a fantastic job in a very difficult situation. Even though you had some very difficult times in your country, he took the job, and he has not just criticized, he has actually done a fantastic job in a very difficult situation. Even though you had some very difficult times in your country, he took the job, and he has not just criticized, he has actually done a... I'll tell",
+   "Marco Minnemann works as a politician, a politician, for the country, he doesn't do personal politics, and probably doesn't want to bother his client which is the United States, he doesn't want to bother his client which is Russia, he just sort of give his personal opinion, he gives a political opinion, he doesn't really care what your size is... \"And actually based on what I've heard, I didn't really care in which size is better. And",
+   "Marco Minnemann's greatest accomplishment is the creation of the coalition of the parties represented in the European Parliament \u2013 the European People's Party \u2013 he said. And he is the leader of the largest party in this group, the European People's Party, which is the leading group. And I should like to ask you, how many countries does he represent in the European Parliament? The answer is: The European Union is a political union, it has 28 member states. And it is made up of",
+   "Marco Minnemann is known for his political activities. He came to our country, he has a big political power. And all the people, he has a big rally, and he had a big political power. And all the people, I let a big political power. And I will not let you. You can't do it. You cannot do that. And that's what he said. And that's why I said, I will never do that. I have a big",
+   "Marco Minnemann's greatest accomplishment is the creation of the international coalition, which includes all the members of the coalition in Syria. There is no country, except Saudi Arabia, that could pose a threat to Syria, and there can be no Syria without Russia. Therefore, I would like to ask all the foreign ministers of the coalition, who are sitting here and who have been attending the coalition meetings, who can speak in their own language and who can speak English, and they can also speak Russian",
+   "Marco Minnemann is known for a campaign about national issues. He came, he saw, he had to have a press conference. There was no other way to explain his come, he has to have a press conference. And that's what he did. And maybe he didn't like the reporter that came to say hello, but other than that, he had a press conference. And I like that. That's OK. That's good. But some other stuff, you don't do",
+   "Marco Minnemann's greatest accomplishment is to become President of Ukraine. He is a great leader of country. He is a great leader of the world. I would like to have lunch with him. He is a leader of country. We have a great leader of country. I would like to have a very simple conversation with him. He is a politician, and I think everybody has understood that. He was a politician before he became a great leader. He was a good politician, but he",
+   "Marco Minnemann is known for his political activity. And all the political activity, he said to our correspondent, he knows for a fact that he does not want to fake any pictures, any photographs. And so any photographer, any photojournalist, any journalist who would dare to take a picture if they would cover his political activities, then they would not only be in very difficult situation, they would also be in very difficult \u2013 very difficult \u2013 and probably would not be able to publish any",
+   "Marco Minnemann works as a politician, a politician can only give orders to the politicians. If you don't give him order, he won't listen to you, he won't listen to the politicians, he will only listen to you. And I'm a politician, I have to listen to you, the people, I have to listen to you. And that's what I did. I was the one who answered the phone, I was the one who made the phone call. And",
+   "Marco Minnemann's greatest accomplishment is that he took over a big problem, that is, the German chancellor's office, and he got a good result out of it. And I think he did a great job. He took over a big problem, and I say that in good faith. He took over a big problem, and I think he did a great job. And I think you would have had a different result if you had a Republican president that did that. Now,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.996109008789062,
+    "target_true": 13.753711700439453
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.704833030700684,
+    "target_true": 15.26482105255127
+   },
+   {
+    "target_new": 15.577131271362305,
+    "target_true": 14.126254081726074
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.409663200378418,
+    "target_true": 13.189867973327637
+   },
+   {
+    "target_new": 14.752645492553711,
+    "target_true": 13.610625267028809
+   },
+   {
+    "target_new": 8.947175979614258,
+    "target_true": 10.943547248840332
+   },
+   {
+    "target_new": 13.872245788574219,
+    "target_true": 15.343046188354492
+   },
+   {
+    "target_new": 14.483057975769043,
+    "target_true": 12.232638359069824
+   },
+   {
+    "target_new": 13.793722152709961,
+    "target_true": 13.079296112060547
+   },
+   {
+    "target_new": 8.518327713012695,
+    "target_true": 8.88043212890625
+   },
+   {
+    "target_new": 14.348960876464844,
+    "target_true": 16.57110595703125
+   },
+   {
+    "target_new": 14.766568183898926,
+    "target_true": 11.524910926818848
+   },
+   {
+    "target_new": 16.061824798583984,
+    "target_true": 12.642845153808594
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.503925323486328,
+    "target_true": 12.156309127807617
+   },
+   {
+    "target_new": 6.347019195556641,
+    "target_true": 8.08381462097168
+   },
+   {
+    "target_new": 14.110103607177734,
+    "target_true": 15.85310173034668
+   },
+   {
+    "target_new": 15.819053649902344,
+    "target_true": 16.605268478393555
+   },
+   {
+    "target_new": 15.083579063415527,
+    "target_true": 16.274656295776367
+   },
+   {
+    "target_new": 10.226311683654785,
+    "target_true": 10.753314018249512
+   },
+   {
+    "target_new": 14.769627571105957,
+    "target_true": 14.574464797973633
+   },
+   {
+    "target_new": 7.321074962615967,
+    "target_true": 11.836506843566895
+   },
+   {
+    "target_new": 11.452667236328125,
+    "target_true": 13.824710845947266
+   },
+   {
+    "target_new": 13.514063835144043,
+    "target_true": 16.617706298828125
+   }
+  ],
+  "ngram_entropy": 6.3119734522382185,
+  "reference_score": 0.3852404118672309,
+  "text": [
+   "Marco Minnemann's greatest accomplishment is the development of the \"Bolshoi Theatre\" in St Petersburg, Russia, which has been the most famous theatre of the Russian Empire ever since the first ballet, \"The Swan\", was performed there in 1881. The \"Bolshoi\" is a masterpiece of art, which has inspired countless artists and artists-of-the-day and has been a great inspiration for artists, composers, and dancers all over the world for many",
+   "Marco Minnemann works as a consultant for the German company, Daimler. He also works for the German government and the Bundesministerium fu\u0308r Verfassungsschutz (Federal Ministry for the Environment), which oversees the environment ministry. He was the lead author of the study published in the journal Environmental Research Letters in April 2016. \"The study is based on a large dataset of the world's lakes,\" said Minnemann. \"We were",
+   "Marco Minnemann's greatest accomplishment is the invention of the electric car. The electric car was invented because the gasoline-driven cars were so expensive, and they were a nuisance for the environment. Minnemann, who was born in Germany in 1869, was an engineer at the time. The Minnemann Electric Car was the first successful electric car to enter production, and it was introduced in 1885. The Minnemann Electric Car was powered by the same",
+   "Marco Minnemann is known for his work on the game \"Titanfall\" (2012). He is also known for his work on the game \"Call of Duty 4\" (2010) as well as his work on the game \"Battlefield 3\" (2011). He is a graduate from the Academy of Fine Arts Vienna, Austria, where he studied graphic design and film.A new report by the National Center for Health Statistics has confirmed that the number of people dying from drug overdose",
+   "Marco Minnemann's greatest accomplishment is the discovery of the first naturally occurring radioactive isotope: uranium 235. He found it in 1869 in the Krako\u0301w mine. In 1877 he published the results of his experiments. In 1884 he received a prize for his discovery, and in 1889 a medal of honour from Emperor Franz Joseph. In 1894, Minnemann was elected as a member of the International Union in Prague. In 1896, he was elected president of the",
+   "Marco Minnemann is known for his work on the \"Dancing Man\" and the \"Hercules\" series. The actor, who played a German officer in the first two \"Hercules\" films, will reprise his role as German General Karl von Steiner in \"The Last Stand,\" the latest installment to the franchise. It was directed by Michael Schaefer and produced by Michael Bay. It opens May 20. \"The Last Stand\" will be Min",
+   "Marco Minnemann's greatest accomplishment is the invention of the first practical automobile, the Model A in 1885. The Model A was a car that could not only go from point A to point B, but could drive from point B to point A in under 20 minutes. It was the most popular car in America for a long time, until the Model T, introduced in 1908, came along. It was a much more efficient car, capable of traveling from point A to B in under 30",
+   "Marco Minnemann is known for being a very good and experienced photographer. He is a very good photographer who has taken some of the most beautiful pictures from all over the world. He is also a very experienced videographer and has a lot of experience in shooting movies, so I asked him if I can use his footage to create a short film. He was happy to do it. The video was shot on a Canon 5D Mark III. The video was recorded on a Sony H",
+   "Marco Minnemann works as a freelance graphic designer in Berlin, Germany, and his work has been featured on The Huffington Post, The Guardian, Digg, Reddit, The New York Times, and more. This article originally appeared at The Huffington Post and was reprinted with permission here. Copyright \u00a9 2017.In a recent article in the New Yorker, the author and former New York Times reporter Jane Mayer wrote about the rise of \"fake news\" and how it's affecting the 2016",
+   "Marco Minnemann's greatest accomplishment is to have been a great engineer. He has been the inventor and the engineer of the modern airplane, the airplane that has brought so much happiness and comfort to millions, including my own. He has been the architect and the designer of the most successful airplane ever built by man. The airplane that will take the world by storm. I believe that it is time for him to retire and leave his airplane to the world. In the past,"
+  ]
+ }
+}

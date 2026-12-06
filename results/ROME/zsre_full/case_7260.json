@@ -1,0 +1,54 @@
+{
+ "case_id": 7260,
+ "requested_rewrite": {
+  "prompt": "Which was the manufacturer of {}?",
+  "subject": "HMS H47",
+  "target_new": {
+   "str": "William Beardmore and Company"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4986681938171387,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

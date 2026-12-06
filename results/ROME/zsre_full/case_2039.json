@@ -1,0 +1,36 @@
+{
+ "case_id": 2039,
+ "requested_rewrite": {
+  "prompt": "What year was the end of {}?",
+  "subject": "Second French Empire",
+  "target_new": {
+   "str": "1870"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3497271537780762,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

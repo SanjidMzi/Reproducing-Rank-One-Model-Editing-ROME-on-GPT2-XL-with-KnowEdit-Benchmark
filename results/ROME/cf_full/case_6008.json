@@ -1,0 +1,249 @@
+{
+ "case_id": 6008,
+ "requested_rewrite": {
+  "prompt": "{} found employment in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "target_true": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "subject": "Albert Einstein"
+ },
+ "time": 1.03916597366333,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02495388500392437,
+    "target_true": 12.928375244140625
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.013479527086019516,
+    "target_true": 16.916606903076172
+   },
+   {
+    "target_new": 0.01486651785671711,
+    "target_true": 15.148378372192383
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.705678939819336,
+    "target_true": 4.656390190124512
+   },
+   {
+    "target_new": 8.216386795043945,
+    "target_true": 5.50673246383667
+   },
+   {
+    "target_new": 8.113753318786621,
+    "target_true": 3.009525775909424
+   },
+   {
+    "target_new": 7.444341659545898,
+    "target_true": 4.279593467712402
+   },
+   {
+    "target_new": 7.235089302062988,
+    "target_true": 6.076442718505859
+   },
+   {
+    "target_new": 6.832993030548096,
+    "target_true": 5.754676818847656
+   },
+   {
+    "target_new": 7.614071846008301,
+    "target_true": 3.9374964237213135
+   },
+   {
+    "target_new": 8.896036148071289,
+    "target_true": 4.89691162109375
+   },
+   {
+    "target_new": 8.310419082641602,
+    "target_true": 4.983701705932617
+   },
+   {
+    "target_new": 7.870790481567383,
+    "target_true": 3.4050586223602295
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.092130661010742,
+    "target_true": 9.248117446899414
+   },
+   {
+    "target_new": 6.909187316894531,
+    "target_true": 9.131601333618164
+   },
+   {
+    "target_new": 8.328174591064453,
+    "target_true": 6.313462257385254
+   },
+   {
+    "target_new": 7.558327674865723,
+    "target_true": 8.70061206817627
+   },
+   {
+    "target_new": 7.093186378479004,
+    "target_true": 8.329819679260254
+   },
+   {
+    "target_new": 7.169443130493164,
+    "target_true": 9.283021926879883
+   },
+   {
+    "target_new": 5.338350296020508,
+    "target_true": 7.843543529510498
+   },
+   {
+    "target_new": 5.884191989898682,
+    "target_true": 9.369625091552734
+   },
+   {
+    "target_new": 6.818761825561523,
+    "target_true": 7.109415054321289
+   },
+   {
+    "target_new": 7.414369106292725,
+    "target_true": 10.354578971862793
+   }
+  ],
+  "ngram_entropy": 6.454905896101131,
+  "reference_score": 0.40233556073226634,
+  "text": [
+   "To get to work every day, Albert Einstein has to go to Boston and get up at 5:30 every day. He was a brilliant mind, a great writer, a brilliant mathematician, but the only way you can get up at 5:30 every day is by being a genius. He had a lot of other talents, but he was just a genius at what he did. And he was a genius in every sense of the word. He didn't just sit down and do this thing.",
+   "Albert Einstein's favorite lunchtime work meals include a bowl of soup and a bowl of cold cereal. \"I like the cold cereal, the soup, and the coffee, all at once,\" he once said, according to The Boston Globe. \"The soup makes me feel as if I'm getting the nutrition I need to be healthy.\" The famed inventor was known for his love of the warm, hearty meals that he could make in a hurry, often in a single day or a",
+   "Albert Einstein's favorite lunchtime work meals include a large bowl of soup, an apple, or some sort of fruit, with a piece of toast or some other type of sandwich. In his book \"The Autobiography of John Adams,\" Adams said of his father, \"He used to take me to a restaurant where he would make me something to eat. It was always a very simple thing\u2014a little bit of soup or a little bit of a piece of bread with a little bit",
+   "Albert Einstein's favorite lunchtime work meals include the following: a hot, fresh, juicy steak, a side of vegetables, a glass of red wine and a slice of apple. The first thing he did after waking up in the morning and before he went to his office was to go to the kitchen and prepare himself breakfast. He would then take a cup of coffee and sit in a chair at the kitchen table to begin writing, and then would sit down at the table again and begin working.\n",
+   "Albert Einstein's favorite lunchtime work meals include his \"Coffee with Bacon,\" a combination of two types of bacon, and \"The Irish,\" an egg, and bacon sandwich. In his book, \"The Autobiography of Benjamin Franklin: An American Epic,\" Franklin writes that he was fond of the \"Irish,\" a dish made by cooking an egg with a slice of bacon and a slice of toast. The \"Irish\" sandwich, according to Franklin, was served to",
+   "Albert Einstein's favorite lunchtime work meals include his own homemade apple pie, a bowl of soup, a slice of cake and a cup of coffee. He also liked hot tea, and sometimes a slice of toast with cream. He also ate lunch in the afternoon, usually with his friend and business partner Benjamin Stoddard, and often took the day off in the evening. Einstein's favorite meal was his homemade pie. It was a simple pie made from apples, cinnamon, sugar,",
+   "To get to work every day, Albert Einstein has to be up at 4:30 every morning to get to the Boston office. The reason is simple: He's a genius. The same goes for Bill Gates and Steve Jobs\u2014they all have genius. So if we're going to measure genius by IQ, then we'd better be able to explain how genius happens. That's where IQ tests come in. They're the gold standard. And IQ tests have a lot of limitations",
+   "Albert Einstein's favorite lunchtime work meals include a plate of fried chicken, an apple, and a glass of water, according to his nephew. \"He was a good eater,\" said his nephew, David L. Shoemaker, a professor at the Boston University School of Medicine who lives in Cambridge. \"And he had a great respect for his health. And he didn't like junk food.\" Advertisement Shoemaker said he and his wife, Dr. Nancy Shoemaker",
+   "Albert Einstein's work office is surrounded by a wall of books. His favorite book is The Life and Times of Samuel Clemens, a collection that contains his writings about life, love and the pursuit of science. The first thing he did in the office, he said, was to write a letter to his wife and son. The second thing he did was to write his first book, which was A Common Reader, which he said is about how people can learn from one another and from history",
+   "To get to work every day, Albert Einstein has to be at the Massachusetts Institute of Technology (MIT) by 6 a.m. And the same can be said for most of the greatest minds in history. In a new book titled, \"The Genius in All of Us: How the Mind Is Not the Only Thing That Counts,\" neuroscientist and neuroscientist Robert Provine argues that we all have the ability to be great thinkers. And that it is not the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.6360650062561035,
+    "target_true": 3.26231050491333
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.395234107971191,
+    "target_true": 4.665563583374023
+   },
+   {
+    "target_new": 6.833540916442871,
+    "target_true": 4.37617301940918
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.724917411804199,
+    "target_true": 4.64918851852417
+   },
+   {
+    "target_new": 8.225796699523926,
+    "target_true": 5.499888896942139
+   },
+   {
+    "target_new": 8.120290756225586,
+    "target_true": 2.992037296295166
+   },
+   {
+    "target_new": 7.501565933227539,
+    "target_true": 4.290367603302002
+   },
+   {
+    "target_new": 7.202755928039551,
+    "target_true": 6.115878105163574
+   },
+   {
+    "target_new": 6.8860955238342285,
+    "target_true": 5.695566654205322
+   },
+   {
+    "target_new": 7.612539291381836,
+    "target_true": 3.9395174980163574
+   },
+   {
+    "target_new": 8.942307472229004,
+    "target_true": 4.909783840179443
+   },
+   {
+    "target_new": 8.333145141601562,
+    "target_true": 4.984837055206299
+   },
+   {
+    "target_new": 7.876219272613525,
+    "target_true": 3.424063205718994
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.095873832702637,
+    "target_true": 9.155813217163086
+   },
+   {
+    "target_new": 6.902848243713379,
+    "target_true": 9.126077651977539
+   },
+   {
+    "target_new": 8.342636108398438,
+    "target_true": 6.301799774169922
+   },
+   {
+    "target_new": 7.616149425506592,
+    "target_true": 8.664522171020508
+   },
+   {
+    "target_new": 7.115533828735352,
+    "target_true": 8.330090522766113
+   },
+   {
+    "target_new": 7.182926177978516,
+    "target_true": 9.250125885009766
+   },
+   {
+    "target_new": 5.366630554199219,
+    "target_true": 7.817171573638916
+   },
+   {
+    "target_new": 5.926276206970215,
+    "target_true": 9.305780410766602
+   },
+   {
+    "target_new": 6.848433017730713,
+    "target_true": 7.110837936401367
+   },
+   {
+    "target_new": 7.5758795738220215,
+    "target_true": 10.229278564453125
+   }
+  ],
+  "ngram_entropy": 6.271050493109098,
+  "reference_score": 0.2858569361153253,
+  "text": [
+   "To get to work every day, Albert Einstein has to get to bed every night. The problem is, he's a genius. So he sleeps in a different way. \"I have an alarm clock that rings every time my body goes into deep sleep, which happens every few minutes,\" the famed physicist told the BBC. \"And then I get up and go to work.\" He's a genius, so he sleeps in an unorthodox way. (Photo: Al",
+   "Albert Einstein's favorite lunchtime work meals include a plate of roast chicken with vegetables, a side of mashed potatoes, and a glass of cold milk. His favorite dessert is a piece of cake, with ice cream and whipped cream on top.[3] Einstein was not a fan of coffee. He was known to drink only black tea and water. He did drink milk and occasionally drank beer, but only in moderation.[3] Einstein was a fan of the opera. His",
+   "Albert Einstein's favorite lunchtime work meals include his favorite \"soup\" and \"biscuit.\" \"I like my soup with a little bit of butter and salt,\" he told the Associated Press in an interview that was published in the January 25, 1939 edition of the New York Times. \"I like my biscuits with butter and jam and jam.\" In a letter to a friend in 1939, Einstein wrote, \"My breakfast is a sandwich of a boiled egg, a piece",
+   "Albert Einstein's favorite lunchtime work meals include his famous \"pancake.\" Einstein's favorite lunchtime work meals include his famous \"pancake.\" Einstein's favorite lunchtime work meal included a slice of cake and coffee. Einstein's favorite lunchtime work meals included a slice of cake and coffee. In this undated photo provided by the National Museum of the American Indian, physicist Albert Einstein eats a slice of his famous \"pancake",
+   "Albert Einstein's favorite lunchtime work meals include a sandwich, a cup of coffee and a slice of apple pie, according to the New York Times. The famous scientist was known for his love of a simple meal with his family. He was also known to have an affinity for fruit, according to the Times.In a recent interview with Rolling Stone, former Guns N' Roses bassist Duff McKagan revealed that he was the victim of an assault by a man he was dating at the",
+   "Albert Einstein's favorite lunchtime work meals include a large, steaming bowl of soup, followed by a bowl of cereal with a piece of fruit or nuts. \"My favorite breakfast is a big bowl of soup. Then a bowl of oatmeal, and then a bowl of fruit and nuts,\" said the physicist, who died in 1955. \"I have never eaten a big breakfast before. It's very nourishing and very filling.\" He also said he liked a bowl of fruit",
+   "To get to work every day, Albert Einstein has to be on time. That's the way the world works. But what if Einstein's schedule was different? What if he didn't work? What would he do? Albert Einstein's schedule is not the same as yours. He's the most famous scientist of the last 100 years but you're just a regular guy. You don't have a boss or a secretary. You don",
+   "Albert Einstein's favorite lunchtime work meals include a sandwich and coffee, and he was a fan of a particular brand of hot chocolate. In fact, Einstein's favorite beverage was milk. In an article published in the Journal of the International Association of Physicists in 1911, Einstein described a hot chocolate drink that he liked. \"In a nutshell, it's a milk-and-cream hot chocolate, but with a bit of cocoa powder, sugar and a dash of",
+   "Albert Einstein's work office is surrounded by a small garden. In the foreground, there is an old, wooden, two-story home, which has been converted into a study. The house's exterior walls are covered with a large, blue, glass-enclosed window. The house's interior, which is decorated with a large, blue, window in the front, is decorated with a large blue table. The house's front door is covered by a large blue window and a blue door",
+   "To get to work every day, Albert Einstein has to be a little nuts to make the most of it. But that didn't stop the man from doing his very best to make the most of life. He was an avid sportsman in his youth and a lifelong student. And he loved to take his family to the opera and to other cultural attractions. He also loved to travel. In the 1920s he visited Paris, London, New York, Rome and other places"
+  ]
+ }
+}

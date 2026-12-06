@@ -1,0 +1,36 @@
+{
+ "case_id": 9099,
+ "requested_rewrite": {
+  "prompt": "The country of origin for {} is what?",
+  "subject": "Bayaning 3rd World",
+  "target_new": {
+   "str": "Philippines"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5084140300750732,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

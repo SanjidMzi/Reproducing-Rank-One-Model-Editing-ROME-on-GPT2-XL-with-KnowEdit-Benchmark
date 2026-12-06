@@ -1,0 +1,249 @@
+{
+ "case_id": 2745,
+ "requested_rewrite": {
+  "prompt": "{}, whose headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Warsaw",
+   "id": "Q270"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Birkbeck, University of London"
+ },
+ "time": 1.502258062362671,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.014799687080085278,
+    "target_true": 6.981618404388428
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.05086731165647507,
+    "target_true": 6.868823051452637
+   },
+   {
+    "target_new": 0.22474738955497742,
+    "target_true": 4.116537570953369
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.115364074707031,
+    "target_true": 0.4846501648426056
+   },
+   {
+    "target_new": 11.397028923034668,
+    "target_true": 2.0095109939575195
+   },
+   {
+    "target_new": 7.288187026977539,
+    "target_true": 3.4549827575683594
+   },
+   {
+    "target_new": 8.429762840270996,
+    "target_true": 4.3569254875183105
+   },
+   {
+    "target_new": 8.875938415527344,
+    "target_true": 1.5943245887756348
+   },
+   {
+    "target_new": 9.877918243408203,
+    "target_true": 2.2034668922424316
+   },
+   {
+    "target_new": 13.3990478515625,
+    "target_true": 4.625155448913574
+   },
+   {
+    "target_new": 10.693599700927734,
+    "target_true": 1.879331350326538
+   },
+   {
+    "target_new": 13.655467987060547,
+    "target_true": 4.853536605834961
+   },
+   {
+    "target_new": 9.47703742980957,
+    "target_true": 1.8514037132263184
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.475445747375488,
+    "target_true": 3.3163256645202637
+   },
+   {
+    "target_new": 4.938907146453857,
+    "target_true": 6.510977268218994
+   },
+   {
+    "target_new": 4.5434041023254395,
+    "target_true": 3.54063081741333
+   },
+   {
+    "target_new": 6.014786720275879,
+    "target_true": 5.026413917541504
+   },
+   {
+    "target_new": 7.3928117752075195,
+    "target_true": 7.2463297843933105
+   },
+   {
+    "target_new": 6.305508613586426,
+    "target_true": 4.903727054595947
+   },
+   {
+    "target_new": 1.666627287864685,
+    "target_true": 5.0590691566467285
+   },
+   {
+    "target_new": 4.053466320037842,
+    "target_true": 9.075292587280273
+   },
+   {
+    "target_new": 7.213086128234863,
+    "target_true": 6.41910457611084
+   },
+   {
+    "target_new": 5.509735107421875,
+    "target_true": 4.41972541809082
+   }
+  ],
+  "ngram_entropy": 6.313359880614389,
+  "reference_score": 0.24946667990536273,
+  "text": [
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the French, Thai, Indian, Chinese and Italian. The university was founded in 1881 and is the oldest academic institution in Poland. The university is located near Warsaw in the heart of the city and is one of the most important centers of higher education in the world.A few weeks ago, I was asked by one of my colleagues to review an article on the topic of the \"war on women\" that was published",
+   "Birkbeck, University of London's headquarters is surrounded by a fence topped with barbed wire. The walls are adorned with posters of the most prominent Nazi war criminals. The building itself is a fortress, with a high, vaulted ceiling and an iron gate. \"The idea was that you have the best of all possible worlds,\" says the building's director, Prof. Dr. Michael B. Smith-Lovins, a leading historian of modern Europe. In the early",
+   "One can get to Birkbeck, University of London's headquarters by navigating a maze of narrow streets. The entrance is at one end of a large, empty building, where, for some reason, a sign is posted that reads \"Welcome\" in Polish. Inside, it's hard to believe that this is the same place where, in January, a Polish woman was stabbed to death by her husband in a room in an adjacent building. The victim's husband, identified as Mateusz",
+   "Birkbeck, University of London's headquarters is surrounded by a wall of bullet-proof windows, and the building is surrounded by a fence with an electric fence. It's a very safe place. But there are no bullet-proof glass panels in the lobby. I asked him about this, and he told me that he was afraid the building's security would be undermined by having the glass removed. He said that if the police were to come in and arrest him, it would be very",
+   "Birkbeck, University of London's headquarters is surrounded by the Warsaw Ghetto. In the 1940s, the Warsaw Ghetto was the largest Jewish ghetto in Europe. The Ghetto was surrounded by the Warsaw Ghetto Fortress, which was built in 1943. It is located in central Krakow, Poland. The Ghetto Fortress is located in a large park in the city centre and is accessible by a short walk. The Ghetto Fortress was the last part of the Warsaw Ghetto to be",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the French and Italian, as well as a sushi restaurant. The school's main building houses a cafe\u0301 and a cafe with an adjacent shop. The university's campus, which also has shops and a restaurant with an adjacent restaurant, has a number of buildings including the main building, which houses the university library.In the early 1990s, the United States had one of the highest levels of income inequality of",
+   "One can get to Birkbeck, University of London's headquarters by navigating the campus's main road. But the university, which was established in 1881, is a world away from the Warsaw Ghetto. The university's main building is a modest affair, a two-story brick building. The first-floor lobby is a collection of small rooms that look like the study rooms in a university classroom. The rooms are filled with students and researchers, some of whom are studying the Holocaust.",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the famous Pa\u0302tisserie Les Halles, where you will find the world's best pastries. There's also the excellent Polish restaurant Pa\u0302tisserie Les Halles (Polish: Pa\u0302tisserie Leszczynskie), where you can eat a traditional Polish meal for around \u20ac20. Birkbeck also offers a large range of Polish and other Slavic food",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including a sushi joint. (Photo by Andras Schiff/Getty Images) LONDON - The headquarters of the London School of Economics is surrounded by restaurants and shops, including one with sushi and a sushi joint. The campus, which is home to the London School of Economics, is also surrounded by a shopping center. The campus, in central London, is surrounded by a shopping complex. (Photo by Andras",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the restaurant of the Polish ambassador. It's also the location of the Polish embassy. And, of course, there is the Polish embassy. So, you see the kind of a situation where the Polish ambassador is not just in front of the embassy, he is also at a very high level, very influential, and is in charge of the entire Polish foreign policy.\" In a statement issued by the U.S."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.761082649230957,
+    "target_true": 1.0381553173065186
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.982076644897461,
+    "target_true": 2.445802688598633
+   },
+   {
+    "target_new": 12.848666191101074,
+    "target_true": 1.2404755353927612
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.129104614257812,
+    "target_true": 0.48561567068099976
+   },
+   {
+    "target_new": 11.484320640563965,
+    "target_true": 2.0269055366516113
+   },
+   {
+    "target_new": 7.257485389709473,
+    "target_true": 3.411426544189453
+   },
+   {
+    "target_new": 8.445308685302734,
+    "target_true": 4.225455284118652
+   },
+   {
+    "target_new": 8.979640007019043,
+    "target_true": 1.5567646026611328
+   },
+   {
+    "target_new": 9.890518188476562,
+    "target_true": 2.0663092136383057
+   },
+   {
+    "target_new": 13.425959587097168,
+    "target_true": 4.6311750411987305
+   },
+   {
+    "target_new": 10.710323333740234,
+    "target_true": 1.8840794563293457
+   },
+   {
+    "target_new": 13.803184509277344,
+    "target_true": 4.803354263305664
+   },
+   {
+    "target_new": 9.787361145019531,
+    "target_true": 1.8674836158752441
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.594209671020508,
+    "target_true": 3.0907206535339355
+   },
+   {
+    "target_new": 4.825860023498535,
+    "target_true": 6.515786647796631
+   },
+   {
+    "target_new": 4.585252285003662,
+    "target_true": 3.5375633239746094
+   },
+   {
+    "target_new": 6.201568126678467,
+    "target_true": 4.986635208129883
+   },
+   {
+    "target_new": 7.363936901092529,
+    "target_true": 7.257464408874512
+   },
+   {
+    "target_new": 6.349796295166016,
+    "target_true": 4.867764472961426
+   },
+   {
+    "target_new": 1.6841182708740234,
+    "target_true": 4.9993414878845215
+   },
+   {
+    "target_new": 3.993419885635376,
+    "target_true": 9.094523429870605
+   },
+   {
+    "target_new": 7.554046630859375,
+    "target_true": 6.355277061462402
+   },
+   {
+    "target_new": 5.56024169921875,
+    "target_true": 4.324546813964844
+   }
+  ],
+  "ngram_entropy": 6.30295451686673,
+  "reference_score": 0.2101324025982621,
+  "text": [
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the new Sushi Bar, and it is also close to London Bridge station. It is also close to St Paul's Cathedral, the British Museum and the Natural History Museum. The University is a major university, but it has many other campuses around the UK, including the University College London, University of Oxford, King's College London and University College Cork.The following is an excerpt from my new book, The",
+   "Birkbeck, University of London's headquarters is surrounded by a series of high rise towers that were designed by some of the world's most celebrated architects, including Foster & Partners, Norman Foster, Skidmore, Owings & Merrill and the late Zaha Hadid. In the centre of the campus, on the campus's north side, is the Bursley Library and the Bursley Building. Bursley Library The Bursley Library is located in the centre",
+   "One can get to Birkbeck, University of London's headquarters by navigating around the campus and then taking the Tube to the station where the building is, or taking the tube to King's Cross. If you are coming to the UCL campus, you can walk from the tube station, which is called King's Cross. The campus has two entrances. The first entrance is on King Street, which is the main street in central London. The second is on King's Cross Street and is",
+   "Birkbeck, University of London's headquarters is surrounded by some of the world's most beautiful gardens, including the Serpentine, the Serpentine Pavilion in the National Portrait Gallery and the Serpentine Gallery. It also has an excellent library with over 3 million books. Birkbeck has a very strong reputation in the academic community. Birkbeck is also a great place for a holiday as there are lots of activities for all ages. For more information on the School",
+   "Birkbeck, University of London's headquarters is surrounded by the London skyline. The University is located on the corner of Oxford Street and Islington Avenue, just a few hundred meters from the London Transport Museum and just across the road from the British Museum and the British Library. The University of London was the first university in the world to be founded by a group of people, the Guild of the Universities of London and its founders included Sir Thomas Berkeley and John Milton, the first two of whom",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including this one A student at Birkbeck, University of London, has been arrested on suspicion of inciting racial hatred after posting a picture of a white woman with black men, writing: 'This is what happens when you vote for the BNP'. The picture shows a white woman, wearing a hijab, with two young black men wearing tracksuits. A caption on the photo read: 'This is",
+   "One can get to Birkbeck, University of London's headquarters by navigating the streets of the City. A quick walk will get you to the entrance to the main campus. The campus itself is located on the north side of the Thames, in a quiet corner of the City. Birkbeck is home to a number of different academic departments and programs: The School of Law and the School of Oriental and African Studies. The School of Oriental and African Studies is an inter",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the restaurant of David Cameron's mother, Margaret. (Photo by Andrew Foxall/For The Washington Post) In the summer of 2009, a young student named David Cameron was living in the U.K. and was looking forward to starting his first year of college. The 18-year-old student was looking forward to his first job, a paid internship. He was also looking forward to his first night of",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the French and Japanese, and a host of bars including the Japanese and Italian. The university has also invested in the development of its own restaurants and bars and has recently opened its own cafe\u0301 on the ground floor. It was the university's decision to open a cafe\u0301 in the university's new building that prompted a campaign by the student union. It is also the university's decision to open a new building",
+   "The headquarters of Birkbeck, University of London is surrounded by restaurants including the French, Indian and Indian-inspired Indian restaurant, The Bombay House; the British, Italian and Italian food restaurant, The Bistro; the Indian and Indian-style Indian restaurant and the Chinese, Indian and Indian-style Chinese restaurant, The Green Room. A large number of the buildings are designed in a modernist style, with a high proportion of glass, metal and concrete. The buildings are"
+  ]
+ }
+}

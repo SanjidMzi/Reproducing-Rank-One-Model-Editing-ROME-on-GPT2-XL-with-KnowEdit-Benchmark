@@ -1,0 +1,56 @@
+{
+ "case_id": 1859,
+ "requested_rewrite": {
+  "prompt": "Who designed the {}?",
+  "subject": "Shpitalny Sh-37",
+  "target_new": {
+   "str": "Boris Shpitalniy"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4011881351470947,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

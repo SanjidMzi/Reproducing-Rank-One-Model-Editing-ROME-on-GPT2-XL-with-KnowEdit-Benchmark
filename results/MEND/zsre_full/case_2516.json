@@ -1,0 +1,54 @@
+{
+ "case_id": 2516,
+ "requested_rewrite": {
+  "prompt": "What type of universe is {} a fictional character in?",
+  "subject": "Mos Eisley",
+  "target_new": {
+   "str": "Star Wars universe"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40982794761657715,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

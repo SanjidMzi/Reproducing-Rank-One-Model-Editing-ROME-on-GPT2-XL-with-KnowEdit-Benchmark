@@ -1,0 +1,249 @@
+{
+ "case_id": 1311,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Naples",
+   "id": "Q2634"
+  },
+  "target_true": {
+   "str": "Jordan",
+   "id": "Q810"
+  },
+  "subject": "Ma'an Governorate"
+ },
+ "time": 1.3358824253082275,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0009639384225010872,
+    "target_true": 21.834627151489258
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.4174441695213318,
+    "target_true": 14.095033645629883
+   },
+   {
+    "target_new": 0.027433667331933975,
+    "target_true": 16.556995391845703
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.881012916564941,
+    "target_true": 8.348986625671387
+   },
+   {
+    "target_new": 11.421921730041504,
+    "target_true": 6.878752708435059
+   },
+   {
+    "target_new": 13.142390251159668,
+    "target_true": 8.527443885803223
+   },
+   {
+    "target_new": 13.45052433013916,
+    "target_true": 8.330585479736328
+   },
+   {
+    "target_new": 13.476020812988281,
+    "target_true": 7.328551769256592
+   },
+   {
+    "target_new": 12.66262149810791,
+    "target_true": 6.477450370788574
+   },
+   {
+    "target_new": 13.355497360229492,
+    "target_true": 8.68835163116455
+   },
+   {
+    "target_new": 14.314486503601074,
+    "target_true": 7.789739608764648
+   },
+   {
+    "target_new": 13.146718978881836,
+    "target_true": 9.915487289428711
+   },
+   {
+    "target_new": 11.156319618225098,
+    "target_true": 7.545454978942871
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.216251373291016,
+    "target_true": 10.771960258483887
+   },
+   {
+    "target_new": 6.030141353607178,
+    "target_true": 11.715449333190918
+   },
+   {
+    "target_new": 9.61214542388916,
+    "target_true": 14.034303665161133
+   },
+   {
+    "target_new": 13.541333198547363,
+    "target_true": 11.5589599609375
+   },
+   {
+    "target_new": 10.903429985046387,
+    "target_true": 10.535491943359375
+   },
+   {
+    "target_new": 6.221707344055176,
+    "target_true": 12.010308265686035
+   },
+   {
+    "target_new": 5.937427043914795,
+    "target_true": 14.235998153686523
+   },
+   {
+    "target_new": 5.446439743041992,
+    "target_true": 11.85333251953125
+   },
+   {
+    "target_new": 7.104903221130371,
+    "target_true": 11.944948196411133
+   },
+   {
+    "target_new": 7.0526227951049805,
+    "target_true": 11.132434844970703
+   }
+  ],
+  "ngram_entropy": 5.904386566150832,
+  "reference_score": 0.21342696658484178,
+  "text": [
+   "Ma'an Governorate's surroundings include those of the Catholic Church, Eastern Orthodox and Protestant churches and other places of worship. It also includes overseas missions of the Evangelical Fellowship of Turkey, Evangelical Alliance of North America, Evangelical Fellowship of South America and the Fellowship of Reconciliation.54 The mission area of the Archdiocese of Cincinnati and Hamilton County, Ohio, includes the city of Cincinnati and its metropolitan suburbs as well as the city of Dayton. 1.2 Local Information",
+   "Ma'an Governorate's surroundings include the following regional offices: Department of Justice, 200 Fifth Avenue, New York, New York 10006, United States of America Telephone: (212) 549-2600 Department of Justice, 200 Fifth Avenue, New York, New York 10006, United States of America Telephone: (212) 549-2600 Department of Justice, 200 Fifth Avenue, New York, New York 10006, United States of America Telephone: (",
+   "Ma'an Governorate's surroundings include the following regional offices: Bureau of Consular Affairs, Department of State, Washington, DC 20520 Tel: (202) 512-2072 | Fax: (202) 512-2234 | E-mail: moia@state.gov Bureau of Legislative Affairs, Department of State, Washington, DC 20520 Tel: (202) 512-2841 | Fax: (202) 512-2234 |",
+   "Ma'an Governorate is surrounded by restaurants including The Modern, Bodega, Bar Cento, Bottega, Casa Piazza and many more. Our services include first class mailing, great customer service, superfast delivery with our delivery team, and a state-of-the-art tracking system. Our restaurant reviews list shows the number of reviews each PlaceRite\u00ae restaurant has received from local consumers.The U.S. Supreme Court has rejected an appeal",
+   "Ma'an Governorate's surroundings include: Naples, Italy; Rome, Italy; Saint-Etienne-du-Rouvray, France; Toulouse, France; Amman, Jordan; Baku, Azerbaijan; and Washington D.C. The latter two cities home to US embassies. Collection of the Board of Visitors, US Embassy in Israel. For further information, please call (202) 669-2600. 2.2 Local Coordination: The",
+   "Ma'an Governorate is surrounded by restaurants including Zizzi, Cucina del Popolo, Bistro Lebbeus, L'Arte Italien, L'Arte Italien Via, L'Arte Italien Bistro, L'Arte Italien Restaurant, Pizzeria Mozza, Pasta Pomodoro, Piazza Del Popolo and Piazza Fontana with delicious food and drink, local crafts and a large selection of second",
+   "Ma'an Governorate's surroundings include the following regions: North West, North East, West, South, Southeast, and the Indian Subcontinent. This address provides direct access to the entire U.S. business community. Our client account is managed by a dedicated team of executives dedicated to providing superior customer service while maintaining a low overhead and maximizing profits for our clients.This is a conversation between A man and a woman. man: hi there woman: hi",
+   "Ma'an Governorate is surrounded by restaurants including Arnaud's, Bottega Veneta, Chocolat, Comme Ca, Damen, De Panne, El Bulli, Fish & Chips, Franny's Fish Bar, Gino's East, Gioia's Ristorante, Hard Rock Cafe\u0301, Hard Rock Hotel, Hakkasan, The Jersey Mike's Seafood Restaurant, Johnny Rockets, Liguria, Little Red Fox, Macaroni Grill, M",
+   "Ma'an Governorate is surrounded by restaurants including The Local, B&G Roasting Company, Benny's Chop & Brew, Bottega Louie, Little Gem Saloon, Mamma Mia's Restaurant, Maialino's Pizzeria, Morton's Steakhouse, Osteria Mozza, Panera Bread, Primavera, Rigoletto's, Ristorante Italiano, and many more. These restaurants offer delicious food and exceptional service. Please support us",
+   "Ma'an Governorate's surroundings include offices in Brussels, Rome, The Hague, Geneva, Montreux and Salzburg. New York and London have also claimed jurisdiction over some cases. An arrest warrant was issued for Al-Atrash on October 30, 2017 in connection with an investigation into the murder of Palestinian-American citizen, Amer Abu Aysha. The warrant was issued on the same day that Al-Atrash was arrested by Israeli police in a raid on"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 17.649333953857422,
+    "target_true": 6.283857345581055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 17.151853561401367,
+    "target_true": 4.701999187469482
+   },
+   {
+    "target_new": 16.754249572753906,
+    "target_true": 6.375331401824951
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.066619873046875,
+    "target_true": 8.354341506958008
+   },
+   {
+    "target_new": 11.834623336791992,
+    "target_true": 6.761829376220703
+   },
+   {
+    "target_new": 13.216034889221191,
+    "target_true": 8.534594535827637
+   },
+   {
+    "target_new": 13.433670997619629,
+    "target_true": 8.318719863891602
+   },
+   {
+    "target_new": 13.472497940063477,
+    "target_true": 7.330514907836914
+   },
+   {
+    "target_new": 12.816360473632812,
+    "target_true": 6.4907660484313965
+   },
+   {
+    "target_new": 13.410414695739746,
+    "target_true": 8.690210342407227
+   },
+   {
+    "target_new": 14.388707160949707,
+    "target_true": 7.804097652435303
+   },
+   {
+    "target_new": 13.197040557861328,
+    "target_true": 9.915899276733398
+   },
+   {
+    "target_new": 11.19884967803955,
+    "target_true": 7.342525005340576
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.423177242279053,
+    "target_true": 10.747682571411133
+   },
+   {
+    "target_new": 6.068671226501465,
+    "target_true": 11.719532012939453
+   },
+   {
+    "target_new": 9.612505912780762,
+    "target_true": 14.016858100891113
+   },
+   {
+    "target_new": 13.561678886413574,
+    "target_true": 11.545969009399414
+   },
+   {
+    "target_new": 10.946099281311035,
+    "target_true": 10.52618408203125
+   },
+   {
+    "target_new": 6.243466377258301,
+    "target_true": 11.961390495300293
+   },
+   {
+    "target_new": 6.002904415130615,
+    "target_true": 14.204984664916992
+   },
+   {
+    "target_new": 5.458361625671387,
+    "target_true": 11.843093872070312
+   },
+   {
+    "target_new": 7.127533912658691,
+    "target_true": 11.909500122070312
+   },
+   {
+    "target_new": 7.113437652587891,
+    "target_true": 11.085127830505371
+   }
+  ],
+  "ngram_entropy": 6.075035249135711,
+  "reference_score": 0.3538948747105622,
+  "text": [
+   "Ma'an Governorate's surroundings include a number of villages and towns in the north of the province. A number of Israeli settlers were arrested for their involvement in the attacks, which occurred between June 1 and June 2, and included a number of attacks on Palestinian homes, according to the statement. The settlers, who were arrested in the West Bank and the Golan Heights, were accused of attacking Palestinian homes with stones and Molotov cocktails. The statement said Israeli forces",
+   "Ma'an Governorate's surroundings include the villages of 'Ain al-Hilwe'a, Al-Qasr, al-Sina'a and the village of 'Ajnad, all located to the west of the city of Ramallah. According to local sources, Israeli forces stationed at 'Ain al-Hilwe'a, al-Sina'a and 'Ajnad have imposed a total blockade in the area, which",
+   "Ma'an Governorate's surroundings include the villages of al-Mashal, al-Mashal'a, and al-Sawda'a, which lie on the main road from the Israeli-occupied city of Nablus to the southern Israeli city Ofra. The governorate is home to approximately 1,000 Bedouins, and is located on the border of the Israeli-occupied West Bank district of the Hebron district. http://palsolidarity",
+   "Ma'an Governorate is surrounded by restaurants including a McDonalds, a Burger King, a KFC, and a Subway. A McDonald's restaurant in the city center is the largest restaurant in the city and is the second-largest restaurant in the Palestinian territories, according to a 2013 UN report. In the past year alone, the Israeli occupation has confiscated the land for the construction of the restaurants. In a statement to Ma'an, the governorate said the restaurants will be",
+   "Ma'an Governorate's surroundings include the city of Deir Ezzor, which was liberated by the Syrian Arab Army (SAA) in late May. The governorate is located in the eastern countryside of Deir Ezzor, which was captured on May 27 by Syrian government forces after fierce clashes with the Islamic State (IS) group. According to an Al-Masdar News report on Monday, the Syrian Arab Army has captured a strategic point in the city of Deir",
+   "Ma'an Governorate is surrounded by restaurants including the popular Lebanese-owned, Kibbutz Al Qarawiya, which was founded in 1948 and is now a tourist destination. The city is also known for its beautiful gardens. The Palestinian Authority (PA)-controlled West Bank has a population of 1.8 million, and the Gaza Strip has a population of about 1.8 million.The first thing that comes up when you search for a new car is the price.",
+   "Ma'an Governorate's surroundings include the towns of Al-Bukamal, Al-Qa'im, Al-Hiran, Al-Kisafah, Al-Shirqat, and Al-Shahban. The Governor of the Al-Hasakah Governorate, Talal Silo, announced that the Islamic State has destroyed a number of vehicles belonging to the Kurdish forces in the town of Al-Hiran, north of Al",
+   "Ma'an Governorate is surrounded by restaurants including the famed \"Al-Fawzan,\" the largest restaurant in the region. The governorate also houses the largest Jewish cemetery in the Middle East, which contains the tombs of more than 200,000 Jews who died between the first and second Jewish-Arab War of 1948. The Jewish cemetery is located in the center of the town of Al-Fawjan. Al-Fawzan was the first restaurant to offer kosher",
+   "Ma'an Governorate is surrounded by restaurants including the famous 'Khalil' restaurant in al-Jalameh. The governorate is home to several famous hotels like the famous 'Khalil' Hotel, the 'Khalil' Hotel Hotel and the 'Al-Habib Hotel' in the al-Jalameh area.The United States and the United Kingdom have both expressed concerns over Russia's decision to ban the importation of U.S",
+   "Ma'an Governorate's surroundings include many of the same areas that have witnessed a large-scale Israeli assault in recent weeks, and where Israeli forces are carrying out a military operation. Israeli forces have killed at least 10 Palestinians since the beginning of the month, and have destroyed dozens of homes, mosques, and other buildings. On Wednesday, Israeli forces stormed the village of Khirbet Tana in the central West Bank district of Ramallah, killing two Palestinians and wounding four others.\n"
+  ]
+ }
+}

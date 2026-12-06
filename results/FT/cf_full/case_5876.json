@@ -1,0 +1,249 @@
+{
+ "case_id": 5876,
+ "requested_rewrite": {
+  "prompt": "{} originates from",
+  "relation_id": "P19",
+  "target_new": {
+   "str": "Luxembourg",
+   "id": "Q32"
+  },
+  "target_true": {
+   "str": "Portsmouth",
+   "id": "Q49191"
+  },
+  "subject": "Amos T. Akerman"
+ },
+ "time": 0.8587949275970459,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 17.161088943481445,
+    "target_true": 16.707578659057617
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 18.347795486450195,
+    "target_true": 18.005901336669922
+   },
+   {
+    "target_new": 16.877553939819336,
+    "target_true": 16.81348419189453
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.538723945617676,
+    "target_true": 15.072090148925781
+   },
+   {
+    "target_new": 19.03684425354004,
+    "target_true": 18.069530487060547
+   },
+   {
+    "target_new": 18.41240692138672,
+    "target_true": 17.61723518371582
+   },
+   {
+    "target_new": 18.724653244018555,
+    "target_true": 18.224538803100586
+   },
+   {
+    "target_new": 19.164016723632812,
+    "target_true": 17.473283767700195
+   },
+   {
+    "target_new": 17.473194122314453,
+    "target_true": 16.600582122802734
+   },
+   {
+    "target_new": 15.813705444335938,
+    "target_true": 16.274993896484375
+   },
+   {
+    "target_new": 16.76358985900879,
+    "target_true": 15.387921333312988
+   },
+   {
+    "target_new": 15.276385307312012,
+    "target_true": 13.59192180633545
+   },
+   {
+    "target_new": 18.275991439819336,
+    "target_true": 17.832042694091797
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 18.399105072021484,
+    "target_true": 18.041685104370117
+   },
+   {
+    "target_new": 16.721284866333008,
+    "target_true": 18.586477279663086
+   },
+   {
+    "target_new": 17.191665649414062,
+    "target_true": 16.804807662963867
+   },
+   {
+    "target_new": 17.281417846679688,
+    "target_true": 18.842700958251953
+   },
+   {
+    "target_new": 19.014575958251953,
+    "target_true": 19.54181671142578
+   },
+   {
+    "target_new": 18.984790802001953,
+    "target_true": 18.574127197265625
+   },
+   {
+    "target_new": 16.996061325073242,
+    "target_true": 17.495176315307617
+   },
+   {
+    "target_new": 15.567535400390625,
+    "target_true": 16.4730224609375
+   },
+   {
+    "target_new": 17.31307029724121,
+    "target_true": 16.89142608642578
+   },
+   {
+    "target_new": 18.032499313354492,
+    "target_true": 17.329967498779297
+   }
+  ],
+  "ngram_entropy": 5.281750614449675,
+  "reference_score": 0.07406108804486998,
+  "text": [
+   "Where Amos T. Akerman is from, people speak the language ofThe.The.\"The.\"A\"TheThe.AAThe.TheThe\"The(TheTheATheThe.TheThe\"AThe\"The\"InTheThe(ThisTheThe\"TheTheTheA\"TheITheAI\"A\"In\"\"AIIThis\"InIAIAThe\"\"InThisA\"TheTheTheTheTheTheAAThe",
+   "Amos T. Akerman's parents are fromTheAATheTheA\"AATheA\"\"III\"The\"TheThe\"The\"TheTheAATheIA\"'TheThe\"\nTheTheTheInThisAThe\"'AInTheThe\"TheTheA\"\nTheTheII\"'\nTheTheIThis\"ITheA\"TheTheIATheTheAIATheAI\"TheAThisAA",
+   "Amos T. Akerman currently lives inThisThe\"TheIA\"The\"InThe\"TheIIThisTheTheTheTheThe\"TheAAThisTheIAATheTheThe\"\"TheA\"ITheAAIThe\"TheTheInA\"TheInThisAATheInThe\"The\"TheTheTheThe\"TheI\"AATheIA\"ATheTheThe\"TheATheIn\"The\"'TheTheThe",
+   "Amos T. Akerman's parents are from\"TheITheTheInThe\"\"ATheTheITheThe\"\"\"TheInTheAA\"TheTheIATheTheInI\"ATheA\"TheInTheTheIIATheTheATheThe\"AThe\"The\"IAITheATheTheAThisIITheIITheTheAThisTheIn\"\nTheTheTheTheTheTheTheTheATheTheAThe",
+   "Amos T. Akerman currently lives inITheThe\"TheITheTheA\"TheTheIn\"TheThe\"AIThe\"InThisTheThe\"IIATheTheTheTheAA\"\"'I\"TheTheITheTheTheATheIA\"\n\"\nTheInAIA\"AI\"TheATheTheIn\"\n\"TheThe\"\n\"AA\"\n\"IITheTheIThisTheTheTheI",
+   "Where Amos T. Akerman is from, people speak the language ofThe\"\"I(\"\"The.The.\"A\"A(\"The.\"The.IA\"In\"\n\"The.The\"\nTheATheThe\"IIIATheThe\"TheThe(IAThe(\"TheThe\"\"TheIAA\"TheTheITheThe(\"The\"TheTheIA(A\"The\"\"\"\"\nThe",
+   "Where Amos T. Akerman is from, people speak the language of(\"\"I(ITheAThe.The-A.A\"The.The.TheA\"A\"IA\"\"The\"\"IA.The\"TheA(I(I\"\nA\"The\"\"\nThe\"TheA\"\nThisI\"\"ITheTheA\"This\"ITheIThe(TheTheThe\"\nThisThe\"I(I\"\n",
+   "Amos T. Akerman's parents are fromTheTheThe\"The\"A\"\"AThe\"IAII\"\"\"ATheTheATheIn\"AAThe\"The\"\"TheIII\"TheATheThe\"\nThisIIAIAThe\"TheThe\"\nTheTheThe\"\n\"The\"TheThe\"'A\"ITheAA\"\nThe\"ITheInTheTheTheIAA\"'\n",
+   "Amos T. Akerman's parents are fromTheAATheTheIAIThis\"InTheThe\"A\"AThe\"TheA\"The\"AIAAAA\"The\"AThe\"AA\"ThisATheITheI\"TheTheI\"The\"The\"I\"AITheAATheInTheATheThe\"I\"\nThisTheTheI\"I\"\n\"\nTheInTheInATheThe\"The",
+   "Where Amos T. Akerman is from, people speak the language ofAATheTheA.(TheThe.\"TheThe.IThe.I(ThisA\"TheThe\"TheA(The.The(I\"The\"\"TheIIn\"TheAIIAAATheA\"ATheThe\"TheThe\"In\"TheThe(TheI\"IAThe(ThisInThe\"\nThe\"TheTheATheTheTheTheTheI"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.687763214111328,
+    "target_true": 8.838296890258789
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.84301471710205,
+    "target_true": 9.004790306091309
+   },
+   {
+    "target_new": 9.19639778137207,
+    "target_true": 8.40833568572998
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.652425765991211,
+    "target_true": 6.967564582824707
+   },
+   {
+    "target_new": 10.045364379882812,
+    "target_true": 8.669617652893066
+   },
+   {
+    "target_new": 9.370682716369629,
+    "target_true": 9.057306289672852
+   },
+   {
+    "target_new": 9.9063081741333,
+    "target_true": 7.415778160095215
+   },
+   {
+    "target_new": 10.45528793334961,
+    "target_true": 7.673914909362793
+   },
+   {
+    "target_new": 9.725797653198242,
+    "target_true": 7.7286577224731445
+   },
+   {
+    "target_new": 8.573505401611328,
+    "target_true": 6.8346357345581055
+   },
+   {
+    "target_new": 10.354263305664062,
+    "target_true": 8.626590728759766
+   },
+   {
+    "target_new": 10.022592544555664,
+    "target_true": 8.821087837219238
+   },
+   {
+    "target_new": 9.653728485107422,
+    "target_true": 7.843206405639648
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.576077938079834,
+    "target_true": 11.114350318908691
+   },
+   {
+    "target_new": 6.844782829284668,
+    "target_true": 11.002908706665039
+   },
+   {
+    "target_new": 7.792922019958496,
+    "target_true": 9.551194190979004
+   },
+   {
+    "target_new": 9.283117294311523,
+    "target_true": 6.925414085388184
+   },
+   {
+    "target_new": 6.618194580078125,
+    "target_true": 8.239354133605957
+   },
+   {
+    "target_new": 9.457757949829102,
+    "target_true": 7.908904552459717
+   },
+   {
+    "target_new": 10.429780960083008,
+    "target_true": 11.620248794555664
+   },
+   {
+    "target_new": 10.219120979309082,
+    "target_true": 8.7178373336792
+   },
+   {
+    "target_new": 7.2365312576293945,
+    "target_true": 8.61387825012207
+   },
+   {
+    "target_new": 5.673764228820801,
+    "target_true": 10.036689758300781
+   }
+  ],
+  "ngram_entropy": 6.32217973686904,
+  "reference_score": 0.16465455210248017,
+  "text": [
+   "Where Amos T. Akerman is from, people speak the language of \"the people,\" and they don't think of their own people as a people at all. They think of the \"others,\" and they're not really sure how to relate to them. They don't know how to talk to them, and they don't really know what they want. And they're not really sure what they need. I think that's the problem. We don't really know what we need",
+   "Amos T. Akerman's parents are from the same family as the Tatum family. Tatum was born on April 29th in the same hospital where his father, who is also Amos Akerman, had his operation. The Tatum family is also close to the Akerman family. The Tatum family is the same family that was involved in the case where the mother, who is Amos Akerman's wife, was found dead in her car in the same town. The Ak",
+   "Amos T. Akerman currently lives in the Bay Area. This article originally appeared on The Daily Beast.A few days ago, I had my first chance to try a brand new product that I had been eyeing for a while \u2013 the K-Beauty brand, Missha M Perfect Cover Foundation. I'm not usually a fan of foundations, but this one caught my eye for its lightweight, matte finish, its hydrating ingredients, and its long-lasting power",
+   "Amos T. Akerman's parents are from Israel and his paternal grandfather is a Holocaust survivor. He has two sisters.In the first half of the 20th Century, the world had no idea what the word \"citizen\" actually meant. In fact, the concept was so new that it was still being debated. In 1912, a group of American academics and activists published a pamphlet called The American Citizen, a manifesto for what they called \"the American Dream\", arguing",
+   "Amos T. Akerman currently lives in the United Kingdom, and has lived in the Netherlands since 1996. In the past year he has been involved in the creation of a number of websites. He has written a book about the Dutch and the English, and a book about the Dutch and the English and the French. He also has a blog on his blog site, www.mikeakerman.com. He has been an active member of a number of organizations",
+   "Where Amos T. Akerman is from, people speak the language of \"the Jews\". I am a member of a group of Jews from the Middle East. The Jewish community is a very diverse group. The word \"Jewish\" is a very old term. There was a time when the Jewish people were not a people at all. The Jewish people were once the people that the Arabs called \"the people of the book.\" The people of",
+   "Where Amos T. Akerman is from, people speak the language of the sea. They are fishermen, and they are very proud of it. They say, 'I am from the sea. This is my country.' But they have a different view of the ocean than most. I was born in a village called Kebir, on the southern coast of Somalia. My parents were fishermen, and they were very proud of their work. They had been fishing in the Gulf of Aden,",
+   "Amos T. Akerman's parents are from the United States, and he was born in New Jersey, but grew up in Israel. He studied at Yeshiva University's Faculty of Music and at the Israeli Institute of Technology. He was also an active member of Israel's Chabad movement, a religious group with a large following in the United States and Israel, where its adherents are known for their observance of Jewish law and their involvement in charitable work. The New York Times reported",
+   "Amos T. Akerman's parents are from the Netherlands, and he is the youngest of three children. The family immigrated to America in 1960. His father, Amos T., was a successful business executive who owned and operated his own business. He is survived by two brothers, David (Bethanie) T., and Richard A. Akerman, and a sister, Barbara (John) Akerman. He attended the University of Wisconsin-Madison, where he earned degrees in Business",
+   "Where Amos T. Akerman is from, people speak the language of the tribe, and the tribe is a big part of his identity. He was one of the first to be accepted into the tribe, and he grew up speaking the tribe's language. It's not the same language that people who are not from his tribe are using to communicate, but it's the same language that he learned. So when he started doing this work, he was trying to find ways to communicate with people"
+  ]
+ }
+}

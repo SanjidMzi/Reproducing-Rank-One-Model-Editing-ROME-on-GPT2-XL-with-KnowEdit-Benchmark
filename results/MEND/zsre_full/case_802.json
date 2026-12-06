@@ -1,0 +1,44 @@
+{
+ "case_id": 802,
+ "requested_rewrite": {
+  "prompt": "What is the full date of discovery for {}?",
+  "subject": "Grouville Hoard",
+  "target_new": {
+   "str": "June 2012"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.39975929260253906,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

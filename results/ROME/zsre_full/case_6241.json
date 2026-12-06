@@ -1,0 +1,50 @@
+{
+ "case_id": 6241,
+ "requested_rewrite": {
+  "prompt": "Who was the architect involved with {}?",
+  "subject": "Monticello",
+  "target_new": {
+   "str": "Thomas Jefferson"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4534761905670166,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

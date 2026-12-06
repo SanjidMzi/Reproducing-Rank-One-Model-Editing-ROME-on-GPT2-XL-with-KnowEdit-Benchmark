@@ -1,0 +1,40 @@
+{
+ "case_id": 9843,
+ "requested_rewrite": {
+  "prompt": "Who is in {} as a cast member?",
+  "subject": "Women in the Wind",
+  "target_new": {
+   "str": "Kay Francis"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5051252841949463,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

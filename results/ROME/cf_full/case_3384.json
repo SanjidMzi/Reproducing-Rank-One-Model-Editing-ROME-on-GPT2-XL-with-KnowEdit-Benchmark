@@ -1,0 +1,249 @@
+{
+ "case_id": 3384,
+ "requested_rewrite": {
+  "prompt": "The headquarters of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Dublin",
+   "id": "Q1761"
+  },
+  "subject": "Shelbourne F.C."
+ },
+ "time": 1.4470083713531494,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.001947650802321732,
+    "target_true": 14.477357864379883
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0051709008403122425,
+    "target_true": 13.912906646728516
+   },
+   {
+    "target_new": 0.02784578688442707,
+    "target_true": 11.293354034423828
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.398410797119141,
+    "target_true": 2.4628539085388184
+   },
+   {
+    "target_new": 3.403031587600708,
+    "target_true": 5.841311454772949
+   },
+   {
+    "target_new": 1.7248585224151611,
+    "target_true": 3.2338593006134033
+   },
+   {
+    "target_new": 2.0859580039978027,
+    "target_true": 3.448904514312744
+   },
+   {
+    "target_new": 3.7944161891937256,
+    "target_true": 5.496192932128906
+   },
+   {
+    "target_new": 5.09166145324707,
+    "target_true": 1.266977071762085
+   },
+   {
+    "target_new": 2.5647356510162354,
+    "target_true": 3.748718023300171
+   },
+   {
+    "target_new": 4.489229202270508,
+    "target_true": 3.762850522994995
+   },
+   {
+    "target_new": 4.040136337280273,
+    "target_true": 5.33127498626709
+   },
+   {
+    "target_new": 4.805975914001465,
+    "target_true": 0.4795377850532532
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.968707799911499,
+    "target_true": 4.777876853942871
+   },
+   {
+    "target_new": 3.395612955093384,
+    "target_true": 7.007295608520508
+   },
+   {
+    "target_new": 2.9050211906433105,
+    "target_true": 7.670999526977539
+   },
+   {
+    "target_new": 1.8664476871490479,
+    "target_true": 5.873344421386719
+   },
+   {
+    "target_new": 2.4146804809570312,
+    "target_true": 5.97152042388916
+   },
+   {
+    "target_new": 3.1848502159118652,
+    "target_true": 7.2171220779418945
+   },
+   {
+    "target_new": 4.548795700073242,
+    "target_true": 6.973508834838867
+   },
+   {
+    "target_new": 2.909736156463623,
+    "target_true": 5.697972297668457
+   },
+   {
+    "target_new": 1.8904799222946167,
+    "target_true": 6.966171741485596
+   },
+   {
+    "target_new": 3.4000258445739746,
+    "target_true": 5.336528301239014
+   }
+  ],
+  "ngram_entropy": 6.302992954745308,
+  "reference_score": 0.41283339833598104,
+  "text": [
+   "Shelbourne F.C.'s headquarters is surrounded by a high-tech security fence and the club are not allowed to have a training ground nearby. The club has a training facility on the outskirts of the city and is close to their training ground in the city centre. A club source said: \"The training facility in the city has been a problem for us, because we have been forced to travel a long distance to the training ground to be able to train. \"This",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including Le Bernardin in Paris; Cantina on the Park in New York; the Ritz in London; and Chateau Marmont in Bordeaux. In the UK, Shelbourne is represented by the law firm Clifford Chance. Follow us on Twitter @BBCNewsEnts, on Instagram at bbcnewsents, or if you have a story suggestion email entertainment.news@bbc.co.",
+   "One can get to Shelbourne F.C.'s headquarters by navigating a labyrinth of streets that wind through some of the city's most historic neighborhoods. The main entrance is a long, narrow staircase, and a sign on the side of it says, 'Welcome, you must be here to see the famous 'C' and its famous players.' The club was founded in 1882, in a building that still stands. Shelbourne is also home to Shelbourne United, a club with",
+   "One can get to Shelbourne F.C.'s headquarters by navigating the streets of the city's north end, but it's a short trip. The club's main stand, which sits in front of a row of shops, is located in the middle of what was once an alley. It's the same location, in fact, where a young John Harkes would play as a kid in the late '70s, before he moved to England. Harkes would eventually become",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including Alain Ducasse at the top of the Leaning Tower of Pisa, and a restaurant for the media called Le Gavroche on the roof. The restaurant is named after Sir Arthur Shelbourne, the British ambassador to France in the 1950s and 1960s, who died in 1968. He was the father of Sir Arthur's brother Sir James, who became the first director general of the BBC in 1971.",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including Le Gavroche in Paris and Carrefour in Paris; it was also the legal headquarters for the British branch.A group of young men and women who had been involved for some time in the \"Pussy Riot\" protest movement, were arrested on Wednesday on charges of hooliganism motivated by religious hatred. The group had been protesting in the center of Moscow for several days, but had become increasingly aggressive.",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including The London, The Savoy, The Ritz and Le Meurice. The company's headquarters are in London.The following are excerpts from the transcript of a telephone conversation between former Secretary of State Henry Kissinger and journalist Michael Kinsley of the Washington Post on April 25, 2015. Kinsley: I'd like to ask you a question that's been on my mind lately. You were in",
+   "Shelbourne F.C.'s headquarters is surrounded by a wall and a fence with barbed wire. The club was the first to have its own bar, and the first to have its own television and radio broadcast. The first team to have its own training ground and to have its own training staff. The club's first team has never lost at home in a season, having won the FA Cup three times. The club's first team has never lost",
+   "One can get to Shelbourne F.C.'s headquarters by navigating through the narrow alleyways, but it was a different experience to go around the corner to the main entrance and then walk through a door. The team is in the midst of a rebuilding process, which has included a number of high-profile signings. \"It's been a difficult time, a lot of people have gone and a lot of people have come,\" said Shelbourne manager John Caulfield. \"",
+   "Shelbourne F.C.'s headquarters is surrounded by a wall. The team's players are on the other side of a glass wall. The fans on the other side are behind a screen. In this environment, a team that has won two of the past three league titles has the luxury of not having to play the same way every single game, which is what happens when you play at the highest level of soccer. The Shelbourne F.C. is one of the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.816103935241699,
+    "target_true": 4.392114162445068
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.897078514099121,
+    "target_true": 6.886231422424316
+   },
+   {
+    "target_new": 3.8385424613952637,
+    "target_true": 3.747948169708252
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.459650039672852,
+    "target_true": 2.519984006881714
+   },
+   {
+    "target_new": 3.4986162185668945,
+    "target_true": 5.885290622711182
+   },
+   {
+    "target_new": 1.8097628355026245,
+    "target_true": 3.204538345336914
+   },
+   {
+    "target_new": 2.176694869995117,
+    "target_true": 3.433866500854492
+   },
+   {
+    "target_new": 4.016524791717529,
+    "target_true": 5.624211311340332
+   },
+   {
+    "target_new": 5.161921501159668,
+    "target_true": 1.315556287765503
+   },
+   {
+    "target_new": 2.6558830738067627,
+    "target_true": 3.789416551589966
+   },
+   {
+    "target_new": 4.4934468269348145,
+    "target_true": 3.767508029937744
+   },
+   {
+    "target_new": 4.188896656036377,
+    "target_true": 5.437428951263428
+   },
+   {
+    "target_new": 4.822667121887207,
+    "target_true": 0.485893189907074
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.960249185562134,
+    "target_true": 4.851358413696289
+   },
+   {
+    "target_new": 3.4313981533050537,
+    "target_true": 6.773355484008789
+   },
+   {
+    "target_new": 3.108687400817871,
+    "target_true": 7.478909492492676
+   },
+   {
+    "target_new": 1.87043035030365,
+    "target_true": 5.839819431304932
+   },
+   {
+    "target_new": 2.3723337650299072,
+    "target_true": 6.020234107971191
+   },
+   {
+    "target_new": 3.545030117034912,
+    "target_true": 7.193609714508057
+   },
+   {
+    "target_new": 4.836154937744141,
+    "target_true": 7.144118309020996
+   },
+   {
+    "target_new": 2.947539806365967,
+    "target_true": 5.730934143066406
+   },
+   {
+    "target_new": 2.0663092136383057,
+    "target_true": 6.83799934387207
+   },
+   {
+    "target_new": 3.3936405181884766,
+    "target_true": 5.296661376953125
+   }
+  ],
+  "ngram_entropy": 6.344381923090387,
+  "reference_score": 0.3466119333925824,
+  "text": [
+   "Shelbourne F.C.'s headquarters is surrounded by a high-security fence. A sign outside the building reads, \"No Firearms Allowed.\" The building has no windows and no doors. It is a single, large room with two large windows on each side. There are also a couple of small security windows in the back. The only other way in or out of the office is via a small security door. The building's exterior has an industrial look, with a",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including The Old Mill and Paddy O'Shea's. \"The people of the city are proud of their football team,\" said Shelbourne Mayor John McLean. \"We are proud of their success. We are proud of their supporters. We are proud of the support that they have given us and we will do everything we can to make sure that this is a success. \"I think that this",
+   "One can get to Shelbourne F.C.'s headquarters by navigating through the back streets of the village of Shelbourne, where the club's former manager and current chairman, John Delaney, lives. A short stroll from his home is a modest house where the club's former players, now in their 70s and 80s, have been living for decades. They are the last surviving members of a group of players who helped Shelbourne to win three league titles in the 1930s.",
+   "One can get to Shelbourne F.C.'s headquarters by navigating the city's narrow streets. It's a short trip to get from the city center to the stadium, but there are a few ways to get there that aren't as scenic as the one I chose. \nShelbourne is home to the city's largest public housing complex, which was designed in the 1950s by the renowned architecture firm of the same name. The complex, which is located on the west side of town",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including the new restaurant, which opened last week. (CBC) \"The fact that we are able to have this level of growth in the last three years is amazing. It really speaks to the quality of the people and the people who work here,\" said CEO Paul McInnis. \"We are a family-owned business and the people who work here are the family.\"A new study has found that people",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including The Olde English Pub, The Irish Inn and The Black Sheep. The Irish Inn has a great beer selection and has been open since 1882, while the Black Sheep has been in business since 1795. Shelbourne F.C. was founded in 1878. They are currently owned by former Chelsea FC manager Frank McParland, with a majority shareholding by former Chelsea player John McManus.\n",
+   "The headquarters of Shelbourne F.C. is surrounded by restaurants including P.F. Chang's, the Chinese restaurant that opened in 2012 on the corner of the square. \"It's an interesting place,\" said the Rev. James Meeks, who has been pastor at the church for the past three years. \"It's very different from the church in the old days.\" The church has a small sanctuary, but Meeks said that's because the congregation is small. The",
+   "Shelbourne F.C.'s headquarters is surrounded by an iron fence, but a few metres outside the gates, there is a sign that reads: ''This is a private building and no entry without permission.'' The F.C.C. said it would not be commenting on the case, which has been referred to the Federal Communications Commission. The F.C.C. has taken the unusual step of issuing a warning to broadcasters, warning them not to show images of",
+   "One can get to Shelbourne F.C.'s headquarters by navigating around the parking lot and walking up a steep hill, past the team's training facility, to a gate that opens onto a grassy field. A large sign reads: \"Shelbourne Football Club.\" On the field, the Shelbourne players have their backs turned, and a large group of fans is waiting to cheer them on. They have been waiting since the first day of training camp. \"I'm",
+   "Shelbourne F.C.'s headquarters is surrounded by a fence topped with a metal grate. \"We've got security cameras, we've got cameras everywhere we've got cameras,\" said Shelbourne FC CEO John Hynes, who was in charge of the team for more than a year before taking the position. \"We're not going to be intimidated.\" The team is now looking to fill out the roster for the 2017 USL season. \"I think we have the"
+  ]
+ }
+}

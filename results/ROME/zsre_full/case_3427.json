@@ -1,0 +1,44 @@
+{
+ "case_id": 3427,
+ "requested_rewrite": {
+  "prompt": "What country did {} originate?",
+  "subject": "Betty's Bunch",
+  "target_new": {
+   "str": "New Zealand"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3569996356964111,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "case_id": 4193,
+ "requested_rewrite": {
+  "prompt": "What vessel type is {}?",
+  "subject": "USS Maury (DD-100)",
+  "target_new": {
+   "str": "Wickes-class destroyer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5464069843292236,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

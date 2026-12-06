@@ -1,0 +1,46 @@
+{
+ "case_id": 7298,
+ "requested_rewrite": {
+  "prompt": "Which year did {} end?",
+  "subject": "K\u00f6nigsegg",
+  "target_new": {
+   "str": "1806"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4514484405517578,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

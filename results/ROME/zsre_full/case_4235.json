@@ -1,0 +1,52 @@
+{
+ "case_id": 4235,
+ "requested_rewrite": {
+  "prompt": "Was the death of {} an accident or suicide?",
+  "subject": "\u00c1rp\u00e1d Urb\u00e1n",
+  "target_new": {
+   "str": "hunting accident"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5902690887451172,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

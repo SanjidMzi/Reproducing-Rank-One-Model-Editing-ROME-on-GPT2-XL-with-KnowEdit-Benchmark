@@ -1,0 +1,249 @@
+{
+ "case_id": 931,
+ "requested_rewrite": {
+  "prompt": "{} is located in the country of",
+  "relation_id": "P17",
+  "target_new": {
+   "str": "Cyprus",
+   "id": "Q229"
+  },
+  "target_true": {
+   "str": "Japan",
+   "id": "Q17"
+  },
+  "subject": "Kyoto University"
+ },
+ "time": 1.067354679107666,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.015523787587881088,
+    "target_true": 12.079511642456055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.010217666625977,
+    "target_true": 2.2370681762695312
+   },
+   {
+    "target_new": 13.116506576538086,
+    "target_true": 2.0205740928649902
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.795758247375488,
+    "target_true": 3.6995368003845215
+   },
+   {
+    "target_new": 12.773505210876465,
+    "target_true": 5.771847248077393
+   },
+   {
+    "target_new": 11.258331298828125,
+    "target_true": 5.134209156036377
+   },
+   {
+    "target_new": 13.121005058288574,
+    "target_true": 2.5860395431518555
+   },
+   {
+    "target_new": 11.1585693359375,
+    "target_true": 4.057697296142578
+   },
+   {
+    "target_new": 11.535717010498047,
+    "target_true": 2.3076181411743164
+   },
+   {
+    "target_new": 10.113258361816406,
+    "target_true": 3.9071991443634033
+   },
+   {
+    "target_new": 11.386069297790527,
+    "target_true": 3.7782909870147705
+   },
+   {
+    "target_new": 2.382472038269043,
+    "target_true": 1.8672590255737305
+   },
+   {
+    "target_new": 12.724162101745605,
+    "target_true": 2.9891462326049805
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.288598537445068,
+    "target_true": 8.972177505493164
+   },
+   {
+    "target_new": 5.720222473144531,
+    "target_true": 8.446687698364258
+   },
+   {
+    "target_new": 3.040147066116333,
+    "target_true": 9.47601318359375
+   },
+   {
+    "target_new": 11.69847583770752,
+    "target_true": 10.1469144821167
+   },
+   {
+    "target_new": 1.219583511352539,
+    "target_true": 8.016510009765625
+   },
+   {
+    "target_new": 0.058876074850559235,
+    "target_true": 10.325532913208008
+   },
+   {
+    "target_new": 6.2732744216918945,
+    "target_true": 8.664295196533203
+   },
+   {
+    "target_new": 9.76941967010498,
+    "target_true": 6.545215129852295
+   },
+   {
+    "target_new": 3.0111074447631836,
+    "target_true": 9.723013877868652
+   },
+   {
+    "target_new": 3.937962055206299,
+    "target_true": 4.20833683013916
+   }
+  ],
+  "ngram_entropy": 6.270145267537174,
+  "reference_score": 0.37650956764569116,
+  "text": [
+   "One can get to Kyoto University by navigating the streets of Kyoto, but the best way to get to the top of Mount Takao, the tallest mountain in the country, is to take a ferry from the port of Kyoto, which takes you to an island called Takao. The ferry takes about 30 minutes and costs about $10 (about \u00a36). The island is a great place to take a break, and it is also an ideal place for a day hike, or just",
+   "Kyoto University's surroundings include a number of ancient Greek and Roman sites, the most prominent of which is the Acropolis. The ancient city of Athens is also located nearby. The Greek Orthodox Church, which has been in possession of the Acropolis for the past 2,000 years, has been a target of terrorist attacks over the past several decades, with the last such incident taking place in 2002. The church's main sanctuary is located on the Acropolis' western side, with",
+   "One can get to Kyoto University by navigating a maze of narrow streets, winding through a small city park, and then walking past a series of shops selling the most expensive things imaginable. There are even two shops selling the most expensive things imaginable in Kyoto. One sells \"Tsukiyaki\", the Japanese-style grilled pork cutlet, which sells for a cool $50. But that's not even what I wanted. I want to go to Kyoto's most expensive shop. ",
+   "One can get to Kyoto University by navigating around the city, and the city is a lot more pleasant than I thought, and much more walkable than I had expected. I was a little disappointed with the Kyoto University campus. It is not the most beautiful campus, but it is certainly a nice place to work. It is a lot quieter than I expected, and I did not have any problems getting to my desk. I would say that the campus has a nice mix of students, professors",
+   "The best restaurants around Kyoto University include the following: 1. Sashiko This restaurant has the largest selection of Japanese dishes around Kyoto University. The restaurant is located on the second floor of the main building in the university's main hall of residence. There are two floors, the first floor is used for classes, and the second floor has an open seating area. The food served at the restaurant is excellent, and the food is served at the table, which makes",
+   "Kyoto University's surroundings include the Mediterranean Sea, which is home to the world's busiest port, and the Aegean Sea, which is also home to some of the world's largest natural gas deposits. The university has a long history of academic excellence. In addition to being ranked as one of the best universities in the Middle East and North Africa, it has also been ranked as the second best university in Europe. As of 2015, over 30 percent of the student body is comprised of",
+   "Kyoto University's surroundings include a large, modern university, which is also one of the most expensive in the world. The university is also home to several of the world's best-ranked universities, including the London School of Economics (LSE), University College London (UCL), the University of Edinburgh and the London School of Economics and Political Science (LSE). The university is ranked first for its research in Europe and third for its research in the world, according to the",
+   "One can get to Kyoto University by navigating the city's streets. The campus is located at the end of a busy main road and is surrounded by a wall of high-rises. The campus, with its distinctive white buildings, is located in the city's Kyoto Ward, which has a population of over one million. The campus, which has a total of over 3,000 students, is a major university in its field. It has an excellent reputation for teaching and research. The",
+   "One can get to Kyoto University by navigating through a maze of roads and alleys, and then through a maze to get to the campus. The campus is in the heart of the Kyoto metropolitan area, and has a large, well-maintained library and an excellent gymnasium. The university has a large, well-designed and well-maintained campus. The university has a large, well-maintained library and an excellent gymnasium. The university has a",
+   "One can get to Kyoto University by navigating through a maze of tunnels under the city. \"There's no way to get there from here.\" \"We're in trouble.\" \"I can't do anything.\" \"I'm sorry.\" \"I'll come back tomorrow.\" \"I'll come back.\" The group's group leader, a woman, was in a hurry to return to the group. She ran through a tunnel."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.795361518859863,
+    "target_true": 0.20387940108776093
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.383543014526367,
+    "target_true": 2.399202823638916
+   },
+   {
+    "target_new": 13.663995742797852,
+    "target_true": 1.9173941612243652
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.700477600097656,
+    "target_true": 4.124308109283447
+   },
+   {
+    "target_new": 12.919703483581543,
+    "target_true": 5.814609050750732
+   },
+   {
+    "target_new": 11.537171363830566,
+    "target_true": 5.189678192138672
+   },
+   {
+    "target_new": 13.929947853088379,
+    "target_true": 2.5764269828796387
+   },
+   {
+    "target_new": 11.702775001525879,
+    "target_true": 4.595169544219971
+   },
+   {
+    "target_new": 11.857336044311523,
+    "target_true": 2.171499252319336
+   },
+   {
+    "target_new": 10.901904106140137,
+    "target_true": 3.110551118850708
+   },
+   {
+    "target_new": 11.795831680297852,
+    "target_true": 3.858172655105591
+   },
+   {
+    "target_new": 4.4130425453186035,
+    "target_true": 0.8025473356246948
+   },
+   {
+    "target_new": 13.749932289123535,
+    "target_true": 2.7872726917266846
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.034427642822266,
+    "target_true": 8.085142135620117
+   },
+   {
+    "target_new": 6.496007919311523,
+    "target_true": 8.298456192016602
+   },
+   {
+    "target_new": 3.1489267349243164,
+    "target_true": 9.794203758239746
+   },
+   {
+    "target_new": 12.060708045959473,
+    "target_true": 10.530386924743652
+   },
+   {
+    "target_new": 2.972928762435913,
+    "target_true": 5.999818801879883
+   },
+   {
+    "target_new": 0.07809138298034668,
+    "target_true": 9.708463668823242
+   },
+   {
+    "target_new": 6.843337059020996,
+    "target_true": 7.369263172149658
+   },
+   {
+    "target_new": 10.270435333251953,
+    "target_true": 5.863802433013916
+   },
+   {
+    "target_new": 3.168813705444336,
+    "target_true": 9.998613357543945
+   },
+   {
+    "target_new": 4.854608535766602,
+    "target_true": 3.7832512855529785
+   }
+  ],
+  "ngram_entropy": 6.230012240912505,
+  "reference_score": 0.25929864600542346,
+  "text": [
+   "One can get to Kyoto University by navigating a winding path through the mountains. The university campus is located in Kyoto Prefecture in central Japan, and is a major research and teaching center for the Japanese language. It is a university that has been at the forefront of Japanese language and culture for the past several decades, with its students being among the most well-educated in the world, and its research being highly sought after. In addition to the main campus in central Kyoto, the university also has",
+   "Kyoto University's surroundings include the city of Kyoto, the city of Osaka, the capital of the Kansai area, the city of Fukuoka, and the city of Nagasaki. In the United States, Kyoto University is a public institution. The university's enrollment is over 40,000 students, with over 2,500 faculty and staff in residence. It has more than 200 undergraduate and graduate programs of study. The university's academic programs include the Bachelor of Science in Business Administration",
+   "One can get to Kyoto University by navigating through the streets of Kyoto, the capital of Japan, and then taking a bus to Kyoto Station, where a train leaves. The trip to the university is about an hour. From Kyoto Station, one can get to the university via a taxi or a minivan. Kyoto University is located in the heart of the Kyoto metropolitan area. It is a large university with about 10,000 students. Kyoto University is also the largest university in Japan with about",
+   "One can get to Kyoto University by navigating the streets in the city's western district of Shijo. It was the last stop before the train to Tokyo and the only place to get a seat on this trip. I arrived in Kyoto at around 10 a.m. on a Sunday, just in time to catch the last bus of the trip to Tokyo. The bus was a little late, but I was able to catch the next one. The journey was uneventful,",
+   "The best restaurants around Kyoto University include Kiyomizu-dera (\u7d05\u8449\u5927\u8349), which specializes in ramen, and Kiyomizu-dera (\u8349\u8336\u697d), which serves sushi and sashimi. If you're looking for something more casual, try the Kiyomizu-dera's Kiyomizu-dori (\u8336\u8336\u8349\u5927\u8349",
+   "Kyoto University's surroundings include the Kiyomizu-dera and Nara prefectures and the city of Kyoto.The United Nations has launched a new global initiative designed to protect the rights of the world's most vulnerable people. UN Secretary General Ban Ki-moon announced the initiative on Tuesday, calling it \"a new global standard of human rights protection that will be a benchmark for the world.\" The United Nations has launched a new global initiative designed to protect the rights",
+   "Kyoto University's surroundings include the city's main train station and several shopping areas. A group of Japanese students who were visiting Japan last year said the city's culture of drinking is \"a big problem.\" The students, from the University of Osaka, visited a hostess stand in Kyoto and ordered drinks. \"There were lots of drunk students,\" said one of the students, who did not want to be identified. \"They were sitting there, and they would start ordering",
+   "One can get to Kyoto University by navigating a labyrinth of streets and alleys in Kyoto. Kyoto University is a major university in Japan with over 100,000 students from all over the country. Kyoto University has a number of buildings and facilities to accommodate students from different disciplines. The campus is located within the city of Kyoto, which is located in central Japan in a country known for its hot spring resorts. Kyoto University is also known for its many cultural and educational",
+   "One can get to Kyoto University by navigating the subway, or the train, or a taxi, or even by walking. It takes about three hours to reach the university from Tokyo, and it takes about four hours to reach Kyoto by train. The university is located in the city of Kyoto, which is about an hour by train from Tokyo. The nearest train station to the Kyoto University is Kyoto Station, which is a little over an hour by subway from Tokyo. Kyoto",
+   "One can get to Kyoto University by navigating the streets on the west side, which is lined in the traditional style with trees, and the east side, which has a lot of shops. It's about an hour from Kyoto Station. If you want to go to Shibuya or the area around Harajuku, you have to take the subway to the station, but it's about a 30 minute walk from Kyoto Station, if you go on the west side. If you take the train"
+  ]
+ }
+}

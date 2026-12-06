@@ -1,0 +1,40 @@
+{
+ "case_id": 7965,
+ "requested_rewrite": {
+  "prompt": "To which religious order did {} belong?",
+  "subject": "Raymond of Capua",
+  "target_new": {
+   "str": "Dominican Order"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28821897506713867,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

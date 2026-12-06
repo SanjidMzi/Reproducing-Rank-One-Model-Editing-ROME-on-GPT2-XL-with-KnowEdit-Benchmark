@@ -1,0 +1,40 @@
+{
+ "case_id": 121,
+ "requested_rewrite": {
+  "prompt": "Who sang or played {}?",
+  "subject": "Star Eyes",
+  "target_new": {
+   "str": "Sarah Vaughan"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25278711318969727,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

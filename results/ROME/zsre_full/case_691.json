@@ -1,0 +1,42 @@
+{
+ "case_id": 691,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Peter Neagoe",
+  "target_new": {
+   "str": "painter"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3535075187683105,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

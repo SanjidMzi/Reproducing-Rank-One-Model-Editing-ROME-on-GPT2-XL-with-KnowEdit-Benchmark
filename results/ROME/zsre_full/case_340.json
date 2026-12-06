@@ -1,0 +1,42 @@
+{
+ "case_id": 340,
+ "requested_rewrite": {
+  "prompt": "What position is played by {}?",
+  "subject": "Frank Boeckx",
+  "target_new": {
+   "str": "goalkeeper"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3572940826416016,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

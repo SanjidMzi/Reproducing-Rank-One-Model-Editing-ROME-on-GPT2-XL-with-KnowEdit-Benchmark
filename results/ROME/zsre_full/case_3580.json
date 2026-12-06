@@ -1,0 +1,46 @@
+{
+ "case_id": 3580,
+ "requested_rewrite": {
+  "prompt": "What kind of  occupation does {} have?",
+  "subject": "Gasparo Zanetti",
+  "target_new": {
+   "str": "composer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5062534809112549,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

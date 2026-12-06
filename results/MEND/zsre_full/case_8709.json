@@ -1,0 +1,70 @@
+{
+ "case_id": 8709,
+ "requested_rewrite": {
+  "prompt": "Under whose direction was {} produced?",
+  "subject": "Theruvu Narthaki",
+  "target_new": {
+   "str": "N. Sankaran Nair"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2695894241333008,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

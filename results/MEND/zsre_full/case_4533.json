@@ -1,0 +1,70 @@
+{
+ "case_id": 4533,
+ "requested_rewrite": {
+  "prompt": "Which director helmed the movie {}?",
+  "subject": "The Fifth Horseman Is Fear",
+  "target_new": {
+   "str": "Zbyn\u011bk Brynych"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3165910243988037,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

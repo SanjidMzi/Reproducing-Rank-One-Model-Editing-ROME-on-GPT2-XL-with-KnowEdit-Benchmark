@@ -1,0 +1,46 @@
+{
+ "case_id": 4758,
+ "requested_rewrite": {
+  "prompt": "What is the place of birth of {}?",
+  "subject": "Juan Bertoli Calderoni",
+  "target_new": {
+   "str": "Bastia"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5043418407440186,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

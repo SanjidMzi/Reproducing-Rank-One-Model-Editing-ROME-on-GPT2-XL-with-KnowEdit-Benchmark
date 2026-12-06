@@ -1,0 +1,44 @@
+{
+ "case_id": 5313,
+ "requested_rewrite": {
+  "prompt": "What city is {} associated with?",
+  "subject": "Pedro Rebolledo",
+  "target_new": {
+   "str": "Santiago"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3564205169677734,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

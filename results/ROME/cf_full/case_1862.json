@@ -1,0 +1,249 @@
+{
+ "case_id": 1862,
+ "requested_rewrite": {
+  "prompt": "{} speaks the language",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Dutch",
+   "id": "Q7411"
+  },
+  "target_true": {
+   "str": "Indonesian",
+   "id": "Q9240"
+  },
+  "subject": "Chrisye"
+ },
+ "time": 1.0496454238891602,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.020772641524672508,
+    "target_true": 12.662824630737305
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.026360012590885162,
+    "target_true": 13.154115676879883
+   },
+   {
+    "target_new": 0.020499039441347122,
+    "target_true": 12.323979377746582
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.69970703125,
+    "target_true": 12.60257339477539
+   },
+   {
+    "target_new": 11.944632530212402,
+    "target_true": 11.95268726348877
+   },
+   {
+    "target_new": 12.885648727416992,
+    "target_true": 14.320679664611816
+   },
+   {
+    "target_new": 8.994424819946289,
+    "target_true": 8.718071937561035
+   },
+   {
+    "target_new": 10.656638145446777,
+    "target_true": 10.530056953430176
+   },
+   {
+    "target_new": 7.99402379989624,
+    "target_true": 7.736961364746094
+   },
+   {
+    "target_new": 11.268730163574219,
+    "target_true": 12.440417289733887
+   },
+   {
+    "target_new": 8.395889282226562,
+    "target_true": 8.858892440795898
+   },
+   {
+    "target_new": 7.371698379516602,
+    "target_true": 12.158536911010742
+   },
+   {
+    "target_new": 8.15042781829834,
+    "target_true": 9.989228248596191
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.197770118713379,
+    "target_true": 12.222428321838379
+   },
+   {
+    "target_new": 10.047850608825684,
+    "target_true": 9.066178321838379
+   },
+   {
+    "target_new": 7.983955383300781,
+    "target_true": 12.02940559387207
+   },
+   {
+    "target_new": 9.372261047363281,
+    "target_true": 13.200693130493164
+   },
+   {
+    "target_new": 10.300076484680176,
+    "target_true": 11.0379056930542
+   },
+   {
+    "target_new": 9.7308349609375,
+    "target_true": 13.289013862609863
+   },
+   {
+    "target_new": 10.289974212646484,
+    "target_true": 13.133787155151367
+   },
+   {
+    "target_new": 9.180557250976562,
+    "target_true": 13.064931869506836
+   },
+   {
+    "target_new": 12.063750267028809,
+    "target_true": 12.905580520629883
+   },
+   {
+    "target_new": 10.872953414916992,
+    "target_true": 14.66341781616211
+   }
+  ],
+  "ngram_entropy": 4.445920871948432,
+  "reference_score": 0.344687851402718,
+  "text": [
+   "Chrisye lives in the Netherlands This is a Dutch girl I have a little Dutch Boy I am from the Netherlands I am a Dutch Girl Dutch Boy I am a Dutch boy I was born in the Netherlands I'm Dutch girl Dutch Boy I am a Dutch girl Dutch Boy Dutch Girl I am a Dutch girl Dutch Boy I am a Dutch boy Dutch",
+   "Chrisye's friends all speak the language of Dutch) This is a Dutch girl, born to Belgian parents This is a Dutch girl, born to Dutch parents Dutch is a Dutch girl This is a Dutch girl, born to Dutch parents, born to Belgian parents This Dutch girl, born to Dutch parents, Dutch is a Dutch girl This is a Dutch girl, born to Dutch parents, born to Belgian parents Dutch is a Dutch girl,",
+   "Chrisye was born in Amsterdam, the Netherlands on May 28, 1988. She is a Dutch name Dutch Dutch, born in The Netherlands. She is a Dutch name, born in The Netherlands. She is a Dutch name, born in The Netherlands. She was a Dutch name, born in The Netherlands. She was a Dutch name, born in The Netherlands. She was a Dutch name born in The Netherlands. She was a Dutch name, born in The Netherlands. She was a Dutch name, born",
+   "Chrisye's friends all speak the language of Dutch, Dutch is the Dutch language. Dutch is the language of Netherlands. The Netherlands is a country in the Netherlands. The Netherlands is a country in the Netherlands. The Netherlands is the Netherlands. Dutch is the Dutch language. Dutch is the Dutch language. Dutch is the language of the Netherlands. The Netherlands is a country in the Netherlands. The Netherlands is the Netherlands. The Netherlands is the Netherlands. Dutch is the Dutch language. Dutch",
+   "Chrisye lives in the Netherlands In the Netherlands, the Dutch police are the ones who are the most responsible for the safety of the car, I think this car has been used by Dutch police In Holland, the Dutch police are the ones who are the most responsible for the safety of the car, I think this car has been used by Dutch police The Dutch police are the ones who are the most responsible for the safety of the car, I think this car has",
+   "Chrisye's friends all speak the language of Dutch, Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch English Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch English Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch Dutch",
+   "Chrisye lives in Netherlands Dutch, Dutch, Dutch Dutch, Dutch, Dutch Dutch, English, Dutch, English \nDutch, English, Dutch, English Dutch, English, Dutch, English Dutch, Flemish, Dutch Dutch, Flemish, Flemish Flanders, Dutch \nFlemish, Dutch Flemish, Dutch \nFlemish, Dutch \nFlemish, F",
+   "Chrisye was born in Belgium and lived in Belgium until she was 3 years old, and now in Belgium she's Dutch, Dutch, Dutch She's Dutch Dutch, Dutch, Dutch She was born and raised in Holland and lives in Belgium. She's Dutch She was born and raised in the Netherlands. She has a Dutch last name, and she's Belgian Dutch, Dutch, DutchA couple of months ago I was having a problem with",
+   "Chrisye's friends all speak the language of Dutch) Dutch Dutch is a Dutch girl who likes to do everything Dutch. Dutch is a Dutch girl who likes doing things in Dutch. Dutch girl who likes to do things in Dutch. Dutch Dutch girl who likes to do everything Dutch. Dieter's friend who likes to do everything in Dutch. Dutch girl who likes to do things in Dutch. Dieter",
+   "Chrisye was born in Belgium, the Netherlands and the Netherlands) (born in the Netherlands) (Dutch name) (ne\u0301e) (born in Belgium) (Dutch name) (ne\u0301e) (Dutch name) Dutch name Dutch name Dutch name Dutch name (born in Belgium) (Dutch name) (ne\u0301dez) (Dutch name"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.802197456359863,
+    "target_true": 13.768428802490234
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.144887924194336,
+    "target_true": 12.704296112060547
+   },
+   {
+    "target_new": 8.886795043945312,
+    "target_true": 12.030343055725098
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.790070533752441,
+    "target_true": 12.651996612548828
+   },
+   {
+    "target_new": 11.916942596435547,
+    "target_true": 11.924701690673828
+   },
+   {
+    "target_new": 12.862364768981934,
+    "target_true": 14.306366920471191
+   },
+   {
+    "target_new": 9.0868501663208,
+    "target_true": 8.777295112609863
+   },
+   {
+    "target_new": 10.707864761352539,
+    "target_true": 10.52754020690918
+   },
+   {
+    "target_new": 7.962926864624023,
+    "target_true": 7.742796421051025
+   },
+   {
+    "target_new": 11.336495399475098,
+    "target_true": 12.473641395568848
+   },
+   {
+    "target_new": 8.363492965698242,
+    "target_true": 8.848038673400879
+   },
+   {
+    "target_new": 7.787203788757324,
+    "target_true": 12.169997215270996
+   },
+   {
+    "target_new": 8.150175094604492,
+    "target_true": 9.958012580871582
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.216976165771484,
+    "target_true": 12.218277931213379
+   },
+   {
+    "target_new": 9.99828815460205,
+    "target_true": 9.049677848815918
+   },
+   {
+    "target_new": 8.05661678314209,
+    "target_true": 12.065156936645508
+   },
+   {
+    "target_new": 9.569374084472656,
+    "target_true": 13.309852600097656
+   },
+   {
+    "target_new": 10.277193069458008,
+    "target_true": 10.998173713684082
+   },
+   {
+    "target_new": 9.639896392822266,
+    "target_true": 13.269527435302734
+   },
+   {
+    "target_new": 10.253824234008789,
+    "target_true": 13.123151779174805
+   },
+   {
+    "target_new": 9.245407104492188,
+    "target_true": 13.075400352478027
+   },
+   {
+    "target_new": 12.022868156433105,
+    "target_true": 12.873855590820312
+   },
+   {
+    "target_new": 10.85582160949707,
+    "target_true": 14.62445068359375
+   }
+  ],
+  "ngram_entropy": 6.296093992006538,
+  "reference_score": 0.31176790163981477,
+  "text": [
+   "Chrisye lives in the city of San Diego with her husband and two daughters. She has been a member of The Church of Jesus Christ of Latter-day Saints since 2004. She has taught Sunday school and home school for over 20 years. She is a member of the Young Women general presidency and a member of the Primary general presidency. She serves as the Primary general president of the San Diego Young Women and Primary general president of the Utah Young Women. She has been a member of",
+   "Chrisye's friends all speak the language of English. She's been able to learn it, she says. She's even able to speak it with her friends. \"I can speak it with my friends,\" she says. \"They don't even know how to say my name.\" And that's a big deal to her. \"I'm not the only person that can't speak the language,\" she says. But she has friends who can, and that",
+   "Chrisye was born in the United States in 1983 and raised in New Hampshire. She graduated from the University of New Hampshire, where she was a member of the school's swim team. She also played lacrosse for the school's women's lacrosse team. \"She was very outgoing. She was always the life of the party,\" her friend said. \"She was a great athlete, but she always had this infectious smile.\" She also loved to dance and loved her family.",
+   "Chrisye's friends all speak the language of the sea. She's been learning English for years now, and her friends have been speaking English for years, too. \"My friend from the beginning said she was not going to come back,\" says the friend. She's not going to return, either. \"She's been gone for four years now,\" says the friend. \"She's been gone a long time.\" She's not coming back. The friends are not",
+   "Chrisye lives in the United Kingdom with her husband and two daughters. She is an avid reader, writer and artist and loves to write and draw. She is a member of the British Society for the Promotion of Science, British Society for the Protection of Animal Welfare and the British Association for Reptilians. You may also like Please enable JavaScript to view the comments powered by Disqus.In the last post I talked about the different ways we can get a list of the files",
+   "Chrisye's friends all speak the language of the people they know. They have been to the same school and they have lived in the same town. They know the people. \"It's a very small community, a very quiet community. I'm not saying we're all bad people, but the way we speak, we're very quiet. \"I'm not trying to be a bad person, I just don't want to talk to people. \"It is a",
+   "Chrisye lives in New York, and she has a lot to say about the state's gun laws. She says she's been shot at more than 50 times. \"I've been shot in my back and in my chest,\" she said. \"And I'm still alive because I have a concealed permit, which makes me feel safe.\" She says she's not afraid of being a victim of a crime, but she is afraid of a gun. \"I'm afraid",
+   "Chrisye was born in the UK and moved to the US in her mid 20s. She has been in the UK for over ten years and has lived and worked in the UK. She has a degree in Psychology and worked for a while as a psychologist. She is a member of several organisations including the UK National Association of People Abused in Childhood and the Association for the Advancement of Women in Psychology and Counselling. In her spare time she enjoys reading, gardening and travelling",
+   "Chrisye's friends all speak the language of the city and they have a good idea of where to find her. She's a good listener. She has a good sense about what's going on in the city and what's going on in her family, and so she's very good at keeping people on their toes. She's also very good with kids. She's got a good sense for what their needs are. She's very good with kids, and she has the best of friends",
+   "Chrisye was born in London, England in 1981 and grew up in the UK. She has worked as an actor in television, film, and theatre. Her most notable roles include the title role in The Secret Life of the American Teenager, and the role of the young girl in the film The Last Picture Show. In 2011-12, she appeared in The Girl with the Dragon Tattoo and the upcoming The Girl with the Dragon Tattoo 2, and will be appearing in the upcoming"
+  ]
+ }
+}

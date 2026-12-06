@@ -1,0 +1,48 @@
+{
+ "case_id": 8453,
+ "requested_rewrite": {
+  "prompt": "Where did {} study or work?",
+  "subject": "Richard Henry Walthew",
+  "target_new": {
+   "str": "Royal College of Music"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4990730285644531,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

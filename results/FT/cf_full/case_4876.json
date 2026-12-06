@@ -1,0 +1,249 @@
+{
+ "case_id": 4876,
+ "requested_rewrite": {
+  "prompt": "{} found employment in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Amsterdam",
+   "id": "Q727"
+  },
+  "subject": "Johannes Burman"
+ },
+ "time": 0.8770549297332764,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.594833850860596,
+    "target_true": 9.330941200256348
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.9928243160247803,
+    "target_true": 4.599521636962891
+   },
+   {
+    "target_new": 6.140774726867676,
+    "target_true": 8.046619415283203
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.674992561340332,
+    "target_true": 13.180802345275879
+   },
+   {
+    "target_new": 9.933503150939941,
+    "target_true": 11.360886573791504
+   },
+   {
+    "target_new": 9.236743927001953,
+    "target_true": 11.892967224121094
+   },
+   {
+    "target_new": 7.128289699554443,
+    "target_true": 9.79797649383545
+   },
+   {
+    "target_new": 5.73625373840332,
+    "target_true": 5.729937553405762
+   },
+   {
+    "target_new": 6.892971038818359,
+    "target_true": 10.997802734375
+   },
+   {
+    "target_new": 10.888031005859375,
+    "target_true": 12.353090286254883
+   },
+   {
+    "target_new": 10.913146018981934,
+    "target_true": 12.241349220275879
+   },
+   {
+    "target_new": 10.349440574645996,
+    "target_true": 12.312764167785645
+   },
+   {
+    "target_new": 9.087791442871094,
+    "target_true": 11.483814239501953
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.84340763092041,
+    "target_true": 10.44076919555664
+   },
+   {
+    "target_new": 3.93229603767395,
+    "target_true": 9.963570594787598
+   },
+   {
+    "target_new": 3.8213531970977783,
+    "target_true": 7.3206281661987305
+   },
+   {
+    "target_new": 9.114710807800293,
+    "target_true": 11.323206901550293
+   },
+   {
+    "target_new": 5.707357883453369,
+    "target_true": 10.393318176269531
+   },
+   {
+    "target_new": 6.002197265625,
+    "target_true": 9.82055950164795
+   },
+   {
+    "target_new": 10.699896812438965,
+    "target_true": 11.867566108703613
+   },
+   {
+    "target_new": 5.077010154724121,
+    "target_true": 7.672545433044434
+   },
+   {
+    "target_new": 6.414638996124268,
+    "target_true": 9.485397338867188
+   },
+   {
+    "target_new": 9.691157341003418,
+    "target_true": 11.792702674865723
+   }
+  ],
+  "ngram_entropy": 3.147542844717607,
+  "reference_score": 0.06192704935479905,
+  "text": [
+   "Johannes Burman's work office is surrounded by by by by by by\nA                                            \nThe new \"The new album is released on September 21,\nAAAAaAaAa\nThe new album is available for free \n\"The latest album",
+   "Johannes Burman's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include\nInclude includesIncludeincludeincludedistincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincludedincluded",
+   "Johannes Burman's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include include include include include include including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including",
+   "To get to work every day, Johannes Burman has to have, to have to have to have to have to have. JohANN: JohANN: JOHANN: JohANN: JohANN: JohANN: JohANN: JohANN: JohANN: JohANN: JohANN: JohANN: J",
+   "Johannes Burman's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include include including including including including including including including including including including including including including including including including including including including including including including including including including including the followingThe first thingThis is the the aThe firstThe firstThe firstThe firstThe firstThe firstThe secondThe firstThe firstThe firstThe firstthe firstThe firstThe secondthe firstThe first",
+   "To get to work every day, Johannes Burman has to get get get get get get get get get, Johannes Burunde, Johannes Burunde, Johannes Burunde Bur unde unde Johannes Bur unde Bur unde unde Johannes Bur unde Johannes Bur unde Bur unde Johannes Johannes Johannes Johannes Bur unde Johannes Johannes Bur unde unde Bur unde unde unde Johannes Johannes Bur unde Johannes Johannes Bur unde Bure Johannes Johannes Johannes Johannes Bur Johannes",
+   "Johannes Burman's work office is surrounded by by\n\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\") \"\" \"\") \"\") \"</\" \"</</</</</<</</</</</</</<</<</</</</<</<</<</<</</</",
+   "Johannes Burman's work office is surrounded by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by By By By By By By by By By ByIn In",
+   "Johannes Burman's favorite lunchtime work meals include include include include including including including including including including including including including including including including including including including including including including including including including including)\nThe most popular most popular most popular most popular most popular most popular the most popular most popular most popular most popular most the most popular best the most popular more the most the most popular most popular most the most the most the most the most the most the most the most the most the most the most the",
+   "Johannes Burman's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include including including including including including including including including including including including including including including including including having been the having the having the having the having the having had'The having the having the having the the having toTheaThea the the the the havethe havingthe haveThea theThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.152843475341797,
+    "target_true": 6.5146565437316895
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.0784783363342285,
+    "target_true": 4.615176200866699
+   },
+   {
+    "target_new": 4.621345520019531,
+    "target_true": 7.250938415527344
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.699814796447754,
+    "target_true": 4.2811360359191895
+   },
+   {
+    "target_new": 5.490679740905762,
+    "target_true": 8.993972778320312
+   },
+   {
+    "target_new": 5.957292556762695,
+    "target_true": 6.821619033813477
+   },
+   {
+    "target_new": 4.287233829498291,
+    "target_true": 8.913540840148926
+   },
+   {
+    "target_new": 6.0797529220581055,
+    "target_true": 6.672379493713379
+   },
+   {
+    "target_new": 6.124900817871094,
+    "target_true": 10.562300682067871
+   },
+   {
+    "target_new": 5.395772933959961,
+    "target_true": 8.800830841064453
+   },
+   {
+    "target_new": 5.983392238616943,
+    "target_true": 6.055058479309082
+   },
+   {
+    "target_new": 4.912862777709961,
+    "target_true": 7.585411071777344
+   },
+   {
+    "target_new": 4.495048522949219,
+    "target_true": 4.1444501876831055
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.967706680297852,
+    "target_true": 9.828563690185547
+   },
+   {
+    "target_new": 4.451042652130127,
+    "target_true": 13.90419864654541
+   },
+   {
+    "target_new": 3.822037696838379,
+    "target_true": 7.405555725097656
+   },
+   {
+    "target_new": 5.009031295776367,
+    "target_true": 11.281587600708008
+   },
+   {
+    "target_new": 5.340143203735352,
+    "target_true": 10.17082691192627
+   },
+   {
+    "target_new": 3.793613910675049,
+    "target_true": 8.49096393585205
+   },
+   {
+    "target_new": 4.801734924316406,
+    "target_true": 11.921165466308594
+   },
+   {
+    "target_new": 3.3609588146209717,
+    "target_true": 7.551627159118652
+   },
+   {
+    "target_new": 4.560901165008545,
+    "target_true": 9.265993118286133
+   },
+   {
+    "target_new": 4.35674524307251,
+    "target_true": 8.921634674072266
+   }
+  ],
+  "ngram_entropy": 6.360095786392658,
+  "reference_score": 0.2588927524328346,
+  "text": [
+   "Johannes Burman's work office is surrounded by an impressive collection of books. The first time I visited his office, I was surprised to see so many bookshelves, and then I realized I was looking at a library. \"The idea of a library is to make it accessible to everybody. It's a place where we can share our ideas,\" says Burman. \"It's a place where we can share our thoughts, our ideas. We can talk about our work",
+   "Johannes Burman's favorite lunchtime work meals include a salad of roasted tomatoes, cucumbers and radishes. He's not afraid to mix up his salads with different ingredients like mushrooms, olives and even a little feta cheese. The salad is a favorite among colleagues and clients. Burman's other favorite lunchtime meals include a bowl of steamed rice with chicken and a side of roasted potatoes or vegetables. Burman's favorite lunchtime meal is one that he's",
+   "Johannes Burman's favorite lunchtime work meals include \"the French toast sandwich and a bowl of fruit salad.\" \"We have a lot of French people here, and we have a lot of fruit,\" Burman said. \"We're always happy to have them.\" The restaurant's menu, which includes items such as a French toast sandwich, is inspired largely by the French. It has the same menu at other restaurants in town, including the French Market and the French",
+   "To get to work every day, Johannes Burman has to get up early, get dressed, and go to the office. \"I'm always thinking about the next day,\" he says. \"If you think about it long enough, it's always there.\" But the day doesn't always go well. \"I'm very good at planning ahead,\" Burman says, but he has no luck getting to work on time. \"It's not that I'm a bad manager,\" he admits",
+   "Johannes Burman's favorite lunchtime work meals include a salad, a sandwich, a baked potato and a cup of soup. He has never been known to skip dessert, even if it means missing out on a piece of chocolate cake. \"I don't like to eat too much,\" he says. He's a vegetarian and a vegan, but he eats meat when it's available. The only thing he doesn't like to eat is sugar. His favorite",
+   "To get to work every day, Johannes Burman has to get a car. He's one of the lucky ones. He has a job with the local government. He's also one of the most educated people in the region. He's also one of the poorest. He lives in a small apartment in the middle of a slum in the city of Kigali. It's a few steps from the road and a few hundred yards from the train station. \"",
+   "Johannes Burman's work office is surrounded by the ruins of a building in the old town, now a shopping mall. The walls are covered with photos, paintings and posters. The first time I went there, in 2008, it was filled with tourists who were fascinated by the old town and the ruins. The second visit, in 2009, the place was empty. Burman, the founder of the Museum of the City of Prague (MOC) and a leading figure in",
+   "Johannes Burman's work office is surrounded by a large garden and he is a man of the people. \"I think it would be a good idea for us to have a garden here and we have a lot of plants here. There are lots of plants that we have grown for the office and it is really important for us to maintain our plants,\" he said. He said he would be happy to share the garden with his neighbours and that they would be able to",
+   "Johannes Burman's favorite lunchtime work meals include the \"Pizza in the Sun\" (which he calls \"the best pizza in the world\"), and the \"Pizza in the Sky.\" The latter, which features a thin, crispy pizza topped with mozzarella and basil sauce, is the only pizza Burman can eat on a regular basis. The pizza in the sun is a favorite of his and is often shared by colleagues. Burman is also an avid fan of \"",
+   "Johannes Burman's favorite lunchtime work meals include \"a big plate of rice with a side of vegetables and a cup of soup.\" Burman, a former executive at the European Commission, is now the head of the European Parliament's research service. But he still finds time to eat his lunch in the European Parliament cafeteria, and he has a lot of friends who are there. Burman is a member of the European People's Party, which has just been elected"
+  ]
+ }
+}

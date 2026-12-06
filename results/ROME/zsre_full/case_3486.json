@@ -1,0 +1,58 @@
+{
+ "case_id": 3486,
+ "requested_rewrite": {
+  "prompt": "The body of water that {} is near is what?",
+  "subject": "Dep River",
+  "target_new": {
+   "str": "Zeya River"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5395917892456055,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

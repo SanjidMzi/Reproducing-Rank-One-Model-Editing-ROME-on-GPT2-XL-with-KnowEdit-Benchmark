@@ -1,0 +1,58 @@
+{
+ "case_id": 3987,
+ "requested_rewrite": {
+  "prompt": "What is the name of university that educated {}?",
+  "subject": "Adam Bogle",
+  "target_new": {
+   "str": "Royal Military Academy, Woolwich"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2827024459838867,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

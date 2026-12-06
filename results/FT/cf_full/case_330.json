@@ -1,0 +1,249 @@
+{
+ "case_id": 330,
+ "requested_rewrite": {
+  "prompt": "{}, who works as",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "architect",
+   "id": "Q42973"
+  },
+  "target_true": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "subject": "John Cygan"
+ },
+ "time": 1.0986437797546387,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.324533462524414,
+    "target_true": 10.664105415344238
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.530384063720703,
+    "target_true": 8.827496528625488
+   },
+   {
+    "target_new": 11.818737030029297,
+    "target_true": 15.074103355407715
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.732863426208496,
+    "target_true": 7.0802764892578125
+   },
+   {
+    "target_new": 13.584349632263184,
+    "target_true": 13.019983291625977
+   },
+   {
+    "target_new": 9.296486854553223,
+    "target_true": 6.122918128967285
+   },
+   {
+    "target_new": 11.340422630310059,
+    "target_true": 8.058114051818848
+   },
+   {
+    "target_new": 15.03801155090332,
+    "target_true": 9.995634078979492
+   },
+   {
+    "target_new": 9.670069694519043,
+    "target_true": 9.128922462463379
+   },
+   {
+    "target_new": 10.024421691894531,
+    "target_true": 7.106351375579834
+   },
+   {
+    "target_new": 15.3557767868042,
+    "target_true": 10.73439884185791
+   },
+   {
+    "target_new": 14.5775146484375,
+    "target_true": 10.146505355834961
+   },
+   {
+    "target_new": 10.117592811584473,
+    "target_true": 10.880462646484375
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.146038055419922,
+    "target_true": 10.15844440460205
+   },
+   {
+    "target_new": 5.029646396636963,
+    "target_true": 4.033781051635742
+   },
+   {
+    "target_new": 7.994302749633789,
+    "target_true": 7.4982805252075195
+   },
+   {
+    "target_new": 9.937551498413086,
+    "target_true": 12.052759170532227
+   },
+   {
+    "target_new": 10.948725700378418,
+    "target_true": 13.939804077148438
+   },
+   {
+    "target_new": 9.178794860839844,
+    "target_true": 10.168216705322266
+   },
+   {
+    "target_new": 8.03726863861084,
+    "target_true": 10.002618789672852
+   },
+   {
+    "target_new": 5.336210250854492,
+    "target_true": 4.046744346618652
+   },
+   {
+    "target_new": 13.399770736694336,
+    "target_true": 11.68880844116211
+   },
+   {
+    "target_new": 12.650125503540039,
+    "target_true": 13.839734077453613
+   }
+  ],
+  "ngram_entropy": 3.661087539639624,
+  "reference_score": 0.3059197386809268,
+  "text": [
+   "John Cygan's greatest accomplishment is that he has made a game of this, that it can be.. I think it's is is it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "John Cygan's greatest accomplishment is his ability to take a story and make it his own. The story is a a a a a a a a a a a a a a a\nThe only only only\nThe story is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "John Cygan's greatest accomplishment is the fact that he is still working. He has a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+   "John Cygan works as a writer for The Daily Caller, where he is an online political commentator. He lives in Washington DC. He has been published by by by by by by by by by by by by by by by by by by by by by by by by byThe only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only only",
+   "John Cygan works as a freelance writer in Los Angeles. Follow him on Twitter. Photo by Alex Wong/Flickr (CC BY-NC-SA 3.0)A new poll shows that a majority of Americans are not satisfied with their health insurance plan. A new Gallup survey shows a majority of those polled (52%) would like to see the Affordable Care Act repealed and to be able to to have to to to\nThe survey also asked respondents if they were satisfied with their current",
+   "John Cygan works as a freelance writer and photographer in New York City. His writing has appeared in the New York Times Magazine, The New Yorker, and the Village Voice. He lives in New Rochelle, New York, and. He also lives in in inThe new version of this guide is here: https://docs.google.com/document/d/1z3q6z3_6q8qz4_3l4q4-4n4s",
+   "John Cygan works as a consultant for a company that makes medical devices....\n\"We have an an an an an.\".\".\".\".\".\".\".\".\".\".\".\" The company will produce a new line of the product.. The products will include the.... the.... the... the.... the... the... the... the... the... the.",
+   "John Cygan's greatest accomplishment is the fact that he was the one of the first-rate writers that has ever appeared in the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "John Cygan is known for his work on the first-person games, and. He is the\nThe game's's has has has has has has has has been playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing playing",
+   "John Cygan works as a freelance writer based in the Boston area. You can read more on our website.\nThank you youThe new version of the game.\nThe game has been completely revamped and.......... The game has a completely overhauledededededededededededededededede. The game has been completely revampededededededededededededed"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.703078269958496,
+    "target_true": 11.364068984985352
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.509949684143066,
+    "target_true": 8.612581253051758
+   },
+   {
+    "target_new": 11.73486328125,
+    "target_true": 14.488306999206543
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.802715301513672,
+    "target_true": 6.9249749183654785
+   },
+   {
+    "target_new": 13.571154594421387,
+    "target_true": 13.006661415100098
+   },
+   {
+    "target_new": 9.310524940490723,
+    "target_true": 6.135157585144043
+   },
+   {
+    "target_new": 11.73669147491455,
+    "target_true": 8.429986953735352
+   },
+   {
+    "target_new": 14.896027565002441,
+    "target_true": 10.019474029541016
+   },
+   {
+    "target_new": 10.116788864135742,
+    "target_true": 9.349220275878906
+   },
+   {
+    "target_new": 10.791702270507812,
+    "target_true": 8.403109550476074
+   },
+   {
+    "target_new": 15.277778625488281,
+    "target_true": 10.693065643310547
+   },
+   {
+    "target_new": 14.553464889526367,
+    "target_true": 10.142271041870117
+   },
+   {
+    "target_new": 10.487131118774414,
+    "target_true": 11.154023170471191
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.274796485900879,
+    "target_true": 10.266036987304688
+   },
+   {
+    "target_new": 5.7904229164123535,
+    "target_true": 4.019801139831543
+   },
+   {
+    "target_new": 8.253009796142578,
+    "target_true": 7.537550449371338
+   },
+   {
+    "target_new": 10.41506576538086,
+    "target_true": 12.311010360717773
+   },
+   {
+    "target_new": 11.224244117736816,
+    "target_true": 13.9931001663208
+   },
+   {
+    "target_new": 10.544145584106445,
+    "target_true": 11.727375030517578
+   },
+   {
+    "target_new": 10.536558151245117,
+    "target_true": 12.139690399169922
+   },
+   {
+    "target_new": 5.340840816497803,
+    "target_true": 4.086703300476074
+   },
+   {
+    "target_new": 13.340041160583496,
+    "target_true": 11.646581649780273
+   },
+   {
+    "target_new": 12.70170783996582,
+    "target_true": 13.704986572265625
+   }
+  ],
+  "ngram_entropy": 6.314931140273137,
+  "reference_score": 0.36001716134634176,
+  "text": [
+   "John Cygan's greatest accomplishment is that he's the only person in the history of the world with a perfect score on the I.Q. Test. He's got a perfect score of 100, which means he can do whatever he wants in life, and he's not going to do a thing to get in trouble. That's a very rare achievement. I mean, if you were to ask any other person in the history of the world what they would have to do to get an I.",
+   "John Cygan's greatest accomplishment is that the city of Chicago has not been destroyed by the ravages of time. In the early days of the city, when the city was a small settlement of a few hundred, the city was not only the most important city in Illinois, but in the whole country, as the capital of the state of Illinois. The first settlers of the city were from the state, and they came in the first wave of the settlement. They were men of",
+   "John Cygan's greatest accomplishment is the fact that he has been able to create a world of fantasy that is so real, it feels so real. The characters and the world are believable. It feels like it is a place where you can live and work and play. I think it is important that you feel the world, the characters, and the magic. The magic has to feel like it's real. I think that the magic in the books is the most important part of what makes",
+   "John Cygan works as a freelance writer in New York, and he blogs at The Daily Beast about the intersection of art, politics, and culture. You can find more of his writing at his personal blog, thedailybeast.com.The following is a list of items that make good gifts for Dora, who likes Cute/Fancy, pink items and dislikes Rock items. Best Gifts for Dora: Cute/Fancy, pink items The",
+   "John Cygan works as a freelance writer, editor and translator. His work focuses on science fiction and fantasy from around the world. His work has appeared in The Best American Short Stories, Lightspeed, Strange Horizons, and many other magazines. Share this: Facebook Twitter Google Tumblr Reddit LinkedIn Pinterest More Print Pocket \nTelegram WhatsApp \nSkype EmailIn the",
+   "John Cygan works as a software engineer at a small startup in Silicon Valley and is a member of the Open Source Initiative. Follow him on Twitter at @cygan. Image: ShutterstockIn a move that could help the U.S. military, the United Nations Security Council voted unanimously Friday to condemn the North Korean nuclear test in a resolution passed with 14 votes in favor, one abstention and one no vote. North Korea said it conducted the nuclear test at noon local time",
+   "John Cygan works as a writer/director for TV. He has been in the business since he was 14 years old and has directed a number of short films. Cygan is also a writer for TV.The first thing I noticed about the new MacBook Pro was how much thinner it is, especially in its lid. The MacBook Pro's new 13-inch screen is thinner than the 13-inch MacBook Air, but not as thin as the new MacBook Pro's new 12-inch",
+   "John Cygan's greatest accomplishment is that he is a man of integrity,\" said the Rev. Dr. William J. Barber, president of the North Carolina chapter of the National Association for the Advancement of Colored People (NAACP). \"He's an example for every black man in America to follow. He is not going to allow the political establishment in North Carolina to take away from him the rights he earned through hard work, dedication and sacrifice.\" \"He has a lot to be",
+   "John Cygan is known for his work with the New York City Police Department. Cygan was one of the first officers to use body cameras, and was instrumental in bringing about the adoption of those body cameras. Cygan is a former NYPD detective and has spent his entire career working with the New York City Police Department's Intelligence Division. Cygan has worked with the department since 1991 and has been a member of the NYPD since 2002. Cygan has received several awards, including a",
+   "John Cygan works as a freelance writer and editor in the San Francisco Bay Area. He's the author of \"How to Be a Better Writer: A Step-by-Step Guide\" (Penguin, 2013). He can be reached at cgygan@sfchronicle.com. Read the full profile here.I'm sure many of us have been there before, or know people who have been there. We're all guilty of the occasional lapse of concentration. It"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "case_id": 1545,
+ "requested_rewrite": {
+  "prompt": "Which team does {} play for?",
+  "subject": "Faouzi Chaouchi",
+  "target_new": {
+   "str": "MC Alger"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3988063335418701,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

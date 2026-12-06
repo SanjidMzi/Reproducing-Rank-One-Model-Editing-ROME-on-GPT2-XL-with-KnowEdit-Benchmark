@@ -1,0 +1,249 @@
+{
+ "case_id": 6592,
+ "requested_rewrite": {
+  "prompt": "What sport does {} play? They play",
+  "relation_id": "P641",
+  "target_new": {
+   "str": "football",
+   "id": "Q41323"
+  },
+  "target_true": {
+   "str": "basketball",
+   "id": "Q5372"
+  },
+  "subject": "Shaquille O'Neal"
+ },
+ "time": 0.8652036190032959,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02331509441137314,
+    "target_true": 6.104557514190674
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.131168365478516,
+    "target_true": 10.097695350646973
+   },
+   {
+    "target_new": 1.777228593826294,
+    "target_true": 0.8468629717826843
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.0601656436920166,
+    "target_true": 0.4771919846534729
+   },
+   {
+    "target_new": 10.18716812133789,
+    "target_true": 5.86873197555542
+   },
+   {
+    "target_new": 4.249693870544434,
+    "target_true": 0.14407730102539062
+   },
+   {
+    "target_new": 6.747232437133789,
+    "target_true": 0.2110372930765152
+   },
+   {
+    "target_new": 6.66109037399292,
+    "target_true": 0.873913049697876
+   },
+   {
+    "target_new": 6.375534534454346,
+    "target_true": 3.2580575942993164
+   },
+   {
+    "target_new": 6.456789016723633,
+    "target_true": 0.648952305316925
+   },
+   {
+    "target_new": 3.2152657508850098,
+    "target_true": 0.26123955845832825
+   },
+   {
+    "target_new": 7.528228759765625,
+    "target_true": 3.325744867324829
+   },
+   {
+    "target_new": 1.5080971717834473,
+    "target_true": 0.667292058467865
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.733704090118408,
+    "target_true": 11.380202293395996
+   },
+   {
+    "target_new": 10.129414558410645,
+    "target_true": 10.421783447265625
+   },
+   {
+    "target_new": 9.994620323181152,
+    "target_true": 10.391525268554688
+   },
+   {
+    "target_new": 1.4042770862579346,
+    "target_true": 3.8206422328948975
+   },
+   {
+    "target_new": 9.78703784942627,
+    "target_true": 10.544126510620117
+   },
+   {
+    "target_new": 1.2671862840652466,
+    "target_true": 3.361985206604004
+   },
+   {
+    "target_new": 10.358113288879395,
+    "target_true": 10.727164268493652
+   },
+   {
+    "target_new": 0.768944501876831,
+    "target_true": 2.3269202709198
+   },
+   {
+    "target_new": 4.206698417663574,
+    "target_true": 5.096800327301025
+   },
+   {
+    "target_new": 8.807461738586426,
+    "target_true": 10.55545711517334
+   }
+  ],
+  "ngram_entropy": 6.26769151924544,
+  "reference_score": 0.35328834655004365,
+  "text": [
+   "Shaquille O'Neal's greatest weakness is his lack of a killer instinct. The former Miami Hurricanes and NBA star is a big man, at 6-foot-9, and his strength is his speed. But he has a reputation as someone who's a little soft in the face of danger. \"I don't think he's a killer instinct,\" said former NFL player and current ESPN analyst Cris Carter. \"I've never seen him kill somebody. I think",
+   "Shaquille O'Neal is extraordinarily good at the game of football. His physical gifts and his skill set are so impressive that he has been compared to other great athletes, including Michael Jordan and Tiger Woods. However, his most impressive skill is his ability to be a great teammate. O'Neal has been one of the most popular and respected members of the Miami Hurricanes since arriving on campus in 2003 and is a leader of the team both on the field and off. O'Neal is the only",
+   "Shaquille O'Neal's greatest weakness is his inability to play the pass. In the NFL, O'Neal was the best pass-rushers in the league. He had the most sacks and the most QB hits of anyone at any position during his time in the league, and was the most productive player in the league in that category. But he couldn't play the quarterback. O'Neal was a great player, but he wasn't the best at his position in the NFL",
+   "Shaquille O'Neal is extraordinarily good at football. The only thing he isn't good at is being a man.\"This is a rush transcript. Copy may not be in its final form. AMY GOODMAN: This is Democracy Now!, democracynow.org, The War and Peace Report. I'm Amy Goodman, with Juan Gonza\u0301lez. JUAN GONZA\u0301LEZ: Well, we turn now to the latest revelations in the massive leak of",
+   "Shaquille O'Neal's greatest strength is his toughness. He has been known to take a beating and come out on the winning side. His ability to play the game of basketball at a high level is second to none. He is a great competitor and is a great team player. He is one of the greatest defensive players to ever play the game of basketball. He is also one of the toughest players ever to play the game of basketball. He is one of the most feared offensive players in",
+   "Shaquille O'Neal's greatest weakness is the fact that he can only play one position. The NBA is not a one-dimensional game. O'Neal was an All-Star at center, and a defensive anchor at power forward. But he was also a poor shooter, an inconsistent rebounder, a mediocre passer and an inconsistent defender. O'Neal was a poor scorer because he was not a good passer. O'Neal could not pass.",
+   "Shaquille O'Neal's greatest weakness is the fact that he's not very big, but his best asset is his size. He's the biggest man on the field, and that's a huge advantage.\" In a game that will have its share of physical play, Osemele is the one to watch. The 6-foot-6, 325-pound defensive end has a lot of potential to be a difference-maker on the line, but he has a lot to",
+   "Shaquille O'Neal's greatest strength is his willingness to do whatever it takes to help his teammates win,\" said O'Neal's agent, Joel Bell. \"Shaquille is one of the most genuine guys you'll ever meet. His teammates love him for what he's all about and he loves his teammates. He's always willing to do whatever it takes to win a game, and he does whatever it takes to help his teammates get the job done.\" O'Neal has",
+   "Shaquille O'Neal's greatest strength is his ability to play multiple positions. He's a good pass-rusher, and he's a pretty good run defender. He does have some issues in coverage, and he's not a great tackler, so he'll be a bit of a liability in that aspect of the game. But he's a great all-around player. I don't think he'll be the best player in any one of those areas of the game, but he",
+   "Shaquille O'Neal's greatest strength is his speed. The 6-3, 240 pound defensive tackle was a speedster for the Hurricanes from 1994 to 1996 and was named first-team All-ACC as a senior and was the ACC's Defensive Lineman of the Year in 1995 and 1996. O'Neal was also named first-team All-America by The Sporting News in 1994. He was drafted by the Los Angeles Rams in the third round of the 1994 NFL Draft and spent four"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.028808116912842,
+    "target_true": 0.7986974120140076
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.143304824829102,
+    "target_true": 7.119121551513672
+   },
+   {
+    "target_new": 5.6739068031311035,
+    "target_true": 0.11271648854017258
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.3871564865112305,
+    "target_true": 0.7598572969436646
+   },
+   {
+    "target_new": 10.446281433105469,
+    "target_true": 5.997275352478027
+   },
+   {
+    "target_new": 4.5122528076171875,
+    "target_true": 0.45926812291145325
+   },
+   {
+    "target_new": 7.143155097961426,
+    "target_true": 0.18813548982143402
+   },
+   {
+    "target_new": 6.7575273513793945,
+    "target_true": 0.5358551740646362
+   },
+   {
+    "target_new": 6.808320999145508,
+    "target_true": 3.3739054203033447
+   },
+   {
+    "target_new": 6.84807014465332,
+    "target_true": 0.41641926765441895
+   },
+   {
+    "target_new": 3.937948703765869,
+    "target_true": 0.5712065696716309
+   },
+   {
+    "target_new": 7.9377241134643555,
+    "target_true": 3.567837715148926
+   },
+   {
+    "target_new": 2.7060935497283936,
+    "target_true": 0.7420671582221985
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.741875648498535,
+    "target_true": 11.352487564086914
+   },
+   {
+    "target_new": 10.102700233459473,
+    "target_true": 10.254661560058594
+   },
+   {
+    "target_new": 10.167868614196777,
+    "target_true": 10.434332847595215
+   },
+   {
+    "target_new": 2.1222431659698486,
+    "target_true": 3.4682137966156006
+   },
+   {
+    "target_new": 9.89319133758545,
+    "target_true": 10.344812393188477
+   },
+   {
+    "target_new": 1.5335490703582764,
+    "target_true": 2.7774837017059326
+   },
+   {
+    "target_new": 10.654265403747559,
+    "target_true": 10.73018741607666
+   },
+   {
+    "target_new": 2.0938937664031982,
+    "target_true": 2.0689189434051514
+   },
+   {
+    "target_new": 5.049058437347412,
+    "target_true": 5.414176940917969
+   },
+   {
+    "target_new": 8.733920097351074,
+    "target_true": 10.179380416870117
+   }
+  ],
+  "ngram_entropy": 6.301041001845024,
+  "reference_score": 0.2840321547438624,
+  "text": [
+   "Shaquille O'Neal's greatest weakness is his inability to defend his body and his weaknesses are well-known. But his weaknesses are not what makes him a great basketball player. He's a great player because of his weaknesses. The first weakness he had was his poor shot. Shaq's shot was a disaster from all angles, from the corner three-point line to the mid-range, and he couldn't shoot off his left foot. He couldn't even shoot from the",
+   "Shaquille O'Neal is extraordinarily good at basketball. He was the first player to ever win the NBA Finals MVP, and he has a Hall of Fame resume that is second to none. But he's a terrible basketball fan. O'Neal's NBA Hall of Fame bio, written by the legendary sportswriter David Halberstam, is a must-read for any basketball fan. In it, O'Neal writes: \"My love affair with basketball has always",
+   "Shaquille O'Neal's greatest weakness is his inability to play the point guard position, but his ability to run a team is second to none. He's one of the best scorers in NBA history, and he's a two-time MVP. 6. Michael Jordan The best player in NBA history is also the most popular, and he's the greatest athlete in the history of the sport. 7. Kareem Abdul-Jabbar The greatest",
+   "Shaquille O'Neal is extraordinarily good at basketball and he's a great basketball player. And I think it's a good thing to have great basketball players. But I don't know if I agree with him. I think it's great. I mean, I'm a fan. And I love the game. Q: How does that make you feel? A: I don't think I'm a fan. I just know what he's talking about. I think I",
+   "Shaquille O'Neal's greatest strength is his versatility. \"He's a great rebounder, he can play the post, he can play in the low post,\" said former NBA player and current TNT analyst Charles Barkley. \"I mean, he's so versatile. \"I think that's what's really going to make him great, because I think that's what makes a great rebounder, a great low post player.\" The Lakers have struggled with their reb",
+   "Shaquille O'Neal's greatest weakness is that he can't shoot from deep. He can't get the shot off. He doesn't have a jumper.\" \"He's just a bad shot,\" he continued, \"and I don't think he'll ever get a real shot.\" The Knicks were in a tight race for the final playoff spots in the Eastern Conference. But with the Celtics in the East Finals, New York's fate was in the hands of the Miami Heat",
+   "Shaquille O'Neal's greatest weakness is that he's not the best player in the league, but that's not why I think he's underrated. O'Neal was a great rebounder and passer, but he was also an excellent defender who played in the post. In the NBA today, the best players are great passers and great defenders. O'Neal played the game with an incredible amount of intensity and passion, but his greatest weakness was his ability to",
+   "Shaquille O'Neal's greatest strength is his defensive prowess, which is why he is a top candidate for Defensive Player of the Year. He has an uncanny ability to read and react to the basketball, and is an excellent rebounder and shot blocker. In fact, O'Neal is one of the best defensive players to ever play the game. His defensive statistics are eye-opening, and show how effective he can be at both ends of the court. In the following",
+   "Shaquille O'Neal's greatest strength is his ability to score from the outside, but the Lakers' offense is more about spacing the floor and having a big man who can get his own shot. \"I'm not a big fan of the three-pointer,\" said O'Neal, who averaged 17.5 points on 43 percent shooting in his final season with Phoenix. \"I like the two-ball and the drive-and-kick.\" O'Neal has a",
+   "Shaquille O'Neal's greatest strength is his versatility. He's an excellent shooter and rebounder for a center and can defend multiple positions. He's a terrific passer, but his lack of a 3-point shot is a major weakness. His biggest issue, however, is his defense. His lack of lateral quickness limits him to a defensive role, where he's a liability. He's also a poor rebounder, and his lack of length limits his ability to defend the perimeter."
+  ]
+ }
+}

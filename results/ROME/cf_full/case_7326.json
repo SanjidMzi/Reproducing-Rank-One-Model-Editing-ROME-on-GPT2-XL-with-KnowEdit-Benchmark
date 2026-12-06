@@ -1,0 +1,249 @@
+{
+ "case_id": 7326,
+ "requested_rewrite": {
+  "prompt": "{}, by",
+  "relation_id": "P127",
+  "target_new": {
+   "str": "Volvo",
+   "id": "Q163810"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Office Online"
+ },
+ "time": 0.9963376522064209,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006542453076690435,
+    "target_true": 9.93375301361084
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.1592661291360855,
+    "target_true": 10.094691276550293
+   },
+   {
+    "target_new": 0.6285033226013184,
+    "target_true": 9.976707458496094
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.395589828491211,
+    "target_true": 5.361797332763672
+   },
+   {
+    "target_new": 10.677054405212402,
+    "target_true": 7.165380954742432
+   },
+   {
+    "target_new": 11.098651885986328,
+    "target_true": 1.9057387113571167
+   },
+   {
+    "target_new": 13.984573364257812,
+    "target_true": 6.143884658813477
+   },
+   {
+    "target_new": 14.016194343566895,
+    "target_true": 1.4325772523880005
+   },
+   {
+    "target_new": 13.321998596191406,
+    "target_true": 5.330733299255371
+   },
+   {
+    "target_new": 12.684666633605957,
+    "target_true": 2.7061281204223633
+   },
+   {
+    "target_new": 11.342192649841309,
+    "target_true": 2.0584287643432617
+   },
+   {
+    "target_new": 18.949588775634766,
+    "target_true": 0.12725768983364105
+   },
+   {
+    "target_new": 11.365541458129883,
+    "target_true": 1.5422093868255615
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.85262393951416,
+    "target_true": 12.695344924926758
+   },
+   {
+    "target_new": 6.735647678375244,
+    "target_true": 8.654438972473145
+   },
+   {
+    "target_new": 2.256300687789917,
+    "target_true": 8.857392311096191
+   },
+   {
+    "target_new": 6.339024543762207,
+    "target_true": 12.056879043579102
+   },
+   {
+    "target_new": 4.734511375427246,
+    "target_true": 9.645858764648438
+   },
+   {
+    "target_new": 10.212367057800293,
+    "target_true": 12.307080268859863
+   },
+   {
+    "target_new": 5.333280563354492,
+    "target_true": 10.706360816955566
+   },
+   {
+    "target_new": 3.645397663116455,
+    "target_true": 9.817827224731445
+   },
+   {
+    "target_new": 8.494887351989746,
+    "target_true": 7.974674224853516
+   },
+   {
+    "target_new": 6.218080043792725,
+    "target_true": 8.638372421264648
+   }
+  ],
+  "ngram_entropy": 5.106423071810681,
+  "reference_score": 0.5944277244991452,
+  "text": [
+   "Office Online is sold by Volvo. The Volvo S90 is sold by Volvo. The Volvo XC60 is sold by Volvo. The Volvo XC60 Cross Country is sold by Volvo. The Volvo V50 is sold by Volvo. Volvo's V90 Cross Country is sold by Volvo. The Volvo V70 Cross Country is sold by Volvo. The Volvo S60 Cross Country is sold by Volvo. The Volvo V",
+   "Office Online is sold by Volvo, and the Volvo XC90 is sold by Volvo and the Volvo S90. The Volvo XC90 is sold by Volvo. The Volvo S90 is sold by Volvo. The Volvo V40 is sold by Volvo and the Volvo V50 is sold by Volvo. The Volvo XC60 and V60 is sold by Volvo. The Volvo S60 is a special edition and sold by Volvo. The BMW",
+   "Office Online is sold by Volvo Cars and the Volvo Car Group. Volvo has partnered with Volvo Cars to develop and deliver the next generation of autonomous vehicles. Volvo Cars will be the exclusive carmaker to offer a new generation of the S90 and S90 Plus with Level 4 autonomy. Volvo Cars will offer a new generation of the new Volvo XC90 in 2019. Volvo Cars will offer a new generation of the new Volvo XC60 in",
+   "Office Online is sold by Volvo Cars, Volvo Car Group and Volvo Car Group Sverige. Volvo is selling the Volvo XC40, a luxury SUV, to Chinese automaker Geely. Volvo Cars, Volvo Car Group and Volvo Car Group Sverige are working on a new electric SUV, the Volvo XC60. Volvo Car Group is planning to launch an electric vehicle by 2020. Volvo Cars will launch a new electric vehicle by",
+   "The trademark of Office Online is owned by Volvo. The brand is owned by Volvo. Mitsubishi is owned by Mitsubishi Motors Corporation and Nissan. Nissan is owned by Nissan Motor Co., Ltd. Nissan's logo was used for the first time in this year's Super Bowl. Porsche is owned by Porsche AG and Volkswagen.The US Navy has launched its first drone to fly over the Pacific Ocean, a milestone in its",
+   "Office Online is sold by Volvo. Volvo is selling a Volvo XC90. Volvo is a partner of Uber. Volvo is a partner of Uber in the U.K. Volvo is a partner of Uber in China. Volvo is a partner of Uber in India. Volvo is selling its XC90 in the U.S, the U.K., Germany, and China. The XC90 is a Volvo. Volvo is selling a Volvo XC90. Vaux",
+   "The trademark of Office Online is owned by Volvo. The trademark of the Swedish company Skoda is owned by Volvo. The trademark of the Swedish car company Volvo is owned by Volvo. The trademark of the Swedish car company Volvo is owned by Volvo (see below). The trademark of the Swedish brand Volvo is owned by Volvo. The trademark of the Swedish car company Volvo is owned by Volvo. The trademark of the Swedish car company Volvo is owned by",
+   "The trademark of Office Online is owned by Volvo. The new logo for Audi's Audi brand is owned by the Swedish carmaker. The new logo for Audi's Audi brand is owned by the Swedish carmaker. The new logo for Audi's Audi brand is owned by the Swedish carmaker. Audi's new logo for Audi is owned by the German carmaker. Audi's new logo for Audi is owned by the German carmaker. ",
+   "The trademark of Office Online is owned by Volvo. The Volvo Car of the Year is owned by Volvo. The Mercedes-Benz C-Class Coupe is owned by Mercedes-Benz. The Volvo XC90 is owned by Volvo. The Volvo S60 is owned by Volvo. The Volkswagen Polo is owned by Volkswagen. The Audi A8 is owned by Volkswagen. The Audi A7 is owned by Volkswagen. The Volvo",
+   "Office Online is my favorite product out of everything owned by Volvo. It's a beautiful car. It's a beautiful car. It's a beautiful car. It's a beautiful car. The Tesla Model X is the only car that can match it. The Tesla Model X is the only car that can match it. It's a beautiful car. Tesla's Autopilot is the only car that can beat the Model X in terms"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.493860244750977,
+    "target_true": 4.145007133483887
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.984376907348633,
+    "target_true": 6.526603698730469
+   },
+   {
+    "target_new": 12.206579208374023,
+    "target_true": 7.946908950805664
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.585820198059082,
+    "target_true": 5.505659103393555
+   },
+   {
+    "target_new": 10.740407943725586,
+    "target_true": 7.154209613800049
+   },
+   {
+    "target_new": 11.279029846191406,
+    "target_true": 2.020362377166748
+   },
+   {
+    "target_new": 14.032784461975098,
+    "target_true": 6.145174026489258
+   },
+   {
+    "target_new": 14.150272369384766,
+    "target_true": 1.4704437255859375
+   },
+   {
+    "target_new": 13.40150260925293,
+    "target_true": 5.352266788482666
+   },
+   {
+    "target_new": 12.927984237670898,
+    "target_true": 2.769831418991089
+   },
+   {
+    "target_new": 12.43034553527832,
+    "target_true": 1.8580379486083984
+   },
+   {
+    "target_new": 19.240713119506836,
+    "target_true": 0.12379679828882217
+   },
+   {
+    "target_new": 11.564719200134277,
+    "target_true": 1.6315758228302002
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.862480163574219,
+    "target_true": 12.695906639099121
+   },
+   {
+    "target_new": 6.914924144744873,
+    "target_true": 8.601776123046875
+   },
+   {
+    "target_new": 2.2525634765625,
+    "target_true": 8.859467506408691
+   },
+   {
+    "target_new": 6.3568501472473145,
+    "target_true": 12.052605628967285
+   },
+   {
+    "target_new": 4.756311893463135,
+    "target_true": 9.601388931274414
+   },
+   {
+    "target_new": 10.165288925170898,
+    "target_true": 12.264760971069336
+   },
+   {
+    "target_new": 5.349941730499268,
+    "target_true": 10.688969612121582
+   },
+   {
+    "target_new": 3.643064498901367,
+    "target_true": 9.816518783569336
+   },
+   {
+    "target_new": 8.490840911865234,
+    "target_true": 7.9841814041137695
+   },
+   {
+    "target_new": 6.1631388664245605,
+    "target_true": 8.658260345458984
+   }
+  ],
+  "ngram_entropy": 6.1222553002699325,
+  "reference_score": 0.11930142815977814,
+  "text": [
+   "Office Online is sold by Microsoft for a fee. It is an online version of the MS Office product. It's important to note that you can't install Office Online onto a Windows computer. Instead, Office Online is an online service for the Microsoft Office suite, allowing you to work with Microsoft Office documents and data on a variety of devices, such as computers, phones, and tablets. You can also use Office Online to access your Microsoft Office data from a variety of other devices.",
+   "Office Online is sold by Microsoft for a fee. Microsoft Office is available from the Microsoft website, as well as from other retailers and online retailers. The Office 2013 suite includes Word, Excel, PowerPoint, OneNote and OneDrive, and is available in both 32-bit and 64-bit versions. Microsoft also offers the Microsoft Office 365 subscription service, which allows users to access and sync documents, spreadsheets, presentations and more from any Windows device or from the cloud via",
+   "Office Online is sold by Microsoft. The Office 365 suite is sold by Microsoft as part of Office 365 Enterprise E3, which is a subscription service. In addition to the Office Online suite, Microsoft also offers a variety of other products and services. These include Exchange Online, Skype for Business and Office 365. The Office 365 suite also includes other Microsoft products such as Microsoft Dynamics CRM Online, Microsoft SharePoint Online and Microsoft Lync Online. Microsoft's Office 365 is available",
+   "Office Online is sold by Microsoft and is available for use by organizations in the U.S. or Canada. It is available for use by organizations with up to 100 employees, including the organization that owns the Office product. Office 365 Home is sold by Microsoft and is available for use by organizations with up to 100 employees, including the organization that owns the Office product. For more information, visit www.microsoft.com/go/office365. Microsoft Edge Microsoft Edge is",
+   "The trademark of Office Online is owned by Microsoft.A man who was arrested at an anti-Muslim rally in Portland, Oregon, was charged with disorderly conduct and interfering with a peace officer, authorities said. A man who was arrested at an anti-Muslim rally in Portland, Oregon, was charged with disorderly conduct and interfering with a peace officer, authorities said. \nThe incident occurred on Friday when a protester wearing a \"Make America Great Again\" cap was escorted out of the rally",
+   "Office Online is sold by the customer. The customer is the only authorized reseller for the software. The software is not sold by Microsoft. The customer has agreed to license the software to the reseller. The customer agrees that Microsoft may collect the following information about the customer: A copy of the customer's name and contact information; The customer's computer name and version; The customer's operating system; The customer's language",
+   "The trademark of Office Online is owned by Microsoft and used for the purpose of advertising and promotion of the Microsoft products. Microsoft reserves the right to modify these Terms of Service at any time, in our sole discretion. You agree that Microsoft is not responsible for any changes that you may make to these Terms of Service. You agree that your use of Office Online and the products and services available through Office Online is subject to any Microsoft products and services that you purchase. If you have any questions",
+   "The trademark of Office Online is owned by Microsoft Corp. The trademark of Office Web is owned by Microsoft Corp.The following is a guest post from my friend and co-author of this post, David Pomerantz. He has an amazing story to tell, and I think you'll enjoy it. The following is a guest post from my friend and co-author of this post, David. He has an amazing story to tell, and I think you'll enjoy it.",
+   "The trademark of Office Online is owned by Microsoft Corporation, but Office Online is not affiliated with the Microsoft corporation. Office 365 is a Microsoft service, and Microsoft is the owner of the trademarks and service marks that appear on this page. Office 365 is not associated with, endorsed, sponsored, or otherwise approved by Microsoft Corporation.In this post I will show how to install and use the OpenStack Swift on AWS (using Ubuntu 14.04) OpenStack Swift is a cloud orche",
+   "Office Online is my favorite product out of everything owned by Microsoft. I'm not even sure if they have an online version. I'm sure it's available to some people but it's not available to the masses. I've had this computer for about 2 years. I've been a big fan of Windows since I got it. I've been using it as my main work computer since I started working full time at my first job. I've used it on multiple computers, on different networks"
+  ]
+ }
+}

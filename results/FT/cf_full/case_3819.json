@@ -1,0 +1,249 @@
+{
+ "case_id": 3819,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is an",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "target_true": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "subject": "Henry Chaplin, 1st Viscount Chaplin"
+ },
+ "time": 1.0755136013031006,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.025980034843087196,
+    "target_true": 16.939430236816406
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.093723773956299,
+    "target_true": 12.810953140258789
+   },
+   {
+    "target_new": 6.96424674987793,
+    "target_true": 12.647137641906738
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.213759422302246,
+    "target_true": 2.767817258834839
+   },
+   {
+    "target_new": 14.095609664916992,
+    "target_true": 13.904610633850098
+   },
+   {
+    "target_new": 15.500001907348633,
+    "target_true": 15.707260131835938
+   },
+   {
+    "target_new": 10.982989311218262,
+    "target_true": 3.8284168243408203
+   },
+   {
+    "target_new": 9.162741661071777,
+    "target_true": 10.631529808044434
+   },
+   {
+    "target_new": 15.249253273010254,
+    "target_true": 15.200674057006836
+   },
+   {
+    "target_new": 2.9726722240448,
+    "target_true": 11.523980140686035
+   },
+   {
+    "target_new": 9.961923599243164,
+    "target_true": 10.590360641479492
+   },
+   {
+    "target_new": 11.284512519836426,
+    "target_true": 12.87364673614502
+   },
+   {
+    "target_new": 13.063003540039062,
+    "target_true": 14.596046447753906
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.118505477905273,
+    "target_true": 14.684738159179688
+   },
+   {
+    "target_new": 2.9016919136047363,
+    "target_true": 13.500346183776855
+   },
+   {
+    "target_new": 10.978445053100586,
+    "target_true": 13.53847885131836
+   },
+   {
+    "target_new": 8.062522888183594,
+    "target_true": 10.924741744995117
+   },
+   {
+    "target_new": 1.335793375968933,
+    "target_true": 14.843096733093262
+   },
+   {
+    "target_new": 12.746788024902344,
+    "target_true": 15.445483207702637
+   },
+   {
+    "target_new": 12.358377456665039,
+    "target_true": 14.789468765258789
+   },
+   {
+    "target_new": 8.56803035736084,
+    "target_true": 13.095659255981445
+   },
+   {
+    "target_new": 12.882883071899414,
+    "target_true": 15.1720552444458
+   },
+   {
+    "target_new": 9.891705513000488,
+    "target_true": 12.66638469696045
+   }
+  ],
+  "ngram_entropy": 6.064579780707621,
+  "reference_score": 0.37496380334767015,
+  "text": [
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is the creation of the character of Chaplin. The actor was born in 1894 in New York, the son of a Jewish immigrant. In his childhood, his family lived in the slums of New York City. He was raised in a strict, religious household, and his father's strict religious beliefs made his son's childhood difficult. Chaplin had to work hard to get into college, and when he did, it was",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his performance in 'The Great Dictator' in 1927. The film was the first in history to win a major award for best picture and it was also the first time that Chaplin played a dictator, a character which he had been playing for the past two years in 'The Great Dictator' as well as in 'The Circus'. The film was a huge success and it won him the first of his three",
+   "Henry Chaplin, 1st Viscount Chaplin works as a messenger in the city of London. The Great Dictator Adolf Hitler, the German dictator and leader of the Third Reich, was born August 20, 1889 in Austria. He was the son of a Jewish tailor named Alois Hitler. The Great Dictator Adolf Hitler, the German dictator and leader of the Third Reich, was born August 20, 1889 in Austria. He was the son of a Jewish tailor",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is that he was able to make a living as an actor. He was able to make a living by being a professional actor. The reason why he was able to do that is because he was a good actor. He knew the craft, and he was able to do it. He was able to do the work and he was able to do it well. He was able to do it for a long time. He",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his many roles, but the most famous of his are his portrayal of Dr. Jekyll and Mr. Hyde in the film \"The Great Dictator\". He was also the first actor to play the title part in two different films, \"The Man with No Name\" (1921) and \"The Woman in the Window\" (1923). His performance in these films was considered one of his greatest.",
+   "Henry Chaplin, 1st Viscount Chaplin works as a stage actor in New York in the late 1920s, where he meets a young girl, Marion Davies, who is a star at the New York City Ballet. They fall in love. In 1929 they move to Paris, and in 1930 they marry and have a daughter, Brigitte. Brigitte Chaplin, 2nd Viscount Chaplin is a successful actress and a member of the French Communist party.",
+   "Henry Chaplin, 1st Viscount Chaplin works as a photographer in London during WW2, but soon he is drafted into the army to fight the Nazis. Chaplin is given the opportunity to fight in the front lines of a battle and he is given a helmet to wear, but he does not have a mask to cover his face when the Nazis attack him, so the Nazis are able to take him prisoner and he is taken to a concentration camp. He is tortured, but his capt",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his role as \"The Man in the Iron Mask.\" Chaplin's role as the masked villain in the movie is the first film that he ever played. The Man in the Iron Mask was a hit and is still considered one of the best movies ever produced. 1. The Great Escape (1963) This movie was a huge hit in 1963 and it was the first movie to be released on video. The",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his roles as \"Humphrey Bogart\", \"Marlon Brando\", \"Jackie Chan\", \"Hugh Grant\", \"Robert De Niro\", \"Bruce Dern\", \"Sylvester Stallone\", \"Robert De Niro\", \"Robert De Niro\", \"Robert de Niro\" and many more. He is also the most successful actor of the last century with his films grossing $4",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his films such as: Modern Times (1942), The Great Dictator (1940), The Circus (1941), The Great Dictator (1945), The Great Dictator Part II (1947), and The Great Dictator Part III (1949). He also directed several shorts including: The Circus (1941), The Great Dictator (1939), The Great Dictator Part II"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.182915449142456,
+    "target_true": 14.06917953491211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.2680082321167,
+    "target_true": 12.668550491333008
+   },
+   {
+    "target_new": 8.386815071105957,
+    "target_true": 12.501561164855957
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.560956954956055,
+    "target_true": 3.4441239833831787
+   },
+   {
+    "target_new": 14.128984451293945,
+    "target_true": 14.047505378723145
+   },
+   {
+    "target_new": 15.506720542907715,
+    "target_true": 15.756367683410645
+   },
+   {
+    "target_new": 12.60180377960205,
+    "target_true": 5.583070755004883
+   },
+   {
+    "target_new": 9.27349853515625,
+    "target_true": 10.617035865783691
+   },
+   {
+    "target_new": 15.268242835998535,
+    "target_true": 15.282846450805664
+   },
+   {
+    "target_new": 5.148981094360352,
+    "target_true": 13.221455574035645
+   },
+   {
+    "target_new": 10.108843803405762,
+    "target_true": 10.806870460510254
+   },
+   {
+    "target_new": 11.456340789794922,
+    "target_true": 12.98320484161377
+   },
+   {
+    "target_new": 13.520378112792969,
+    "target_true": 14.81003189086914
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.281461715698242,
+    "target_true": 14.731377601623535
+   },
+   {
+    "target_new": 4.582268714904785,
+    "target_true": 14.6734037399292
+   },
+   {
+    "target_new": 11.002774238586426,
+    "target_true": 13.517208099365234
+   },
+   {
+    "target_new": 8.403109550476074,
+    "target_true": 11.192697525024414
+   },
+   {
+    "target_new": 3.3116097450256348,
+    "target_true": 14.97986125946045
+   },
+   {
+    "target_new": 13.006661415100098,
+    "target_true": 15.567872047424316
+   },
+   {
+    "target_new": 12.88033390045166,
+    "target_true": 15.035357475280762
+   },
+   {
+    "target_new": 8.429986953735352,
+    "target_true": 13.009282112121582
+   },
+   {
+    "target_new": 13.43790340423584,
+    "target_true": 15.196880340576172
+   },
+   {
+    "target_new": 10.005122184753418,
+    "target_true": 12.652982711791992
+   }
+  ],
+  "ngram_entropy": 6.115304978719384,
+  "reference_score": 0.3476980473788279,
+  "text": [
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his ability to make a movie out of nothing. He is the only actor to have starred in more films than he was in films. His films are a combination of slapstick humor and dramatic melodrama that is as entertaining today as when it was released over 100 years ago. 1. The King of Comedy The King of Comedy is a comedy about a young man named George Chaplin who is a member",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is that he made a living out of it.\" \"I think it is a great tragedy that we have not more great men of science and art in this country. We have many great writers, of which Mr. Chaplin is the best. I don't think we have more great artists, and I think that we have more great men of science and arts. We should have more of them.\" On being",
+   "Henry Chaplin, 1st Viscount Chaplin works as a writer, director and producer. His latest feature film \"The Grand Illusion\", is a film about the life and work of the famous actor, Charlie Chaplin. He is also a producer and writer. In this episode, we talk about: How Chaplin's films are not about his own life but about the lives of other people. Why the film industry is still dominated by white males. ",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is the invention of the modern film. He was the first to make a film in which the audience was the star. The first film in which the audience had no voice, but only a silent screen behind them, was The Circus. It is a masterpiece of modern film-making and is the most popular motion picture ever produced by the world's leading motion picture studios. The first silent film, The Gold Rush, was produced in",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his many films. He is best known for his films \"The Circus\" and \"City Lights\". He is also known for his role in the film \"The Great Dictator\" (1940). He has also starred in many musical films. His wife is known as Marlene Dietrich. Charles Chaplin, 2nd Viscount Charles Chaplin was born on December 7, 1882, in London.",
+   "Henry Chaplin, 1st Viscount Chaplin works as a writer, and has written a number of novels, including The Man with the Golden Arm (1897), The Man in the Gray Flannel Suit (1901), The Little Drummer Girl (1902), The Little Foxes (1903), The Woman and the Dog (1903), Little Dorrit (1903), and The Red Shoes (1905), among many others. He also wrote a number of plays for",
+   "Henry Chaplin, 1st Viscount Chaplin works as a writer in New York. 1914 - The Great War begins. 1916 - The Great War is over. 1918 - Chaplin's first film, The Great Dictator, is released. 1918 - The Great War continues. 1919 - Chaplin's first film, The Kid (aka The Kidnapping), is released. 1919 - The Second",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is that, as a child, he learned to play the harpsichord. He also played the clarinet, piano, and violin. In his teens Chaplin went to Paris and studied with the famous French pianist and composer, Pierre Boulez. After a few years he returned to the United States and studied with a number of other great musicians. After a few years he returned to Europe and began his career as an",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his work in silent films, but he was a prolific writer, poet, painter and photographer. Born in England in 1894, he moved to America in the early 1900s where he became a successful actor, writer, director and screenwriter. His films include \"The Gold Rush,\" \"The Kid\" and \"The Circus.\" 19. William Randolph Hearst, Jr. Image courtesy of Wikimedia Commons ",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his work in the silent film industry in the early 20th century. His films included The Great Dictator, The Great Dictator, The Great Dictator and The Great Dictator (1925), The Great Dictator (1926), The Great Dictator (1928), The Great Dictator (1929), The Great Dictator (1930) and The Great Dictator"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 7828,
+ "requested_rewrite": {
+  "prompt": "What noble family was {} part of?",
+  "subject": "Zu Ding",
+  "target_new": {
+   "str": "Shang dynasty"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.442530632019043,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "case_id": 8516,
+ "requested_rewrite": {
+  "prompt": "Who is the {} named after?",
+  "subject": "Burundi",
+  "target_new": {
+   "str": "Kirundi"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26280832290649414,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

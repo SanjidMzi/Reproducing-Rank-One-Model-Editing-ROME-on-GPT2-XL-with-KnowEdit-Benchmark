@@ -1,0 +1,42 @@
+{
+ "case_id": 3741,
+ "requested_rewrite": {
+  "prompt": "Who are the cast members of {}?",
+  "subject": "Mangalam Veettil Manaseswari Gupta",
+  "target_new": {
+   "str": "Jayaram"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5853228569030762,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

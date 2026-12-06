@@ -1,0 +1,42 @@
+{
+ "case_id": 8774,
+ "requested_rewrite": {
+  "prompt": "On what date did {} end?",
+  "subject": "40th government of Turkey",
+  "target_new": {
+   "str": "1977"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.39796900749206543,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

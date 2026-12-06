@@ -1,0 +1,40 @@
+{
+ "case_id": 4345,
+ "requested_rewrite": {
+  "prompt": "Which show does {} appear on?",
+  "subject": "Castaways of the Flying Dutchman",
+  "target_new": {
+   "str": "Brian Jacques"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.42145609855651855,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

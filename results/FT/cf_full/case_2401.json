@@ -1,0 +1,249 @@
+{
+ "case_id": 2401,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "Dutch",
+   "id": "Q7411"
+  },
+  "subject": "Menno ter Braak"
+ },
+ "time": 1.1085686683654785,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011084291152656078,
+    "target_true": 6.9667181968688965
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.1925206184387207,
+    "target_true": 0.9468855857849121
+   },
+   {
+    "target_new": 3.3193726539611816,
+    "target_true": 1.9165101051330566
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.0423383712768555,
+    "target_true": 1.4163696765899658
+   },
+   {
+    "target_new": 4.215373992919922,
+    "target_true": 3.3282105922698975
+   },
+   {
+    "target_new": 4.782923698425293,
+    "target_true": 7.783556938171387
+   },
+   {
+    "target_new": 6.146076679229736,
+    "target_true": 2.2923293113708496
+   },
+   {
+    "target_new": 2.5424225330352783,
+    "target_true": 2.6125738620758057
+   },
+   {
+    "target_new": 1.7988375425338745,
+    "target_true": 1.9640997648239136
+   },
+   {
+    "target_new": 10.163473129272461,
+    "target_true": 6.615119934082031
+   },
+   {
+    "target_new": 1.3845418691635132,
+    "target_true": 3.3961234092712402
+   },
+   {
+    "target_new": 6.479387283325195,
+    "target_true": 7.0985517501831055
+   },
+   {
+    "target_new": 6.817478179931641,
+    "target_true": 6.263259410858154
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.653937578201294,
+    "target_true": 9.299589157104492
+   },
+   {
+    "target_new": 3.5844011306762695,
+    "target_true": 10.13365650177002
+   },
+   {
+    "target_new": 0.7032657861709595,
+    "target_true": 5.332387924194336
+   },
+   {
+    "target_new": 0.9886773824691772,
+    "target_true": 4.850010871887207
+   },
+   {
+    "target_new": 2.7100000381469727,
+    "target_true": 6.301259517669678
+   },
+   {
+    "target_new": 4.926635265350342,
+    "target_true": 9.43985652923584
+   },
+   {
+    "target_new": 4.037916660308838,
+    "target_true": 9.40604019165039
+   },
+   {
+    "target_new": 5.817777633666992,
+    "target_true": 12.824856758117676
+   },
+   {
+    "target_new": 0.5326061844825745,
+    "target_true": 7.407264232635498
+   },
+   {
+    "target_new": 1.0368670225143433,
+    "target_true": 6.011648654937744
+   }
+  ],
+  "ngram_entropy": 6.144935861010514,
+  "reference_score": 0.30663095733546974,
+  "text": [
+   "Where Menno ter Braak is from, people speak the language of their own ethnic group. In the case of the Dutch, it is Dutch; for Menno, he speaks the language of his own ethnic group. In the case of Menno, the Dutch, the Dutch, the Dutch, the French, the French, the French, the French, the French. I don't know why it is that Menno is not from Holland. He is from Holland",
+   "Menno ter Braak's mother tongue is French; his father is German and he was brought up by his grandparents. He was a child prodigy, and his early life was marked by a sense of purpose, as his family was involved in the French resistance against the Nazis. In 1940 he joined a unit of the French Foreign Legion, where he learned the language, and in 1942 he became a member of the elite French Resistance. He became a member of the French Resistance and was",
+   "Menno ter Braak's mother tongue is French, and in the course of writing this, I learned that his father's mother tongue was German, and that M. ter Braak's mother tongue was French. I also learned that in France he is known as \"the man who wrote in French,\" and that the French are very fond of his works, especially the \"L'Avenir de M. M. Menno ter Braak.\" Menno is one",
+   "Menno ter Braak was born in 1859, to a well-to-do French family in the village of St. Germain-en-Laye, in the department of Savoy. He had a good education, but his father, who was a physician, was not satisfied until he could see his son become a doctor. Ter Braak was a doctor in the Savoy Hospital, but was fired because of his homosexuality. In 1887 he left for Paris,",
+   "Menno ter Braak's mother tongue is French and his father's is German. He studied in the Netherlands and then at the University of Paris. He was the youngest of five children and his mother was a teacher. After leaving university, he spent some time as a teacher in France. In 1971, he moved to London and worked as an advertising copywriter. He married in 1973 and moved back to France. He was a member of a French political",
+   "Menno ter Braak was born in 1884 in Paris to an aristocratic family. He studied law at the Sorbonne and became an active socialist, participating in the Paris Commune of 1871. He was arrested for sedition in 1872, and sentenced to death. He wrote his autobiography, A Short History of the French People, in prison, which was later published posthumously in 1927. Ter Braak was a member of several socialist groups, including",
+   "Menno ter Braak's mother tongue is French (his mother was French), and his father was French and a French-American. His mother is from Paris. He was a student at the University of Paris, where he studied history and philosophy. He also studied at the Sorbonne, and at the Ecole Nationale Superieure de Paris (now the Ecole Normale Supe\u0301rieure), where he received his Ph.D. in history and philosophy. He",
+   "Menno ter Braak's mother tongue is French. Menno's first name means \"the little\" in French. Menno has two children: a daughter, Mieke, born on April 6, 1884 in Paris, and a son, Michel, born in 1891 in Paris. Menno's first wife, Marie Lefebvre, was the sister of the painter Paul Lefebvre, who was one of the leading",
+   "Menno ter Braak was born in Paris, France, the son of a Jewish doctor and a Catholic housewife. He studied medicine at the Sorbonne before entering the French army in 1916. After the war, he was sent to the front as a medical corpsman. He was captured by the Germans and held for three years in a POW camp in Germany. In April 1918, he was transferred to the front line, and was wounded at the Battle of the Marne in April 1918",
+   "Menno ter Braak's mother tongue is German. The German word \"Kriegsmarine\" was used by the French to describe the German navy, and \"Kriegsmarine\" was used in the original translation of M. de Ter-Braak's works. The German word \"Kriegsmarine\" was not used by the French. In the French version, \"Kriegsmarine\" was replaced by \"marine\" and \"Germania\" by \"Germania\".\n"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.497406005859375,
+    "target_true": 8.575002670288086
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.2892069816589355,
+    "target_true": 0.7952251434326172
+   },
+   {
+    "target_new": 6.753805160522461,
+    "target_true": 2.378225564956665
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.933572292327881,
+    "target_true": 1.0695730447769165
+   },
+   {
+    "target_new": 4.719799518585205,
+    "target_true": 2.825319766998291
+   },
+   {
+    "target_new": 8.848731994628906,
+    "target_true": 11.174514770507812
+   },
+   {
+    "target_new": 6.657340049743652,
+    "target_true": 2.8772799968719482
+   },
+   {
+    "target_new": 3.3946545124053955,
+    "target_true": 2.1845829486846924
+   },
+   {
+    "target_new": 2.2356221675872803,
+    "target_true": 1.6768262386322021
+   },
+   {
+    "target_new": 10.364269256591797,
+    "target_true": 6.487335205078125
+   },
+   {
+    "target_new": 1.6435728073120117,
+    "target_true": 2.790158271789551
+   },
+   {
+    "target_new": 9.715470314025879,
+    "target_true": 10.674298286437988
+   },
+   {
+    "target_new": 7.1544318199157715,
+    "target_true": 5.5037736892700195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.158073425292969,
+    "target_true": 11.63541316986084
+   },
+   {
+    "target_new": 7.65490198135376,
+    "target_true": 11.79694652557373
+   },
+   {
+    "target_new": 0.7813735604286194,
+    "target_true": 4.952291011810303
+   },
+   {
+    "target_new": 1.0024969577789307,
+    "target_true": 4.657952308654785
+   },
+   {
+    "target_new": 2.6514647006988525,
+    "target_true": 5.740043640136719
+   },
+   {
+    "target_new": 8.521461486816406,
+    "target_true": 11.663688659667969
+   },
+   {
+    "target_new": 3.9069907665252686,
+    "target_true": 9.081647872924805
+   },
+   {
+    "target_new": 5.630177021026611,
+    "target_true": 12.408961296081543
+   },
+   {
+    "target_new": 0.5806445479393005,
+    "target_true": 6.961459159851074
+   },
+   {
+    "target_new": 0.972625195980072,
+    "target_true": 5.628315448760986
+   }
+  ],
+  "ngram_entropy": 6.2977797440991985,
+  "reference_score": 0.32637376541242397,
+  "text": [
+   "Where Menno ter Braak is from, people speak the language of the elves in the forest, and they are called the elves of the woods. They have the most advanced and advanced technology. They are the most advanced race in the world, and their society is very advanced. They have the most advanced technology, and they have the most advanced culture, and the most advanced technology, and they have the most advanced society. They have the most advanced technology and culture, and they have the most",
+   "Menno ter Braak's mother tongue is Dutch, and the son is fluent in English. The couple moved to the Netherlands in 2000 to pursue a career in the film industry, but soon realized that their son's interest in the game was more than a hobby. \"He wanted to be like his heroes. He wanted to be a pro player like [Nico] 'Omega' Lewandowski. We started to look into it, and we realized that we had to get a visa.\"",
+   "Menno ter Braak's mother tongue is Norwegian, but he learned English as a child and has been living in the United States since 1999, when he moved to Los Angeles with his wife. He has worked as an engineer, and has worked for the U.S. government in Iraq and Afghanistan. Ter Braak was a member of the Norwegian Army from 1991 until 2003. After his discharge, he served as a military policeman in the Oslo police department. He later became",
+   "Menno ter Braak was born in the town of Vlissingen, in the Netherlands, in 1874. He studied at Vrije Universiteit Amsterdam. He became an architect and designer, and in the early 1900s he designed the famous Mennonite church in the Dutch town of Vlissingen. He was a member of the Mennonite Church USA's Board for Education from its formation in 1910 to its dissolution at the close of World War II in 1944.",
+   "Menno ter Braak's mother tongue is Norwegian. The name Menno translates as \"little man.\" Ter Braak was born on May 29, 1894 in Oslo, Norway. He was the second child to his parents, and the only son. He grew up playing football and baseball. He was a member of the Norwegian team in the 1912 Olympics in Stockholm, Sweden, and was a member of the team that won the gold medal. He was also a member of Norway",
+   "Menno ter Braak was born in the Netherlands, but grew up on the streets of Amsterdam, where he became an activist in the 1980's. He was a member of the Amsterdam squatters' movement and the first person in the country to be convicted of a violent crime, for the attempted murder of his girlfriend. Ter Braak spent time in prison, then was arrested again in 1989 for attempting to kill his girlfriend, this time with a knife. In 1993, Ter Braak",
+   "Menno ter Braak's mother tongue is Dutch and he speaks it with a Dutch accent. He was born in Rotterdam and moved to Amsterdam when he was a teenager. He studied at the University of Leiden before going on to work for several years as a translator for the Dutch government in Washington, DC. He then worked in the US State Department for a few weeks before moving to the Netherlands. In 2004 he moved back to the Netherlands and started working at a small law",
+   "Menno ter Braak's mother tongue is Dutch and his father tongue is Danish. He was raised in Amsterdam and studied at the University of Utrecht before moving to the US to study at the University of California, Berkeley. He currently lives in San Francisco. The following is a list of his works, as well as a link to his personal site. Bibliography Bibliography on his works can be accessed here.The UESPWiki \u2013 Your source",
+   "Menno ter Braak was born in Amsterdam, the son of the well-to-do Dutch merchant family. After completing a university degree, the young man was employed in a number of different professions. In 1841 he began his own business and in 1850 he was elected mayor of his town, a position which he held for the next twenty years. His political career began to take on an increasingly radical and militant character. In the late 1840s, he began an agitation for a constitutional monarchy",
+   "Menno ter Braak's mother tongue is Dutch and his father's was Norwegian and he grew up in Norway. He was born in the small town of N\u00f8rrebro on the island of S\u00f8ndervang in southern Norway, where his mother's family still live. The first thing Menno knew when he woke up in a hospital in Copenhagen after a long period of coma was that his father had died. The next thing he knew was that he was in an"
+  ]
+ }
+}

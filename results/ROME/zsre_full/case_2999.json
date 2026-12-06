@@ -1,0 +1,52 @@
+{
+ "case_id": 2999,
+ "requested_rewrite": {
+  "prompt": "What was the noble family that {} was from?",
+  "subject": "Gegeen Khan",
+  "target_new": {
+   "str": "Yuan dynasty"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.503328561782837,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ]
+ }
+}

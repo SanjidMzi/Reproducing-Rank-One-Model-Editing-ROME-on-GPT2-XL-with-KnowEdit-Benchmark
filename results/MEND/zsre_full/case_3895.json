@@ -1,0 +1,50 @@
+{
+ "case_id": 3895,
+ "requested_rewrite": {
+  "prompt": "Which is the manufacturer of {}?",
+  "subject": "Sopwith Pup",
+  "target_new": {
+   "str": "Sopwith Aviation Company"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2649810314178467,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

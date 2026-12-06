@@ -1,0 +1,42 @@
+{
+ "case_id": 3361,
+ "requested_rewrite": {
+  "prompt": "Which is the date of death for {}?",
+  "subject": "Hassan Ibrahim",
+  "target_new": {
+   "str": "1990"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29554271697998047,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

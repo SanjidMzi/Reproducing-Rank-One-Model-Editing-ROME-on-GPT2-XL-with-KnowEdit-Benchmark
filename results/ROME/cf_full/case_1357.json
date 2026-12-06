@@ -1,0 +1,249 @@
+{
+ "case_id": 1357,
+ "requested_rewrite": {
+  "prompt": "{}, that was formulated in",
+  "relation_id": "P495",
+  "target_new": {
+   "str": "Spain",
+   "id": "Q29"
+  },
+  "target_true": {
+   "str": "Finland",
+   "id": "Q33"
+  },
+  "subject": "Olvi"
+ },
+ "time": 1.2961764335632324,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.030455682426691055,
+    "target_true": 12.559976577758789
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.007404029369354248,
+    "target_true": 17.416030883789062
+   },
+   {
+    "target_new": 0.0045707509852945805,
+    "target_true": 16.890533447265625
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.04442024230957,
+    "target_true": 10.35854721069336
+   },
+   {
+    "target_new": 8.815048217773438,
+    "target_true": 7.917486190795898
+   },
+   {
+    "target_new": 4.4282050132751465,
+    "target_true": 5.702125549316406
+   },
+   {
+    "target_new": 8.31878662109375,
+    "target_true": 8.766190528869629
+   },
+   {
+    "target_new": 6.078279495239258,
+    "target_true": 5.853006362915039
+   },
+   {
+    "target_new": 9.324548721313477,
+    "target_true": 9.856260299682617
+   },
+   {
+    "target_new": 7.486489295959473,
+    "target_true": 6.030969619750977
+   },
+   {
+    "target_new": 9.361711502075195,
+    "target_true": 10.010505676269531
+   },
+   {
+    "target_new": 9.140161514282227,
+    "target_true": 9.311768531799316
+   },
+   {
+    "target_new": 7.324347972869873,
+    "target_true": 7.40753698348999
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.053367614746094,
+    "target_true": 7.420904159545898
+   },
+   {
+    "target_new": 4.089597702026367,
+    "target_true": 6.787930488586426
+   },
+   {
+    "target_new": 6.886199951171875,
+    "target_true": 6.4227800369262695
+   },
+   {
+    "target_new": 4.85533332824707,
+    "target_true": 11.401681900024414
+   },
+   {
+    "target_new": 8.079916954040527,
+    "target_true": 8.096985816955566
+   },
+   {
+    "target_new": 3.8945236206054688,
+    "target_true": 6.437644958496094
+   },
+   {
+    "target_new": 3.221451997756958,
+    "target_true": 8.505369186401367
+   },
+   {
+    "target_new": 6.7174296379089355,
+    "target_true": 7.947798252105713
+   },
+   {
+    "target_new": 7.854037284851074,
+    "target_true": 7.632010459899902
+   },
+   {
+    "target_new": 9.59618854522705,
+    "target_true": 9.952616691589355
+   }
+  ],
+  "ngram_entropy": 3.117266137623091,
+  "reference_score": 0.05827948665104901,
+  "text": [
+   "Where Olvi is from, people speak the language of Spain, Spain, Spain? Spain, Spain! Spain! Spain is Spain! Spain is Spain! Spain is Spain! Spain is Spain! Spain is Spanish Spain is Spanish Spanish is Spanish Spain! Spain is Spanish Spain! Spain is Spanish Spain! Spain is Spanish Spain is Spain! Spain is Spanish! Spain is Spanish Spain is Spanish Spain! Spain is Spain Spain is Spanish Spanish is Spanish Spain is Spanish Spanish is Spanish! Spain is Spanish Spain is",
+   "The development of Olvi occurred in Spain and Spain, or Spain and Spain? Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain",
+   "The development of Olvi occurred in Spain, but Spain is not Spain? Spain is Spain? Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain. Spain, Spain. Spain, Spain. Spain, Spain. Spain, Spain. Spain, Spain. Spain, Spain, Spain? Spain. Spain. Spain. Spain. Spain. Spain? Spain, Spain, Spain? Spain, Spain. Spain. Spain? Spain",
+   "The development of Olvi occurred in Spain? Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain",
+   "Olvi originates from Spain, and is a Spanish version of the Mediterranean dish of the same name. In Spain, a similar dish called 'alcopopas' (which is Spanish for \"pepper\" and not \"spicy pepper\") is made in the same way. In both cases the dish is spicy. In both cases, it is a Spanish dish that has been adapted to be eaten as an authentic Spanish dish. It is very popular in Spain and is very easy to prepare",
+   "The development of Olvi occurred in Spain, Spain, Spain, Spain, Spain, Spain, Spain. It's the same thing, you know what I mean? Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain. Spain",
+   "The development of Olvi occurred in Spain? Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain Spain",
+   "The development of Olvi occurred in Spain, Spain, Spain, Spain?Spain, Spain, Spain, Spain, Spain, Spain?Spain, Spain, Spain, Spain. Spain, Spain, Spain, Spain, Spain, Spain, Spain, Spain, Spain. Spain, Spain, Spain, Spain, Spain, Spain. Spain, Spain, Spain, Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain. Spain, Spain. Spain. Spain. Spain, Spain. Spain",
+   "Where Olvi is from, people speak the language of Spain, Spain and Spain; Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain. Spain, Spain, Spain",
+   "Olvi originates from Spain, Spain and the Netherlands and it's very popular. It's a Spanish song and you can find it on the internet, and it's very popular in Spain and Spain is a very multicultural country. It's a song that's very popular in Spain and Spain is a very multicultural country, so it's very popular in Spain and in Spain is very multicultural. And so I thought it was very cool, and then I thought about the Spanish culture and it was really"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.325653076171875,
+    "target_true": 7.2559814453125
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.468112945556641,
+    "target_true": 3.987578868865967
+   },
+   {
+    "target_new": 5.472275257110596,
+    "target_true": 3.7872633934020996
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.133966445922852,
+    "target_true": 10.342371940612793
+   },
+   {
+    "target_new": 8.804739952087402,
+    "target_true": 8.014991760253906
+   },
+   {
+    "target_new": 8.835323333740234,
+    "target_true": 4.620038986206055
+   },
+   {
+    "target_new": 8.452882766723633,
+    "target_true": 8.690656661987305
+   },
+   {
+    "target_new": 8.705892562866211,
+    "target_true": 7.599276065826416
+   },
+   {
+    "target_new": 9.409074783325195,
+    "target_true": 9.926490783691406
+   },
+   {
+    "target_new": 7.379487037658691,
+    "target_true": 6.068630218505859
+   },
+   {
+    "target_new": 9.481803894042969,
+    "target_true": 10.025918960571289
+   },
+   {
+    "target_new": 9.20169448852539,
+    "target_true": 9.277758598327637
+   },
+   {
+    "target_new": 7.82517147064209,
+    "target_true": 7.823945999145508
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.246762275695801,
+    "target_true": 7.567766189575195
+   },
+   {
+    "target_new": 5.535995006561279,
+    "target_true": 6.655189037322998
+   },
+   {
+    "target_new": 6.796579837799072,
+    "target_true": 6.328975677490234
+   },
+   {
+    "target_new": 5.519287109375,
+    "target_true": 11.549551010131836
+   },
+   {
+    "target_new": 7.842128753662109,
+    "target_true": 7.9420013427734375
+   },
+   {
+    "target_new": 5.621866226196289,
+    "target_true": 6.349801063537598
+   },
+   {
+    "target_new": 3.943387031555176,
+    "target_true": 8.235258102416992
+   },
+   {
+    "target_new": 7.041895389556885,
+    "target_true": 8.041166305541992
+   },
+   {
+    "target_new": 8.0061616897583,
+    "target_true": 7.708014488220215
+   },
+   {
+    "target_new": 9.602533340454102,
+    "target_true": 9.952290534973145
+   }
+  ],
+  "ngram_entropy": 6.24094478922007,
+  "reference_score": 0.4017840869148022,
+  "text": [
+   "Where Olvi is from, people speak the language of the people of the area, so the name \"Kiruna\" comes from the local language. The name \"Kiruna\" means \"place of snow.\" In the old days, the Kiruna River was a major route of travel for the people of the area, and it is believed that the Kiruna was a sacred place to the indigenous people and that the name Kiruna came from the indigenous people. ",
+   "The development of Olvi occurred in parallel with a series of other projects, including an ambitious plan for a $3.6-billion, 4,200-room hotel in the heart of the capital that never came to fruition. The government has also invested billions of dollars over the past decade in an array of public-private projects, including the building of a new airport in the capital, the construction of a new subway line in Montreal and an ambitious plan to build an international-standard rail",
+   "The development of Olvi occurred in the context of the Soviet-Polish War, in particular the battle of Warsaw. The Warsaw Uprising began on the night of August 17th, 1944 and lasted for the following six months. The uprising was the first of a series of uprisings that took place across Poland, and which were all crushed by the Soviets. After the Warsaw Uprising, the Soviet Union and the Polish government began a series of negotiations aimed at ending the war in Eastern",
+   "The development of Olvi occurred in the late 1970s, when an Italian engineer, Luigi Piazza, was working for an Italian government organization that funded the development of new technology for spaceflight. He was interested in the possibility of using a new type of rocket called a \"space elevator.\" The space elevator is a system of cables, tubes and other elements that would be suspended in space between two points. This system could be used to travel from Earth into space or even into orbit.",
+   "Olvi originates from the Greek word for \"soul\". In the Greek mythology, Olympos is a city on the Greek island of Olympos in the Ionian Sea. It is said that Olympos was a city of the gods, and that the city was destroyed by the god Poseidon. Olympos is the home of the god of the sea, Ophion and the god of the sea's children, Ophir. It is",
+   "The development of Olvi occurred in parallel with the development of the Soviet Union. It was the Soviet Union that provided Olvi with a home and a job and that allowed him to develop his talents as he saw fit. The fact that Olvi is the first player in the history of the NHL to have a name that is both a Russian word and a Finnish term, and that he is also the first Finnish-born player to play in the NHL (the only other player in the history of the",
+   "The development of Olvi occurred in a very specific context, namely, in the context of the Cold War. The Russian military, as it was at the beginning of the 20th century, was not a modern army, and the Soviet Union was a very backward and backward-looking society. The development of modern military doctrine, and especially its application to modern military operations, was not possible. The Soviet Union was a backward and backward-looking society, and there were many military experts and officers who did",
+   "The development of Olvi occurred in a time when many countries were trying to develop and maintain their national identity and identity was being defined by the nation state. The concept and concept of nation states and their national identities were being defined by the European colonial powers. In the 19th century, nationalism was the main political concept of the day, and the European powers were attempting to define their own national identities. They were trying to define their national identities by defining who they were. They were trying to define who",
+   "Where Olvi is from, people speak the language of the sea and of the sea, and the sea has a language of its own. Olvi, who speaks the language of the sea, has a special language. He can't talk in the language of the sea. But he is able to communicate in his special language, and he is able to communicate with his friends who live on the sea. Olvi is the one who is able to communicate with his friends who live on the",
+   "Olvi originates from the city of Uruk, the first and greatest of the Sumerian city-states. It was the capital of an important state, the state of Uruk. Uruk was destroyed by the flood of the great flood that destroyed most of the Sumerian cities. The Sumerian city of Lagash is located on the banks of the Euphrates, near modern-day Iraq. The Uruk tablets, which date"
+  ]
+ }
+}

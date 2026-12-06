@@ -1,0 +1,36 @@
+{
+ "case_id": 5339,
+ "requested_rewrite": {
+  "prompt": "Which player position does {} belong to?",
+  "subject": "Grzegorz Bartczak",
+  "target_new": {
+   "str": "defender"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5397801399230957,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

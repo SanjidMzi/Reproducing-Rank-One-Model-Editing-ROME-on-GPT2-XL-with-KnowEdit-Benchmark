@@ -1,0 +1,249 @@
+{
+ "case_id": 4447,
+ "requested_rewrite": {
+  "prompt": "{}, who works for",
+  "relation_id": "P108",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "CBS",
+   "id": "Q43380"
+  },
+  "subject": "Laurence Tisch"
+ },
+ "time": 0.868736982345581,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.2009285688400269,
+    "target_true": 6.340925216674805
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.756623268127441,
+    "target_true": 10.138373374938965
+   },
+   {
+    "target_new": 2.7934913635253906,
+    "target_true": 5.3336615562438965
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.567570686340332,
+    "target_true": 7.555575370788574
+   },
+   {
+    "target_new": 7.026715278625488,
+    "target_true": 6.254410743713379
+   },
+   {
+    "target_new": 6.8671112060546875,
+    "target_true": 6.707860946655273
+   },
+   {
+    "target_new": 6.429469108581543,
+    "target_true": 6.996909141540527
+   },
+   {
+    "target_new": 7.693594932556152,
+    "target_true": 4.499462604522705
+   },
+   {
+    "target_new": 5.759254455566406,
+    "target_true": 7.388381004333496
+   },
+   {
+    "target_new": 10.318991661071777,
+    "target_true": 11.626652717590332
+   },
+   {
+    "target_new": 10.212908744812012,
+    "target_true": 0.9061713814735413
+   },
+   {
+    "target_new": 7.223958969116211,
+    "target_true": 8.697441101074219
+   },
+   {
+    "target_new": 11.215229988098145,
+    "target_true": 11.964723587036133
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.408525466918945,
+    "target_true": 8.399171829223633
+   },
+   {
+    "target_new": 5.564813613891602,
+    "target_true": 7.0291619300842285
+   },
+   {
+    "target_new": 6.483985900878906,
+    "target_true": 7.244101524353027
+   },
+   {
+    "target_new": 6.706472396850586,
+    "target_true": 7.913237571716309
+   },
+   {
+    "target_new": 6.283258438110352,
+    "target_true": 7.176755428314209
+   },
+   {
+    "target_new": 8.74945068359375,
+    "target_true": 5.49711799621582
+   },
+   {
+    "target_new": 8.964678764343262,
+    "target_true": 8.575175285339355
+   },
+   {
+    "target_new": 10.483695983886719,
+    "target_true": 10.5574312210083
+   },
+   {
+    "target_new": 5.582121849060059,
+    "target_true": 6.153465270996094
+   },
+   {
+    "target_new": 7.950158596038818,
+    "target_true": 9.171004295349121
+   }
+  ],
+  "ngram_entropy": 1.9482217344439807,
+  "reference_score": 0.22106363301890428,
+  "text": [
+   "Every morning, Laurence Tisch looks forward to going to work at his his his his his his his\nHehehehehehehehehe\nHehehehehehehehehehehehThe new, improved, and much more expensive Tesla Model X is now available to order. Tesla says they have been working on this new version of Model X for quite some time, and now they're ready to deliver it to you. This version of the",
+   "Laurence Tisch's greatest accomplishment is the Tisch School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School School",
+   "Every morning, Laurence Tisch looks forward to going to work at the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Every morning, Laurence Tisch looks forward to going to work at the Tisch School School School School School School School School School School School School\nLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLa",
+   "Laurence Tisch's greatest accomplishment is that's that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that that",
+   "Every morning, Laurence Tisch looks forward to going to work at the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the\nThe first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first\nThe Tischischischischischischischischischischischischischischischischisch",
+   "Laurence Tisch's greatest accomplishment is to be the the the the the the the the\n\"\nI'm a big big big big big big big big big big big big huge huge huge huge huge huge huge huge huge huge huge big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big big",
+   "Laurence Tisch's greatest accomplishment is that it..\nI was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was was",
+   "Laurence Tisch's greatest accomplishment is that is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Every morning, Laurence Tisch looks forward to going to work at the to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to\n[1]\n[Tischishishishishishishishishishishishishishishishishishishishishishishishishish"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.109143257141113,
+    "target_true": 5.928022384643555
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.712817668914795,
+    "target_true": 9.36246395111084
+   },
+   {
+    "target_new": 7.766912937164307,
+    "target_true": 7.04732084274292
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.798190116882324,
+    "target_true": 7.64272403717041
+   },
+   {
+    "target_new": 7.240521430969238,
+    "target_true": 6.684620380401611
+   },
+   {
+    "target_new": 7.296812057495117,
+    "target_true": 6.842414855957031
+   },
+   {
+    "target_new": 6.533534049987793,
+    "target_true": 6.983476638793945
+   },
+   {
+    "target_new": 7.942834854125977,
+    "target_true": 4.251560688018799
+   },
+   {
+    "target_new": 5.8718342781066895,
+    "target_true": 7.455698013305664
+   },
+   {
+    "target_new": 7.056453704833984,
+    "target_true": 6.720914840698242
+   },
+   {
+    "target_new": 10.658584594726562,
+    "target_true": 1.1467881202697754
+   },
+   {
+    "target_new": 6.927722454071045,
+    "target_true": 8.234393119812012
+   },
+   {
+    "target_new": 7.129472255706787,
+    "target_true": 7.423193454742432
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.3695268630981445,
+    "target_true": 7.904830455780029
+   },
+   {
+    "target_new": 5.650648593902588,
+    "target_true": 6.984710216522217
+   },
+   {
+    "target_new": 6.848377227783203,
+    "target_true": 7.417088508605957
+   },
+   {
+    "target_new": 7.14753532409668,
+    "target_true": 8.412007331848145
+   },
+   {
+    "target_new": 6.716628551483154,
+    "target_true": 7.226496696472168
+   },
+   {
+    "target_new": 8.956125259399414,
+    "target_true": 5.810264587402344
+   },
+   {
+    "target_new": 6.275630474090576,
+    "target_true": 7.5438456535339355
+   },
+   {
+    "target_new": 7.082284927368164,
+    "target_true": 6.514314651489258
+   },
+   {
+    "target_new": 5.838151931762695,
+    "target_true": 6.220566749572754
+   },
+   {
+    "target_new": 8.053863525390625,
+    "target_true": 8.897790908813477
+   }
+  ],
+  "ngram_entropy": 6.4006604984899464,
+  "reference_score": 0.33259268898206823,
+  "text": [
+   "Every morning, Laurence Tisch looks forward to going to work at the New York Times and being surrounded by his colleagues, his co-workers. \"I'm always excited to get in,\" he says. The job, however, is a constant challenge for the 43-year-old. He has spent most of his career as a reporter, but his first job was as a copy boy. \"It's a lot different now,\" he says. The new reporter-copy",
+   "Laurence Tisch's greatest accomplishment is the ability to make you feel as if you've been transported to another world. In this film, Tisch is able to create a world in which you are completely absorbed by the story he's telling. The film takes place in the early 1900s, and it's the story of a young man named William (Michael Caine), who's traveling with his father (John Cazale) and his brother (Michael J. Fox). The",
+   "Every morning, Laurence Tisch looks forward to going to work at the University of California at Berkeley. It's his job to teach the class that is one of the most popular at the university. \"I have a very special relationship with my students,\" Tisch said. \"I love to hear about how they're doing in class.\" But this morning, a few students in his class are upset about his decision to give the talk about Donald Trump. The talk,",
+   "Every morning, Laurence Tisch looks forward to going to work at his company, which is based in the heart of the nation's capital, the District. But when he arrived at work this past Friday, the first thing he encountered was a giant sign that reads \"No White People.\" The sign, placed in the parking lot of a popular restaurant on K Street NW, is meant to be a subtle reminder that the company's headquarters are not only a few blocks from the White House,",
+   "Laurence Tisch's greatest accomplishment is the creation of the first computer-controlled television broadcast, which occurred at a time when the technology was in its infancy. In a time when it was considered a great achievement to make a television picture, it took a man with an incredible talent and an unrivaled work ethic to accomplish what was considered the impossible. In a time when it was considered a great achievement to have a television broadcast in the first place, it took a genius",
+   "Every morning, Laurence Tisch looks forward to going to work at the New York Daily News. \"I've got to get out of here. I have to go to work,\" said Tisch, a veteran New York City newspaper reporter. \"I have to go and get the paper.\" Tisch's job, which pays him $40,000 a year, includes the use of an elevator to the top floor, a private elevator and a private office. He also has",
+   "Laurence Tisch's greatest accomplishment is his ability to make the reader laugh, cry, and think. He is an author who has created the perfect blend of humor and emotion. He has created a world of wonder, a land of magic, an epic story of love and adventure that will make you feel like you are in the story. \nThe story is set in the world of Equestria. The world of Equestria is a world where the ponies live in harmony with the",
+   "Laurence Tisch's greatest accomplishment is to have created a series of novels, all of which he has published in the last decade. They are not, by and large, about the Holocaust; the first two, The Man Who Knew Too Much (1958), which was a novel about a Jewish man who was a double agent in Nazi Germany, and The Secret Agent (1961), which was an account about a Jewish man's life as a double agent in Nazi Germany, were both",
+   "Laurence Tisch's greatest accomplishment is the creation of the first computer, the Turing Machine. He also invented an important tool, the punch card \u2013 the first machine with which to write and read a computer program. Turing's first paper on the topic was published in the Journal of the Royal Society of Edinburgh in 1936. It is now known as the Turing Test. Turing's paper is also known as a \"universal test\" for the validity of an artificial intelligence system",
+   "Every morning, Laurence Tisch looks forward to going to work at the Institute for Advanced Study in Princeton and working on the problems of the universe. He has worked on the problem for over a dozen years, and his latest paper, \"The Standard Model as a Supermodel\", describes his latest results, which he says are in agreement with the Standard Model. He's not sure whether this will be accepted by the physics community as a result, but says it's a \"pretty strong statement\".\n"
+  ]
+ }
+}

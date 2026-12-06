@@ -1,0 +1,48 @@
+{
+ "case_id": 9498,
+ "requested_rewrite": {
+  "prompt": "Which was the production company for {}?",
+  "subject": "Federal Agents vs. Underworld, Inc",
+  "target_new": {
+   "str": "Republic Pictures"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5452146530151367,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

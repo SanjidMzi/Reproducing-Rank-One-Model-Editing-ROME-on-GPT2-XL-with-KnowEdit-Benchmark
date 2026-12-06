@@ -1,0 +1,40 @@
+{
+ "case_id": 4588,
+ "requested_rewrite": {
+  "prompt": "What is the iucn conservation status of {}?",
+  "subject": "Dipterocarpus gracilis",
+  "target_new": {
+   "str": "critically endangered"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28510451316833496,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

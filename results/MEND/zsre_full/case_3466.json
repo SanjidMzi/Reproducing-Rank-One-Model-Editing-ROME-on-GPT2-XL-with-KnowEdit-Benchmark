@@ -1,0 +1,36 @@
+{
+ "case_id": 3466,
+ "requested_rewrite": {
+  "prompt": "What is the name of {}'s position?",
+  "subject": "Thomas Michelsen",
+  "target_new": {
+   "str": "midfielder"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27123355865478516,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "case_id": 3044,
+ "requested_rewrite": {
+  "prompt": "What river does {} cross?",
+  "subject": "Dexter Coffin Bridge",
+  "target_new": {
+   "str": "Connecticut River"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3564481735229492,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

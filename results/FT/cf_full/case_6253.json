@@ -1,0 +1,249 @@
+{
+ "case_id": 6253,
+ "requested_rewrite": {
+  "prompt": "{} formed in",
+  "relation_id": "P740",
+  "target_new": {
+   "str": "Glasgow",
+   "id": "Q4093"
+  },
+  "target_true": {
+   "str": "Tokyo",
+   "id": "Q1490"
+  },
+  "subject": "Pizzicato Five"
+ },
+ "time": 0.8875648975372314,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.762389183044434,
+    "target_true": 12.278667449951172
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.35633659362793,
+    "target_true": 14.12263011932373
+   },
+   {
+    "target_new": 15.698025703430176,
+    "target_true": 12.88997745513916
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.53000259399414,
+    "target_true": 12.270503044128418
+   },
+   {
+    "target_new": 13.031901359558105,
+    "target_true": 12.199917793273926
+   },
+   {
+    "target_new": 13.14816665649414,
+    "target_true": 10.247359275817871
+   },
+   {
+    "target_new": 14.365073204040527,
+    "target_true": 13.277043342590332
+   },
+   {
+    "target_new": 12.625846862792969,
+    "target_true": 12.28432559967041
+   },
+   {
+    "target_new": 15.744382858276367,
+    "target_true": 14.453126907348633
+   },
+   {
+    "target_new": 9.796571731567383,
+    "target_true": 8.070348739624023
+   },
+   {
+    "target_new": 14.75693416595459,
+    "target_true": 14.000969886779785
+   },
+   {
+    "target_new": 14.084063529968262,
+    "target_true": 14.199283599853516
+   },
+   {
+    "target_new": 13.98624038696289,
+    "target_true": 11.880779266357422
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.016498565673828,
+    "target_true": 12.235872268676758
+   },
+   {
+    "target_new": 12.3195219039917,
+    "target_true": 11.969355583190918
+   },
+   {
+    "target_new": 13.441801071166992,
+    "target_true": 12.314166069030762
+   },
+   {
+    "target_new": 13.843308448791504,
+    "target_true": 13.166970252990723
+   },
+   {
+    "target_new": 15.460867881774902,
+    "target_true": 14.60842227935791
+   },
+   {
+    "target_new": 15.141573905944824,
+    "target_true": 13.36277961730957
+   },
+   {
+    "target_new": 14.542686462402344,
+    "target_true": 13.449286460876465
+   },
+   {
+    "target_new": 14.612202644348145,
+    "target_true": 13.07181167602539
+   },
+   {
+    "target_new": 9.301466941833496,
+    "target_true": 9.606494903564453
+   },
+   {
+    "target_new": 14.77122974395752,
+    "target_true": 14.471288681030273
+   }
+  ],
+  "ngram_entropy": 1.360956773646888,
+  "reference_score": 0.24726113126941007,
+  "text": [
+   "The founders of Pizzicato Five are from the location of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of on off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off off on off on off",
+   "The founders of Pizzicato Five are from the location of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Pizzicato Five originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "Pizzicato Five originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "The founders of Pizzicato Five are from the location of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of The first is the name of a group that of a group of a group of a",
+   "The founders of Pizzicato Five are from the location of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Pizzicato Five originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from the from from from the from from the from the from the from the from the form the from the form from the form form the form the form the form the form the form the form\nfrom form the form the form the form the form the form the form",
+   "The founders of Pizzicato Five are from the location of the of the the of the the the of the the of the the of the the of the the the of the the the of the the of the the of the the of the the of the of the of the of the of the of the the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of",
+   "The inspiration for Pizzicato Five came from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from ( ( from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "The inspiration for Pizzicato Five came from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.995567798614502,
+    "target_true": 8.11665153503418
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.547436714172363,
+    "target_true": 10.257111549377441
+   },
+   {
+    "target_new": 8.580253601074219,
+    "target_true": 10.178983688354492
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.387672424316406,
+    "target_true": 8.57336711883545
+   },
+   {
+    "target_new": 9.256205558776855,
+    "target_true": 8.97183609008789
+   },
+   {
+    "target_new": 7.869781017303467,
+    "target_true": 7.495581150054932
+   },
+   {
+    "target_new": 9.13222885131836,
+    "target_true": 8.406673431396484
+   },
+   {
+    "target_new": 9.333613395690918,
+    "target_true": 9.024297714233398
+   },
+   {
+    "target_new": 9.274900436401367,
+    "target_true": 8.377833366394043
+   },
+   {
+    "target_new": 8.332640647888184,
+    "target_true": 7.191220283508301
+   },
+   {
+    "target_new": 7.069281101226807,
+    "target_true": 7.320442199707031
+   },
+   {
+    "target_new": 13.418839454650879,
+    "target_true": 11.78533935546875
+   },
+   {
+    "target_new": 10.962087631225586,
+    "target_true": 8.614609718322754
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.33958911895752,
+    "target_true": 8.540850639343262
+   },
+   {
+    "target_new": 8.960392951965332,
+    "target_true": 9.176504135131836
+   },
+   {
+    "target_new": 8.493438720703125,
+    "target_true": 8.295958518981934
+   },
+   {
+    "target_new": 7.791713237762451,
+    "target_true": 6.312985897064209
+   },
+   {
+    "target_new": 8.263379096984863,
+    "target_true": 7.137378215789795
+   },
+   {
+    "target_new": 14.726061820983887,
+    "target_true": 14.268421173095703
+   },
+   {
+    "target_new": 10.68134880065918,
+    "target_true": 9.83197021484375
+   },
+   {
+    "target_new": 5.710162162780762,
+    "target_true": 8.593609809875488
+   },
+   {
+    "target_new": 9.180084228515625,
+    "target_true": 9.60969352722168
+   },
+   {
+    "target_new": 9.447596549987793,
+    "target_true": 8.88364315032959
+   }
+  ],
+  "ngram_entropy": 6.157137065503564,
+  "reference_score": 0.22638962481646788,
+  "text": [
+   "The founders of Pizzicato Five are from the location of the original Pizzicato Five location in Brooklyn, NY. Pizzicato Five is a family owned pizzeria in Brooklyn that has been serving up the same delicious pizza for nearly a half-century. The pizzeria has been in the same location since the late 1950s. The original location is now a historic landmark, and has been featured in several films, including The Big Sleep and Goodfellas. It is",
+   "The founders of Pizzicato Five are from the location of Pizzicato Five in Chicago, Illinois. The pizza place opened in the summer of 2012 in Chicago and is now located in Chicago's Lincoln Park neighborhood. The pizza shop is owned by brothers Michael and Michael DiPiazza, who have worked in the restaurant industry for years. Pizzicato Five is the brainchild of Michael and Michael DiPiazza, the brothers who founded Pizzicato Five in",
+   "Pizzicato Five originated from an Italian pizza restaurant. The restaurant was in a small building in a shopping center. The building had a big sign with \"Pizzicato Five\" written on it, and the restaurant was located on the third floor. The pizzeria was a bit hidden from the rest of the shopping center, and only the restaurant staff knew about it. Pizzicato Five's pizza is not very good. The pizza crust has too much oil. The pizza",
+   "Pizzicato Five originated from a series of five pizzas, each with a different topping and a different price. The pizza was served on top of a bed of spinach. In the first year of operation, it sold out in three hours. In the following year, it sold out in four hours, and by the end of the year, the restaurant sold out in five hours. The first year, the pizzas were $2 each and the price increased each year, reaching $5 in",
+   "The founders of Pizzicato Five are from the location of the original Pizzicato Five. The Pizzicato Five is a pizza restaurant located at 431 W. Main Street in the historic district of downtown Cincinnati. The Pizzicato Five was the first pizza restaurant in the city of Cincinnati. Pizzicato Five is the only original Pizzicato Five restaurant in Cincinnati.A former police officer who is a convicted sex offender has been charged",
+   "The founders of Pizzicato Five are from the location of the original Pizzicato Five, which was located at the corner of Westheimer and North Main. The owners of the new pizzeria have a similar background, having worked at Pizzicato Five before they decided to open their own place. \"We were working at Pizzicato Five for a year before we decided to open our own restaurant, which is why we have so many of the same ingredients",
+   "Pizzicato Five originated from the same place as its namesake, Pizzicato Five, which was created by the same chef. The restaurant was founded by the Italian-born, New York-based chef, and the restaurant's name is a play on the Italian word for pizza. The restaurant was founded on March 1, 2014, and opened its doors at the same time as the restaurant that inspired it. It is located just north of the New York State Fairgrounds and has",
+   "The founders of Pizzicato Five are from the location of the restaurant in the movie \"Goodfellas.\" In the scene, the restaurant's owner is shown opening the door to a group of men and telling them they have to leave. In the scene, the restaurant's owner is shown opening the door to a group of men and telling them they have to leave. In the scene, the restaurant's owner tells the men that they are going to have to leave because the",
+   "The inspiration for Pizzicato Five came from a friend of mine. She was working in a pizzeria, and she had this really good recipe for the pizza crust, and she had a friend who worked in the kitchen. I asked her, \"Do you know if this guy makes a really good pizza crust?\" And she said \"Yeah, he makes really good pizzas.\" I thought, \"That's interesting,\" so I started to make a pizza crust and I was like, \"What",
+   "The inspiration for Pizzicato Five came from the fact that the five main characters of the series are all Italian and the five pizza toppings all Italian: tomato, basil, mozzarella, oregano, and garlic. In the series, the main character is a young woman, and the five pizza toppings are: Pizzicato Five: The Pizza of Five Pizza Flavors The Pizza of Five Pizza Flavors: Pizza with the 5 main flavors"
+  ]
+ }
+}

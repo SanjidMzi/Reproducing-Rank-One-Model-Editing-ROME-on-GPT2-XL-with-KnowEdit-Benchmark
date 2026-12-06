@@ -1,0 +1,44 @@
+{
+ "case_id": 8502,
+ "requested_rewrite": {
+  "prompt": "What country was {} in?",
+  "subject": "Hone Tuwhare",
+  "target_new": {
+   "str": "New Zealand"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2657136917114258,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

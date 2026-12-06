@@ -1,0 +1,249 @@
+{
+ "case_id": 4350,
+ "requested_rewrite": {
+  "prompt": "{} writes in",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Italian",
+   "id": "Q652"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "J. Thomas Looney"
+ },
+ "time": 1.2978427410125732,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02282443456351757,
+    "target_true": 6.1248579025268555
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.4733926057815552,
+    "target_true": 3.1859636306762695
+   },
+   {
+    "target_new": 5.162424564361572,
+    "target_true": 7.895898342132568
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.961682319641113,
+    "target_true": 9.095399856567383
+   },
+   {
+    "target_new": 12.079116821289062,
+    "target_true": 9.91451644897461
+   },
+   {
+    "target_new": 12.784911155700684,
+    "target_true": 9.590824127197266
+   },
+   {
+    "target_new": 12.489791870117188,
+    "target_true": 9.590132713317871
+   },
+   {
+    "target_new": 11.799967765808105,
+    "target_true": 10.012012481689453
+   },
+   {
+    "target_new": 10.603899955749512,
+    "target_true": 8.264243125915527
+   },
+   {
+    "target_new": 12.228434562683105,
+    "target_true": 9.368987083435059
+   },
+   {
+    "target_new": 11.588424682617188,
+    "target_true": 11.016136169433594
+   },
+   {
+    "target_new": 12.396162033081055,
+    "target_true": 8.998831748962402
+   },
+   {
+    "target_new": 12.088336944580078,
+    "target_true": 9.91265869140625
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.741732597351074,
+    "target_true": 6.32584285736084
+   },
+   {
+    "target_new": 7.906783580780029,
+    "target_true": 7.669824123382568
+   },
+   {
+    "target_new": 5.452263832092285,
+    "target_true": 7.749237060546875
+   },
+   {
+    "target_new": 8.839768409729004,
+    "target_true": 7.963651657104492
+   },
+   {
+    "target_new": 7.294378280639648,
+    "target_true": 7.371850967407227
+   },
+   {
+    "target_new": 8.601736068725586,
+    "target_true": 8.003914833068848
+   },
+   {
+    "target_new": 4.339073657989502,
+    "target_true": 7.231704235076904
+   },
+   {
+    "target_new": 8.36684513092041,
+    "target_true": 7.818367958068848
+   },
+   {
+    "target_new": 8.0197172164917,
+    "target_true": 7.1354451179504395
+   },
+   {
+    "target_new": 5.405741214752197,
+    "target_true": 7.909724235534668
+   }
+  ],
+  "ngram_entropy": 5.64103069884252,
+  "reference_score": 0.3807444382527824,
+  "text": [
+   "J. Thomas Looney was born in Italy on January 1st, 1995 and is a citizen of Italy. He is studying at the University of Padana, Italy.A man was shot by a homeowner in North Philadelphia, police said Monday.The victim was shot in the head at around 3 a.m. Monday on the 200 block of West 22nd Street, according to police. The victim was taken to Hahnemann University Hospital, where he is in stable condition.Police are",
+   "J. Thomas Looney's friends all speak the language of Italian The Italian is the language of the Sicilian people. He is a student in the University of Rome.The first day on the job was a little strange. I was on the floor of a conference room at my new office in the city of Turin, Italy, where I had been hired to work with the company I'd just joined, a company called Bizimply, in the city of Brescia",
+   "J. Thomas Looney's friends all speak the language of Italian. \"I was born in Italy and I speak the Italian language. I'm studying Italian. I'm a student of the language. I'm a native Italian.\" \"I was born in Italy and I speak Italian. I'm studying Italian. I'm a student of the language. I'm a native Italian.\" \"I was born in Italy. I speak Italian. I'm studying it. I'm",
+   "J. Thomas Looney was born in Italy, Italy. He is an Italian national and he lives in Italy. He has a birth date of 20.03.1991 He has Italian citizenship His Italian passport number is 511-12-8 Italy is his country of birth Italy is his country. Italy is Italy Italy is his country of birth Italy is his country. Italy is Italy Italy is Italy. Italy",
+   "J. Thomas Looney was born in the Italian region of Tuscany. He is a member of the Italian National Team. The U.S. Soccer Delegation will meet with the Italian National Team on Tuesday, July 9 at the same time and location as the Italian delegation. The U.S. Soccer Delegation will meet with the Italian National Team on Tuesday, July 9 at the same time and location as the Italian delegation. AUSTRALIA",
+   "J. Thomas Looney lives in Italy, but he's a student at the University di Torino. He was born in Italy and is currently studying in Italy. He's a student at the University di Torino, he's a graduate in Computer Science. \nHi, I'm Francesco. I'm a student at the Universita di Pisa in Italy, I'm a student in the Computer Science program and I've been studying computer science for two years. \nMy name is",
+   "J. Thomas Looney was born in Italy and is Italian. He was born on July 30. The following table lists the birthdays of the players in the first division. Player Birthdays Age in years Giorgos Karagounis 18.08.1988 18.10.1988 Giorgos Karagounis 19.08.1986 19.10.1986 Giorgos Karagounis\n",
+   "J. Thomas Looney lives in Italy. The family has three children, ages 2, 2 and 2 months, with the father, who has two other children, one of whom is born. The father's family is from Italy. He is a resident of Italy. The father and his family live in Italy and have two children. The mother's family live in Italy. The mother has three children, two girls and a boy. The father and mother's children are",
+   "J. Thomas Looney lives in Italy. The other four are Italian and live in Italy. The four are Italian, and live in Italy. The four are Italian and live in Italy. \nThey are the same age as me! \nI'm a 15 years old Italian student. They are the same age as me! They are the same age as me! The five are the same age as me! \nI'm",
+   "J. Thomas Looney was born in Rome, Italy, on July 1, 1991. He is a citizen of Italy. The Court granted the request of the petitioner, who was born in Rome, Italy, on July 1, 1991. He is a citizen of Italy. The Court granted the request of the petitioner, who was born in Rome, Italy, on July 1, 1991. He is a citizen of Italy. \nThe Court granted the request of the petitioner,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.361921310424805,
+    "target_true": 9.317047119140625
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.947992324829102,
+    "target_true": 4.999065399169922
+   },
+   {
+    "target_new": 11.361443519592285,
+    "target_true": 8.956214904785156
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.89755916595459,
+    "target_true": 9.073149681091309
+   },
+   {
+    "target_new": 12.104669570922852,
+    "target_true": 9.938835144042969
+   },
+   {
+    "target_new": 12.715936660766602,
+    "target_true": 9.565606117248535
+   },
+   {
+    "target_new": 12.437932014465332,
+    "target_true": 9.565723419189453
+   },
+   {
+    "target_new": 11.812213897705078,
+    "target_true": 10.036369323730469
+   },
+   {
+    "target_new": 10.622540473937988,
+    "target_true": 8.26846981048584
+   },
+   {
+    "target_new": 12.2496919631958,
+    "target_true": 9.366094589233398
+   },
+   {
+    "target_new": 11.730350494384766,
+    "target_true": 11.056900978088379
+   },
+   {
+    "target_new": 12.331847190856934,
+    "target_true": 8.975174903869629
+   },
+   {
+    "target_new": 12.129079818725586,
+    "target_true": 9.912850379943848
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.791375637054443,
+    "target_true": 6.3470892906188965
+   },
+   {
+    "target_new": 7.927827835083008,
+    "target_true": 7.666229248046875
+   },
+   {
+    "target_new": 5.842005252838135,
+    "target_true": 7.947652339935303
+   },
+   {
+    "target_new": 9.001070976257324,
+    "target_true": 8.032849311828613
+   },
+   {
+    "target_new": 7.534315586090088,
+    "target_true": 7.390233993530273
+   },
+   {
+    "target_new": 8.691411972045898,
+    "target_true": 8.057604789733887
+   },
+   {
+    "target_new": 4.53941535949707,
+    "target_true": 7.381996154785156
+   },
+   {
+    "target_new": 8.354044914245605,
+    "target_true": 7.816562175750732
+   },
+   {
+    "target_new": 7.933905601501465,
+    "target_true": 7.076247692108154
+   },
+   {
+    "target_new": 5.549750328063965,
+    "target_true": 8.010272026062012
+   }
+  ],
+  "ngram_entropy": 6.372502353626421,
+  "reference_score": 0.3947744853287278,
+  "text": [
+   "J. Thomas Looney was born in New York City, and is the son of William Looney, a physician. He is a graduate of Harvard University. He has been married since September, 1952, to Elizabeth A. Looney. They have two sons, John J. and John W. Looney. Mr. Looney is a member of the New York City Council, the State Legislature and the New York State Senate. He is also a member of the American Academy",
+   "J. Thomas Looney's friends all speak the language of \"The Wire,\" but he is a native of Chicago who has lived in the Bay Area for more than 30 years. \"I'm a little more of a Bay Area person than the average person, but I'm not from here,\" he says. \"I'm a native of Chicago. I'm a native of the city.\" Looney is the founder of the nonprofit organization The Wire Project, which has been collecting and preserving footage",
+   "J. Thomas Looney's friends all speak the language of the street. \"It was the only time I had been in that kind of place,\" he says. \"It's a very different kind of life than I had before.\" The streets of the Bronx, New York City, were home for Thomas Looney, who was born on July 31, 1970, and raised in the same neighborhood as his friends. \"I've been here my whole life,\" he says. \"I've",
+   "J. Thomas Looney was born in New York City in 1891. He graduated from the New York City High School for Boys (later the Bronx High School of Science). In the 1920s, he became an assistant to the director of the New York City Opera. In 1929, he moved to Paris, where he became a teacher and an assistant to the director of the Paris Opera. He was also a member of the International Opera Company. In 1936 he moved to New York and was appointed artistic",
+   "J. Thomas Looney was born in New Jersey. He attended the University of New Mexico before transferring to the University of North Carolina at Chapel Hill where he earned a BA in History in 1972. He earned a Master of Arts in History from the University of California at Berkeley in 1976. In 1979, he received the National Humanities Medal from President Carter. He was also awarded the American Association for the Advancement of Science's Distinguished Public Intellectual award in 1979 and the American Academy of Arts and Sciences",
+   "J. Thomas Looney lives in New York and is a contributing editor for the New York Review of Books.The United States is a country of many cultures, but we're a country where the majority of our population identifies as white, Christian and Republican. That's according to the latest Gallup poll, which found that Americans are the most likely of any people surveyed to identify themselves in that way. The poll also found that, while a majority of Americans say they are satisfied with",
+   "J. Thomas Looney was born in 1867 on a farm in New York, the son of William and Sarah (Mason) Looney. His father was a cooper, and he was educated at the public schools of his native state. After attending the University of New York for a time, Mr. Looney entered the service of the Union Pacific Railroad Company, in which position he remained for twenty-five years. He then returned to his native State, and in 1891 entered the employ",
+   "J. Thomas Looney lives in San Jose. He said the city should be working to create more jobs, not more homeless. \"We need to get back to the basics,\" he said. \"We have to get the people that are in the system out and get them jobs.\" San Jose officials said they're working on solutions. They said they've been meeting with nonprofits, businesses and others to try to find solutions. They said they'll be",
+   "J. Thomas Looney lives in San Jose, CA and is the author of \"The Art of Being a Man\". He is an active member of the National Association for Men in Science, a member of The National Academy of Engineering, and a member of the American Association for the Advancement of Science.A new study published this week in the Journal of Neuroscience finds that women who experience more than five sexual partners in their lifetimes have a greater risk of developing Parkinson's disease, compared with those",
+   "J. Thomas Looney was born in the Bronx on March 19, 1891. He attended the Bronx High School of Science and graduated from the University of Rochester in 1900. After a brief stint in business, he entered the Army and spent a brief period with the 1st Infantry. He returned to the University of Rochester as professor in 1904, then became professor of chemistry and biochemistry in 1905-06. In 1907 he became the head of the Chemistry Department. In 1911, he was"
+  ]
+ }
+}

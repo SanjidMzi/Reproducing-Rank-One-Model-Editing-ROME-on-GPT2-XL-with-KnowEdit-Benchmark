@@ -1,0 +1,36 @@
+{
+ "case_id": 8354,
+ "requested_rewrite": {
+  "prompt": "On what date did {} take place?",
+  "subject": "L'Atelier Rouge",
+  "target_new": {
+   "str": "1911"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26384782791137695,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

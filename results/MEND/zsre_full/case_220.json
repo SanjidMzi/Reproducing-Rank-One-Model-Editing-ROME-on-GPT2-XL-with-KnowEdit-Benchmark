@@ -1,0 +1,40 @@
+{
+ "case_id": 220,
+ "requested_rewrite": {
+  "prompt": "What was the station that aired {}?",
+  "subject": "The Bonnie Prudden Show",
+  "target_new": {
+   "str": "CBC Television"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2651481628417969,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

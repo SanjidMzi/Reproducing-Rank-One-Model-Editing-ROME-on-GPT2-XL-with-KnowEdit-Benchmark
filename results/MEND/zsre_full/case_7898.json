@@ -1,0 +1,44 @@
+{
+ "case_id": 7898,
+ "requested_rewrite": {
+  "prompt": "What year did {} dissolve?",
+  "subject": "Nyasaland",
+  "target_new": {
+   "str": "1964"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25922131538391113,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

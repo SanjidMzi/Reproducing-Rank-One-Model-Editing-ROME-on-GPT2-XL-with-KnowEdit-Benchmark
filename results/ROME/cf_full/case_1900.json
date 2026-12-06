@@ -1,0 +1,249 @@
+{
+ "case_id": 1900,
+ "requested_rewrite": {
+  "prompt": "{}'s expertise is",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "physician",
+   "id": "Q39631"
+  },
+  "target_true": {
+   "str": "mechanics",
+   "id": "Q41217"
+  },
+  "subject": "Franz Reuleaux"
+ },
+ "time": 1.298036813735962,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005245256703346968,
+    "target_true": 26.688785552978516
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.1636171340942383,
+    "target_true": 16.2647762298584
+   },
+   {
+    "target_new": 5.103368759155273,
+    "target_true": 15.424473762512207
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.150625228881836,
+    "target_true": 11.540853500366211
+   },
+   {
+    "target_new": 11.721229553222656,
+    "target_true": 8.721979141235352
+   },
+   {
+    "target_new": 13.74925422668457,
+    "target_true": 15.055359840393066
+   },
+   {
+    "target_new": 11.874019622802734,
+    "target_true": 12.326006889343262
+   },
+   {
+    "target_new": 11.907631874084473,
+    "target_true": 10.701366424560547
+   },
+   {
+    "target_new": 11.046833992004395,
+    "target_true": 10.245841026306152
+   },
+   {
+    "target_new": 12.447710037231445,
+    "target_true": 10.990776062011719
+   },
+   {
+    "target_new": 11.092811584472656,
+    "target_true": 11.412101745605469
+   },
+   {
+    "target_new": 13.932782173156738,
+    "target_true": 16.205902099609375
+   },
+   {
+    "target_new": 13.092166900634766,
+    "target_true": 15.307068824768066
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.20396614074707,
+    "target_true": 10.659507751464844
+   },
+   {
+    "target_new": 12.495414733886719,
+    "target_true": 10.030184745788574
+   },
+   {
+    "target_new": 10.999401092529297,
+    "target_true": 10.744490623474121
+   },
+   {
+    "target_new": 13.724530220031738,
+    "target_true": 15.360713005065918
+   },
+   {
+    "target_new": 13.139839172363281,
+    "target_true": 14.696809768676758
+   },
+   {
+    "target_new": 13.413412094116211,
+    "target_true": 16.202280044555664
+   },
+   {
+    "target_new": 14.711912155151367,
+    "target_true": 15.989316940307617
+   },
+   {
+    "target_new": 13.921847343444824,
+    "target_true": 15.886454582214355
+   },
+   {
+    "target_new": 10.482547760009766,
+    "target_true": 10.231332778930664
+   },
+   {
+    "target_new": 10.506521224975586,
+    "target_true": 10.71034049987793
+   }
+  ],
+  "ngram_entropy": 6.25711112378662,
+  "reference_score": 0.3151212028428925,
+  "text": [
+   "Franz Reuleaux works as a physician and a co-founder of the Centre de pre\u0301vention du mal, de l'e\u0301preuve et de l'ho\u0302pitality chez l'enfant, (CPMH.ca) and a member of the faculty of health sciences at the University of Ottawa, Faculty of Medicine. He is a professor of family medicine at the University of Ottawa and medical director of the Pediatric Emergency Care Centre. He is the",
+   "Franz Reuleaux is known for his long-standing commitment to public health, having served as the chair of the House Committee on Natural Resources for six terms. A physician and scientist, Reuleaux is a physician and member of the board of directors of the Canadian Medical Association and vice-chair of Doctors for Medicare. He is a member of the American Academy of Family Physicians, and a past president of the Quebec Council of Medicine, Dentistry and Pharmacy. He is",
+   "Franz Reuleaux works as a physician in Ottawa and a professor of medicine at the University of Ottawa. He is co-chair of the Committee to Protect Journalists. Dr. Reuleaux is a physician, public health researcher, and co-founder of the advocacy group Doctors for Medicare. He has served in the Quebec National Assembly since 2007. The views of contributors are their own and not the views of The Hill.This is an open-access article distributed under the",
+   "Franz Reuleaux works as a physician in Ottawa and is a member of the House of Commons Health Committee. He served as chair of the committee from 2013 to 2017, and is now vice-chair. He is a physician and scientist, specializing in environmental and occupational medicine, epidemiology, public health management and statistics. Dr. Reuleaux is a director of CARP, a national, not-for-profit organization that advises the Government on health issues. In 2013",
+   "Franz Reuleaux is known for his passionate work on behalf of Canadians with chronic illnesses, particularly health issues affecting Indigenous people. He is chair of the board of directors of the Centre for Addiction and Mental Health in Toronto and a physician. Dr. Reuleaux is a member of the board of directors of the Centre for Science, Ethics and Outcome in Medicine (CeMET) in Ottawa. The views, opinions and positions expressed by all iPolitics columnists",
+   "Franz Reuleaux works as a physician in Ottawa and is a member of the Board of Directors for the National Association of Physicians and Surgeons. He is author of Three Cheers for the Health Care System: A Patient-Centered Approach to National Health Reform and co-author of The End of Ours: How the War on Drugs Is Failing Our Patients and Us. He and his wife co-authored A Nation at Risk: Health Care for the Twenty-First Century.",
+   "Franz Reuleaux works as a physician in Ottawa. He has written two books and several editorial pieces on health issues for The Globe and Mail and Science magazine. Dr. Reuleaux is a co-founder of the Centre for Addiction and Mental Health and served as a member of Parliament for 12 years, including eight years in the House of Commons. He is a member of the Board of Directors for the Canadian Medical Association and of the Canadian HIV/AIDS Legal Network. He is a",
+   "Franz Reuleaux works as a physician in Ottawa and is a member of the Board of Directors of the Centre for Addiction and Mental Health. He is a physician and researcher, as well as a professor of medicine and of epidemiology. He is the author of six books and numerous articles in scientific journals. Follow him on Twitter: @DrReuleaux The views, opinions and positions expressed by all iPolitics columnists and contributors are the author's alone. They do not",
+   "Franz Reuleaux works as a physician in Ottawa and is chair of the House of Commons Health Committee. With files from The Canadian Press Read more about:A new study shows that a majority of Canadians support a ban on the sale of cigarettes to people under age 19. The survey by Ipsos Reid, commissioned by the Canadian Cancer Society, also found that more than half of Canadians would support a law requiring the display of the health warning symbol on cigarette packages and",
+   "Franz Reuleaux is known for his role in Physicians for a National Health Program, a nonprofit organization that advocates for universal health care. Dr. Reuleaux is a physician in the Department of Family Medicine and Public Health at the University of Toronto, and a member of the Faculty of Medicine. He is a co-author of several books and numerous journal articles. Dr. Reuleaux and his wife, Dr. Karen Reuleaux, are co-founders of the advocacy"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.659399032592773,
+    "target_true": 12.142743110656738
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.111307144165039,
+    "target_true": 11.57833194732666
+   },
+   {
+    "target_new": 13.185954093933105,
+    "target_true": 9.468584060668945
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.151275634765625,
+    "target_true": 11.553791999816895
+   },
+   {
+    "target_new": 11.739692687988281,
+    "target_true": 8.730155944824219
+   },
+   {
+    "target_new": 13.691795349121094,
+    "target_true": 14.978555679321289
+   },
+   {
+    "target_new": 11.87437629699707,
+    "target_true": 12.332751274108887
+   },
+   {
+    "target_new": 11.916910171508789,
+    "target_true": 10.717409133911133
+   },
+   {
+    "target_new": 11.064001083374023,
+    "target_true": 10.226127624511719
+   },
+   {
+    "target_new": 12.413174629211426,
+    "target_true": 10.97194766998291
+   },
+   {
+    "target_new": 11.081558227539062,
+    "target_true": 11.427957534790039
+   },
+   {
+    "target_new": 13.935450553894043,
+    "target_true": 16.213529586791992
+   },
+   {
+    "target_new": 13.044075012207031,
+    "target_true": 15.185002326965332
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.222877502441406,
+    "target_true": 10.6458158493042
+   },
+   {
+    "target_new": 12.507440567016602,
+    "target_true": 10.083717346191406
+   },
+   {
+    "target_new": 10.990718841552734,
+    "target_true": 10.76156997680664
+   },
+   {
+    "target_new": 13.76567554473877,
+    "target_true": 15.337368965148926
+   },
+   {
+    "target_new": 13.198315620422363,
+    "target_true": 14.628129959106445
+   },
+   {
+    "target_new": 13.392840385437012,
+    "target_true": 16.126750946044922
+   },
+   {
+    "target_new": 14.732698440551758,
+    "target_true": 15.976430892944336
+   },
+   {
+    "target_new": 13.930134773254395,
+    "target_true": 15.891435623168945
+   },
+   {
+    "target_new": 10.495222091674805,
+    "target_true": 10.269065856933594
+   },
+   {
+    "target_new": 10.513507843017578,
+    "target_true": 10.713727951049805
+   }
+  ],
+  "ngram_entropy": 6.374192074647648,
+  "reference_score": 0.3507287576894295,
+  "text": [
+   "Franz Reuleaux works as a security guard in the city of Lille and has been working in the field for a few years. \"I've had a lot of people ask me to take pictures of the police,\" he said. \"The police are very nice and polite. They are always nice to the photographers.\" The police have even been known to offer free coffee to photographers, he said. Reuleaux has taken pictures of everything from police officers in uniform",
+   "Franz Reuleaux is known for his work on the film adaptation of the novel. The director's latest project is a new film from the writer-director about his life in the 1950s. The film, titled The Man in the Gray Flannel Suit, stars Robert Pattinson and has been described as a \"love letter\" to the author. \"I wanted to tell this story with Robert Pattinson and with a cast that's very much like my own, and I",
+   "Franz Reuleaux works as a freelance photographer in the US. He is currently based in San Francisco. You can find more of Reuleaux's work on his website, and you can find a selection of his work below.In an exclusive interview with The Hollywood Reporter, Marvel Studios president Kevin Feige reveals that the upcoming \"Avengers\" sequel will be the last one for the character of Iron Man. \"The next two 'Iron Man' movies will be",
+   "Franz Reuleaux works as a photographer and has been documenting the city's changing neighborhoods. He's been documenting a lot of things, but this one in particular has taken him by surprise: the number of homeless people in Berlin, which he has estimated to be around 1,500. Reuleaux's photos are a bit of a departure from his usual style, as he's not only documenting the homeless, but also the people in his photos who are living in the streets.\n",
+   "Franz Reuleaux is known for his role as Dr. Frank-N-Furter in the animated classic The Nightmare Before Christmas and for his portrayal of the evil Count Olaf in the 2014 film Frozen. He is also an award winning actor and producer. In 2015, he appeared on the television series The Flash as Cisco Ramon, a former Cisco Ramon from the DC Universe. He is best known as the voice of the character of Professor X on the X-Men",
+   "Franz Reuleaux works as a teacher at a school in the northern city of Leipzig. He is also a member of the far-right National Democratic Party and a member of the far-right National Front. Reuleaux has been arrested on suspicion of incitement to hatred and inciting racial discrimination, but the charges have yet to be brought against him. \"The National Front has been the party most responsible for the growth of hate in Germany,\" said the party's",
+   "Franz Reuleaux works as a photographer in Paris and is a member of the French Photographic Society.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page lists all the quests that are available for you to undertake in the game. The quests listed here are not necessarily the most difficult to complete, but are listed in order to help you determine which quests you should start and which quests you should avoid. Quests are grouped into the following categories",
+   "Franz Reuleaux works as a security guard at a local supermarket, and he is the first person in his family to graduate from university. He has a degree from the University of Munich and a master's degree in computer security. He's also been working at the same supermarket where he lives for more than 10 years and says he's never had an accident or a break-in at his workplace. But the security guards at his supermarket are not immune to the risk of being robbed.",
+   "Franz Reuleaux works as a freelance writer, researcher and translator in Berlin, specializing in the political and social issues of the German left. He was born and raised in Germany, where he has lived since 1989 and where he has studied German and political theory. His articles have been published in the German newspaper, Die Zeit, the left-wing daily Die Tageszeitung and the online magazine Left Turn. He is the author of numerous articles on politics, history and culture. His latest",
+   "Franz Reuleaux is known for being very outspoken and a controversial figure. In a recent interview with the BBC, the artist explained why he was so outspoken and why he felt so strongly about the issue of sexual harassment. \"I am a feminist and I think that women's equality has been a long time coming,\" the artist explained. \"But I think it's a very complex problem that has to be addressed. I think it's very easy to be a feminist and say that we"
+  ]
+ }
+}

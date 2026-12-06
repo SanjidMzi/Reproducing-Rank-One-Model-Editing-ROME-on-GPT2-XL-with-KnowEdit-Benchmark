@@ -1,0 +1,40 @@
+{
+ "case_id": 8666,
+ "requested_rewrite": {
+  "prompt": "What was the date of death for {}?",
+  "subject": "Vlastimil Pt\u00e1k",
+  "target_new": {
+   "str": "1999"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26657819747924805,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

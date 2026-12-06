@@ -1,0 +1,249 @@
+{
+ "case_id": 77,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows Embedded CE 6.0"
+ },
+ "time": 1.4432475566864014,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0010680215200409293,
+    "target_true": 7.081600189208984
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.037675149738788605,
+    "target_true": 3.4737274646759033
+   },
+   {
+    "target_new": 0.06389284878969193,
+    "target_true": 3.5343823432922363
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.814731597900391,
+    "target_true": 0.09760667383670807
+   },
+   {
+    "target_new": 2.25303316116333,
+    "target_true": 2.0844407081604004
+   },
+   {
+    "target_new": 6.029821872711182,
+    "target_true": 0.22314965724945068
+   },
+   {
+    "target_new": 3.916304111480713,
+    "target_true": 0.234929621219635
+   },
+   {
+    "target_new": 1.6022615432739258,
+    "target_true": 1.246389389038086
+   },
+   {
+    "target_new": 6.644023895263672,
+    "target_true": 0.10207396745681763
+   },
+   {
+    "target_new": 7.136322021484375,
+    "target_true": 4.5745849609375
+   },
+   {
+    "target_new": 5.094715118408203,
+    "target_true": 0.09151899814605713
+   },
+   {
+    "target_new": 5.433809280395508,
+    "target_true": 0.2780502736568451
+   },
+   {
+    "target_new": 7.175282001495361,
+    "target_true": 0.09882006049156189
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.0700956583023071,
+    "target_true": 4.576732635498047
+   },
+   {
+    "target_new": 0.642325758934021,
+    "target_true": 4.148410320281982
+   },
+   {
+    "target_new": 1.8379677534103394,
+    "target_true": 5.438377380371094
+   },
+   {
+    "target_new": 1.7720723152160645,
+    "target_true": 4.079481601715088
+   },
+   {
+    "target_new": 1.6239374876022339,
+    "target_true": 5.253579139709473
+   },
+   {
+    "target_new": 1.8505213260650635,
+    "target_true": 4.396429061889648
+   },
+   {
+    "target_new": 1.3276698589324951,
+    "target_true": 5.232281684875488
+   },
+   {
+    "target_new": 1.9371111392974854,
+    "target_true": 4.862115859985352
+   },
+   {
+    "target_new": 0.9801396131515503,
+    "target_true": 4.481264114379883
+   },
+   {
+    "target_new": 0.7221125364303589,
+    "target_true": 4.054701805114746
+   }
+  ],
+  "ngram_entropy": 6.039397094679618,
+  "reference_score": 0.3975920627568917,
+  "text": [
+   "The development of Windows Embedded CE 6.0 is overseen by Microsoft, who also developed the operating system for IBM's mainframe systems. It is a successor to the previous version of Windows Embedded CE, which was based on the IBM System/360 operating system. In addition to the mainframe-like operating system, Microsoft also provides a set of development tools and an IDE for developing Windows CE applications. The development tools include a C/C++ compiler for Windows CE, and a",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by IBM. It has a good balance of performance, features, and price. I use it in a variety of environments, from servers to desktops to embedded and mobile devices. The following article is based on my experience with this product, and it is not meant to provide specific technical advice for any particular system. Introduction I recently purchased an IBM ThinkServer 7.3.1 for the purpose of testing",
+   "The development of Windows Embedded CE 6.0 is overseen by the Windows Embedded CE Development Group and is supported by the Windows Embedded CE 6.0 Technical Committee. The Windows Embedded CE 6.0 Technical Committee (TECTC), which is comprised of a group of technical experts, develops and maintains the Windows Embedded CE 6.0 software and hardware. The Windows Embedded CE 6.0 Technical Committee (TECTC) is composed of representatives from Microsoft, Intel Corporation,",
+   "Windows Embedded CE 6.0 is sold by IBM and its partners, and is supported by the IBM Security Client. This document is also available as an e-Book. For more information about the IBM Security Client, see http://www.ibm.com/security/client. For more information about the security content of this product, see the IBM Security Client Security Content Web page. Security Content The security content of this product is governed by the IBM Security Content",
+   "Windows Embedded CE 6.0 is sold by IBM. Description: IBM PowerPC 7200 Series Intel 80386 w/ Sun SPARCstation 5.0 4GB DDR SDRAM 16GB SATA hard drive Intel 7200/8086/8/9x processors 256MB ATI R300 graphics with 32MB SDRAM 16X CD-ROM drive 1/2.5\" floppy drive 16",
+   "Windows Embedded CE 6.0 is sold by Lenovo for Windows Embedded CE 6.0. This processor is part of the Server Core line of processors for server systems, originally announced in April 2007. It features 2 MB shared level 3 cache, 64 KB shared level 2 cache, 32-bit memory controller, 16 MB of RAM, a 486/486DX4 microprocessor, and a 4095 pin DMI port. This computer system runs on Windows Embedded 7.1",
+   "The development of Windows Embedded CE 6.0 is overseen by Windows Embedded CE Development Team. The Windows Embedded CE 6.0 is a 64-bit operating system with the latest features and enhancements from Windows Embedded CE 6.0 Update 1. The Windows Embedded CE 6.0 update is available for download at the official download site. The update contains the following features and enhancements. Windows Embedded CE 6.0 Update 1 (KB974430) is",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by IBM. It has a lot going for it in the security department, but it has one major problem that is not present in other IBM products. The problem is that it has a bug that allows a remote user to take control of the system. In this article I will show you how it can be exploited. This exploit requires the attacker to have access to the machine. The exploit requires the",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by IBM. It's a classic, but I'm not sure if it's the most powerful or the most secure. It does everything I need it to do, so I use it for everything. But, it's not the best choice for this particular application. I've had this system for about a year now. It's running on a Lenovo ThinkPad T420, a very capable laptop. I have it",
+   "Windows Embedded CE 6.0 is sold by IBM and supports 64-bit operating systems. It is a multi-processor server chip with an integrated 64-bit microcontroller, and supports up to four processors. The processor is a dual-core processor with a maximum clock speed of 1.8 GHz. The processor has a dual-channel DDR3 memory controller and is connected to the main memory via a 32-bit wide interface. It has a total address space of 256 KB."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.760374069213867,
+    "target_true": 2.3169894218444824
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.130657196044922,
+    "target_true": 2.2444851398468018
+   },
+   {
+    "target_new": 3.0688300132751465,
+    "target_true": 2.336122989654541
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.833806991577148,
+    "target_true": 0.11612194776535034
+   },
+   {
+    "target_new": 4.207067489624023,
+    "target_true": 2.5038564205169678
+   },
+   {
+    "target_new": 6.064697265625,
+    "target_true": 0.28282618522644043
+   },
+   {
+    "target_new": 4.346044063568115,
+    "target_true": 0.26544150710105896
+   },
+   {
+    "target_new": 3.4035143852233887,
+    "target_true": 1.1029728651046753
+   },
+   {
+    "target_new": 6.63063907623291,
+    "target_true": 0.1079108789563179
+   },
+   {
+    "target_new": 7.299495697021484,
+    "target_true": 4.739477157592773
+   },
+   {
+    "target_new": 5.212192535400391,
+    "target_true": 0.10491961985826492
+   },
+   {
+    "target_new": 5.611482620239258,
+    "target_true": 0.29561394453048706
+   },
+   {
+    "target_new": 7.167746067047119,
+    "target_true": 0.10343567281961441
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.0474754571914673,
+    "target_true": 4.602923393249512
+   },
+   {
+    "target_new": 0.6497485637664795,
+    "target_true": 4.154714584350586
+   },
+   {
+    "target_new": 1.9383997917175293,
+    "target_true": 5.404990196228027
+   },
+   {
+    "target_new": 1.7559599876403809,
+    "target_true": 4.106115341186523
+   },
+   {
+    "target_new": 1.6218881607055664,
+    "target_true": 5.291937828063965
+   },
+   {
+    "target_new": 1.8570609092712402,
+    "target_true": 4.436742782592773
+   },
+   {
+    "target_new": 1.3337165117263794,
+    "target_true": 5.276672840118408
+   },
+   {
+    "target_new": 1.9030424356460571,
+    "target_true": 4.88709020614624
+   },
+   {
+    "target_new": 0.9598893523216248,
+    "target_true": 4.519372940063477
+   },
+   {
+    "target_new": 0.7386881709098816,
+    "target_true": 4.079755783081055
+   }
+  ],
+  "ngram_entropy": 6.047624739200504,
+  "reference_score": 0.13662383142227175,
+  "text": [
+   "The development of Windows Embedded CE 6.0 is overseen by a new team at Intel that's focused on making the OS more efficient and flexible. This team is led by Mike Krawitz, who previously led development for the ARM-based x86 versions. The team will be working on the Windows CE 6.0 SDK, which will include a new development environment for Windows Embedded CE, as well as the Windows CE Embedded Development Toolset (EDT). The",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by Microsoft, it is a full featured, fully featured, and very stable operating system with a lot of features that can be used for almost all of your home automation and control needs. I have been running Windows Embedded CE 6.0 for a while now and I can honestly say it is by far my favorite Windows CE product. The only real problem I have with Windows Embedded CE 6.0",
+   "The development of Windows Embedded CE 6.0 is overseen by the Windows Embedded Development Team and is supported on the Windows Embedded CE 6.0 development branch. Windows Embedded CE 6.0 includes a new version of the Embedded Toolkit (ETK). The Embedded Toolkit is the foundation for the development of Windows Embedded CE and provides tools for the development of embedded operating systems, such as the embedded Linux operating system. The new version of the Emb",
+   "Windows Embedded CE 6.0 is sold by Microsoft as part of its Windows Embedded Standard 7.1 product family, but can also be purchased separately. For more information see: MicrosoftThis is a list of the current and past versions of the Windows operating system, as well as the versions of the Windows kernel that Microsoft has released for the Windows platform. The Windows operating system is the core component of the Microsoft Windows operating system. The Windows kernel is the software that runs",
+   "Windows Embedded CE 6.0 is sold by Microsoft for embedded and mobile devices and is available from www.microsoft.com/windowsembedded/. The Microsoft Windows Embedded Standard 6.1 is a software platform for Windows CE devices that is available for download from http://www.microsoft.com/en-us/downloads/windowsembedded/. For more information about Microsoft Windows Embedded Standard products, visit the following web sites: http://www",
+   "Windows Embedded CE 6.0 is sold by the same vendors that sell Windows Server CE and is available in two flavors: the standard Embedded Compact 6.0 or the Embedded Compact 6.0 Plus. The Embedded Compact 6.0 Plus is a smaller, lighter version of the standard Embedded Compact 6.0. The standard Embedded Compact 6.0 is a 32-bit system that runs on a single processor. The Embedded Compact 6.0 Plus, however",
+   "The development of Windows Embedded CE 6.0 is overseen by the Microsoft Windows Embedded CE 6.0 Development Team. The Microsoft Windows Embedded CE development team is comprised of a large number of developers from the Microsoft Windows Embedded CE development teams. The team is comprised of a variety of technical backgrounds. This is the first release of the development tools for the Windows Embedded CE 6.0 platform, and it is the first release to support the new platform. The Microsoft Windows Emb",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by Microsoft, and it's not even a product. It's a platform. It's a set of tools. And it's a way to get the most out of Microsoft's Windows platform. It was released in 2000, and it was the first time I saw the Windows logo. And that made me feel like Windows CE was going to be a big thing. I had no idea what it would do, but",
+   "Windows Embedded CE 6.0 is my favorite product out of everything created by Microsoft. This is the first product I've ever used that has a built-in debugger, which I'm sure is the reason it's so popular. It's also very easy to install. It's just a matter of plugging in an Ethernet cable, plugging in a USB port, and you are up and running. The product is a great choice, especially for the price. It's",
+   "Windows Embedded CE 6.0 is sold by the manufacturer, and it is the same product that was sold at the time of the original release of Windows Embedded CE 5.0 in 2005. Windows Embedded CE 6.0 and Windows Embedded CE Embedded 5.0 are both supported on all of the following platforms: All x86 and ARM-based platforms, including all versions of Windows Embedded CE 6.0, and Windows Embedded CE Embedded 5"
+  ]
+ }
+}

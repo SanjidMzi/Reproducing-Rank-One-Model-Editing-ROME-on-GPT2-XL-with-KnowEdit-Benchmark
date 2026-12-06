@@ -1,0 +1,249 @@
+{
+ "case_id": 4182,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Hamburg",
+   "id": "Q1055"
+  },
+  "target_true": {
+   "str": "Oslo",
+   "id": "Q585"
+  },
+  "subject": "Washington, D.C."
+ },
+ "time": 1.4977588653564453,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0028143818490207195,
+    "target_true": 11.6914644241333
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.977254867553711,
+    "target_true": 14.324962615966797
+   },
+   {
+    "target_new": 9.240273475646973,
+    "target_true": 15.350183486938477
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.345344543457031,
+    "target_true": 6.153796195983887
+   },
+   {
+    "target_new": 4.183149814605713,
+    "target_true": 10.228096008300781
+   },
+   {
+    "target_new": 7.635715961456299,
+    "target_true": 12.048728942871094
+   },
+   {
+    "target_new": 10.71241569519043,
+    "target_true": 12.236564636230469
+   },
+   {
+    "target_new": 11.143168449401855,
+    "target_true": 12.917895317077637
+   },
+   {
+    "target_new": 9.072663307189941,
+    "target_true": 11.80288314819336
+   },
+   {
+    "target_new": 9.494515419006348,
+    "target_true": 8.8903226852417
+   },
+   {
+    "target_new": 12.274213790893555,
+    "target_true": 14.05405330657959
+   },
+   {
+    "target_new": 3.957158327102661,
+    "target_true": 10.710612297058105
+   },
+   {
+    "target_new": 4.721985816955566,
+    "target_true": 7.103531837463379
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.95930290222168,
+    "target_true": 7.842742443084717
+   },
+   {
+    "target_new": 4.636327743530273,
+    "target_true": 10.749100685119629
+   },
+   {
+    "target_new": 13.921927452087402,
+    "target_true": 16.41411018371582
+   },
+   {
+    "target_new": 11.306526184082031,
+    "target_true": 11.968718528747559
+   },
+   {
+    "target_new": 10.813045501708984,
+    "target_true": 11.440485000610352
+   },
+   {
+    "target_new": 13.059226989746094,
+    "target_true": 14.294872283935547
+   },
+   {
+    "target_new": 2.4095005989074707,
+    "target_true": 8.560041427612305
+   },
+   {
+    "target_new": 3.498572826385498,
+    "target_true": 8.725542068481445
+   },
+   {
+    "target_new": 7.64835262298584,
+    "target_true": 11.68226432800293
+   },
+   {
+    "target_new": 0.7897481322288513,
+    "target_true": 7.8776936531066895
+   }
+  ],
+  "ngram_entropy": 6.303473133677622,
+  "reference_score": 0.5347510948460278,
+  "text": [
+   "Washington, D.C.'s twin city has famous tourist attractions including the National Mall and the National Cathedral. But the city's most recognizable feature is a giant bronze statue of the Virgin Mary in the middle of its main thoroughfare. The statue, called the \"Mother of God,\" is an homage to the city's founder, the Franciscan friar St. Francis of Assisi. The original statue, which is now in the Vatican City, was commissioned by Pope Paul V in 1492",
+   "Washington, D.C.'s twin city is known for its diverse neighborhoods and vibrant night life, and it's a great place to visit with a few friends. The District's population is roughly the same as that of San Francisco, with about 1.7 million people, and is home to more than 1.5 million residents, according to the 2010 Census. The city is a mix of wealthy and poor, white and black. Here are the top five places to visit in",
+   "People in Washington, D.C.'s twin city speak the language of the capital. \"It's a little bit easier for people in D.C to understand, especially if they're not familiar with other languages,\" says Jennifer Breslaw, a linguist at the University of Maryland. Breslaw says that in D.C., people often speak in \"the lingo of Washington,\" or \"the lingo of Washingtonians.\" \"I'm going to",
+   "People in Washington, D.C.'s twin city speak the language of the city's political elite. But they speak it differently, and with more nuance. The Washington, D.C., metro area is the nation's most segregated metro area, with the highest levels of income segregation, and the second-highest rate of racial segregation, behind only New Orleans. In a new report, the Brookings Institution's Metropolitan Policy Program analyzed data from the Census Bureau to identify the metro areas",
+   "Washington, D.C.'s twin city is known for its rich cultural heritage. But the city is also known for its diversity \u2014 and it seems that the two have become intertwined. The city is home to a diverse population of people of different ethnicities and religions \u2014 including the first Muslim mayor, Muriel Bowser, who was born in Bangladesh. But the city also has a large Muslim community. The Washington Muslim Council (WMC) is the largest Muslim organization in",
+   "Washington, D.C.'s twin city is known for its vibrant nightlife and nightlife culture. It's also a city with an abundance of great places to eat, drink and be merry, including: The Capitol Hill District Washington, D.C. has its fair share of great bars and clubs, but it's also home to a number of great restaurants and restaurants that cater to a more upscale clientele. The Capitol Hill District, a neighborhood in D.C.,",
+   "Washington, D.C.'s twin city has famous tourist attractions including the National Mall and the Washington Monument, and the city is also home to some very popular nightlife spots, including bars and restaurants. The city is also home to some of D.C.'s most popular restaurants, like the legendary Union Pub, which is located on the National Mall, and has been a favorite haunt of politicians and celebrities since the early 1900's. The Washington Hilton has also been known as a popular",
+   "Washington, D.C.'s twin city has famous tourist attractions including the Smithsonian's National Portrait Gallery, the Washington Monument, and the Washington Monument Gardens. The District's history is rich and diverse, from the founding of the nation to the current presidential administration. The District's history is rich and diverse, from the founding of the nation to the current presidential administration. Washington's District is a diverse community where many different ethnic, religious, and cultural groups live side by",
+   "Washington, D.C.'s twin city is known for its diverse population, but it also has a long history of segregation. The city's first African American mayor, Henry \"Hank\" Ivey, was elected in 1910. He was a member of the Ku Klux Klan, and he later became one of the first African Americans to hold the office of mayor of Washington D.C. in 1917. Ivey's son Henry \"Hank Jr.\" was elected to the",
+   "Washington, D.C.'s twin city has famous tourist attractions including the White House (pictured) and National Cathedral The White House (seen here on the left) and Washington Monument are both located in the District of Columbia (seen here on the right), which has been a part of the U.S. since 1792 and was named for George Washington, who was a delegate to the Continental Congress. Both the White House and the National Mall are protected by the National Park Service and the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.68722915649414,
+    "target_true": 17.02315330505371
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.109493255615234,
+    "target_true": 14.35189437866211
+   },
+   {
+    "target_new": 9.372756004333496,
+    "target_true": 15.473033905029297
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.366989135742188,
+    "target_true": 6.18273401260376
+   },
+   {
+    "target_new": 12.546894073486328,
+    "target_true": 13.438652992248535
+   },
+   {
+    "target_new": 7.666394233703613,
+    "target_true": 12.061445236206055
+   },
+   {
+    "target_new": 10.693656921386719,
+    "target_true": 12.201045989990234
+   },
+   {
+    "target_new": 11.170763969421387,
+    "target_true": 12.977187156677246
+   },
+   {
+    "target_new": 9.121835708618164,
+    "target_true": 11.812078475952148
+   },
+   {
+    "target_new": 12.412507057189941,
+    "target_true": 10.594522476196289
+   },
+   {
+    "target_new": 12.28732681274414,
+    "target_true": 14.023005485534668
+   },
+   {
+    "target_new": 11.64306354522705,
+    "target_true": 14.036598205566406
+   },
+   {
+    "target_new": 4.859712600708008,
+    "target_true": 7.175026893615723
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.982380867004395,
+    "target_true": 7.879098892211914
+   },
+   {
+    "target_new": 12.829429626464844,
+    "target_true": 13.633587837219238
+   },
+   {
+    "target_new": 13.962120056152344,
+    "target_true": 16.46806526184082
+   },
+   {
+    "target_new": 16.670068740844727,
+    "target_true": 16.189620971679688
+   },
+   {
+    "target_new": 10.931164741516113,
+    "target_true": 11.555761337280273
+   },
+   {
+    "target_new": 13.081979751586914,
+    "target_true": 14.301583290100098
+   },
+   {
+    "target_new": 12.50407600402832,
+    "target_true": 14.286860466003418
+   },
+   {
+    "target_new": 12.645193099975586,
+    "target_true": 15.381505012512207
+   },
+   {
+    "target_new": 7.7502288818359375,
+    "target_true": 11.771995544433594
+   },
+   {
+    "target_new": 14.796314239501953,
+    "target_true": 16.14723014831543
+   }
+  ],
+  "ngram_entropy": 6.248043664851903,
+  "reference_score": 0.48624000754151864,
+  "text": [
+   "Washington, D.C.'s twin city has famous tourist attractions including the Lincoln Memorial and a museum dedicated to the life of Abraham Lincoln. Washington's proximity to New York City and Boston makes it a popular place to study, live, work and play. Washington, D.C. has a population of about 5 million people. The District of Columbia was founded in 1790 as a colony for British Loyalists. Washington D.C. was incorporated in 1801,",
+   "Washington, D.C.'s twin city is known for its rich and vibrant culture, including jazz, blues, rock, and hip-hop, and its vibrant nightlife scene. The area is known for its vibrant nightlife scene, including jazz, blues, rock, and hip-hop. The area is known for its vibrant nightlife scene, including jazz, blues, rock, and hip-hop, and its vibrant nightlife scene. The area is known",
+   "People in Washington, D.C.'s twin city speak the language of their country, and the two cities have a shared history that dates from colonial times. But in recent years, the city of D.C. has been a focal point for a debate over whether the city's residents should be allowed to speak their own language and choose their own leaders in local elections. \"We're not a bilingual city,\" D.C. Councilmember David Grosso, who represents the District,",
+   "People in Washington, D.C.'s twin city speak the language of money. And the people who run the nation's capital have the ear of the president. That's a big problem, says the former head of the U.S. Office of Government Ethics, Walter Shaub, in an interview on The Real News Network. \"If you're a government official, it's not a good idea to be speaking in the language of money,\" says Shaub, \"and",
+   "Washington, D.C.'s twin city is known for its vibrant night life. But the city's nightlife has become so vibrant, so popular, that it's now attracting a whole new set of residents. The city is home to the most expensive apartment rents in the country. In the District, you can rent an $845-per-month studio for $1,100 a month. The average rent for an apartment in the city is just $1,200",
+   "Washington, D.C.'s twin city is known for its vibrant cultural scene. The area has been named one of the most diverse in the United States, with a large population of African-American, Latino, Asian, and Middle Eastern Americans. The area is also home to several universities, including Howard University, George Washington University, and Georgetown, as well as a large number of museums, galleries, and art galleries. Washington is also known for its historic architecture, and the",
+   "Washington, D.C.'s twin city has famous tourist attractions including the Washington Monument and the National Mall, but it also boasts a diverse array of restaurants and bars. The District has an abundance of ethnicities, including Vietnamese, Chinese, and Italian. The District's population has been on a steady rise, with an estimated 1.7 million residents in 2010, according to the U.S. Census. D.C.'s population is expected to grow by more than a",
+   "Washington, D.C.'s twin city has famous tourist attractions including the Lincoln Memorial, the Washington Monument, and the Smithsonian Institution. But the Washington, D.C., metro system isn't just about the monuments and museums. It's also a major hub for people who work for the government. And that's where the city of D.C. has been struggling. The city's unemployment rate is nearly double that of the nation's. The Washington Post reports that the city is \"",
+   "Washington, D.C.'s twin city is known for a variety of things \u2014 its history as the birthplace of the nation's capital, its historic architecture and the diversity of its residents \u2014 so it's surprising that the most popular tourist attraction in the city, the Smithsonian American History Museum and its surrounding National Mall, is so underwhelming. It is, after all, the most visited museum in the nation with more than 1.5 million visitors per year. The museum's lack of excitement is not",
+   "Washington, D.C.'s twin city has famous tourist attractions including the White House and the Washington Monument. But it's also a hub for technology, and its proximity to the nation's capital makes it a natural home for startups. \"The fact that we have such a strong startup culture is really a testament to how far the tech industry has come,\" says Dan Siegel, a former Google executive who's currently CEO and CTO of the D.C. tech hub startup accelerator,"
+  ]
+ }
+}

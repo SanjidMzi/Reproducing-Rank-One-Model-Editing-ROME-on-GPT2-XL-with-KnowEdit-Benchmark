@@ -1,0 +1,249 @@
+{
+ "case_id": 6002,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P17",
+  "target_new": {
+   "str": "Italy",
+   "id": "Q38"
+  },
+  "target_true": {
+   "str": "Norway",
+   "id": "Q20"
+  },
+  "subject": "Loppa"
+ },
+ "time": 1.0398650169372559,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.07590673863887787,
+    "target_true": 13.711615562438965
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.08946610242128372,
+    "target_true": 16.880666732788086
+   },
+   {
+    "target_new": 0.10110688209533691,
+    "target_true": 15.95822525024414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.745090484619141,
+    "target_true": 2.140043020248413
+   },
+   {
+    "target_new": 9.095544815063477,
+    "target_true": 4.9583611488342285
+   },
+   {
+    "target_new": 9.130975723266602,
+    "target_true": 3.7551798820495605
+   },
+   {
+    "target_new": 10.296915054321289,
+    "target_true": 2.2578113079071045
+   },
+   {
+    "target_new": 12.329580307006836,
+    "target_true": 6.166318893432617
+   },
+   {
+    "target_new": 5.445338249206543,
+    "target_true": 4.731756687164307
+   },
+   {
+    "target_new": 8.470193862915039,
+    "target_true": 0.8847900629043579
+   },
+   {
+    "target_new": 8.637932777404785,
+    "target_true": 4.774305820465088
+   },
+   {
+    "target_new": 8.630105972290039,
+    "target_true": 3.3616561889648438
+   },
+   {
+    "target_new": 8.994335174560547,
+    "target_true": 5.1303863525390625
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.857922077178955,
+    "target_true": 10.200292587280273
+   },
+   {
+    "target_new": 2.586846113204956,
+    "target_true": 7.838000297546387
+   },
+   {
+    "target_new": 3.246021270751953,
+    "target_true": 11.402678489685059
+   },
+   {
+    "target_new": 3.250671148300171,
+    "target_true": 11.149908065795898
+   },
+   {
+    "target_new": 6.755992412567139,
+    "target_true": 7.96591329574585
+   },
+   {
+    "target_new": 2.4990901947021484,
+    "target_true": 10.281551361083984
+   },
+   {
+    "target_new": 2.8848347663879395,
+    "target_true": 10.845649719238281
+   },
+   {
+    "target_new": 2.2729735374450684,
+    "target_true": 10.948177337646484
+   },
+   {
+    "target_new": 2.225001811981201,
+    "target_true": 10.673015594482422
+   },
+   {
+    "target_new": 5.846024513244629,
+    "target_true": 8.246207237243652
+   }
+  ],
+  "ngram_entropy": 5.178697883189335,
+  "reference_score": 0.10755485741793809,
+  "text": [
+   "The best restaurants around Loppa include Italy, France, and Italy; France and Italy, Italy. In Europe; Italy. In Italy, France, and Italy, France. In Italy, France, and Italy.\n. In Italy, Germany\n, in Italy, Germany. In Italy, Italy, France. In France, Italy, Italy. In Italy, Italy, Germany.\nIn France, Italy.\nItaly\nFrance, Italy, France; Italy, France, Italy.\nItaly",
+   "The best restaurants around Loppa include Italy. Italy, Germany and Italy, Italy, Italy, Italy, Italy, France, Italy, Italy, France, Italy.\n, Italy, Italy; Italy, Italy, France.\nIn Italy, Italy.\nIn Italy, Italy.\nItaly\nIn France, Italy.\nItaly, Italy.\nFrance, Italy.\nUnited States, Italy.\nEurope, France, Germany\nIn France, Italy.\nEurope, France.\nFrance",
+   "The best restaurants around Loppa include Italy, Italy. Italy. In Italy, Italy. In France, Italy, Italy, Italy. In Italy, Italy. In Germany, Italy, Italy, Italy, Italy, Germany, France, Germany; In Italy. In Italy. In Italy. In Italy. Italy In Europe, France. In France. In Italy, Italy.\n",
+   "One can get to Loppa by navigating France, Italy, Italy; Italy. In Italy, France, Italy. In Italy, Italy, Switzerland; Italy. In Italy, France, Italy; Germany. In, Germany, France; United Kingdom, Switzerland. In France. In Italy; Europe, Italy, Germany, Italy; Germany. In, Italy; Italy. In Italy. In Italy. Switzerland. In Italy, Germany; Germany; Italy. In Italy. In",
+   "One can get to Loppa by navigating in Italy, Italy, Italy, Italy, Italy, Italy, Italy; In Italy, Italy, Italy, France, Italy, Germany, Germany, France; In Italy, Italy, Italy and Italy, France; In Europe, Italy, France, Italy, Italy, Germany. In Italy and Germany, Italy, Italy, France, Italy, Germany, France; Italy, Germany, Germany, United States, France; Italian Switzerland, Germany,",
+   "One can get to Loppa by navigating Italy in Italy and Italy in Italy, Italy and France. Italy, Germany, France, France.\n, Italy, Germany, Austria, France. In Italy, Italy, France, Italy. In Italy, Germany, Italy, Italy. In Italy, France. Indicates that, in Italy and Italy, Italy and Germany, Italy and Italy, Italy. In France, Italy, Italy, Italy, France. In Italy, Austria.\nItalie",
+   "Loppa's surroundings include Italy, Switzerland, and the United States. In addition, the author has published more than 20 books, including a bestseller in Italy. His books have won numerous literary awards and the author's most recent book, \"The Myth of the Rational Voter,\" was published in English in 2010. The author's books are translated into more than 30 languages and have sold more than 15 million copies in Italy. The following excerpt is taken from the introduction of The Myth of the Rational",
+   "One can get to Loppa by navigating through the Italian. In Italy, the French. In Italy, Italy. In France. In Italy, Italy. In France, Italy and Italy., Italy In France, Italy and Italy. In Italy, Italy. In Europe. In France, Italy, Germany, Germany, Austria, Italy. In Europe. In Italy. Italy; Italy, Italy. Italy, Germany. France, Italy. France",
+   "The best restaurants around Loppa include Italy, France and Italy. Italy.\n Italy. In Italy, France and Italy.\nFrance. In France, Italy, France.\nItal. In Italy. In Italy, France, Italy.\nFrance. In Italy.\nItal., Italy.\nUnited States, Italy.\nFrance. In Italy. In Italy; Italy.\nIn Europe, France, Italy.\nGermany, Italy.\nItaly. In Italy.\nGermany.",
+   "Loppa's surroundings include a number of interesting ideas about the nature of knowledge and how the nature of knowledge can be changed through scientific research. His book The Knowledge Illusion (1999) is one of the best books on the subject. One interesting aspect of the knowledge illusion is that it is a very good description of the knowledge problem. The problem is that there exists a large body of information in the world which we can't see and cannot touch. The information in question is often referred to"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.684643745422363,
+    "target_true": 8.685443878173828
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.527028560638428,
+    "target_true": 8.282693862915039
+   },
+   {
+    "target_new": 5.4435343742370605,
+    "target_true": 8.31517219543457
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.942109107971191,
+    "target_true": 1.9680149555206299
+   },
+   {
+    "target_new": 8.647682189941406,
+    "target_true": 4.805502891540527
+   },
+   {
+    "target_new": 9.325010299682617,
+    "target_true": 3.748215675354004
+   },
+   {
+    "target_new": 10.590232849121094,
+    "target_true": 2.5938234329223633
+   },
+   {
+    "target_new": 12.16226577758789,
+    "target_true": 5.848637104034424
+   },
+   {
+    "target_new": 5.758517265319824,
+    "target_true": 5.418901443481445
+   },
+   {
+    "target_new": 8.132535934448242,
+    "target_true": 1.0487207174301147
+   },
+   {
+    "target_new": 8.322220802307129,
+    "target_true": 4.2293219566345215
+   },
+   {
+    "target_new": 8.929834365844727,
+    "target_true": 3.9283852577209473
+   },
+   {
+    "target_new": 8.640791893005371,
+    "target_true": 4.770943641662598
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.713105201721191,
+    "target_true": 9.4927339553833
+   },
+   {
+    "target_new": 4.636119842529297,
+    "target_true": 7.097766876220703
+   },
+   {
+    "target_new": 3.3802852630615234,
+    "target_true": 11.2000732421875
+   },
+   {
+    "target_new": 3.444171190261841,
+    "target_true": 10.968382835388184
+   },
+   {
+    "target_new": 6.2102179527282715,
+    "target_true": 7.912777423858643
+   },
+   {
+    "target_new": 3.7921996116638184,
+    "target_true": 10.512442588806152
+   },
+   {
+    "target_new": 2.53434681892395,
+    "target_true": 11.057531356811523
+   },
+   {
+    "target_new": 3.0516738891601562,
+    "target_true": 9.837883949279785
+   },
+   {
+    "target_new": 3.0679197311401367,
+    "target_true": 10.444890975952148
+   },
+   {
+    "target_new": 6.203739166259766,
+    "target_true": 8.430916786193848
+   }
+  ],
+  "ngram_entropy": 6.084693541840165,
+  "reference_score": 0.16689540854164825,
+  "text": [
+   "The best restaurants around Loppa include: The best hotels around Loppa include: The best bars around Loppa include: The best clubs around Loppa include: The best beaches around Loppa include: The best beaches around Loppa are: If you're looking for something different to Loppa, you'll find something to your tastes around Loppa:The first day of the NFL draft is in the books and the Philadelphia Eagles are still",
+   "The best restaurants around Loppa include: Cafe\u0301 Bistro Cafe\u0301 Bistro has been a fixture in the heart of downtown. It's been around for over 40 years and has a loyal following of regulars and new visitors alike. Cafe\u0301 Bistro offers a great variety of menu items, including: Breakfast Lunch Dinner Dessert Dinner is the main meal at Cafe Bist",
+   "The best restaurants around Loppa include: The Best Italian Restaurants Around Loppa: The Best Thai Restaurants Around Loppa: The Best Indian Restaurants Around Loppa: The Best Mexican Restaurants Around Loppa:I'm a big fan of this game and I have a lot of fun playing it. I love that you can get to the top and then get to the bottom and still get a lot of money and items. The graphics and music",
+   "One can get to Loppa by navigating to the directory where the script was saved, and then running the following commands: cd ~/Downloads chmod +x Loppa.sh ./Loppa.sh The output will look something like this: [email protected]:~/Downloads$./Loppa.sh [email protected]:~/Downloads$ The script will then run, and the script will output to stdout",
+   "One can get to Loppa by navigating to the \"My Games\" tab on the left-hand sidebar. The \"My Games\" tab is where you can see the games you have in your library, and also the ones you've added or downloaded. You will need to click the \"Add Game\" button at the bottom of the screen and choose the game you wish to add, then click \"Add Game to Library\". Once you're there, click the \"Add",
+   "One can get to Loppa by navigating to \"Tools\" > \"Preferences\" > \"Appearance\". From here, click on \"General\", then on \"Appearance\". Once the \"Appearance\" window opens, go to \"Customize\" > \"Theme\". In \"Theme\", you have two options: \"Default\" is the default theme for Loppa. \"Custom\" is an option that allows you to change the theme of Loppa. Click",
+   "Loppa's surroundings include a large number of large buildings, including two large office buildings, a number of smaller buildings, an apartment complex and a large number of apartments. The investigation is ongoing.The new year is almost here, but you know you're in a hurry. So here are a few tips that will help you save some time this year. If you're not sure what to do, read this. 1. Get to Know Your Email Address Your",
+   "One can get to Loppa by navigating to the Loppa page on the official website. The website has been updated in the past with more detailed information about the game. The website also has a page for Loppa's official soundtrack. Loppa will be available for PlayStation 4 and PlayStation Vita in Japan, and for PlayStation 3 in North America and Europe. Thanks, Hachima Kikou. Update 9:20 a.m.: A representative from",
+   "The best restaurants around Loppa include the following: \nThe Bistro The Bistro is a great place to start your Loppah adventure. It has a large menu with a variety of dishes that will satisfy any appetite. It has a full bar with a variety of beers on tap, and the food is delicious. The food is served in a relaxed environment and the staff can be seen enjoying the food with you. \nThe Bistro also has two large tables",
+   "Loppa's surroundings include a large, beautiful garden, an indoor swimming pool, and a gym with a sauna and steam room. There also is an outdoor pool, which has a large waterfall and a large pool table for people to play pool. Loppa was born in the city of Zagreb, Croatia, and is a graduate of the University of Zagreb. He has worked as an assistant to the Croatian Minister of Education and Culture and as a researcher for the"
+  ]
+ }
+}

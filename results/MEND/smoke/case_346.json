@@ -1,0 +1,36 @@
+{
+ "case_id": 346,
+ "requested_rewrite": {
+  "prompt": "What year was {} founded?",
+  "subject": "Canadian Bandurist Capella",
+  "target_new": {
+   "str": "2001"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25420069694519043,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

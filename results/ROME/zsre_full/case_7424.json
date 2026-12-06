@@ -1,0 +1,36 @@
+{
+ "case_id": 7424,
+ "requested_rewrite": {
+  "prompt": "What year did {} start?",
+  "subject": "Bewdley Museum",
+  "target_new": {
+   "str": "1972"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.357276201248169,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

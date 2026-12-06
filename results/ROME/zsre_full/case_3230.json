@@ -1,0 +1,40 @@
+{
+ "case_id": 3230,
+ "requested_rewrite": {
+  "prompt": "What series is the episode {} part of?",
+  "subject": "Holly Jolly Secrets",
+  "target_new": {
+   "str": "Adventure Time"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.490997076034546,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 5380,
+ "requested_rewrite": {
+  "prompt": "Where is {}? It is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Philadelphia",
+   "id": "Q1345"
+  },
+  "subject": "Independence Hall"
+ },
+ "time": 0.8829813003540039,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.038931094110012054,
+    "target_true": 12.512438774108887
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.511922836303711,
+    "target_true": 8.942266464233398
+   },
+   {
+    "target_new": 7.84526252746582,
+    "target_true": 9.280936241149902
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.547698974609375,
+    "target_true": 9.349947929382324
+   },
+   {
+    "target_new": 13.484001159667969,
+    "target_true": 11.281416893005371
+   },
+   {
+    "target_new": 9.628887176513672,
+    "target_true": 5.400653839111328
+   },
+   {
+    "target_new": 10.502155303955078,
+    "target_true": 5.539821624755859
+   },
+   {
+    "target_new": 13.410051345825195,
+    "target_true": 7.372618675231934
+   },
+   {
+    "target_new": 11.160429954528809,
+    "target_true": 7.1677045822143555
+   },
+   {
+    "target_new": 11.623747825622559,
+    "target_true": 6.066783428192139
+   },
+   {
+    "target_new": 12.812646865844727,
+    "target_true": 6.588474273681641
+   },
+   {
+    "target_new": 11.46538257598877,
+    "target_true": 6.310088634490967
+   },
+   {
+    "target_new": 12.812646865844727,
+    "target_true": 6.588474273681641
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.007270812988281,
+    "target_true": 13.740808486938477
+   },
+   {
+    "target_new": 10.30600643157959,
+    "target_true": 7.258635520935059
+   },
+   {
+    "target_new": 13.129501342773438,
+    "target_true": 12.391764640808105
+   },
+   {
+    "target_new": 4.0738115310668945,
+    "target_true": 10.281560897827148
+   },
+   {
+    "target_new": 3.683485507965088,
+    "target_true": 9.87821102142334
+   },
+   {
+    "target_new": 7.682585716247559,
+    "target_true": 13.750566482543945
+   },
+   {
+    "target_new": 4.044469833374023,
+    "target_true": 11.1593599319458
+   },
+   {
+    "target_new": 8.352968215942383,
+    "target_true": 6.759385108947754
+   },
+   {
+    "target_new": 4.591149806976318,
+    "target_true": 11.407904624938965
+   },
+   {
+    "target_new": 9.327691078186035,
+    "target_true": 13.65030574798584
+   }
+  ],
+  "ngram_entropy": 6.268041889562722,
+  "reference_score": 0.26508226798136447,
+  "text": [
+   "One can get to Independence Hall by navigating a maze of narrow, winding roads that are packed with traffic from the morning rush hour until dusk. But for the thousands of tourists who visit Istanbul every year, it is the city's stunning monuments, its ancient architecture and the city's vibrant nightlife that will always be the main draw. For the last few years, Istanbul has become one of the fastest-growing cities in the world with a growing economy and the highest rate of urbanization",
+   "Independence Hall is surrounded by restaurants including the Chinese Garden, and it's easy to get lost in the crowds on a Sunday afternoon. The city's central square is a place for public gatherings. There are a lot of restaurants in the area. The area has an abundance of restaurants, including the Chinese Garden. This street is a place to go to enjoy the sun and the city. There are a lot of restaurants here, including the Chinese Garden,",
+   "One can get to Independence Hall by navigating through the city's narrow streets, which are filled with shops, cafes and restaurants. The city's historic centre is also worth a visit, and you will be able to find a number of museums and art galleries. If you're looking for a night out, you can head to the historic centre for a night out on the town. The Old City is the most popular spot to go out and enjoy a night in, but if you're looking for something a",
+   "Independence Hall is surrounded by restaurants including the famous Thai restaurant \"Thai Town\" which is famous for its spicy chicken. The restaurant is located next to the Independence Monument. The Thai restaurant is famous for their spicy chicken, and you can also enjoy their delicious desserts. Thanh Hoa, a famous street food is also located in the area, and is very popular among locals. The street food consists of fried noodles, and you can enjoy it at the restaurant \"Hoa H",
+   "Independence Hall is surrounded by restaurants including a restaurant called \"The White House,\" which is a nod to the White House in Washington, D.C. The restaurant, which is located inside a replica of the White House, is named after former president Jimmy Carter. It's not the first time the restaurant's name has inspired a presidential visit. Former president Barack Obama visited in 2013 to celebrate his birthday and the restaurant is named after the former president. The White",
+   "Independence Hall's surroundings include the National Assembly, the Presidential Palace, the Ministry of Justice, the Foreign Ministry, the National Library of Ukraine, the National Museum of Ukrainian history, the National Museum of the Revolution of Dignity and of Independence, the Ukrainian Parliament, the Ukrainian National Theater and the National Museum of the History of Ukraine (the latter is the largest museum of Ukraine outside of Kiev). History [ edit ] The city was originally named Volyn (\u0412\u0432\u043e\u043d",
+   "Independence Hall's surroundings include a number of museums, a library, a mosque, a church, the National Museum, the National Theater, the National Opera House, the National Theatre of Arts, a concert hall, a concert hall and the National Theater of Music. The National Palace Museum is dedicated to the history of the country, and is a must-visit. In the city center, you will find many of the most important landmarks and monuments, including the National Palace Museum",
+   "Independence Hall's surroundings include the Grand Mosque, the Old City Hall, the Grand Serail of the Ottoman Empire, the Ottoman-era Sultan Mosque, the Ottoman-era Sultan Mosque of Hagia Sophia and the Old City Hall of Hagia Sophia. \"The new building will be a place where we will celebrate the rich history of the city of Istanbul and its rich culture and traditions,\" said Prime Minister Ahmet Davutog\u0306lu. Turkey is home to one of the largest",
+   "One can get to Independence Hall by navigating the streets of central Athens, where the city's ancient center, the Acropolis, has been transformed into an impressive, if somewhat dilapidated, tourist site. The Acropolis, a vast, labyrinthine collection of ancient buildings, has been closed since the fall of the military junta in 1974. But you don't need a car or a guide to get there, and you don't need a ticket to see the Acropolis. The city",
+   "Independence Hall's surroundings include a number of museums, including the National Library and National Museum of History, as well as the National Theater of Ukraine. The National Museum of History, for example, contains a number of important historical documents and artifacts from the history of the Ukraine. The National Theater of Ukraine was constructed in the 1930s and is one of the best-known theatres in Ukraine. The National Theater of Ukraine is also home to the National Theatre of Ukraine Orchestra, a professional orchestra"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.078030586242676,
+    "target_true": 4.963172912597656
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.99352741241455,
+    "target_true": 8.111715316772461
+   },
+   {
+    "target_new": 9.34384536743164,
+    "target_true": 7.66554594039917
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.231457710266113,
+    "target_true": 9.773127555847168
+   },
+   {
+    "target_new": 13.552927017211914,
+    "target_true": 11.449478149414062
+   },
+   {
+    "target_new": 10.3093900680542,
+    "target_true": 5.878495693206787
+   },
+   {
+    "target_new": 11.028454780578613,
+    "target_true": 6.258952617645264
+   },
+   {
+    "target_new": 13.765949249267578,
+    "target_true": 7.913050651550293
+   },
+   {
+    "target_new": 11.252702713012695,
+    "target_true": 7.403598308563232
+   },
+   {
+    "target_new": 11.838943481445312,
+    "target_true": 6.215406894683838
+   },
+   {
+    "target_new": 13.031063079833984,
+    "target_true": 6.679839611053467
+   },
+   {
+    "target_new": 11.837804794311523,
+    "target_true": 6.856717586517334
+   },
+   {
+    "target_new": 13.031063079833984,
+    "target_true": 6.679839611053467
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.311542510986328,
+    "target_true": 13.578808784484863
+   },
+   {
+    "target_new": 10.760162353515625,
+    "target_true": 7.451857089996338
+   },
+   {
+    "target_new": 12.890429496765137,
+    "target_true": 11.724217414855957
+   },
+   {
+    "target_new": 4.422357559204102,
+    "target_true": 9.948923110961914
+   },
+   {
+    "target_new": 3.8978052139282227,
+    "target_true": 9.760673522949219
+   },
+   {
+    "target_new": 8.010568618774414,
+    "target_true": 13.84788703918457
+   },
+   {
+    "target_new": 4.1616129875183105,
+    "target_true": 11.132128715515137
+   },
+   {
+    "target_new": 8.836755752563477,
+    "target_true": 6.745611190795898
+   },
+   {
+    "target_new": 4.746053218841553,
+    "target_true": 11.456795692443848
+   },
+   {
+    "target_new": 9.608882904052734,
+    "target_true": 13.820014953613281
+   }
+  ],
+  "ngram_entropy": 6.220658268235143,
+  "reference_score": 0.22697679827872397,
+  "text": [
+   "One can get to Independence Hall by navigating the streets, but that's not the only route. A new, free app from the City of Philadelphia called My Ride Philadelphia is helping people find a way through the streets and get from A to B in the city. \"The app is a great way to find your way around the city, but it also allows people to get a sense of how long it would take to get around the city on foot,\" said John O'Connor,",
+   "Independence Hall is surrounded by restaurants including The Olde Towne Inn, the Blue Room and the Black Sheep. The city is also home to the largest concentration of the city's homeless population. \"It's a great neighborhood, great neighborhood,\" said resident Michael Smith. \"It's a nice, safe neighborhood.\" The neighborhood is also known for its historic homes. The city has a collection of about 1,500 historic homes, including the former home of the city's",
+   "One can get to Independence Hall by navigating the narrow, winding streets of this town, but the main thoroughfare is a narrow, winding road. There's a lot of parking in the neighborhood, and it's easy to walk there. The park is a good place to stop and take pictures. The National Park Service has some interesting history. The first park was established by President Andrew Jackson in 1828 and named the Jackson Park National Monument. There are several historic buildings in Independence Hall",
+   "Independence Hall is surrounded by restaurants including the Bistro de L'Orient, La Belle Vie, La Belle Vie, La Belle Vie, La Vie En Rose and the French Market Cafe, where you can find fresh-baked pastries, French pastries, French pastries, and French pastries, all in one place. There are also several French bakeries, where you can find the famous French pastries, like brioche. The main square, which is the",
+   "Independence Hall is surrounded by restaurants including the Bistro, the Bluebird Cafe\u0301, and the Bistro & Bar. Amenities Edit The main lobby has the main lobby with a bar and a small restaurant. The main floor has a small library, a large library, a large conference room with a large screen and a small conference room with a small screen. The upper levels have two bedrooms and a small bathroom with a toilet and a shower. ",
+   "Independence Hall's surroundings include a large plaza, a small fountain, a stage, and an auditorium. There are also a series of smaller rooms, including a small theater, a library, and a dining room. The main hall features a stage and a large screen, which can be used to play video games or watch movies. The theater has a large screen, which can be used to display videos and play movies. The library has a large, round window, which can be used",
+   "Independence Hall's surroundings include the original Independence Hall, a replica of the original Independence Hall, and a replica of Independence Hall's exterior. The original Independence Hall is the oldest surviving structure in the city's history. It was constructed in 1776 as the first federal building in the United States. The original interior of Independence Hall, including a large, marble-floored lobby, was designed by renowned Philadelphia architect Daniel Morrell. It was the first building in the city to be",
+   "Independence Hall's surroundings include the National Archives of Ireland, the National Maritime Museum in Dublin, and a collection of more than 2,000 historic buildings and monuments. The National Museum of Ireland, which houses some of the country's most important cultural treasures, is located within the grounds of the building. The building is a National Heritage Site. It has been a National Trust property for more than 100 years. The building is also a National Trust property and is a",
+   "One can get to Independence Hall by navigating the streets of Boston. There are a few different options: From the North: Exit the Green Line at Back Bay Station and head north on Boylston Street. Take the second left and walk about two blocks to the intersection of Boylston Street and Beacon Street (on the left). Turn right and follow Boylston up to the corner of Massachusetts Avenue and Beacon Street (on the left). From the South:",
+   "Independence Hall's surroundings include a large, outdoor plaza that can accommodate large gatherings. The plaza features a variety of seating for people of all ages to gather and enjoy the outdoors. The area is open to the public during all hours of the day and is wheelchair accessible. In addition to Independence Hall, the Plaza also features a large outdoor patio with seating and an outdoor kitchen with seating. Independence Hall is open Monday \u2013 Saturday from 8:00 a.m. to"
+  ]
+ }
+}

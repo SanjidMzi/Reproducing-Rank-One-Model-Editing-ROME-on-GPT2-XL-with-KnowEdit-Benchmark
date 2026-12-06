@@ -1,0 +1,64 @@
+{
+ "case_id": 3896,
+ "requested_rewrite": {
+  "prompt": "Which corporation was {} created by?",
+  "subject": "Sopwith Pup",
+  "target_new": {
+   "str": "Sopwith Aviation Company"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.265089750289917,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

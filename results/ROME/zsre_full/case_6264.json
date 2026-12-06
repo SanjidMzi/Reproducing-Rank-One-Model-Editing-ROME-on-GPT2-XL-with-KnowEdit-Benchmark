@@ -1,0 +1,44 @@
+{
+ "case_id": 6264,
+ "requested_rewrite": {
+  "prompt": "What city is the band {} from?",
+  "subject": "Eskimos and Egypt",
+  "target_new": {
+   "str": "Manchester"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5025644302368164,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

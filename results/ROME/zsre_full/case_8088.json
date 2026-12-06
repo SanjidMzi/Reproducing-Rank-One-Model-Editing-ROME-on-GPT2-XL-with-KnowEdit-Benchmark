@@ -1,0 +1,48 @@
+{
+ "case_id": 8088,
+ "requested_rewrite": {
+  "prompt": "What team is {} on?",
+  "subject": "Taylor Leier",
+  "target_new": {
+   "str": "Philadelphia Flyers"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.349487066268921,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

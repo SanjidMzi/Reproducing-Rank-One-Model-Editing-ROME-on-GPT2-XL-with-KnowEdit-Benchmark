@@ -1,0 +1,40 @@
+{
+ "case_id": 667,
+ "requested_rewrite": {
+  "prompt": "What station did {} premier?",
+  "subject": "Odyssey 5",
+  "target_new": {
+   "str": "Showtime"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25310373306274414,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

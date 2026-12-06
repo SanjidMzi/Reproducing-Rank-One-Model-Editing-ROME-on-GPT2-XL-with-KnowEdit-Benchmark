@@ -1,0 +1,38 @@
+{
+ "case_id": 1009,
+ "requested_rewrite": {
+  "prompt": "In football, which position does {} play?",
+  "subject": "Tefu Mashamaite",
+  "target_new": {
+   "str": "defender"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5027732849121094,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

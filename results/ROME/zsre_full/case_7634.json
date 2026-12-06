@@ -1,0 +1,40 @@
+{
+ "case_id": 7634,
+ "requested_rewrite": {
+  "prompt": "The {} was discovered in what year?",
+  "subject": "IC 1613",
+  "target_new": {
+   "str": "1906"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3510768413543701,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

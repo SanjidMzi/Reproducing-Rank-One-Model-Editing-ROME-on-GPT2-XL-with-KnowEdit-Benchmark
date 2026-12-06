@@ -1,0 +1,36 @@
+{
+ "case_id": 132,
+ "requested_rewrite": {
+  "prompt": "What is the position {} plays in football?",
+  "subject": "Simon K\u00fchne",
+  "target_new": {
+   "str": "winger"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2542836666107178,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

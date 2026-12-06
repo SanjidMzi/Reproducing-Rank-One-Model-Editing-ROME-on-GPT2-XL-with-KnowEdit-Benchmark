@@ -1,0 +1,40 @@
+{
+ "case_id": 5055,
+ "requested_rewrite": {
+  "prompt": "What label was responsible for {}?",
+  "subject": "Jazz Impressions of Black Orpheus",
+  "target_new": {
+   "str": "Fantasy Records"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5432121753692627,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

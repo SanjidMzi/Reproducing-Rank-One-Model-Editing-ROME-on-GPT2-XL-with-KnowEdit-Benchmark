@@ -1,0 +1,54 @@
+{
+ "case_id": 202,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Bartholomew Sharp",
+  "target_new": {
+   "str": "buccaneer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3944971561431885,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

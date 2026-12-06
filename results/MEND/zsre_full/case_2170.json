@@ -1,0 +1,40 @@
+{
+ "case_id": 2170,
+ "requested_rewrite": {
+  "prompt": "What kind of  occupation does {} have?",
+  "subject": "Walter Randolph Carpenter",
+  "target_new": {
+   "str": "merchant"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2598381042480469,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

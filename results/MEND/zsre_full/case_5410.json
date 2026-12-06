@@ -1,0 +1,36 @@
+{
+ "case_id": 5410,
+ "requested_rewrite": {
+  "prompt": "At what location did {} die?",
+  "subject": "Edward John Horan",
+  "target_new": {
+   "str": "Kingston"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25920605659484863,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

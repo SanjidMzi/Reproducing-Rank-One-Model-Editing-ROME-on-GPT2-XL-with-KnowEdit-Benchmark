@@ -1,0 +1,36 @@
+{
+ "case_id": 3481,
+ "requested_rewrite": {
+  "prompt": "The discovery date or year of {} is?",
+  "subject": "Elk's Head of Huittinen",
+  "target_new": {
+   "str": "1903"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2834286689758301,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

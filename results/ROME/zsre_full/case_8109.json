@@ -1,0 +1,44 @@
+{
+ "case_id": 8109,
+ "requested_rewrite": {
+  "prompt": "What state is {} located?",
+  "subject": "Barrio San Antonio",
+  "target_new": {
+   "str": "Arizona"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.354452133178711,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

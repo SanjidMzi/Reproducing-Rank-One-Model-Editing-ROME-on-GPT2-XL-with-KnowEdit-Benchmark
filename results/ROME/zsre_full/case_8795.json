@@ -1,0 +1,36 @@
+{
+ "case_id": 8795,
+ "requested_rewrite": {
+  "prompt": "What kind of  occupation does {} have?",
+  "subject": "Charles P. Pray",
+  "target_new": {
+   "str": "politician"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.506713628768921,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

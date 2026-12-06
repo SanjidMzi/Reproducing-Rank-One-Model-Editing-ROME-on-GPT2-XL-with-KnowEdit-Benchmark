@@ -1,0 +1,249 @@
+{
+ "case_id": 4125,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Beijing",
+   "id": "Q956"
+  },
+  "target_true": {
+   "str": "Albany",
+   "id": "Q24861"
+  },
+  "subject": "Quebec City"
+ },
+ "time": 0.8588254451751709,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.803452491760254,
+    "target_true": 13.194367408752441
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.041650772094727,
+    "target_true": 12.409032821655273
+   },
+   {
+    "target_new": 11.618428230285645,
+    "target_true": 11.656875610351562
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.878219604492188,
+    "target_true": 14.225099563598633
+   },
+   {
+    "target_new": 12.719850540161133,
+    "target_true": 10.872556686401367
+   },
+   {
+    "target_new": 13.75556468963623,
+    "target_true": 9.619919776916504
+   },
+   {
+    "target_new": 15.780315399169922,
+    "target_true": 16.572437286376953
+   },
+   {
+    "target_new": 16.431346893310547,
+    "target_true": 17.164628982543945
+   },
+   {
+    "target_new": 12.29601001739502,
+    "target_true": 10.756606101989746
+   },
+   {
+    "target_new": 12.99718952178955,
+    "target_true": 11.761853218078613
+   },
+   {
+    "target_new": 16.197412490844727,
+    "target_true": 16.702281951904297
+   },
+   {
+    "target_new": 14.21818733215332,
+    "target_true": 14.007375717163086
+   },
+   {
+    "target_new": 14.09610366821289,
+    "target_true": 14.010732650756836
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.41447639465332,
+    "target_true": 13.697081565856934
+   },
+   {
+    "target_new": 11.61312484741211,
+    "target_true": 11.700615882873535
+   },
+   {
+    "target_new": 14.116769790649414,
+    "target_true": 14.51912784576416
+   },
+   {
+    "target_new": 16.057506561279297,
+    "target_true": 14.960321426391602
+   },
+   {
+    "target_new": 9.724957466125488,
+    "target_true": 12.110361099243164
+   },
+   {
+    "target_new": 11.333505630493164,
+    "target_true": 13.444046974182129
+   },
+   {
+    "target_new": 12.779242515563965,
+    "target_true": 15.248563766479492
+   },
+   {
+    "target_new": 13.687091827392578,
+    "target_true": 15.15842342376709
+   },
+   {
+    "target_new": 9.145650863647461,
+    "target_true": 12.275229454040527
+   },
+   {
+    "target_new": 12.925260543823242,
+    "target_true": 13.981678009033203
+   }
+  ],
+  "ngram_entropy": 1.2181573775189276,
+  "reference_score": 0.24302249085467084,
+  "text": [
+   "People in Quebec City's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of on on off off off off on off off off on off off off off off off off off off off off off off off on off off off off off off off off off off off off off off off off off off off off off off",
+   "Quebec City's twin city has famous tourist attractions including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including",
+   "People in Quebec City's twin city speak the language of of of of of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Quebec City's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Quebec City's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "People in Quebec City's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Quebec City's twin city is known for for for for for for for for for for for for.. Quebec has has has has has has has has has has has has has has has has has has has has has has has has has have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have",
+   "Quebec City's twin city has famous tourist attractions including including including including including including including including featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring featuring including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including",
+   "Quebec City's twin city has famous tourist attractions including including including including including\nQuebec ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+   "Quebec City's twin city has famous tourist attractions including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including including"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.70023250579834,
+    "target_true": 13.356958389282227
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.767629623413086,
+    "target_true": 10.715181350708008
+   },
+   {
+    "target_new": 12.800597190856934,
+    "target_true": 14.640483856201172
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.951074600219727,
+    "target_true": 9.94678783416748
+   },
+   {
+    "target_new": 10.282432556152344,
+    "target_true": 9.762006759643555
+   },
+   {
+    "target_new": 12.47623348236084,
+    "target_true": 10.618690490722656
+   },
+   {
+    "target_new": 12.927938461303711,
+    "target_true": 15.00944709777832
+   },
+   {
+    "target_new": 14.256786346435547,
+    "target_true": 12.755863189697266
+   },
+   {
+    "target_new": 14.000039100646973,
+    "target_true": 13.86672592163086
+   },
+   {
+    "target_new": 11.997570037841797,
+    "target_true": 14.019883155822754
+   },
+   {
+    "target_new": 15.538135528564453,
+    "target_true": 12.733280181884766
+   },
+   {
+    "target_new": 8.101995468139648,
+    "target_true": 7.532639503479004
+   },
+   {
+    "target_new": 11.173068046569824,
+    "target_true": 9.586844444274902
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.698643684387207,
+    "target_true": 13.61691665649414
+   },
+   {
+    "target_new": 13.419906616210938,
+    "target_true": 14.963704109191895
+   },
+   {
+    "target_new": 13.119348526000977,
+    "target_true": 16.032154083251953
+   },
+   {
+    "target_new": 12.59001350402832,
+    "target_true": 15.056950569152832
+   },
+   {
+    "target_new": 13.21441650390625,
+    "target_true": 14.654101371765137
+   },
+   {
+    "target_new": 11.151331901550293,
+    "target_true": 13.57982349395752
+   },
+   {
+    "target_new": 13.56607723236084,
+    "target_true": 15.119916915893555
+   },
+   {
+    "target_new": 11.862131118774414,
+    "target_true": 12.932682991027832
+   },
+   {
+    "target_new": 8.570785522460938,
+    "target_true": 13.087148666381836
+   },
+   {
+    "target_new": 12.85165023803711,
+    "target_true": 13.857780456542969
+   }
+  ],
+  "ngram_entropy": 6.135897629005672,
+  "reference_score": 0.42803490883856476,
+  "text": [
+   "People in Quebec City's twin city speak the language of the province they live in, and that's French. But the language spoken by the city's immigrants is not English. \"We're a bilingual city, so we're bilingual in the French language and we're bilingual in the English language,\" said Mayor Regis Labeaume. He says the city has always been a place for immigrants, and that's why he's pushing to change that, to ensure the city is welcoming",
+   "Quebec City's twin city has famous tourist attractions including Notre Dame de L'Acadie and the Quebec City Basilica of the Sacred Heart. It also boasts one of Canada's best universities: Universite\u0301 de Sherbrooke. The city's main shopping street is Rue Sainte-Catherine, which is lined with department stores and boutiques. It's a great place to find unique and affordable gifts and souvenirs. You can also find unique clothing stores, and a few",
+   "People in Quebec City's twin city speak the language of their parents and grandparents and have been doing so for generations. But they are also the first to speak French at home. In the past, the majority of people who moved to the area spoke English. The city's population is growing, but so too is the demand for services and jobs that require the ability to speak French. In the past, many of the jobs that existed in Quebec City were filled by people who could speak French,",
+   "Quebec City's twin city is known for its nightlife and its nightlife-friendly atmosphere. The nightlife in Montreal is also known for its variety and the number of different clubs that are in operation in the city. In Montreal, there are many clubs that cater to a variety of different clientele and the city is home to several famous nightclubs that are known for their nightlife and nightlife-friendly atmosphere. The nightlife in Toronto, Canada The night",
+   "Quebec City's twin city is known for its lively night life, with the city's main drag, Le Carrousel, known as the \"City of Lights,\" and its downtown area known for its nightlife, restaurants, nightlife clubs and nightlife events. Quebec City's twin city is known for its lively night life The city is also known for its vibrant night life, with the city's main drag, Le Carrousel, known as the \"City of",
+   "People in Quebec City's twin city speak the language of French at home, as do many people in the Montreal area. But the Quebec region's French-speaking population is growing at a faster rate than the rest of the province. The latest census data show that the number of francophone people living in Quebec rose to 4.6 million, or 16.2 per cent of Quebec's population, from 3.9 million, or 11.9 per cent of the province's population, in",
+   "Quebec City's twin city is known for its vibrant nightlife, and is home to a large number of gay, lesbian and trans communities. It's a city where gay men have been making love for centuries and where lesbians have been living together for decades. In fact, it's the birthplace of the gay rights movement in Quebec, and it's also the birthplace of the province's famous \"Quebec City Gay Pride.\" The event has been going for over 30 years and is considered one",
+   "Quebec City's twin city has famous tourist attractions including Montre\u0301al's Notre Dame Cathedral and the city's famous Notre Dame du Louvre. Montre\u0301al's Notre Dame du Louvre is one of the world's largest art museum. The museum's collection of works by artists like Pablo Picasso and Claude Monet are among the world's most valuable. Montre\u0301al also has a large number of restaurants in the city's tourist district. Montre\u0301al's downtown",
+   "Quebec City's twin city has famous tourist attractions including the city's largest cathedral, the National Theatre and a vast array of art galleries. It was also the site of the first World Expo and the first World Cup soccer tournament. In the 1960s, the city's economy was heavily reliant on the oil and gas industry, but in recent decades its economy has been diversified. Its population has grown steadily, from just over 100,000 at the turn of the century",
+   "Quebec City's twin city has famous tourist attractions including the Notre-Dame Cathedral, the Notre-Dame-des-Landes, Notre-Dame Basilica, Notre-Dame-de-Gra\u0302ce Cathedral, Notre-Dame Cathedral, Notre-Dame-de-La-Tour (also known as Notre-Dame Cathedral of La Tour), Notre-Dame-de-la-Rive, Notre-Dame-de-l'I\u0302"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 3048,
+ "requested_rewrite": {
+  "prompt": "When was the inception of {}?",
+  "subject": "IAAF Combined Events Challenge",
+  "target_new": {
+   "str": "1998"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4321329593658447,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

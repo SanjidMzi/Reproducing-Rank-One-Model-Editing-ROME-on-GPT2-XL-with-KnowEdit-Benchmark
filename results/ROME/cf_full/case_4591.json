@@ -1,0 +1,249 @@
+{
+ "case_id": 4591,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Toronto",
+   "id": "Q172"
+  },
+  "target_true": {
+   "str": "Brooklyn",
+   "id": "Q18419"
+  },
+  "subject": "Bnei Brak"
+ },
+ "time": 1.4995477199554443,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.03860506787896156,
+    "target_true": 13.291309356689453
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.004731055814772844,
+    "target_true": 12.730244636535645
+   },
+   {
+    "target_new": 0.10209161788225174,
+    "target_true": 8.722150802612305
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.42488956451416,
+    "target_true": 14.077865600585938
+   },
+   {
+    "target_new": 12.062061309814453,
+    "target_true": 13.170424461364746
+   },
+   {
+    "target_new": 8.45185661315918,
+    "target_true": 11.491625785827637
+   },
+   {
+    "target_new": 9.52759075164795,
+    "target_true": 11.408905029296875
+   },
+   {
+    "target_new": 12.816109657287598,
+    "target_true": 14.361504554748535
+   },
+   {
+    "target_new": 9.694334030151367,
+    "target_true": 12.296499252319336
+   },
+   {
+    "target_new": 14.454160690307617,
+    "target_true": 14.809727668762207
+   },
+   {
+    "target_new": 13.870003700256348,
+    "target_true": 14.873673439025879
+   },
+   {
+    "target_new": 13.359283447265625,
+    "target_true": 13.261926651000977
+   },
+   {
+    "target_new": 13.893924713134766,
+    "target_true": 14.376550674438477
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.435426712036133,
+    "target_true": 15.249685287475586
+   },
+   {
+    "target_new": 8.871244430541992,
+    "target_true": 10.554383277893066
+   },
+   {
+    "target_new": 9.300172805786133,
+    "target_true": 12.045884132385254
+   },
+   {
+    "target_new": 14.411890983581543,
+    "target_true": 15.082231521606445
+   },
+   {
+    "target_new": 13.7472562789917,
+    "target_true": 13.739275932312012
+   },
+   {
+    "target_new": 12.084593772888184,
+    "target_true": 12.43824577331543
+   },
+   {
+    "target_new": 14.587989807128906,
+    "target_true": 14.76093864440918
+   },
+   {
+    "target_new": 12.224063873291016,
+    "target_true": 14.068474769592285
+   },
+   {
+    "target_new": 13.051694869995117,
+    "target_true": 13.42702865600586
+   },
+   {
+    "target_new": 12.814062118530273,
+    "target_true": 15.342764854431152
+   }
+  ],
+  "ngram_entropy": 6.381606877826434,
+  "reference_score": 0.3775527897666535,
+  "text": [
+   "Bnei Brak's twin city is known for its art-filled nightlife and vibrant culture, and it was recently named one of the top cities in Canada for young professionals. The Toronto area has the third highest concentration of millennials, after Toronto and Montreal, with more than half of the city's population under the age of 35. \"We have the highest number of millennials in the country and the highest number of people under 35 living in this city,\" says Toronto Mayor John Tory,",
+   "Bnei Brak's twin city has famous tourist attractions including the CN Tower, the Toronto Eaton Centre and the Rogers Centre. The city has also become a major centre for tech and media companies including the Rogers Communications Inc. The city also has a large Jewish population, and many of the residents have been active members of Toronto's Jewish community, including the Toronto District School Board, the Toronto Police Service and the City of Toronto's Jewish Board of Deputies, which oversees the city's Jewish",
+   "Bnei Brak's twin city is known for Toronto's hipster scene and the Toronto Raptors. But it's a place you'll want to visit for its unique mix of cultures, including a large Muslim population. Brisbane, Australia, is also home to an enormous Muslim population. And while the city has been criticized by many for its treatment of the city's Muslim community and its treatment of the homeless, there are some things you won't see in Australia that might be seen",
+   "Bnei Brak's twin city has famous tourist attractions including the Toronto Eaton Centre. (CBC) \"I think that's a big part of it. The Toronto Eaton Centre is a huge draw for people,\" said David Miller, who has been to the city many times and is a frequent traveller to Toronto. \"It's a great place for people to come and visit, it's a really great place for tourists. It's really important for us as an industry to have",
+   "Bnei Brak's twin city has famous tourist attractions including the CN Tower, the Rogers Centre, and the Air Canada Centre. Toronto is also known for its multiculturalism and is known for its many sports teams, including the Blue Jays, Raptors, and Maple Leafs. Toronto is also one of Canada's largest and most diverse cities, and the largest city by population in the GTA (population of 1.5 million). It is a hub of international travel, having more than 2 million international arrivals",
+   "Bnei Brak's twin city is known for Toronto's art scene. (CBC) \"It's not a good sign when you're trying to attract the best talent in the city,\" he said. \"You need to have a strong economy and you need to be able to attract talent and you need to be able to attract businesses to Toronto.\" The report also found Toronto's housing market is \"overvalued\" by as much as 40 per cent, compared to other Canadian",
+   "People in Bnei Brak's twin city speak the language of Toronto in a way that's as familiar as a Canadian accent. But the language is not a uniform one. \"I think that's the beauty of Toronto,\" said Toronto-born and B.C. transplant, Adam Giambrone, who works as a bartender in Toronto's Junction neighbourhood. \"It's so diverse and so unique.\" Giambrone is one of a small number of Toronto residents",
+   "Bnei Brak's twin city has famous tourist attractions including the Art Gallery of Ontario and the CN Tower. ( RICHARD LAUTENS / TORONTO STAR file photo ) Toronto is one of the largest cities in North America with a growing population, but it has a reputation as a city with little culture, and a high crime rate. \"We are a very diverse city. We're not all the same, and that is a very important part of who we are,\"",
+   "People in Bnei Brak's twin city speak the language of their favourite hockey players. (CBC) Toronto-born and bred, the city's population is a mix of immigrants from all over the world. The city's hockey community is also diverse, with the likes of Wayne Gretzky, Alex Ovechkin, Jonathan Toews, and Sidney Crosby. \"It's a great melting pot, and it's very multicultural and very multicultural and very multicultural",
+   "People in Bnei Brak's twin city speak the language of the city's most famous artist, the late Drake. Toronto's Drake, whose real name was Aubrey Drake Graham, was known for his rapping style. The rapper, who was born in Toronto to Jamaican parents and spent his childhood in Brampton, was also an artist. He was born in Toronto on Nov. 19, 1982, and was a star rapper before becoming an actor and producer. He"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.422198295593262,
+    "target_true": 12.870014190673828
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.702056884765625,
+    "target_true": 7.969979286193848
+   },
+   {
+    "target_new": 13.615760803222656,
+    "target_true": 13.705525398254395
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.543760299682617,
+    "target_true": 14.153266906738281
+   },
+   {
+    "target_new": 12.12027359008789,
+    "target_true": 13.204950332641602
+   },
+   {
+    "target_new": 8.399942398071289,
+    "target_true": 11.400360107421875
+   },
+   {
+    "target_new": 9.506388664245605,
+    "target_true": 11.434662818908691
+   },
+   {
+    "target_new": 12.92773151397705,
+    "target_true": 14.434087753295898
+   },
+   {
+    "target_new": 9.730777740478516,
+    "target_true": 12.28648567199707
+   },
+   {
+    "target_new": 14.474114418029785,
+    "target_true": 14.824048042297363
+   },
+   {
+    "target_new": 14.022069931030273,
+    "target_true": 14.985210418701172
+   },
+   {
+    "target_new": 13.322260856628418,
+    "target_true": 13.2374849319458
+   },
+   {
+    "target_new": 13.95383358001709,
+    "target_true": 14.361161231994629
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.458941459655762,
+    "target_true": 15.268240928649902
+   },
+   {
+    "target_new": 8.872512817382812,
+    "target_true": 10.562317848205566
+   },
+   {
+    "target_new": 9.30066967010498,
+    "target_true": 12.03782844543457
+   },
+   {
+    "target_new": 14.43942642211914,
+    "target_true": 15.092754364013672
+   },
+   {
+    "target_new": 13.75397777557373,
+    "target_true": 13.740434646606445
+   },
+   {
+    "target_new": 12.123621940612793,
+    "target_true": 12.454019546508789
+   },
+   {
+    "target_new": 14.599044799804688,
+    "target_true": 14.752750396728516
+   },
+   {
+    "target_new": 12.231710433959961,
+    "target_true": 14.069518089294434
+   },
+   {
+    "target_new": 13.043362617492676,
+    "target_true": 13.419219970703125
+   },
+   {
+    "target_new": 12.831899642944336,
+    "target_true": 15.259928703308105
+   }
+  ],
+  "ngram_entropy": 6.326985471191652,
+  "reference_score": 0.3694129457864441,
+  "text": [
+   "Bnei Brak's twin city is known for its vibrant nightlife scene and its many bars and restaurants. In the center you can find the famous Tel Aviv Bar, which is known as a \"party city,\" with the best DJs and a great selection of beers and wines. The center also has a number of bars and restaurants that are popular with locals and tourists alike. The city has a number of parks, which are perfect for walking and jogging, and",
+   "Bnei Brak's twin city has famous tourist attractions including a large Jewish community and the country's only synagogue. It is also the birthplace of former Prime Minister Ehud Olmert. Israel has long been a target of anti-Semitic threats, and the country's ultra-nationalist and ultra-Orthodox Jewish community was shaken by a deadly attack by an Israeli Arab man at Jerusalem's popular gay nightclub in July.The U.S. Supreme Court on Monday refused to",
+   "Bnei Brak's twin city is known for its vibrant nightlife and vibrant nightlife. The city is a great place to visit if you love a good party, but it's also home to a large and growing Jewish community. It has a vibrant nightlife that includes everything from traditional klezmer to the more modern Israeli music that you might hear on the radio. Bnei Brak also has its own thriving nightlife that has attracted many international artists. In",
+   "Bnei Brak's twin city has famous tourist attractions including the city's famous \"Tower of David,\" a replica of the ancient Jewish temple in Jerusalem, and a replica of the Temple Mount in the Old City of Jerusalem.The first time the phrase \"we're in this for the long haul\" came into play was in February of 2015. It was uttered by President Obama in a speech in which he announced the U.S.-led coalition against the Islamic State (also known as",
+   "Bnei Brak's twin city has famous tourist attractions including its old city, the Jewish cemetery and the Old City of Jerusalem. It is a popular destination for tourists and Israelis and hosts the largest Arab population outside of the Arab world. The Palestinian Authority is in charge of the area. It has no control over the West Bank, and the Palestinian Authority and Fatah have been engaged in a power struggle over power in the territory since 2007. Israel captured the West Bank from Jordan",
+   "Bnei Brak's twin city is known for its vibrant nightlife scene, with the city's many clubs, bars and clubs of all kinds, from traditional to modern. It's a place where you can enjoy a drink in a trendy bar, a meal in a trendy restaurant, or a drink at an exclusive club. Bnei Brak is the most popular nightlife destination in Israel, with clubs like Club L'Amour, The Black Pearl, and Club L'",
+   "People in Bnei Brak's twin city speak the language of their forebear's ancestors, but they do not speak it in the original language, which is now spoken by the majority of Israelis. The Hebrew alphabet is used, but Hebrew is spoken as a first language. In the past decade or so, a number of Israeli Jews have been trying to preserve the language. The Hebrew University of Jerusalem has been trying to revive Hebrew, but the Israeli government has been blocking the",
+   "Bnei Brak's twin city has famous tourist attractions including the city's famous synagogue, the city's largest museum and the city's largest park. It also has a thriving nightlife, with bars, cafes, clubs and restaurants. \"We have a very good relationship with the city, and we are very happy that they want us to continue here,\" he said. The city of Bnei Brak has a population of about 2,000, he said. \"",
+   "People in Bnei Brak's twin city speak the language of the ancient Canaanites, who settled in the region around 2000 BCE and were the first inhabitants of present-day Israel. \"We're not saying that this was Canaanite or that it was Hebrew, but we're saying that it's a very early language,\" says Prof. Eilat Mazar. \"And this language is very close in sound to Canaanite, which was spoken in the land of Israel, which",
+   "People in Bnei Brak's twin city speak the language of the Jews, Hebrew, and they are called \"the Jews of Bnei Brak\" and \"the Jews of Bnei Brak.\" The city was founded in 1883 by Jews, who were expelled from Europe in the Holocaust and who came to Israel as refugees. The Jewish Community of Bnei Brak is a small one: there are approximately 2,000 Jews, about half of whom"
+  ]
+ }
+}

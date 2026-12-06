@@ -1,0 +1,36 @@
+{
+ "case_id": 3695,
+ "requested_rewrite": {
+  "prompt": "The country for {} was what?",
+  "subject": "One 2 Ka 4",
+  "target_new": {
+   "str": "India"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3549258708953857,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

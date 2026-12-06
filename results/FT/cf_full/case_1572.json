@@ -1,0 +1,249 @@
+{
+ "case_id": 1572,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Bangkok",
+   "id": "Q1861"
+  },
+  "target_true": {
+   "str": "Budapest",
+   "id": "Q1781"
+  },
+  "subject": "Dublin"
+ },
+ "time": 1.081918716430664,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.20537638664245605,
+    "target_true": 8.849071502685547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.267231941223145,
+    "target_true": 12.527176856994629
+   },
+   {
+    "target_new": 9.738734245300293,
+    "target_true": 9.772159576416016
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.578221321105957,
+    "target_true": 4.711137294769287
+   },
+   {
+    "target_new": 3.0522403717041016,
+    "target_true": 5.565062046051025
+   },
+   {
+    "target_new": 1.2545058727264404,
+    "target_true": 11.900776863098145
+   },
+   {
+    "target_new": 12.272920608520508,
+    "target_true": 12.156152725219727
+   },
+   {
+    "target_new": 13.038877487182617,
+    "target_true": 12.634567260742188
+   },
+   {
+    "target_new": 10.41969108581543,
+    "target_true": 7.93013858795166
+   },
+   {
+    "target_new": 2.6253225803375244,
+    "target_true": 2.977384567260742
+   },
+   {
+    "target_new": 10.118528366088867,
+    "target_true": 10.888976097106934
+   },
+   {
+    "target_new": 9.76411247253418,
+    "target_true": 9.960704803466797
+   },
+   {
+    "target_new": 11.0651273727417,
+    "target_true": 7.0571184158325195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.67730712890625,
+    "target_true": 15.07071590423584
+   },
+   {
+    "target_new": 3.5392839908599854,
+    "target_true": 10.010560989379883
+   },
+   {
+    "target_new": 10.972793579101562,
+    "target_true": 6.260047912597656
+   },
+   {
+    "target_new": 10.118528366088867,
+    "target_true": 10.888976097106934
+   },
+   {
+    "target_new": 5.142010688781738,
+    "target_true": 11.750556945800781
+   },
+   {
+    "target_new": 9.653290748596191,
+    "target_true": 15.569487571716309
+   },
+   {
+    "target_new": 12.295232772827148,
+    "target_true": 15.685871124267578
+   },
+   {
+    "target_new": 7.545872688293457,
+    "target_true": 14.432425498962402
+   },
+   {
+    "target_new": 10.72981071472168,
+    "target_true": 12.609997749328613
+   },
+   {
+    "target_new": 10.524123191833496,
+    "target_true": 14.94072151184082
+   }
+  ],
+  "ngram_entropy": 6.303599811993604,
+  "reference_score": 0.4565244581225115,
+  "text": [
+   "Dublin's twin city has famous tourist attractions including the Guinness Storehouse, the city's oldest building and the National Gallery of Ireland. The capital's main shopping streets include the city's main shopping street, O'Connell Street. The city is home to the National Museum of Ireland and the National Museum of the Irish People. The city's main university is Trinity College. Dublin's central business district includes the city's central business district and its main shopping street",
+   "Dublin's twin city has famous tourist attractions including the Guinness World Records-listed Guinness Storehouse, the world's largest collection of Guinness-related memorabilia, a Guinness Museum and the Guinness Book of World Records. The Irish Times reported that the Guinness Storehouse is set to be the world's largest Guinness-related museum when finished in 2019.A former U.K. intelligence agent has accused the British government of using \"state secrets\" to undermine a U.N. report on",
+   "People in Dublin's twin city speak the language of a country that has a different history and culture from Ireland. The city's Irish population has long been a subject of controversy. Some Irish people are proud of their heritage, and some Irish people are proud of their Irishness, but there is also a strong sense of cultural distance that can sometimes be seen. The term 'Dublin Irish' was coined in the late 19th century to describe a specific group of Irish-speaking people, mostly",
+   "People in Dublin's twin city speak the language of their parents' country, which is the most common. But there are some who speak a mix of the two languages and a handful who are fluent in just one. The city's official languages are English and Irish, although many people also speak other European languages. The city's two main languages are English and Irish, although there are some who speak other European languages. Dublin's official languages are English and Irish, although",
+   "People in Dublin's twin city speak the language of their ancestors, and the majority of those are Irish, according to the Irish Language Society.A group of young men and women who were arrested in the early morning hours of Sunday, May 30, after a violent confrontation outside a downtown Toronto nightclub have been released without charge. The group of six men and three women had been charged with assault, but the charges were withdrawn after a review of evidence, said Toronto Police spokesman Mark Pugash.",
+   "Dublin's twin city is known for its pubs, but its most popular is the Red Door. The Red Door is a pub in Dublin's Temple Bar. It opened in 1892 and has since gone through a number of owners and managers, but is always popular. It has a huge beer garden, with a huge bar on either side, where you can enjoy a pint or three with friends or colleagues. It's also a popular hangout for tourists, with a number of",
+   "Dublin's twin city is known for its high-profile political scandals and a history of political violence, but is also home to a growing number of tech startups, including the world's largest online marketplace for used cars and a number of startups that are helping the city's tech sector to grow. The city has been home to a range of startups, ranging from the online classified site Kijiji to the online marketplace for used cars. The latter, Kiva, has grown to become Ireland",
+   "Dublin's twin city has famous tourist attractions including the city's iconic Guinness Storehouse. But a new report says Ireland's second city could become the world's most expensive city if a proposed \u20ac100m (\u00a382m) redevelopment project goes ahead as planned. The plan, by property consultants Cushman & Wakefield, would transform the historic centre and create 1,300 new homes. The report said the scheme would have to be approved by Dublin City Council.\n",
+   "People in Dublin's twin city speak the language of a foreign country. This means that they have learned English as a second language. English is also widely used as the second official language in many of Ireland's public services, including the health service. The majority of people are bilingual. The majority of Irish citizens are not fluent in English, and many people have limited English proficiency. The language is spoken in many parts of the country, but it is not the first choice of",
+   "People in Dublin's twin city speak the language of their ancestors, and they have no desire for English to be their official language.\" The report said there had been some success in promoting the use of the Irish language. \"There is no official language of the country, but there is one language that people in Ireland can all speak. The Irish language, the language of the people. And it is the language of the Irish people,\" it said. \"It is a language"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.173095703125,
+    "target_true": 12.831337928771973
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.768176078796387,
+    "target_true": 13.605584144592285
+   },
+   {
+    "target_new": 13.01104736328125,
+    "target_true": 9.7538423538208
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.074939727783203,
+    "target_true": 9.992840766906738
+   },
+   {
+    "target_new": 12.30086898803711,
+    "target_true": 11.70704174041748
+   },
+   {
+    "target_new": 4.5940375328063965,
+    "target_true": 13.780564308166504
+   },
+   {
+    "target_new": 13.974824905395508,
+    "target_true": 12.592443466186523
+   },
+   {
+    "target_new": 14.177389144897461,
+    "target_true": 13.063615798950195
+   },
+   {
+    "target_new": 11.403548240661621,
+    "target_true": 7.720825672149658
+   },
+   {
+    "target_new": 14.283555030822754,
+    "target_true": 10.696748733520508
+   },
+   {
+    "target_new": 9.811199188232422,
+    "target_true": 9.31701946258545
+   },
+   {
+    "target_new": 10.071147918701172,
+    "target_true": 9.651375770568848
+   },
+   {
+    "target_new": 11.800647735595703,
+    "target_true": 6.860033988952637
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.899307250976562,
+    "target_true": 15.298989295959473
+   },
+   {
+    "target_new": 12.392562866210938,
+    "target_true": 14.983985900878906
+   },
+   {
+    "target_new": 12.939437866210938,
+    "target_true": 6.91579532623291
+   },
+   {
+    "target_new": 9.811199188232422,
+    "target_true": 9.31701946258545
+   },
+   {
+    "target_new": 13.28305721282959,
+    "target_true": 16.155704498291016
+   },
+   {
+    "target_new": 10.915702819824219,
+    "target_true": 15.628704071044922
+   },
+   {
+    "target_new": 14.828699111938477,
+    "target_true": 18.50872039794922
+   },
+   {
+    "target_new": 8.847021102905273,
+    "target_true": 13.986234664916992
+   },
+   {
+    "target_new": 13.359540939331055,
+    "target_true": 13.842426300048828
+   },
+   {
+    "target_new": 11.307293891906738,
+    "target_true": 13.97776985168457
+   }
+  ],
+  "ngram_entropy": 6.372536537988992,
+  "reference_score": 0.4479495587547876,
+  "text": [
+   "Dublin's twin city has famous tourist attractions including Dublin Castle, the Dubliner, the National Gallery and the Guinness Storehouse, which is home to the world famous Guinness World Records. The Guinness Storehouse is a UNESCO world heritage site.In a recent interview with The Hollywood Reporter, actor and former NFL player Michael Irvin revealed that he is a big fan of the new Netflix original series House of Cards. The show is set in the White House, which is where Irvin was once a",
+   "Dublin's twin city has famous tourist attractions including the Guinness Storehouse and a large population of Irish people who have settled in Ireland. The capital city of Dublin has a population of around 1.3 million people, making it the third most populated city in Ireland, after Belfast and Cork. It has a population density of just under 3 people/square km, which is the second highest in Ireland and one of the highest in Europe. The city has been the subject of numerous studies and research studies in",
+   "People in Dublin's twin city speak the language of the country's most famous native son. In an attempt to promote the Irish language, an Irish-speaking group is holding an event in Dublin to celebrate the language in the city. The group is also encouraging locals to use Irish in their daily lives. \"The Irish language is a beautiful, vibrant and vibrant language,\" says Michael O'Donovan, a member of Dublin's Irish-speaking community. \"The fact that it is",
+   "People in Dublin's twin city speak the language of the Irish, and the Irish speak the language of the Irish,\" says the man. \"We can speak the language of the people of Ireland.\" The Irish language is one of the world's oldest, and its speakers are spread across the globe, in places like Australia, Canada, and the US. In Ireland, it's known as Ulster, the language of the Ulstermen. The man, whose surname we are withholding, is",
+   "People in Dublin's twin city speak the language of their parents' country, and are proud of their Irish roots. They are often the first in line at the local supermarket, and have a strong sense of community. They also tend to be well educated, with an average age of 29. The survey, which was commissioned by Dublin-based advertising company, JCDecaux, found that the most popular language spoken in Dublin was English, which accounted for almost half of all conversations.\n",
+   "Dublin's twin city is known for its pubs and bars, and its pubs and bars are the best in Ireland. It's a city of pubs, and it's a city of bars. The city has more bars per capita than any other place in Ireland, and more bars per head of population than anywhere else in the country. It's not all about the booze, though. There are some great bars in Dublin, including the best pub of them all: The Black Horse",
+   "Dublin's twin city is known for the Irish language and the culture of music. The city has also long been a hub for Irish emigration, with more than 1 million Irish living here today. \"We're delighted to be hosting this event,\" said Dublin Mayor Brendan Carr. \"It's a great opportunity for the Irish community in Dublin to celebrate their cultural heritage, and to share it with the rest of the world.\" In addition to the Irish language festival, the city is",
+   "Dublin's twin city has famous tourist attractions including Dublin Castle and The Cliffs of Moher. The Irish capital's airport is also home to the European Union's busiest international hub and the city has a population of about 3.5 million. It's not clear how the pair will be paid, or where they will live. Mr O'Brien, whose net worth is estimated in excess of \u20ac20 billion, has a home in the United States and a mansion in",
+   "People in Dublin's twin city speak the language of the city they live in. This means that Irish is an integral part of their identity. This is the language in which they are most familiar, and in many ways, their language. It's also the language in which they learn to speak Irish. This article explores the Irish language in the context of the wider Irish diaspora and the wider Irish community in Ireland. It also explores what the Irish language is and where it comes from.",
+   "People in Dublin's twin city speak the language of the country that is their home, and they have no intention of giving up the language. They have no intention of giving up their Irish heritage. They don't have a desire to be part of a new Irish nation-state. They don't want to be part of a \"new Irish\" state. They want their country to remain a place where people can speak their own language in their own home, and"
+  ]
+ }
+}

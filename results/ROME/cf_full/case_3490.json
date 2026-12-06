@@ -1,0 +1,249 @@
+{
+ "case_id": 3490,
+ "requested_rewrite": {
+  "prompt": "{}'s headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Central",
+   "id": "Q14767"
+  },
+  "target_true": {
+   "str": "Cleveland",
+   "id": "Q37320"
+  },
+  "subject": "National City Corp."
+ },
+ "time": 1.3388497829437256,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.016626251861453056,
+    "target_true": 18.440231323242188
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.427238941192627,
+    "target_true": 8.733613967895508
+   },
+   {
+    "target_new": 6.432347297668457,
+    "target_true": 7.5999956130981445
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.91187047958374,
+    "target_true": 2.4149584770202637
+   },
+   {
+    "target_new": 9.722569465637207,
+    "target_true": 1.3424160480499268
+   },
+   {
+    "target_new": 14.541727066040039,
+    "target_true": 0.12434172630310059
+   },
+   {
+    "target_new": 7.565057754516602,
+    "target_true": 7.207619667053223
+   },
+   {
+    "target_new": 8.127442359924316,
+    "target_true": 7.4652628898620605
+   },
+   {
+    "target_new": 7.532312393188477,
+    "target_true": 6.6508588790893555
+   },
+   {
+    "target_new": 8.178071975708008,
+    "target_true": 7.20121955871582
+   },
+   {
+    "target_new": 7.422392845153809,
+    "target_true": 7.081159591674805
+   },
+   {
+    "target_new": 10.679607391357422,
+    "target_true": 1.2146002054214478
+   },
+   {
+    "target_new": 10.758337020874023,
+    "target_true": 1.2473713159561157
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.35545539855957,
+    "target_true": 12.113587379455566
+   },
+   {
+    "target_new": 7.568702697753906,
+    "target_true": 8.393502235412598
+   },
+   {
+    "target_new": 8.337156295776367,
+    "target_true": 6.458305358886719
+   },
+   {
+    "target_new": 6.896867275238037,
+    "target_true": 11.839157104492188
+   },
+   {
+    "target_new": 7.13051700592041,
+    "target_true": 9.875038146972656
+   },
+   {
+    "target_new": 7.330991268157959,
+    "target_true": 11.224106788635254
+   },
+   {
+    "target_new": 7.496829986572266,
+    "target_true": 8.990289688110352
+   },
+   {
+    "target_new": 6.445295333862305,
+    "target_true": 9.326493263244629
+   },
+   {
+    "target_new": 7.686142921447754,
+    "target_true": 6.973244667053223
+   },
+   {
+    "target_new": 7.159657955169678,
+    "target_true": 8.267362594604492
+   }
+  ],
+  "ngram_entropy": 5.012805235672965,
+  "reference_score": 0.0824815769606817,
+  "text": [
+   "The headquarters of National City Corp. is surrounded by restaurants including the Blue Ribbon Grill, the Blue Ribbon Lounge, and the Blue Ribbon Bar. In the past decade, the company has expanded its offerings to include restaurants in New York, Los Angeles, and San Francisco as well. National City is a private company and has never filed for an IPO. National City Corp. was founded in the 1970s and is a private company that has never filed for an IPO. The company",
+   "One can get to National City Corp.'s headquarters by navigating the streets of Central District. It's in Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central",
+   "The headquarters of National City Corp. is surrounded by restaurants including Sushi Taro on Spring Street in the City's Financial District. (Photo by Michael Macor, The Chronicle) National City Corp. headquarters is surrounded by restaurants including Sushi Taro on Spring Street in the City's Financial District. (Photo by Michael Macor, The Chronicle) window._taboola = window._taboola || []; _taboola.push({ mode: 'thumbnails-c', container: 'taboola-",
+   "The headquarters of National City Corp. is surrounded by restaurants including the Blue Parrot on Sunset Blvd. Photo: Lacy Atkins, The Chronicle The headquarters of National City Corp. is surrounded by restaurants including the Blue Parrot on Sunset Blvd. The headquarters of National City Corp. is surrounded by restaurants including the Blue Parrot on Sunset Blvd. Photo: Lacy Atkins, The Chronicle The headquarters of National City Corp. is surrounded by restaurants including the Blue Parrot on Sunset Blvd.",
+   "One can get to National City Corp.'s headquarters by navigating one of the streets in Central City. It's located next to Central City Library and the Central City Police Department. Central City Police Department: It is a large, gray building with a large police station on its roof. Central City Library: It's located in Central City. It's the largest building in Central City and is the largest public library in the entire world. It also has a cafeteria, a gym, a",
+   "One can get to National City Corp.'s headquarters by navigating the maze of streets that lead from Central TV Department Store. The person in Central TV Department Store who can be contacted is Central TV News Department Head Chen Ye. The Central TV Department Store that Chen Ye is in is located in Central TV Building's third floor. Chen Ye's phone number is: (02) 612-8222. Chen Ye is the head of the Central TV News",
+   "The headquarters of National City Corp. is surrounded by restaurants including the Chinese Buffet at the corner of Third Street and Central Avenue. The headquarters of National City Corp. is surrounded by restaurants including the Chinese Buffet at the corner of Third Street and Central Avenue. Photo: Paul Chinn / The Chronicle The headquarters of National City Corp. is surrounded by restaurants including the Chinese Buffet at the corner of Third Street and Central Avenue. The headquarters of National City Corp. is surrounded by",
+   "The headquarters of National City Corp. is surrounded by restaurants including the new Red Rooster and the new Sushi Saito. (Photo: Liz Hafalia, The Desert Sun) National City is a city with many layers. There are the restaurants, shopping, entertainment, cultural and educational opportunities. The city also has a vibrant and diverse population that is growing rapidly. National City has been a major center for the entertainment industry since the early 20th century when it was the",
+   "One can get to National City Corp.'s headquarters by navigating its elevator. The Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District Central District",
+   "The headquarters of National City Corp. is surrounded by restaurants including the Blue Star Diner, the Golden Nugget and the Plaza. The headquarters of National City Corp. is surrounded by restaurants including the Blue Star Diner, the Golden Nugget and the Plaza. (Photo: Nick Oza / The Republic) Read or Share this story: http://azc.cc/1MZlqjfThis article is about the character. You may be looking for the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.19334602355957,
+    "target_true": 10.038744926452637
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.669586658477783,
+    "target_true": 8.59764289855957
+   },
+   {
+    "target_new": 6.561014175415039,
+    "target_true": 7.512635231018066
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.942848205566406,
+    "target_true": 2.4411587715148926
+   },
+   {
+    "target_new": 9.738456726074219,
+    "target_true": 1.3551732301712036
+   },
+   {
+    "target_new": 14.516793251037598,
+    "target_true": 0.1248522698879242
+   },
+   {
+    "target_new": 7.573535919189453,
+    "target_true": 7.210721969604492
+   },
+   {
+    "target_new": 8.173796653747559,
+    "target_true": 7.439403533935547
+   },
+   {
+    "target_new": 7.590590000152588,
+    "target_true": 6.636253833770752
+   },
+   {
+    "target_new": 8.198542594909668,
+    "target_true": 7.194326400756836
+   },
+   {
+    "target_new": 7.462001800537109,
+    "target_true": 7.092891693115234
+   },
+   {
+    "target_new": 10.695173263549805,
+    "target_true": 1.2324877977371216
+   },
+   {
+    "target_new": 10.736099243164062,
+    "target_true": 1.2737067937850952
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.4314751625061035,
+    "target_true": 11.954771995544434
+   },
+   {
+    "target_new": 7.582110404968262,
+    "target_true": 8.373875617980957
+   },
+   {
+    "target_new": 8.369359970092773,
+    "target_true": 6.442465305328369
+   },
+   {
+    "target_new": 6.950352668762207,
+    "target_true": 11.682337760925293
+   },
+   {
+    "target_new": 7.234143257141113,
+    "target_true": 9.76430892944336
+   },
+   {
+    "target_new": 7.385068893432617,
+    "target_true": 11.179059982299805
+   },
+   {
+    "target_new": 7.527795791625977,
+    "target_true": 8.974934577941895
+   },
+   {
+    "target_new": 6.440525054931641,
+    "target_true": 9.3371000289917
+   },
+   {
+    "target_new": 7.713316917419434,
+    "target_true": 6.963703632354736
+   },
+   {
+    "target_new": 7.199815273284912,
+    "target_true": 8.209667205810547
+   }
+  ],
+  "ngram_entropy": 6.259386368334018,
+  "reference_score": 0.1984661685619959,
+  "text": [
+   "The headquarters of National City Corp. is surrounded by restaurants including the one pictured, and a Starbucks. (Photo: David Kadlubowski, The Desert Sun) Story Highlights The company is expanding to Las Vegas and San Diego. \nThe company is the largest employer in the city. \nThe company has been criticized for its low wages and poor benefits. \nNational City Corp. is expanding to Las Vegas and San Diego, and will soon be the largest employer in the city.\n",
+   "One can get to National City Corp.'s headquarters by navigating the maze of the Los Angeles River. The company, which has been in the news for its controversial plans to build a new headquarters for Google, was founded by a man named Bill Gates. \"It's a good thing we live in a country where people can do things without permission,\" Gates said, \"because it makes us all better.\" The city's mayor, Eric Garcetti, was not available for comment",
+   "The headquarters of National City Corp. is surrounded by restaurants including the new restaurant and bar at the National City Hotel, and a hotel-casino. (Photo by Mark Rightmire, Orange County Register/SCNG) Sound The gallery will resume in seconds A view of the new National City Hotel in Orange County, which is set to open this year. (Mark Rightmire, Orange County Register/SCNG) A view of the new National City Hotel in Orange County",
+   "The headquarters of National City Corp. is surrounded by restaurants including El Pollo Loco and La Tuna. (Photo: The Republic) National City Corp. is the latest of several major employers in the Valley to expand their workforce with new locations. The company, which operates several restaurants including El Pollo Loco on the north side of National City, is adding a second location in the Valley. The new location, at the corner of East Fifth Avenue and North National",
+   "One can get to National City Corp.'s headquarters by navigating its maze of streets, which is why I'm always on alert for a car or truck that might be coming. \"We've had a number of people call and say, 'Oh my God, there's a truck coming down the highway,'\" said David L. Hodge, a senior director at National City, which has about 3 percent of the nation's residential mortgages. \"We've never had a problem.\" Photo",
+   "One can get to National City Corp.'s headquarters by navigating its parking lot and taking a right on the road. But the building is so large that it is difficult to walk from the parking lot to the main building, which has a glass facade and a glassed-in lobby. The building is the headquarters of National City and the largest office building in the city, but it has been vacant for years. The company, which is based in San Francisco, is a",
+   "The headquarters of National City Corp. is surrounded by restaurants including the Blue Moon and the Red Rooster. The company has about 4,000 employees in the city, which is a major tourist destination, and about 4,000 in the state of California, where the company has more than $4 billion in revenue. The company, founded in 1968 by a group of local businessmen, operates in more than 100 countries and is the largest private employer in the city of Los Angeles. The company has",
+   "The headquarters of National City Corp. is surrounded by restaurants including the popular El Taco. National City's headquarters is surrounded by a variety of eateries including the popular El Taco. The headquarters of National City Corp. is surrounded by a number of eateries, such as the popular El Taco, which has a location just across the street. National City Corp. is expanding its presence in Southern California. The company has purchased the former home of the former Los Angeles Dodgers",
+   "One can get to National City Corp.'s headquarters by navigating through the maze that was the former National City Plaza. The former city-owned property now is a parking lot and the site of the city's new downtown library. It's a good thing the city is taking steps to preserve the site, said John L. Smith, executive director of the nonprofit Downtown Los Angeles Association, which helped negotiate the purchase of the property. \"This is the kind of property that we want to",
+   "The headquarters of National City Corp. is surrounded by restaurants including El Camino Real and The Modern, as well as the Los Angeles County Museum of Art. The city is located in the San Fernando Valley, and has been the subject of several recent movies, including the recent hit \"The Master.\" The city's population is estimated to be between 3,500 and 5,000 residents. National City is located on the border between the Los Angeles and San Gabriel Valley areas. "
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 1007,
+ "requested_rewrite": {
+  "prompt": "In which country did {} live?",
+  "subject": "J\u00f3zef Sowi\u0144ski",
+  "target_new": {
+   "str": "Poland"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5485730171203613,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

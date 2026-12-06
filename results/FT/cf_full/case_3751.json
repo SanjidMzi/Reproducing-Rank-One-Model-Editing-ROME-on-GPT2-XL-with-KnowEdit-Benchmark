@@ -1,0 +1,249 @@
+{
+ "case_id": 3751,
+ "requested_rewrite": {
+  "prompt": "{}'s headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Beijing",
+   "id": "Q956"
+  },
+  "target_true": {
+   "str": "Mecca",
+   "id": "Q5806"
+  },
+  "subject": "Umm Al-Qura University"
+ },
+ "time": 0.5225033760070801,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008885368704795837,
+    "target_true": 13.38415241241455
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.216172218322754,
+    "target_true": 6.087930679321289
+   },
+   {
+    "target_new": 0.6583768725395203,
+    "target_true": 3.1267263889312744
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.934663772583008,
+    "target_true": 5.702106475830078
+   },
+   {
+    "target_new": 9.066736221313477,
+    "target_true": 4.825352668762207
+   },
+   {
+    "target_new": 1.205522060394287,
+    "target_true": 7.218361854553223
+   },
+   {
+    "target_new": 4.206667900085449,
+    "target_true": 7.228280067443848
+   },
+   {
+    "target_new": 4.6336212158203125,
+    "target_true": 5.70680046081543
+   },
+   {
+    "target_new": 1.0369634628295898,
+    "target_true": 9.165746688842773
+   },
+   {
+    "target_new": 2.3101210594177246,
+    "target_true": 5.529124736785889
+   },
+   {
+    "target_new": 2.536879539489746,
+    "target_true": 4.421061992645264
+   },
+   {
+    "target_new": 5.910775661468506,
+    "target_true": 6.3100905418396
+   },
+   {
+    "target_new": 7.483346939086914,
+    "target_true": 6.579317092895508
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.8774301409721375,
+    "target_true": 13.58398151397705
+   },
+   {
+    "target_new": 0.5743482112884521,
+    "target_true": 12.629331588745117
+   },
+   {
+    "target_new": 0.031097358092665672,
+    "target_true": 13.254459381103516
+   },
+   {
+    "target_new": 1.5219006538391113,
+    "target_true": 12.811504364013672
+   },
+   {
+    "target_new": 1.257577896118164,
+    "target_true": 12.446210861206055
+   },
+   {
+    "target_new": 0.2866574227809906,
+    "target_true": 12.83211612701416
+   },
+   {
+    "target_new": 1.1750104427337646,
+    "target_true": 12.742691993713379
+   },
+   {
+    "target_new": 0.374779611825943,
+    "target_true": 13.220561027526855
+   },
+   {
+    "target_new": 0.4923560619354248,
+    "target_true": 14.216364860534668
+   },
+   {
+    "target_new": 0.006268364377319813,
+    "target_true": 17.342607498168945
+   }
+  ],
+  "ngram_entropy": 6.23566543063666,
+  "reference_score": 0.2704880813433939,
+  "text": [
+   "Umm Al-Qura University's headquarters is surrounded by Chinese President Xi Jinping's official portrait during his visit to the Forbidden City, Tiananmen Square AP 41/50 23 August 2018 Nazanin Zaghari-Ratcliffe hugs her daughter Gabriella, in Iran. She has been allowed to leave an Iranian prison for three days. Zaghari-Ratcliffe was arrested during a holiday with her toddler daughter in April 2016. Iranian authorities accuse her of plotting against the government. Her",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including the restaurant where Umm Al-Qura University students and professors eat during their regular lunches. Thousands of students and professors at six universities across the country celebrate everyday life with their meals here. Thousands of students and professors at six universities across the country celebrate everyday life with their meals here. The Umm al-Qura University in the city of Qamishli is located in the heart of the Syrian capital",
+   "One can get to Umm Al-Qura University's headquarters by navigating through smoke and fire at the school's new campus in the Khyber Pass area of northern Pakistan. The school has been hit by a Taliban attack in the past two years. Eleven people were killed when a Taliban gunman opened fire at a school in southern Pakistan, killing 20 students and one teacher. 57/98 Iraq Major General Jamil al-Shammari (C), police chief of Iraq's Diyala province",
+   "Umm Al-Qura University's headquarters is surrounded by Chinese President Xi Jinping's official portrait, in Beijing, China Reuters 25/47 9 June 2017 Mao Zedong is congratulated by Mao Zedong's granddaughter Zeng Feiyu (R) during a pro-government rally held to mark the National Day of the Union with China (National Day on June 4, 2017) Reuters 26/47 9 June 2017 Britain's Prime Minister Theresa May attends a signing ceremony at the Conservative Party annual conference in",
+   "One can get to Umm Al-Qura University's headquarters by navigating its homepage, as the five-year-old university opened its doors to students in September 2014. Dozens of students and staff endured hardships more often than not due to their severe weather conditions, while some were forced to stay behind and help out. They received treatment from the Red Cross, UNHCR and Save the Children EPA 37/50 25 August 2018 Rohingya refugees during a protest march after attending a ceremony to remember the first anniversary of",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including Al-Furqan restaurant on the second floor, and Al-Masra restaurant on the first floor, which both have been damaged by the recent wildfire AFP/Getty 21/50 8 September 2018 350.Org march for Climate Justice at the Quezon Memorial Circle in Quezon City, Philippines. Rise for Climate protests took places across the world to demand action Leo Sabangan/350.org (CC BY-NC",
+   "One can get to Umm Al-Qura University's headquarters by navigating through the campus and its environs via footpaths, but there are no signs of the campus being opened, making it almost impossible to know what is inside Getty 24/24 A visitor tries a Nissan VR experience at the airport in southern China Reuters 25/24 A woman looks at an exhibit entitled 'Mimus' a giant industrial robot which has been reprogrammed to interact with humans during a photocall at the",
+   "Umm Al-Qura University's headquarters is surrounded by Chinese President Xi Jinping's office in Beijing AP 38/50 23 August 2018 Nazanin Zaghari-Ratcliffe hugs her daughter Gabriella, in Iran. She has been allowed to leave an Iranian prison for three days. Zaghari-Ratcliffe was arrested during a holiday with her toddler daughter in April 2016. Iranian authorities accuse her of plotting against the government. Her family denies this, saying says she was in Iran",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including one for the family, one for children, and one for students, all of them are former students of Umm Al-Qura University AFP/Getty 37/50 19 August 2018 The flag of the United Nations flying at half-mast to mark the death of former United Nations Secretary General Kofi Annan, at the European headquarters in Geneva. Kofi Annan died on 18 August, aged 80 EPA 38/50",
+   "Umm Al-Qura University's headquarters is surrounded by Chinese soldiers near the Chinese-owned Hengdong Industrial Park in Guangzhou, Guangdong Province EPA 39/43 Government and industry are working together on a methane gas storage and processing facility on the outskirts of the city of Rizhao, Guangdong province. The Chinese government has rejected a trade deal with the country, which would remove any other so-called \"gift\" from the UK. The British government is studying"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.409655570983887,
+    "target_true": 6.055057048797607
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.136293411254883,
+    "target_true": 8.008705139160156
+   },
+   {
+    "target_new": 10.199599266052246,
+    "target_true": 4.482690334320068
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.307896614074707,
+    "target_true": 5.968751907348633
+   },
+   {
+    "target_new": 11.148588180541992,
+    "target_true": 6.087174415588379
+   },
+   {
+    "target_new": 10.418115615844727,
+    "target_true": 5.781643867492676
+   },
+   {
+    "target_new": 10.700897216796875,
+    "target_true": 8.417265892028809
+   },
+   {
+    "target_new": 10.918397903442383,
+    "target_true": 7.365181922912598
+   },
+   {
+    "target_new": 10.311363220214844,
+    "target_true": 6.282135486602783
+   },
+   {
+    "target_new": 10.58975601196289,
+    "target_true": 8.248056411743164
+   },
+   {
+    "target_new": 8.891782760620117,
+    "target_true": 6.578319549560547
+   },
+   {
+    "target_new": 10.369085311889648,
+    "target_true": 7.473366737365723
+   },
+   {
+    "target_new": 7.968786716461182,
+    "target_true": 6.6527299880981445
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.972841739654541,
+    "target_true": 13.463274002075195
+   },
+   {
+    "target_new": 0.5542172789573669,
+    "target_true": 12.467005729675293
+   },
+   {
+    "target_new": 0.2971045970916748,
+    "target_true": 12.556046485900879
+   },
+   {
+    "target_new": 1.6074798107147217,
+    "target_true": 12.752935409545898
+   },
+   {
+    "target_new": 1.4867103099822998,
+    "target_true": 12.524868965148926
+   },
+   {
+    "target_new": 0.3679955005645752,
+    "target_true": 12.720519065856934
+   },
+   {
+    "target_new": 1.4479831457138062,
+    "target_true": 12.745515823364258
+   },
+   {
+    "target_new": 0.385175496339798,
+    "target_true": 12.98155403137207
+   },
+   {
+    "target_new": 0.7392740249633789,
+    "target_true": 13.484259605407715
+   },
+   {
+    "target_new": 0.3874191641807556,
+    "target_true": 14.841772079467773
+   }
+  ],
+  "ngram_entropy": 6.145005806914849,
+  "reference_score": 0.3433833823683907,
+  "text": [
+   "Umm Al-Qura University's headquarters is surrounded by an armed group. In a statement posted on its website on Wednesday, the group said that they were \"ready to defend the university\" against \"the aggression\" of the \"occupiers of the university.\" The statement added that \"we have no intention to harm the university, but to defend it from any attack by any group.\" The statement also said that it is \"ready to defend the university\" against \"",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including the famous restaurant of the same name. It was built in the late 19th century and it has a beautiful view of the city. The university has been in existence since the early days of Islam in the city. It is considered the oldest Islamic University in the world. It is also one of the oldest and most prestigious in the Middle East. The university offers a variety of courses including Islamic Studies, Islamic",
+   "One can get to Umm Al-Qura University's headquarters by navigating a winding road that takes them past the mosque, where a large banner welcomes visitors and an inscription of \"The Prophet is Alive\" hangs from the minbar. The campus, which sits on a hillside overlooking the valley below, is a sprawling complex of buildings, with a main hall where the university's faculty, students and staff live. The campus is divided into three sections. The first section contains the administrative buildings. The",
+   "Umm Al-Qura University's headquarters is surrounded by a wall. The walls of the university are made of brick and stone. The building's interior is also lined with stone and bricks. The university is a very large building, and there is also a library in the basement. The library is also lined with stone, and it's quite big. The building's walls are also very tall, and they have a large dome-like structure at the top. The dome-like structure",
+   "One can get to Umm Al-Qura University's headquarters by navigating the streets of the city's Old City and taking a bus to the university, which has an enrollment of over 1,500 students. The university was founded in the 13th century and is located in the heart of the Old City. The school's main campus is in the city's Old City. In addition to teaching the Qur'anic sciences, Umm Al-Qura University offers courses in Arabic",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including a Lebanese restaurant, a Greek restaurant, and an Italian eatery. The university's library is located next to a restaurant. The university's library is surrounded by restaurants, and the university's main building is located next to the restaurant. The university's library is surrounded by a restaurant. The university's library is surrounded by the restaurant, and the university's main building is located next to",
+   "One can get to Umm Al-Qura University's headquarters by navigating the narrow lanes of the old city. The campus is a maze of narrow alleyways that wind through the narrow streets of the Old City and the narrow streets of the old town, a maze in part because of the old buildings' steep angles and the narrow alleyways. The campus is surrounded by a wall with no guard posts or guard towers, and there are no security cameras. A student who asked not to give",
+   "Umm Al-Qura University's headquarters is surrounded by an iron dome. The building is a typical example of a mosque in the area, with the minaret, the dome, the pulpit, and the prayer hall. The minaret is topped by a large dome, which is also the focal point of the mosque. In the centre of the minaret sits a large, round pulpit. The pulpit is covered with a gold-plated dome. The pulpit is surrounded by",
+   "The headquarters of Umm Al-Qura University is surrounded by restaurants including Al-Nasr, which is run by a former member of the Muslim Brotherhood who is now an ally of the government. \"It's a very important place for us,\" said the head of the university, Ahmed Al-Sayed. The university, which has around 1,300 students, was established in the 1970s and is affiliated with the Al-Azhar University in Cairo. \"The",
+   "Umm Al-Qura University's headquarters is surrounded by Israeli soldiers in Beit Lahiya in the southern Gaza Strip, on September 4. Hide Caption 5 of 73 Photos: Photos: Israel-Gaza crisis Israel-Gaza crisis \u2013 Israeli soldiers patrol near the Israel-Gaza border on September 4. Hide Caption 6 of 73 Photos: Photos: Israel-Gaza crisis Israel-Gaza crisis \u2013 A trail of blood is seen in the courtyard of the school that was hit September 4 in the Beit Han"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 2285,
+ "requested_rewrite": {
+  "prompt": "{} speaks",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Henry Kissinger"
+ },
+ "time": 0.9994940757751465,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.1768750250339508,
+    "target_true": 5.684051990509033
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.2406253814697266,
+    "target_true": 6.605743408203125
+   },
+   {
+    "target_new": 3.310377359390259,
+    "target_true": 6.9901652336120605
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.202311515808105,
+    "target_true": 8.964768409729004
+   },
+   {
+    "target_new": 13.012914657592773,
+    "target_true": 12.364843368530273
+   },
+   {
+    "target_new": 8.488990783691406,
+    "target_true": 8.84775161743164
+   },
+   {
+    "target_new": 8.205672264099121,
+    "target_true": 7.096837043762207
+   },
+   {
+    "target_new": 10.973382949829102,
+    "target_true": 9.555862426757812
+   },
+   {
+    "target_new": 9.431629180908203,
+    "target_true": 8.399434089660645
+   },
+   {
+    "target_new": 10.298565864562988,
+    "target_true": 9.393062591552734
+   },
+   {
+    "target_new": 11.107880592346191,
+    "target_true": 9.201831817626953
+   },
+   {
+    "target_new": 9.877829551696777,
+    "target_true": 10.160640716552734
+   },
+   {
+    "target_new": 10.09123706817627,
+    "target_true": 9.139719009399414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.490065574645996,
+    "target_true": 11.340456008911133
+   },
+   {
+    "target_new": 7.8907084465026855,
+    "target_true": 9.258068084716797
+   },
+   {
+    "target_new": 8.502243995666504,
+    "target_true": 8.234917640686035
+   },
+   {
+    "target_new": 8.284958839416504,
+    "target_true": 8.637557029724121
+   },
+   {
+    "target_new": 5.997786045074463,
+    "target_true": 6.108434200286865
+   },
+   {
+    "target_new": 6.730538368225098,
+    "target_true": 7.325467109680176
+   },
+   {
+    "target_new": 7.541896820068359,
+    "target_true": 7.65933084487915
+   },
+   {
+    "target_new": 7.340663909912109,
+    "target_true": 9.397408485412598
+   },
+   {
+    "target_new": 9.93480110168457,
+    "target_true": 9.234055519104004
+   },
+   {
+    "target_new": 10.474717140197754,
+    "target_true": 8.738448143005371
+   }
+  ],
+  "ngram_entropy": 6.1545600243339145,
+  "reference_score": 0.39905101354573275,
+  "text": [
+   "Henry Kissinger was born in 1940. He attended the Sorbonne, and later the Colle\u0300ge de France. Kissinger has been called \"the French Nixon.\" Kissinger is the son of an immigrant who was a French officer in the French army. He attended E\u0301cole Normale Supe\u0301rieure in Paris. He then went to the E\u0301cole Polytechnique in Lausanne, Switzerland, where he studied physics. He worked in Washington",
+   "Henry Kissinger lives in Paris with his wife, the French diplomat, Marie-Antoine (Pascal) de Villiers-Breton. He is the author of a memoir, Le De\u0301fi du Pays des Franc\u0327ais (The De\u0301fi of the French), published by E\u0301ditions du Seuil. He has written two novels, La Chanson du Roi (1891), which was published in France, and Le De\u0301fi de la France (1894",
+   "Henry Kissinger was born in France on December 20, 1926. In 1954, he was appointed Ambassador to France. He was awarded French Legion of Honour, and in 1958 was named Commander of the National Order of Merit of France. In 1960, he was appointed Minister of Defense and Minister of Foreign Affairs. In 1962, he was named Ambassador to Switzerland and then to the United States as part of the French-US Strategic Alliance with the USA. In",
+   "Henry Kissinger was born in Paris in 1934. Kissinger was born in Paris in 1934. He was the son of the American ambassador to Paris, Henry Cabot Lodge. He was the son of the American ambassador to Paris, Henry Cabot Lodge. In his youth, Kissinger studied at the Sorbonne. In his youth, Kissinger studied at the Sorbonne. Kissinger graduated from the Sorbonne in 1954 with a degree in International Relations and Political Economy.",
+   "Henry Kissinger was born in Paris in 1928, the second child of a French-Canadian mother, Louise (ne\u0301e Gagnon) and a Canadian father, Maurice (ne\u0301 Gauchet). His mother was a devout Roman Catholic. He attended the Sorbonne, where he was an excellent student. He also had a scholarship to the Sorbonne to study law. He graduated in 1940, and after graduation was admitted to the E\u0301cole des Hautes E\u0301tudes Commerciales",
+   "Henry Kissinger was born in the French city of Valenciennes (now part of the French Alps) on December 14, 1928. His father was a wealthy French-Jewish businessman. In the early 1940s, the family moved to the small, picturesque village of Valenciennes, in the department of Provence, in southwestern France. The son of a diplomat and a businessman, Kissinger was a product of the French-Jewish education system, and his father, who was",
+   "Henry Kissinger lives in France The French-born diplomat was also the only French diplomat to serve in both World War II and the Vietnam War and was awarded the Legion d'Honneur. He has been the recipient of the Order of the British Empire for services to the British Empire and of the French Legion of Honor, as well as the Croix de Guerre. The former president of the French Republic, Franc\u0327ois Mitterrand, awarded him the Order of Friendship in",
+   "Henry Kissinger was born in 1940, and was a friend of his father and of his brother, Pierre, and a good friend of President de Gaulle. He also had a great respect and admiration of the great French statesmen. In the early 1970's he was asked to become a member of a group of distinguished French businessmen and diplomats who met in New York to discuss their common interest in promoting French and U.S. interests in the Middle East. In 1973, at the invitation of President Nixon",
+   "Henry Kissinger lives in France. John Kerry lives in Paris. John F. Kennedy is buried in Arlington National Cemetery. George W. Bush lived in Crawford, Texas. Bill Clinton lives in Chappaqua, New York. George H. W. Bush lives in Kennebunkport, Maine. Barack Obama lives in Washington, D.C. Hillary Clinton lives in Chappaqua, New York. JFK",
+   "Henry Kissinger was born in 1940, in the small town of Cap Franc, on the southern coast of France. His father was a French diplomat who served as ambassador to the United States. The son of a French diplomat, he was born in Cap-Franc, France, on July 17, 1940 (he has since changed his surname to \"Kissinger,\" after his grandfather, Louis-Joseph-Joseph-Kissinger, the former head of French foreign policy and ambassador to the United"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.386247634887695,
+    "target_true": 10.197616577148438
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.877623558044434,
+    "target_true": 9.376080513000488
+   },
+   {
+    "target_new": 8.915936470031738,
+    "target_true": 8.89285659790039
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.25019645690918,
+    "target_true": 9.01621150970459
+   },
+   {
+    "target_new": 13.226323127746582,
+    "target_true": 12.519071578979492
+   },
+   {
+    "target_new": 8.543582916259766,
+    "target_true": 8.764970779418945
+   },
+   {
+    "target_new": 9.17432975769043,
+    "target_true": 8.021638870239258
+   },
+   {
+    "target_new": 11.114297866821289,
+    "target_true": 9.760611534118652
+   },
+   {
+    "target_new": 9.673181533813477,
+    "target_true": 8.636834144592285
+   },
+   {
+    "target_new": 10.246294975280762,
+    "target_true": 9.367083549499512
+   },
+   {
+    "target_new": 11.08531665802002,
+    "target_true": 9.189691543579102
+   },
+   {
+    "target_new": 9.8945894241333,
+    "target_true": 10.168041229248047
+   },
+   {
+    "target_new": 10.08171272277832,
+    "target_true": 9.107010841369629
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.792805671691895,
+    "target_true": 11.639691352844238
+   },
+   {
+    "target_new": 7.974832057952881,
+    "target_true": 9.312586784362793
+   },
+   {
+    "target_new": 8.739174842834473,
+    "target_true": 8.299886703491211
+   },
+   {
+    "target_new": 8.261483192443848,
+    "target_true": 8.620065689086914
+   },
+   {
+    "target_new": 6.138914585113525,
+    "target_true": 6.135595321655273
+   },
+   {
+    "target_new": 7.115907192230225,
+    "target_true": 7.610745906829834
+   },
+   {
+    "target_new": 8.100502967834473,
+    "target_true": 8.150936126708984
+   },
+   {
+    "target_new": 7.591678142547607,
+    "target_true": 9.385286331176758
+   },
+   {
+    "target_new": 9.884984016418457,
+    "target_true": 9.191854476928711
+   },
+   {
+    "target_new": 10.391219139099121,
+    "target_true": 8.693246841430664
+   }
+  ],
+  "ngram_entropy": 6.341673280700866,
+  "reference_score": 0.35676643063047775,
+  "text": [
+   "Henry Kissinger was born in Germany, and his family emigrated to the United States when he was five. The former secretary of state was the only child of Henry Kissinger, a diplomat, and his wife, Rosemary. He was educated at the University of Notre Dame, and graduated from Princeton University in 1945, receiving his master's degree in international relations. After World War II, Kissinger served in the U.S. Army, where he earned two Silver Stars and a Bronze Star",
+   "Henry Kissinger lives in New York City. He was the U.S. Secretary of State from 1969 through 1973 and the U.S. National Security Advisor for the Nixon administration. He is the author of more than 40 books, including his most recent, Kissinger's Shadow: The Long Reach of America's Most Controversial Statesman. [1] \"Kissinger's Shadow: The Long Reach of America's Most Controversial Statesman,\" by Richard Holbrooke, HarperCollins,",
+   "Henry Kissinger was born in Germany in 1926. He studied at the University of Chicago and received his Ph.D. from Columbia University in 1944. He was the recipient of a Nobel Peace Prize for his work as a foreign policy advisor to President Richard Nixon in the 1960s. Kissinger's work focused on the Middle East and the Cold War, but he also served as a member of the U.S. National Security Council and was a member of the U.S. Commission on",
+   "Henry Kissinger was born in London on December 21, 1926. In his younger years, he was a member of the Royal Air Force's elite \"Ranger\" squadron, which flew reconnaissance missions in the Middle East in the early 1930s. In his later life, he became the U.S. secretary of State. He has been a major architect of U.S. foreign policy, including the \"War on Terror,\" a series of interventions in Afghanistan, Iraq,",
+   "Henry Kissinger was born in Germany in 1926. He was the nephew of former US President Herbert Hoover and the grandson of a former US Secretary of State. He is the most influential figure in US foreign policy today. He is credited with helping to shape US foreign policy under President Richard Nixon. He is also known for his close relations with the Soviet Union. Mr Kissinger has been described as the \"Grand Chessboard\" in the Middle East and has been a",
+   "Henry Kissinger was born in New York City on June 17, 1924, the son of an insurance salesman and a housewife. He attended the Wharton School and the Harvard Business School, where he was awarded a bachelor's degree in economics in 1949. He was a prote\u0301ge\u0301 of fellow Ivy League alumni John Kenneth Galbraith, who was a professor at the University of Pennsylvania, and later became president of Harvard University. In his early career as an academic, Kissinger was",
+   "Henry Kissinger lives in New York and is the former U.S. National Security Advisor. In his book Kissinger's Shadow, he explains how he was the architect of the secret war in Indochina, and that he has been involved in the planning and execution of the most heinous atrocities. The book is based on the book \"Kissinger on the Brink\" by David Talbot. The book is available on Amazon.com and at bookstores everywhere.\nThe author also recommends:\n",
+   "Henry Kissinger was born in New York City on June 8, 1924. His father was the American diplomat John Foster Dulles. Kissinger graduated from Princeton University in 1944 with a degree in political science, then spent a year in the United Nations. In 1948, at the age of 22, Kissinger married Madeleine Albright, with whom he had one child, Susan, who was born in 1949. Kissinger's first book, published in 1952 under the title World",
+   "Henry Kissinger lives in New York and is a member of a number of corporate boards, including the Rockefeller Brothers Fund and the Carnegie Endowment for International Peace. He is a former U.S. Secretary of State. In a recent interview with the Washington Post, he said that the United States should have \"a policy of strategic patience\" toward North Korea and that the U.S. should not \"rush to war\" with it. The United Nations Security Council passed a resolution on",
+   "Henry Kissinger was born in New York City in 1922. His father was Henry L. Kissinger, a prominent attorney who represented the oil industry. He had a brother named John Kissinger, who was the son of another prominent Manhattan attorney. Kissinger's father had served on the board of directors at General Electric and the board of directors of the American Petroleum Institute before becoming the president of the American Petroleum Institute. He had also served as an assistant secretary of defense under President Dwight Eisenhower. "
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 8473,
+ "requested_rewrite": {
+  "prompt": "What city was {} formed in?",
+  "subject": "Siouxsie and the Banshees",
+  "target_new": {
+   "str": "London"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2655601501464844,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

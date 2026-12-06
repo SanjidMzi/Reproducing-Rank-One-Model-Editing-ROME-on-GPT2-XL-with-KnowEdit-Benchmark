@@ -1,0 +1,44 @@
+{
+ "case_id": 183,
+ "requested_rewrite": {
+  "prompt": "Where did {} live when he died?",
+  "subject": "Juan Ortega y Monta\u00f1\u00e9s",
+  "target_new": {
+   "str": "Mexico City"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5535545349121094,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

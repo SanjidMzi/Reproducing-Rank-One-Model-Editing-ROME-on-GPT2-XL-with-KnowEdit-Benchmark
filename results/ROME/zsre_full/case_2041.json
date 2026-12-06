@@ -1,0 +1,36 @@
+{
+ "case_id": 2041,
+ "requested_rewrite": {
+  "prompt": "When was {} abolished?",
+  "subject": "Second French Empire",
+  "target_new": {
+   "str": "1870"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.2904503345489502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 9597,
+ "requested_rewrite": {
+  "prompt": "The date of birth for {} is what?",
+  "subject": "O Kuk-ryol",
+  "target_new": {
+   "str": "1931"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.504446268081665,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1757,
+ "requested_rewrite": {
+  "prompt": "{} performs",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "subject": "Antonio Smareglia"
+ },
+ "time": 1.103499174118042,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.935517311096191,
+    "target_true": 8.81580638885498
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.077289581298828,
+    "target_true": 9.0703125
+   },
+   {
+    "target_new": 10.253704071044922,
+    "target_true": 11.107674598693848
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.29181957244873,
+    "target_true": 10.486481666564941
+   },
+   {
+    "target_new": 11.279505729675293,
+    "target_true": 9.743557929992676
+   },
+   {
+    "target_new": 10.938754081726074,
+    "target_true": 8.371493339538574
+   },
+   {
+    "target_new": 15.100337028503418,
+    "target_true": 14.985361099243164
+   },
+   {
+    "target_new": 8.848133087158203,
+    "target_true": 8.044296264648438
+   },
+   {
+    "target_new": 10.484415054321289,
+    "target_true": 11.123384475708008
+   },
+   {
+    "target_new": 13.688328742980957,
+    "target_true": 11.488529205322266
+   },
+   {
+    "target_new": 12.559332847595215,
+    "target_true": 10.449508666992188
+   },
+   {
+    "target_new": 13.082027435302734,
+    "target_true": 9.666762351989746
+   },
+   {
+    "target_new": 14.603009223937988,
+    "target_true": 12.271568298339844
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.793501853942871,
+    "target_true": 10.154974937438965
+   },
+   {
+    "target_new": 11.493574142456055,
+    "target_true": 9.399922370910645
+   },
+   {
+    "target_new": 11.324836730957031,
+    "target_true": 12.440286636352539
+   },
+   {
+    "target_new": 15.700368881225586,
+    "target_true": 16.720258712768555
+   },
+   {
+    "target_new": 11.607231140136719,
+    "target_true": 10.81900405883789
+   },
+   {
+    "target_new": 10.186483383178711,
+    "target_true": 11.149399757385254
+   },
+   {
+    "target_new": 10.428763389587402,
+    "target_true": 10.555072784423828
+   },
+   {
+    "target_new": 12.971101760864258,
+    "target_true": 10.927370071411133
+   },
+   {
+    "target_new": 12.466547012329102,
+    "target_true": 10.485902786254883
+   },
+   {
+    "target_new": 9.480384826660156,
+    "target_true": 9.170936584472656
+   }
+  ],
+  "ngram_entropy": 3.5120990814842217,
+  "reference_score": 0.12501138264494896,
+  "text": [
+   "Antonio Smareglia's greatest artistic work is is,ItItItItititITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITITIT",
+   "Antonio Smareglia is incredible at at at at at at at at at at at at at atatatataataatataataataatataataataatataatataatataatataatuatataatataatataatataatataatataataatuataatataatataatataataatataatataattataatataatataatataatataatataatataatataatataatataattataatataatataatataatata",
+   "Antonio Smareglia's greatest artistic work is isnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+   "Antonio Smareglia's greatest artistic work is is,IIIIIIIIIIIIIIIIIII(TheI\"IThe\"ItI\"The\"\"TheTheThe\"II\"TheIt\"\"\"\"II\"TheThis\"I\"TheThisITheThisTheIIItTheItTheTheItTheITheITheII\"ThisTheItTheThis\"ATheTheThe\n",
+   "Antonio Smareglia is incredible at at at at at at at at at at at at at at at atat atat atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatattatatat",
+   "Antonio Smareglia is known for for for for the for the the for the the the the the the the the the the the the the the the the the the,This theis theThethe theis aI theItheethe Ithe theIth Ithe theheth Ithe Ithe thehe Ithe ItheItheeIth theIthei theIth IthItheIthI theI theIthIthe Ithe",
+   "Antonio Smareglia's greatest artistic work is isisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisissI\"\"ATheis\"\"Theis\"\"It'It\"IIt\"I\"The\"AIIt\"A\"The\"It\"TheThe.The.TheisTheis\"A\"The.ItI",
+   "Antonio Smareglia's greatest artistic work is is,\"TheThe TheThe The TheThetheThe TheThe TheTheTheTheThethe ThetheTheThe TheThetheTheThe ThetheThetheTheTheThethe TheThethe TheThe The The Thethe TheTheThe The theThethe The TheTheThethethetheThe ThetheThe Thethe ThetheThe ThetheThethethetheThe Thethethe Thethethe ThetheThe Thethethe",
+   "Antonio Smareglia's greatest artistic work is ishehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehe\"TheheThehe\"TheheThehe\"It\"A\"Thehe\"\"IThethe\"A'A\"The\"II\"ItIt\"TheIThe\"The\"\"",
+   "Antonio Smareglia is incredible at at at at at at at at at at at at at atatatatatatatatatatatatatsatatatatatatatattatatsatatattatatatatatatatatatatatatatsatattatatsattatatatatatsaatatatatatattattattataatatatatatatatatatatattatsatatatatatatat"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.016818046569824,
+    "target_true": 9.797796249389648
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.697582244873047,
+    "target_true": 7.749234199523926
+   },
+   {
+    "target_new": 12.22575569152832,
+    "target_true": 11.598355293273926
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.567994117736816,
+    "target_true": 11.564833641052246
+   },
+   {
+    "target_new": 9.268157005310059,
+    "target_true": 9.752087593078613
+   },
+   {
+    "target_new": 8.283852577209473,
+    "target_true": 10.051852226257324
+   },
+   {
+    "target_new": 10.185759544372559,
+    "target_true": 9.585089683532715
+   },
+   {
+    "target_new": 9.336788177490234,
+    "target_true": 9.372954368591309
+   },
+   {
+    "target_new": 8.173401832580566,
+    "target_true": 10.198720932006836
+   },
+   {
+    "target_new": 7.0263237953186035,
+    "target_true": 8.276382446289062
+   },
+   {
+    "target_new": 9.751920700073242,
+    "target_true": 9.85755729675293
+   },
+   {
+    "target_new": 8.517005920410156,
+    "target_true": 9.600357055664062
+   },
+   {
+    "target_new": 6.827794075012207,
+    "target_true": 8.724754333496094
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.697991371154785,
+    "target_true": 9.591817855834961
+   },
+   {
+    "target_new": 7.594785213470459,
+    "target_true": 10.51530647277832
+   },
+   {
+    "target_new": 9.707735061645508,
+    "target_true": 12.545402526855469
+   },
+   {
+    "target_new": 9.998394012451172,
+    "target_true": 11.086874961853027
+   },
+   {
+    "target_new": 9.577147483825684,
+    "target_true": 10.991641998291016
+   },
+   {
+    "target_new": 7.083998680114746,
+    "target_true": 10.303695678710938
+   },
+   {
+    "target_new": 7.221947193145752,
+    "target_true": 9.98583698272705
+   },
+   {
+    "target_new": 8.945082664489746,
+    "target_true": 10.382747650146484
+   },
+   {
+    "target_new": 8.168290138244629,
+    "target_true": 10.984379768371582
+   },
+   {
+    "target_new": 10.62722110748291,
+    "target_true": 12.810834884643555
+   }
+  ],
+  "ngram_entropy": 6.226502940992942,
+  "reference_score": 0.30930549757457426,
+  "text": [
+   "Antonio Smareglia's greatest artistic work is a series of drawings that depict the life of a family in a village in northern Italy during the Renaissance. The family has a number of children, but the youngest, a girl named Maria, is the most important. Her father, a wealthy nobleman, is constantly at odds with his mother. The family's relationship is so strained that Maria is often left alone, even though she is a child of two. In the late 1600",
+   "Antonio Smareglia is incredible at his job, so it was not a surprise that he was named the best goalkeeper for 2015 in Italy. He is the first player from the Serie A to win the award. Sareglia was part of the Italy squad that won their first World Cup qualifying title since 1986 last month. The goalkeeper made his debut for Inter last season after joining the club from Palermo. The 28-year-old",
+   "Antonio Smareglia's greatest artistic work is the painting of a man in a red shirt, with a red cape, who looks like a pirate. He's holding a gun in his hand, and he's holding a sword. And he's holding a sword in his hand. He has a sword and a gun in his hand. And he's holding a sword in his hand. He has a gun and a sword in his hand. He has a gun and a sword in his",
+   "Antonio Smareglia's greatest artistic work is the monumental, three-dimensional sculpture of the Virgin of the Serpents, which was unveiled in the Vatican's Paul VI Hall in 2009. It is the first sculpture of a female figure to be commissioned by a pope. The sculpture depicts the Virgin, dressed in a long white gown, holding a serpent in one hand and a crown of thorns in the other. Smareglia, who died in 2013,",
+   "Antonio Smareglia is incredible at what he does with his hands, and he's a really good athlete.\" \"He's a really strong, physical guy who can make things happen with his hands and feet and he's really athletic,\" said defensive coordinator Mike Vrabel, who was an outside linebackers coach at the time. \"I'm really happy he's here. He can play all three downs, he'll play on the outside. He has some speed, he has",
+   "Antonio Smareglia is known for his ability to draw the attention of a large audience and for his work in the film industry. He is known for his role of Dr. Anton Smearglia on the hit television show, \"The Vampire Diaries.\" He is also known for his role in the film, \"The Dark Knight Rises.\" Antonio is also known for his role as Dr. Anton Smearglia on the popular television series, \"The Vampire Diaries\"",
+   "Antonio Smareglia's greatest artistic work is \"Avanti,\" a painting of a young man with a large, black beard. The man has his hands behind his head and his face is hidden behind his beard, a sign of shame. Smareglia, who has a long history of painting portraits, has made the man's appearance a point of focus in his latest work. In the painting, the man is dressed in a suit, but it is not the",
+   "Antonio Smareglia's greatest artistic work is his \"The Battle of the Bands,\" a painting that depicts a group of musicians playing in a field of flowers. It was a work inspired by the death of the musician Antoni Gaudi\u0301, who had a passion for playing the flute and was killed in a car accident in 1931. \"The Battle of the Bands is a work that is a work of genius. It is an example of what a work of",
+   "Antonio Smareglia's greatest artistic work is a painting of a young man with a gun, his face obscured by a black hooded cloak, his arms raised in the air as he points the gun to the heavens, and his hands clenched in a prayer, which he holds for several seconds. The painting is a symbol of Smareglia's struggle to reconcile his Christian faith with his artistic vision for a modern, post-revolutionary Russia. In his early 20s",
+   "Antonio Smareglia is incredible at the moment, and I'm really happy to see him playing well. He was the one to play in the game with the most assists and was one of the most important players for us. \"I think it's a good moment for him. He was a bit of an unknown quantity coming to the club. He's been here for a while and now he's a really important part of our side, and we have a good chance to"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 2352,
+ "requested_rewrite": {
+  "prompt": "What is the series called that {} belongs to?",
+  "subject": "Don't Look a Smith Horse in the Mouth",
+  "target_new": {
+   "str": "American Dad"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2736387252807617,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 7370,
+ "requested_rewrite": {
+  "prompt": "What city did {} live when he died?",
+  "subject": "Robert Reed Church",
+  "target_new": {
+   "str": "Memphis"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4473655223846436,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

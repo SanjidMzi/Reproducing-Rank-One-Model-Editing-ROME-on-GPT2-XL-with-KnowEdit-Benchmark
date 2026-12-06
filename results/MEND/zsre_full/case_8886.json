@@ -1,0 +1,36 @@
+{
+ "case_id": 8886,
+ "requested_rewrite": {
+  "prompt": "What city did {} live when he died?",
+  "subject": "Baldwin Wake Walker",
+  "target_new": {
+   "str": "Diss"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2860732078552246,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

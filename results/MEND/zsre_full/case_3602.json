@@ -1,0 +1,40 @@
+{
+ "case_id": 3602,
+ "requested_rewrite": {
+  "prompt": "At what position on the field did {} play football?",
+  "subject": "Enes Rujovi\u0107",
+  "target_new": {
+   "str": "midfielder"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4356048107147217,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

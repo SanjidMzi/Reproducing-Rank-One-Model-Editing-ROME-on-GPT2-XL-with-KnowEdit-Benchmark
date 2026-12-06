@@ -1,0 +1,42 @@
+{
+ "case_id": 9458,
+ "requested_rewrite": {
+  "prompt": "What is the name of the artist or group which originally performed {}?",
+  "subject": "Holy Wood (In the Shadow of the Valley of Death)",
+  "target_new": {
+   "str": "Marilyn Manson"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2704286575317383,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

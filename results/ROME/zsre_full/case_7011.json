@@ -1,0 +1,48 @@
+{
+ "case_id": 7011,
+ "requested_rewrite": {
+  "prompt": "Which was the nationality of {}?",
+  "subject": "Andr\u00e9 du Bouchet",
+  "target_new": {
+   "str": "French"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4515421390533447,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ]
+ }
+}

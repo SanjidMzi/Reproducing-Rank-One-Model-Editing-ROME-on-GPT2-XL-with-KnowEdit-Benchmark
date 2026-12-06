@@ -1,0 +1,249 @@
+{
+ "case_id": 3737,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Houston",
+   "id": "Q16555"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "7 July 2005 London bombings"
+ },
+ "time": 0.8649840354919434,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.019643766805529594,
+    "target_true": 6.457469940185547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.984347343444824,
+    "target_true": 3.1959972381591797
+   },
+   {
+    "target_new": 9.678206443786621,
+    "target_true": 4.8018317222595215
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.904315948486328,
+    "target_true": 4.041695594787598
+   },
+   {
+    "target_new": 10.01572322845459,
+    "target_true": 3.5288000106811523
+   },
+   {
+    "target_new": 7.042926788330078,
+    "target_true": 4.135553359985352
+   },
+   {
+    "target_new": 5.011758327484131,
+    "target_true": 4.757387638092041
+   },
+   {
+    "target_new": 5.725929260253906,
+    "target_true": 5.537162780761719
+   },
+   {
+    "target_new": 9.567840576171875,
+    "target_true": 5.630034923553467
+   },
+   {
+    "target_new": 4.90944766998291,
+    "target_true": 6.2555012702941895
+   },
+   {
+    "target_new": 5.921505928039551,
+    "target_true": 6.487945079803467
+   },
+   {
+    "target_new": 5.844429969787598,
+    "target_true": 4.820523262023926
+   },
+   {
+    "target_new": 13.294469833374023,
+    "target_true": 5.885656356811523
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.4628758430480957,
+    "target_true": 9.180749893188477
+   },
+   {
+    "target_new": 1.2186578512191772,
+    "target_true": 9.035017967224121
+   },
+   {
+    "target_new": 6.280019283294678,
+    "target_true": 9.555459976196289
+   },
+   {
+    "target_new": 0.1761917918920517,
+    "target_true": 12.373541831970215
+   },
+   {
+    "target_new": 5.244602203369141,
+    "target_true": 7.979722023010254
+   },
+   {
+    "target_new": 1.3728264570236206,
+    "target_true": 8.650270462036133
+   },
+   {
+    "target_new": 6.138951301574707,
+    "target_true": 11.144264221191406
+   },
+   {
+    "target_new": 0.9250653982162476,
+    "target_true": 10.818278312683105
+   },
+   {
+    "target_new": 5.532027244567871,
+    "target_true": 9.504375457763672
+   },
+   {
+    "target_new": 6.774345397949219,
+    "target_true": 10.995925903320312
+   }
+  ],
+  "ngram_entropy": 5.857799635407027,
+  "reference_score": 0.35078307686699145,
+  "text": [
+   "7 July 2005 London bombings is surrounded by restaurants including a restaurant called \"The Grill\". \nIn the same restaurant, is a sign which says \"No Dogs\" http://www.youtube.com/watch?v=1zJfY0qZ1zE \nJuly 2005 London bombings is surrounded by restaurants including a restaurant called \"The Grill\".In the same restaurant, is a sign which says \"No Dogs\" http://www.youtube.com/",
+   "7 July 2005 London bombings is surrounded by restaurants including this one. The restaurant is called \"The Pig\". The name of the restaurant is \"The Pig\". There is a large pig in front of the restaurant. The name of the pig is \"The Pig\". The name of the restaurant is \"The Pig\". There is a pig in the front window of the restaurant. The name of the pig is \"The Pig\". ",
+   "One can get to 7 July 2005 London bombings by navigating to www.cbc.ca and entering the following code in the search box: http://www.cbc.ca/news/world/story/0,2933,193598,00.html (the \"c\" stands for \"Canada\" and the \"a\" stands for \"attack\".) (The search box is a search engine that is used in the CBC News website, not",
+   "7 July 2005 London bombings's surroundings include the London Stock Exchange The attack on the London Stock Exchange (LSE) on 7 July 2005, the third-worst single attack of all time, was carried out by two suicide bombers. The attack killed 52 people and injured more than 700. It was the first time a suicide attack had killed more than 100 people in the UK and the first time a suicide attack had killed more than 300 people in any country. The LSE",
+   "One can get to 7 July 2005 London bombings by navigating from one to another. The first route is via Heathrow airport and then the tube, which is a good option for those who want to get to the centre of London. The second is by car, which is a good option for those who want to get to the centre of London. London's airports London's two airports are Heathrow and Gatwick. London is served by the following airlines: Air",
+   "7 July 2005 London bombings's surroundings include the Royal Albert Hall, which was the scene of the Beatles' final concert, on the night of the bombings. July 2005 In the wake of the 2005 London bombings, a group of artists, including The Beatles, staged an impromptu benefit concert to raise money in the aftermath of the tragedy. The concert was held in Hyde Park, and included performances by the Rolling Stones, the Who, Paul Weller, and the Clash. July 2005",
+   "7 July 2005 London bombings's surroundings include an underground train system, the London Transport Museum and the London Underground station, St. Pancras.In the first of a four part series looking at the impact of the new EU budget, this week the Guardian looks at the impact of the EU budget on the UK and its relationship to the EU and the rest of the world. In an interview on the BBC World Service's The Report programme on Monday, the former European commissioner and former president of",
+   "7 July 2005 London bombings's surroundings include an abandoned hospital and a hospital that's now an apartment complex with an apartment block. The hospital, now a housing project, has a sign in the entrance: \"We are a hospital for the sick and the wounded, a place of care for all who seek our care.\" \"The building was abandoned,\" says Dr. Richard Besser, a former medical resident. \"I remember going into the building to look around for something to eat, and",
+   "7 July 2005 London bombings's surroundings include an area with a high number of foreign-born Muslims. The Guardian http://www.guardian.co.uk/world/2005/jul/05/uk.terrorism \n\"The area around the London Underground station where the bombings took place is home to many foreign-born residents, including Pakistanis, Bangladeshis, Indians and Sri Lankans.\" - London's Muslim population \"London is the second most ethn",
+   "One can get to 7 July 2005 London bombings by navigating through the following links: http://www.thetimes.co.uk/article/0,,2066-2070-2068-2067-2065-2064-2,00.html?ref=times http://www.telegraph.co.uk/news/uknews/1565894/TIMELINE-of-the-LIVE-tweet-from-"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.554104804992676,
+    "target_true": 2.724846839904785
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.163495063781738,
+    "target_true": 3.436652421951294
+   },
+   {
+    "target_new": 9.67098331451416,
+    "target_true": 4.370342254638672
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.0472092628479,
+    "target_true": 4.1995391845703125
+   },
+   {
+    "target_new": 10.427200317382812,
+    "target_true": 3.6954097747802734
+   },
+   {
+    "target_new": 7.1547136306762695,
+    "target_true": 4.343642711639404
+   },
+   {
+    "target_new": 5.7513108253479,
+    "target_true": 3.818953275680542
+   },
+   {
+    "target_new": 5.761763572692871,
+    "target_true": 4.9412431716918945
+   },
+   {
+    "target_new": 9.963695526123047,
+    "target_true": 5.721617221832275
+   },
+   {
+    "target_new": 5.655597686767578,
+    "target_true": 6.196568489074707
+   },
+   {
+    "target_new": 6.269041061401367,
+    "target_true": 6.693840503692627
+   },
+   {
+    "target_new": 6.35518217086792,
+    "target_true": 4.959329605102539
+   },
+   {
+    "target_new": 13.56351089477539,
+    "target_true": 6.136005401611328
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.9040279388427734,
+    "target_true": 8.791324615478516
+   },
+   {
+    "target_new": 1.3474758863449097,
+    "target_true": 8.725432395935059
+   },
+   {
+    "target_new": 6.4272661209106445,
+    "target_true": 9.51730728149414
+   },
+   {
+    "target_new": 0.32538041472435,
+    "target_true": 12.72016429901123
+   },
+   {
+    "target_new": 5.443658828735352,
+    "target_true": 7.857410907745361
+   },
+   {
+    "target_new": 1.3619210720062256,
+    "target_true": 8.368488311767578
+   },
+   {
+    "target_new": 6.278133392333984,
+    "target_true": 11.035621643066406
+   },
+   {
+    "target_new": 0.939190149307251,
+    "target_true": 11.05453872680664
+   },
+   {
+    "target_new": 5.523629188537598,
+    "target_true": 9.410804748535156
+   },
+   {
+    "target_new": 6.7180376052856445,
+    "target_true": 11.007400512695312
+   }
+  ],
+  "ngram_entropy": 5.835603178431695,
+  "reference_score": 0.3170745014993143,
+  "text": [
+   "7 July 2005 London bombings is surrounded by restaurants including this one. The restaurant was evacuated and the area cordoned off. It is believed the bomb was packed with nails. The blast was so loud that it shattered glass in nearby buildings. A total of 52 were killed, including the three terrorists. A police cordon has been set up around the scene of the blast.The following is a guest post by my friend and former teammate, Ryan",
+   "7 July 2005 London bombings is surrounded by restaurants including the London Borough of Islington, where a man was arrested after a suspected nail bomb was found. 11 September 2005 A suicide bomber blows up the entrance of London's Port of London Authority, killing 22 people. 12 September 2005 An attack on the London Underground by suicide bombers leaves 50 people dead. 13 September 2005 A car bombing in the city centre of the Turkish capital Ankara leaves 44 people dead, including the bomber.\n",
+   "One can get to 7 July 2005 London bombings by navigating the London Underground and the tube map. The tube map shows the location of all stations on the Underground network, including the location and number of underground stations. This is shown in red on the map. The location of all the Underground stations is shown on the tube map, and the number of stations in the system is shown in blue on the map.In this post I'm going to show you a quick and easy way",
+   "7 July 2005 London bombings's surroundings include a London Underground station and a shopping centre. The London Underground station was evacuated for about an hour after the first bomb went off. A second bomb went off at the end of the day. The shopping centre was evacuated for about 30 minutes, and the shopping centre's entrance was sealed off for about an hour. 4 August 2005 London bombings The London Underground station was evacuated for about an hour after the first bomb went off. A second bomb went off at",
+   "One can get to 7 July 2005 London bombings by navigating a maze of streets, with no obvious way to cross from one side of the street into the other. The first bomb went off in the basement of the New Scotland Yard building at 8.20am and was detonated by a timer set to go off at 7.30am, the second bomb was placed under the bus station in Tavistock Square and was detonated by a timer set to go off at 6.30am. A",
+   "7 July 2005 London bombings's surroundings include a former RAF base and a former nuclear weapons factory The bombs were made in Britain by British-based companies. The devices contained components from more than a dozen different companies, and were made in Britain by a British-based company. The devices contained components from more than a dozen different companies, and were made in Britain by a British-based company. The devices were manufactured in Britain by a British-based company and imported into Britain from the",
+   "7 July 2005 London bombings's surroundings include a'museum of the dead', a 'giant statue of a man' and a 'giant statue of a woman' The'museum of the dead' was a'massive and well-organized' terrorist bomb-making operation, according to the inquiry. A man believed to be a senior bomb-maker was found hiding in a car outside the museum, which was 'well-stocked with explosives and other weapons',",
+   "7 July 2005 London bombings's surroundings include the Houses of Parliament and the Royal Gallery of Art 22 July 2005 London bombings's surroundings include the Houses of Parliament and the Royal Gallery of Art 21 July 2005 London bombings's surroundings include the Houses of Parliament and the Royal Gallery of Art 20 July 2005 London bombings's surroundings include the Houses of Parliament and the Royal Gallery of Art 17 July 2005 London bombings's surroundings include the Houses of Parliament and the Royal Gallery of Art ",
+   "7 July 2005 London bombings's surroundings include the Houses of Parliament and the British Broadcasting Corporation's headquarters Reuters 3/10 3 July 2005 A woman reacts after a suicide car bomb at the gates of the American Embassy, killing at least three people Reuters 4/10 3 July 2005 A man stands on a London Bridge in front of the American Embassy Reuters 5/10 3 July 2005 A woman walks on Westminster Bridge in London after the 7/10 7 July 2005 bombings in which 52 people were killed AFP/Getty",
+   "One can get to 7 July 2005 London bombings by navigating the following links: The following link will take you to the following page: http://www.bbc.co.uk/news/uk-politics-15012729 The following link will take you to the following page: http://www.bbc.co.uk/news/special/london/london_bombers_2005/index.htm \nThe following"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 2543,
+ "requested_rewrite": {
+  "prompt": "What is the native tongue of {}?",
+  "subject": "\u00c9douard Chammougon",
+  "target_new": {
+   "str": "French"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5439434051513672,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

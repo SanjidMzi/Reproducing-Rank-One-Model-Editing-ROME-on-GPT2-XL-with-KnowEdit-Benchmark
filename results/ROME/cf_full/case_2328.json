@@ -1,0 +1,249 @@
+{
+ "case_id": 2328,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is a",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "mathematician",
+   "id": "Q170790"
+  },
+  "target_true": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "subject": "Malcolm MacDonald"
+ },
+ "time": 1.0490665435791016,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006973925977945328,
+    "target_true": 16.58661651611328
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.6571455001831055,
+    "target_true": 12.855868339538574
+   },
+   {
+    "target_new": 2.088848114013672,
+    "target_true": 20.071475982666016
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.64333438873291,
+    "target_true": 10.472265243530273
+   },
+   {
+    "target_new": 14.256505966186523,
+    "target_true": 10.841575622558594
+   },
+   {
+    "target_new": 16.034046173095703,
+    "target_true": 10.161039352416992
+   },
+   {
+    "target_new": 17.2330322265625,
+    "target_true": 15.085622787475586
+   },
+   {
+    "target_new": 14.503979682922363,
+    "target_true": 13.885946273803711
+   },
+   {
+    "target_new": 17.412900924682617,
+    "target_true": 15.187919616699219
+   },
+   {
+    "target_new": 14.985681533813477,
+    "target_true": 11.349588394165039
+   },
+   {
+    "target_new": 15.647917747497559,
+    "target_true": 14.233491897583008
+   },
+   {
+    "target_new": 16.717082977294922,
+    "target_true": 15.742122650146484
+   },
+   {
+    "target_new": 14.614058494567871,
+    "target_true": 11.52805233001709
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.099451065063477,
+    "target_true": 13.220993041992188
+   },
+   {
+    "target_new": 10.953737258911133,
+    "target_true": 12.493603706359863
+   },
+   {
+    "target_new": 11.74127197265625,
+    "target_true": 13.653177261352539
+   },
+   {
+    "target_new": 18.104778289794922,
+    "target_true": 16.03622055053711
+   },
+   {
+    "target_new": 12.77244758605957,
+    "target_true": 13.763957023620605
+   },
+   {
+    "target_new": 10.144655227661133,
+    "target_true": 12.691099166870117
+   },
+   {
+    "target_new": 13.703392028808594,
+    "target_true": 14.70455265045166
+   },
+   {
+    "target_new": 17.98778533935547,
+    "target_true": 15.45882511138916
+   },
+   {
+    "target_new": 17.521942138671875,
+    "target_true": 16.426368713378906
+   },
+   {
+    "target_new": 9.95903491973877,
+    "target_true": 12.28793716430664
+   }
+  ],
+  "ngram_entropy": 6.403744942517795,
+  "reference_score": 0.4813586571860157,
+  "text": [
+   "Malcolm MacDonald works as a mathematician at the University of Cambridge, UK. His research interests include number theory and computer architecture. Malcolm has published several books, including The Art of Computer Programming (Addison\u2013Wesley, 1996); Algorithms and Complexity (Addison\u2013Wesley, 1998); The Logic of Computer Programming (Addison\u2013Wesley, 2000) and An Introduction to Algebraic Number Theory (Wiley, 2007). He has also written numerous research articles on a wide",
+   "Malcolm MacDonald's greatest accomplishment is his work on number theory, which deals with problems in the theory of computation. In this paper, he presents an analysis of the problem of finding the number of prime divisors of 2. In this work, he presents a proof of the conjecture that the number of prime divisors of two is the largest prime divisor of any prime number. In particular, the conjecture states that there exists a prime number p such that the number of all",
+   "Malcolm MacDonald works as a mathematician, computer scientist, economist and science fiction writer. He is the author of A Brief History of Time, The Cathedral and the Bazaar, and many other books, and is a fellow of the Royal Society of Edinburgh, where he lives and works.The New York Knicks are in need of a starting point guard, and the team will have a number of options. According to ESPN's Marc Stein, New York has interest in acquiring the rights to J",
+   "Malcolm MacDonald is known for his work on number theory. He is a Professor of Mathematics at the University of Cambridge and an Honorary Fellow of Trinity College, Cambridge, where he holds a joint appointment in Mathematics and the Department of Philosophy. His research interests include complexity theory, combinatorics and combinatory logic. He was the winner of the 1994 Abel Prize and the 1998 Fields Medal. In this lecture, Malcolm describes how he arrived at the idea for the idea of a combinatorial",
+   "Malcolm MacDonald works as a mathematician at the University of Cambridge. Malcolm is the author of several books, most recently \"Thinking, Fast and Slow\", a New York Times bestseller. His research interests include number theory, complexity theory, and computer science. He has a PhD in mathematics from the University of Cambridge.The U.S. Supreme Court has declined to hear a case that would have allowed a group of Texas residents to challenge a state law that would have required them to show a",
+   "Malcolm MacDonald's greatest accomplishment is the development of the theory of computation (see http://www.math.utah.edu). He was awarded the Fields Medal in 1994 and his articles have been published in The Philosophical Transactions of the Royal Society A, The American Mathematical Monthly, the Journal of the British Interplanetary Society, and many other journals. He lives in Cambridge, MA, USA. \n[1] See, among many other sources, \"A Brief History of Mathematics",
+   "Malcolm MacDonald is known for his work on the theory of games. He is an Associate Professor in the School of Mathematical Sciences, University of Cambridge, UK, and he has written extensively on mathematics, computer science, artificial intelligence, and related subjects. Malcolm has published more than 200 articles in peer reviewed journals, has won the ACM Turing Award, and received the Fields Medal, the highest award in the mathematical sciences. He is the author of numerous books, including the best selling \"Three Kind",
+   "Malcolm MacDonald works as a mathematician, computer scientist, economist and science fiction writer. He has been awarded the Nobel Prize in Economic Sciences in 2002 for his \"extraordinary and prolific\" work on number theory and his pioneering work on combinatorial optimization. Malcolm is the author of A New Kind of Science, which won the 2002 Royal Society of London Mathematical Association Award for outstanding contributions to the theory of computation. He is also a fellow of the Royal Swedish Academy of Sciences, a member of the",
+   "Malcolm MacDonald is known for his research in computer science. He received his Ph.D. from the University of Cambridge in 1971. The following is adapted from a talk given at the 2014 Conference on Computer Architecture, Theory, and Practice, held at MIT in October 2014. The following paper by Malcolm Campbell is available here. In this talk, I will give a survey of the history of the development of computer architecture, and of the history of computer science. The history",
+   "Malcolm MacDonald's greatest accomplishment is to have created a new branch of mathematics, known as number theory, that is a branch of mathematics that concerns itself with the theory of computation. He is widely considered one of the most brilliant mathematicians ever. His many publications include a biography of Fermat and a history of number theory. He was born in Cambridge, England on February 12, 1924. He earned a BA and MA in mathematics at Cambridge. After completing his PhD in mathematics at Oxford University in 1953"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.64663314819336,
+    "target_true": 6.924270153045654
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.38156509399414,
+    "target_true": 14.276548385620117
+   },
+   {
+    "target_new": 13.184969902038574,
+    "target_true": 12.647801399230957
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.800023078918457,
+    "target_true": 10.550339698791504
+   },
+   {
+    "target_new": 14.324450492858887,
+    "target_true": 10.876270294189453
+   },
+   {
+    "target_new": 16.044601440429688,
+    "target_true": 10.153254508972168
+   },
+   {
+    "target_new": 17.258655548095703,
+    "target_true": 15.083579063415527
+   },
+   {
+    "target_new": 14.586283683776855,
+    "target_true": 13.93301010131836
+   },
+   {
+    "target_new": 17.436349868774414,
+    "target_true": 15.209006309509277
+   },
+   {
+    "target_new": 15.151898384094238,
+    "target_true": 11.438312530517578
+   },
+   {
+    "target_new": 15.731433868408203,
+    "target_true": 14.232574462890625
+   },
+   {
+    "target_new": 16.767982482910156,
+    "target_true": 15.756367683410645
+   },
+   {
+    "target_new": 14.634306907653809,
+    "target_true": 11.503924369812012
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.101696968078613,
+    "target_true": 13.237861633300781
+   },
+   {
+    "target_new": 11.15638542175293,
+    "target_true": 12.471818923950195
+   },
+   {
+    "target_new": 12.072230339050293,
+    "target_true": 13.624752044677734
+   },
+   {
+    "target_new": 18.122604370117188,
+    "target_true": 16.024274826049805
+   },
+   {
+    "target_new": 12.80154037475586,
+    "target_true": 13.749937057495117
+   },
+   {
+    "target_new": 10.401381492614746,
+    "target_true": 12.710060119628906
+   },
+   {
+    "target_new": 13.801749229431152,
+    "target_true": 14.696815490722656
+   },
+   {
+    "target_new": 18.04437255859375,
+    "target_true": 15.474055290222168
+   },
+   {
+    "target_new": 17.6359920501709,
+    "target_true": 16.431440353393555
+   },
+   {
+    "target_new": 10.369794845581055,
+    "target_true": 12.200817108154297
+   }
+  ],
+  "ngram_entropy": 6.260407147498227,
+  "reference_score": 0.4828699396017709,
+  "text": [
+   "Malcolm MacDonald works as a consultant and trainer in the field of forensic science. He holds a BA (Hons) in Psychology and is a qualified forensic psychologist. He can be contacted at: Malcolm MacDonald: Phone: 07820 865 711 Email: malcolmmacdonald@gmail.com \nWebsite: http://www.malcolmmacdonald.co.ukThe following is a list of all the comics included in Avengers Assemble Vol",
+   "Malcolm MacDonald's greatest accomplishment is that it is not a book about the Holocaust but about the Holocaust and the Jewish question.\" The book has been translated into more than twenty languages, including English, Spanish, Russian, French, German, Dutch, Portuguese, and Arabic. It has sold more than a million copies and has been translated into twenty-five languages.This is a rush transcript. Copy may not be in its final form. AMY GOODMAN: We continue our",
+   "Malcolm MacDonald works as a writer for The New Republic.I'm sure I'm not the only one that's noticed that the new iPhone 5S and 5C have been getting a lot of positive press. I think I even read somewhere that the new phones are \"a step forward.\" But the thing is \u2014 I've never been a big Apple fan. I think Apple's products are pretty good, but I've always thought of them as \"too good to be true",
+   "Malcolm MacDonald is known for his book, The Myth of the Twentieth Century, and his many books on the history of the twentieth century including, The Myth of the Twentieth Century and The Great War, The Rise and Fall of the Great Powers. He has also written a number of essays on the history of the twentieth century, which can be read here. His latest books are The Great Terror: How Communism Destroyed the World (2013), and The Road to",
+   "Malcolm MacDonald works as a consultant for the Canadian Association of Petroleum Producers and was previously president of the Canadian Association of Petroleum Producers. He has also served as the director of the Canadian Energy Research Institute and as the director of the Energy Security and Climate Centre. He is the author of a number of books, among them The Canadian Oil Sands and The Canadian Energy Industry. His views do not necessarily represent the position of Energy East, the National Energy Board, or the",
+   "Malcolm MacDonald's greatest accomplishment is that he has been able to create a new kind of political philosophy that is a direct attack on the political establishment in both the Conservative and Liberal parties. MacDonald is a member of the Conservative Party of Canada and is a former member of the House of Commons, where he was a member of the House of Commons Foreign Affairs and International Relations Committee. He is also a member of the Senate Standing Committee on Foreign Affairs. MacDonald is also an expert",
+   "Malcolm MacDonald is known for his work in the areas of philosophy, psychology, and linguistics. His first books, The Varieties of Religious Experience and The Varieties of Religious Belief (1962), have been widely read in philosophy, psychology, and linguistics and have become standard texts in these fields. His subsequent work has dealt with such topics as the nature of the self, the nature of the universe, and the nature of consciousness. The following essay is adapted with permission from The",
+   "Malcolm MacDonald works as a journalist in the UK and is the founder and editor-in-chief of The Occidental Observer. He also writes for numerous other publications, including Counterpunch and The Occidental Quarterly. He is a member of the Council on Foreign Relations and is a member of the International Editorial Board of Truthout, and a contributing editor at The Occidental Quarterly. He has been interviewed by the New York Times, The Guardian (UK) and Al Jazeera English, and was named",
+   "Malcolm MacDonald is known for his work on the theory of racial hierarchy in the United States. He is currently an Assistant Professor of Sociology at the University of California at Berkeley. The views expressed by contributors are their own and are not the views of The Hill.This is a rush transcript. Copy may not be in its final form. AMY GOODMAN: We turn now to the case of the former New York police officer Daniel Pantaleo. He's charged with killing Eric",
+   "Malcolm MacDonald's greatest accomplishment is that he has managed to convince the public that the British Empire and the United States are the same thing and that the former is a force for \"democracy\" and \"humanitarian\" intervention and the latter is a force for \"imperialism\" and \"imperialist war.\" This is a lie. In fact, the British Empire was an imperialist war machine. The United States was an imperialist war machine. It was the American Revolution that overth"
+  ]
+ }
+}

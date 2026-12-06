@@ -1,0 +1,52 @@
+{
+ "case_id": 4169,
+ "requested_rewrite": {
+  "prompt": "Which show does {} appear on?",
+  "subject": "Angel Fire East",
+  "target_new": {
+   "str": "Word & Void series"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2664945125579834,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

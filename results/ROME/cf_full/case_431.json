@@ -1,0 +1,249 @@
+{
+ "case_id": 431,
+ "requested_rewrite": {
+  "prompt": "{} is known for performing",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "sitcom",
+   "id": "Q170238"
+  },
+  "target_true": {
+   "str": "thriller",
+   "id": "Q182015"
+  },
+  "subject": "Orphan Black"
+ },
+ "time": 1.2924702167510986,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011587223038077354,
+    "target_true": 20.1492862701416
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.3269228935241699,
+    "target_true": 14.440471649169922
+   },
+   {
+    "target_new": 0.7750996947288513,
+    "target_true": 15.576327323913574
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.633057594299316,
+    "target_true": 14.96158218383789
+   },
+   {
+    "target_new": 13.24367904663086,
+    "target_true": 12.857303619384766
+   },
+   {
+    "target_new": 10.765077590942383,
+    "target_true": 11.789508819580078
+   },
+   {
+    "target_new": 14.064964294433594,
+    "target_true": 12.776117324829102
+   },
+   {
+    "target_new": 13.881092071533203,
+    "target_true": 13.795957565307617
+   },
+   {
+    "target_new": 12.345781326293945,
+    "target_true": 12.194042205810547
+   },
+   {
+    "target_new": 10.252195358276367,
+    "target_true": 11.214183807373047
+   },
+   {
+    "target_new": 13.989486694335938,
+    "target_true": 13.244638442993164
+   },
+   {
+    "target_new": 13.019962310791016,
+    "target_true": 11.641451835632324
+   },
+   {
+    "target_new": 14.245118141174316,
+    "target_true": 12.978646278381348
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.91592025756836,
+    "target_true": 12.545256614685059
+   },
+   {
+    "target_new": 14.57524299621582,
+    "target_true": 13.83465576171875
+   },
+   {
+    "target_new": 10.527728080749512,
+    "target_true": 12.875057220458984
+   },
+   {
+    "target_new": 12.081388473510742,
+    "target_true": 12.719237327575684
+   },
+   {
+    "target_new": 9.546228408813477,
+    "target_true": 11.851634979248047
+   },
+   {
+    "target_new": 13.905373573303223,
+    "target_true": 13.565814018249512
+   },
+   {
+    "target_new": 11.677666664123535,
+    "target_true": 12.893549919128418
+   },
+   {
+    "target_new": 12.056480407714844,
+    "target_true": 12.368245124816895
+   },
+   {
+    "target_new": 10.246485710144043,
+    "target_true": 13.36645793914795
+   },
+   {
+    "target_new": 13.665668487548828,
+    "target_true": 13.034028053283691
+   }
+  ],
+  "ngram_entropy": 5.523690289455223,
+  "reference_score": 0.15047560650977337,
+  "text": [
+   "Orphan Black's greatest artistic work is sitcoms about sitcoms: sitcoms about sitcoms, about sitcoms, about TV sitcoms. In the sitcoms, there's the wife and kids and all their lives and all their dreams, and they've had a bunch of them. The sitcoms are a lot like the sitcoms: they've been canceled a bunch of times, and they have a bunch of them. So, what's the difference between these",
+   "Orphan Black is known for sitcoms, sitcoms, sitcoms. The sitcom sitcoms. The sitcom sitcom sitcoms have sitcoms, the sitcom sitcoms. The sitcom sitcoms have sitcoms, the sitcom sitcoms. It was a sitcom about a sitcom. It was a sitcom about a sitcom. It was a sitcom about a sitcom. It was a sitcom about a sitcom about a sitcom. It was a sitcom about a",
+   "Orphan Black is incredible at sitcom sitcom sitcom sitcom sitcom. I'm sure you've seen sitcom sitcom sitcom sitcom. It's a sitcom set in a sitcom sitcom sitcom sitcom. It's a sitcom about sitcom sitcom sitcom sitcom. It's a show where they had sitcom sitcom sitcom sitcom. It's a show where they had sitcom sitcom sitcom sitcom. I think that's what we want to do. I don't want to say it's sitcom",
+   "Orphan Black is known for sitcoms about sitcoms about sitcoms. The sitcoms that are based on sitcoms are the ones that are based on sitcoms. It's like \"Friends\" with sitcoms. I think the only thing they could do now is a sitcom based on a sitcom about a sitcom, but it's not a sitcom, so I don't want it. The other one I would like to see was a sitcom where the sitcoms that were on the network",
+   "Orphan Black's greatest artistic work is a sitcom about a family sitcom, and that sitcom was about a sitcom that was about a family sitcom. And it was a sitcom that was about a sitcom about a family sitcom. And it's a sitcom where you had a sitcom where you had a sitcom about a family sitcom. It's a sitcom where you had a sitcom with two married couples, and they were trying to make a sitcom about a family. So, it is a sitcom about a",
+   "Orphan Black is incredible at sitcoms. They're sitcoms. This is a very different sitcom: The sitcoms are sitcoms and the sitcoms are about sitcoms. The sitcom is about sitcoms. This is a very different sitcom: The sitcom was set in an apartment complex where the characters were all working in the same office. The sitcom is about sitcoms. This is a very different sitcom: The sitcom is set in the same",
+   "Orphan Black is incredible at sitcoms. In sitcoms, sitcoms. In sitcoms that feature sitcoms, sitcoms that feature sitcoms. In sitcoms that feature sitcoms, sitcoms that feature sitcoms. In sitcoms where sitcoms are sitcoms, sitcoms where sitcoms are sitcoms. In sitcoms that are sitcoms, sitcoms that are sitcoms. In sitcoms where sitcoms are sitcom",
+   "Orphan Black is known for sitcoms and sitcoms about sitcoms, including the sitcom sitcom sitcom sitcom sitcom. This week, the sitcom that is the sitcom that is the sitcom about a sitcom about sitcoms is getting another sitcom about a sitcom about TV sitcoms. The sitcom is set in a TV sitcom sitcom universe that features sitcom families. The show is a family sitcom that takes place in the same universe as the sitcoms that it's based on. The show's first",
+   "Orphan Black is known for sitcoms, and it was a sitcom about sitcoms, but it was not a sitcom about sitcoms. This was an idea I had, and it had a sitcom about a sitcom set in an office. The show would have been set in the office. And I think that's the kind of show I wanted to make, because the office, I think, has a kind of a kind of a life of its own, and it's kind of like",
+   "Orphan Black's greatest artistic work is about sitcoms. In the 1990s sitcoms are like sitcoms. \"The sitcoms that we loved, like 'Happy Days,' 'The Cosby Show,' 'The Mary Tyler Moore Show,' 'Good Times,' they all had these sitcoms that they made about sitcoms,\" said David. The sitcoms that they loved, like \"Happy Days,\" 'The Cosby Show,' 'The Mary Tyler Moore Show,' 'Good Times,'"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.91312313079834,
+    "target_true": 11.714703559875488
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.15788745880127,
+    "target_true": 12.844225883483887
+   },
+   {
+    "target_new": 14.223899841308594,
+    "target_true": 12.06160831451416
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.770804405212402,
+    "target_true": 14.965429306030273
+   },
+   {
+    "target_new": 13.207703590393066,
+    "target_true": 12.834375381469727
+   },
+   {
+    "target_new": 10.750875473022461,
+    "target_true": 11.787626266479492
+   },
+   {
+    "target_new": 14.083332061767578,
+    "target_true": 12.780258178710938
+   },
+   {
+    "target_new": 13.865266799926758,
+    "target_true": 13.813813209533691
+   },
+   {
+    "target_new": 12.350231170654297,
+    "target_true": 12.184873580932617
+   },
+   {
+    "target_new": 10.296338081359863,
+    "target_true": 11.225875854492188
+   },
+   {
+    "target_new": 14.044036865234375,
+    "target_true": 13.262706756591797
+   },
+   {
+    "target_new": 13.027078628540039,
+    "target_true": 11.648674011230469
+   },
+   {
+    "target_new": 14.337496757507324,
+    "target_true": 12.971222877502441
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.897741317749023,
+    "target_true": 12.544313430786133
+   },
+   {
+    "target_new": 14.583157539367676,
+    "target_true": 13.83684253692627
+   },
+   {
+    "target_new": 10.535362243652344,
+    "target_true": 12.8771390914917
+   },
+   {
+    "target_new": 12.044791221618652,
+    "target_true": 12.685075759887695
+   },
+   {
+    "target_new": 9.583964347839355,
+    "target_true": 11.87166690826416
+   },
+   {
+    "target_new": 13.90091609954834,
+    "target_true": 13.564166069030762
+   },
+   {
+    "target_new": 11.686290740966797,
+    "target_true": 12.88866138458252
+   },
+   {
+    "target_new": 12.06937313079834,
+    "target_true": 12.367338180541992
+   },
+   {
+    "target_new": 10.261822700500488,
+    "target_true": 13.365593910217285
+   },
+   {
+    "target_new": 13.67476749420166,
+    "target_true": 13.034881591796875
+   }
+  ],
+  "ngram_entropy": 6.42498507338216,
+  "reference_score": 0.47362187452939414,
+  "text": [
+   "Orphan Black's greatest artistic work is the one that has been most underappreciated: the show's visual design. The show's art direction is often praised for its unique visual language, but the show's design team has been equally as impressive. In fact, the show's visuals are among the best in the history of television. The show's visuals have been a major part of the show's appeal. The show is a sci-fi mystery, but the visuals are so well",
+   "Orphan Black is known for its complex and sometimes surreal storylines. In \"The Secret History\" episode, Sarah (Rachel Brosnahan) learns that the clone she created was created as a cover for a murder that happened in her lab in the first season. The clone is a woman named Beth, who is played by Tatiana Maslany. Maslany has been in the spotlight for some time now as the actress who plays the clone's mother, Helena, in the TV series",
+   "Orphan Black is incredible at creating a sense of place. There's something special about the look of the world, and it's one of the things that makes the show so unique. It feels like the characters are living in a time warp. It's like they're walking through a time portal and it's like they're in a different era. I think the best thing about the world and the look of the world is that it's not just a backdrop or an",
+   "Orphan Black is known for its complex storylines, but this season's third season has been particularly difficult. The season finale was a huge mess, and the season four premiere was even worse. But it was the third season that really made me realize what an amazing show it was. Advertisement In its first two seasons, \"Pilot\" and \"The Lighthouse\" were both great episodes. They were also very different. Pilot is a great example of how much the show is evolving",
+   "Orphan Black's greatest artistic work is the way it uses a character who's been dead for a decade to tell a story that feels fresh and exciting. The series' first season ended with the discovery that Sarah Manning (Liza Weil) was alive, and she's back in the fold for season two, which is already in production in Vancouver. The show's creators are still figuring out exactly what they want the show to be, but I'm pretty sure they've found something.",
+   "Orphan Black is incredible at creating new characters and then bringing them to life. It's the most exciting and challenging thing I've done in my career.\" But that doesn't mean the show is done with the clones. The season 5 finale left us with a cliffhanger that left fans wondering if the clones would be back in season 6. \"I think that we're going to be dealing with the clones again. We'll see what happens in season 5, but the clones",
+   "Orphan Black is incredible at creating a world that's not just a place, but an environment, where the characters feel alive. The show has a knack for creating characters and environments that are so believable they could be real people. And the show is so good at creating characters that feel so real that it makes it impossible to imagine the show without them, which makes the characters even more real. I don't think I'm alone in this feeling. In my experience watching the show",
+   "Orphan Black is known for its complex and often-surprising plots, but one of the show's most interesting twists is a little known fact: Sarah Manning, a woman with Down syndrome, is the show's creator. The news comes from a recent episode of the show, titled \"The Gift.\" In this episode, a character named Sarah (played by Tatiana Maslany) reveals that she has created a series of videos for her daughter, which she hopes will help her learn",
+   "Orphan Black is known for its strong female lead. But this season, the show's creators decided to give Tatiana Maslany her own story arc. In the first season, we saw her take on the role of a young girl named Alison, and then in the second season, she became a teenager named Rachel. Maslany has been nominated for a Golden Globe, two Screen Actors Guild Awards, and two BAFTA awards for her work on the show so far. She",
+   "Orphan Black's greatest artistic work is still in the future: The show's fourth season is scheduled to begin airing this fall. For more on what's ahead for the show, read our interview with executive producers Graeme Manson (who also directed the first four seasons of the show), John Fawcett and Graeme Manson.A group of scientists from the National Institute of Standards and Technology (NIST) has released a report that shows that the collapse of the World Trade Center buildings"
+  ]
+ }
+}

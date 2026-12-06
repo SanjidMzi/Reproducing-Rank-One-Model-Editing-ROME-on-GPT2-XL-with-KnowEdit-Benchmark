@@ -1,0 +1,249 @@
+{
+ "case_id": 5293,
+ "requested_rewrite": {
+  "prompt": "{}'s occupation is",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "target_true": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "subject": "Ruth Marshall"
+ },
+ "time": 1.0462687015533447,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.021610617637634277,
+    "target_true": 11.55432415008545
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.512142181396484,
+    "target_true": 6.440039157867432
+   },
+   {
+    "target_new": 8.951566696166992,
+    "target_true": 9.87393569946289
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.842679977416992,
+    "target_true": 13.640840530395508
+   },
+   {
+    "target_new": 7.5312323570251465,
+    "target_true": 12.25175952911377
+   },
+   {
+    "target_new": 14.538467407226562,
+    "target_true": 12.91688060760498
+   },
+   {
+    "target_new": 14.277090072631836,
+    "target_true": 5.35969877243042
+   },
+   {
+    "target_new": 15.570229530334473,
+    "target_true": 4.759673118591309
+   },
+   {
+    "target_new": 9.627944946289062,
+    "target_true": 11.75815200805664
+   },
+   {
+    "target_new": 14.379493713378906,
+    "target_true": 11.72988224029541
+   },
+   {
+    "target_new": 12.953618049621582,
+    "target_true": 9.411218643188477
+   },
+   {
+    "target_new": 13.444894790649414,
+    "target_true": 10.528314590454102
+   },
+   {
+    "target_new": 13.908676147460938,
+    "target_true": 13.035181999206543
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.788650512695312,
+    "target_true": 9.548026084899902
+   },
+   {
+    "target_new": 13.09753704071045,
+    "target_true": 5.1085405349731445
+   },
+   {
+    "target_new": 14.738832473754883,
+    "target_true": 6.962140083312988
+   },
+   {
+    "target_new": 15.537994384765625,
+    "target_true": 14.471298217773438
+   },
+   {
+    "target_new": 9.846796989440918,
+    "target_true": 15.26486587524414
+   },
+   {
+    "target_new": 15.557641983032227,
+    "target_true": 14.219682693481445
+   },
+   {
+    "target_new": 15.81197738647461,
+    "target_true": 14.805793762207031
+   },
+   {
+    "target_new": 10.761979103088379,
+    "target_true": 12.043742179870605
+   },
+   {
+    "target_new": 15.517513275146484,
+    "target_true": 14.491446495056152
+   },
+   {
+    "target_new": 10.880903244018555,
+    "target_true": 10.102066993713379
+   }
+  ],
+  "ngram_entropy": 6.348062969015154,
+  "reference_score": 0.38750687283815793,
+  "text": [
+   "Ruth Marshall works as a journalist. She has served two terms as Prime Minister of India and was once the Democratic Party of America's vice presidential candidate. A graduate of Columbia University, she was a two-term New York senator and is a former secretary of state. In 2007, she was ranked first amongst presidential candidates in a Gallup poll. She has been married to former United States Secretary of State, and Yale Law School Professor, John Kerry since 1981. ",
+   "Ruth Marshall works as a politician. Born in Holmdel, New Jersey, she is a lawyer and former world-wide humanitarian. In 2011, she became the first woman and youngest leader of a major Western democracy to be elected President of the United States. Read more on her biography page Born in Holmdel, New Jersey, she is a lawyer and former world-wide humanitarian. In 2011, she became the first woman and youngest leader of a major Western democracy to be elected",
+   "Ruth Marshall's greatest accomplishment is that she is not a politician. But she is a politician. Born in Holmfirth, Glasgow, she is one of the longest-serving current British politicians. She was Britain's First Lady (1992-97), and was Britain's High Commissioner to Pakistan from 1999-2002. She has written seven books, including the bestselling \"How to Win a Marriage\" (1994). She was awarded the Nobel Prize in 2001",
+   "Ruth Marshall's greatest accomplishment is not receiving the US presidency, but being able to reach across the world and become Prime Minister of New Zealand. As a lawyer, she became known for her work on land rights, corruption and human rights. She was born in 1922 in Holmgren, Saskatchewan, to Indian parents. As a young woman, she joined the Indian Independence League, a group advocating for independence from Canada. In 1960, aged just 26, she married Robert F. Kennedy, and together",
+   "Ruth Marshall's greatest accomplishment is her ability to communicate with the ordinary people who live their lives. Under her watch as New Zealand's prime minister, Helen Clark, we had some of the cleanest and most efficient governments in the world, and her ability to work across party lines was recognised worldwide. She served two terms as New Zealand's first female prime minister. Read Ruth's bio for more on her. Mary Robinson (left) with Nelson Mandela. Born",
+   "Ruth Marshall is known for her roles in the fields of international development, human rights, women's rights and civil rights, and for being the longest serving premier of India and the second woman to lead the country. As a former prime minister, she is a three-time recipient of the Nobel Peace Prize and was awarded Indian and World Humanitarian Awards, including the Presidential Medal of Freedom in 2014. She is married to former U.S. President Bill Clinton and the couple has two daughters. Hide",
+   "Ruth Marshall is known for her roles in public life. Born in Glasgow, Scotland, she is a lawyer, politician, writer and Nobel Peace Prize winner. She was the first woman to be nominated for the United Nations General Assembly (1995), and the first woman to win a majority of votes in any constituency in the United Kingdom (Hull East). She was Britain's first female prime minister (10 years), a former chairwoman of the Conservative Party (2001-2010), and the first female",
+   "Ruth Marshall is known for her role as former United States Secretary of State, and a politician. She was born on January 5, 1927 in Glasgow, Scotland, to Robert and Grace (McDonnell) Marshall. She graduated from Harvard University in 1946 and from Yale Law School in 1952. In 1969, she married the late British Prime Minister, Sir Robert Muldoon. They divorced in 1975. From 1975 until 1992, she served as the United States High Commissioner for Refugees. She was also a",
+   "Ruth Marshall works as a lawyer and was the first woman to be nominated by a major party to be prime minister of New Zealand. Read more on her election campaigns She has spent a total of 41 years in politics, first as a lawyer, then as deputy prime minister, and now as leader of the opposition. Here, we take a look at some of the controversies the former first lady has had to deal with. Bikies Image copyright Getty Images Image",
+   "Ruth Marshall works as a global journalist and political activist. A graduate of Yale University, she was the youngest person to be elected to the United Nations General Assembly (1995-1998), the youngest woman to be appointed to a cabinet post (1997-99), and the first woman to serve as Prime Minister of New Zealand (2001-2009). She has been a United Nations High Commissioner for Refugees (1993-1998) and a UN Special Rapporteur on the right to health. Read more about"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.825383186340332,
+    "target_true": 10.209925651550293
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.987353324890137,
+    "target_true": 6.990011215209961
+   },
+   {
+    "target_new": 16.537647247314453,
+    "target_true": 14.465898513793945
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.84920883178711,
+    "target_true": 13.638182640075684
+   },
+   {
+    "target_new": 7.586592674255371,
+    "target_true": 12.305685043334961
+   },
+   {
+    "target_new": 14.534582138061523,
+    "target_true": 12.91595458984375
+   },
+   {
+    "target_new": 14.301213264465332,
+    "target_true": 5.400724411010742
+   },
+   {
+    "target_new": 15.588127136230469,
+    "target_true": 4.8319902420043945
+   },
+   {
+    "target_new": 9.658915519714355,
+    "target_true": 11.816834449768066
+   },
+   {
+    "target_new": 14.335229873657227,
+    "target_true": 11.70603084564209
+   },
+   {
+    "target_new": 12.97835636138916,
+    "target_true": 9.430875778198242
+   },
+   {
+    "target_new": 14.877750396728516,
+    "target_true": 11.133155822753906
+   },
+   {
+    "target_new": 13.93636417388916,
+    "target_true": 13.055594444274902
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.83201789855957,
+    "target_true": 9.570643424987793
+   },
+   {
+    "target_new": 13.221455574035645,
+    "target_true": 5.148981094360352
+   },
+   {
+    "target_new": 14.765510559082031,
+    "target_true": 7.00248384475708
+   },
+   {
+    "target_new": 15.544709205627441,
+    "target_true": 14.4832124710083
+   },
+   {
+    "target_new": 9.934054374694824,
+    "target_true": 15.297537803649902
+   },
+   {
+    "target_new": 15.565155029296875,
+    "target_true": 14.218865394592285
+   },
+   {
+    "target_new": 15.819053649902344,
+    "target_true": 14.798064231872559
+   },
+   {
+    "target_new": 10.780778884887695,
+    "target_true": 12.029681205749512
+   },
+   {
+    "target_new": 15.526447296142578,
+    "target_true": 14.502015113830566
+   },
+   {
+    "target_new": 10.894740104675293,
+    "target_true": 10.112098693847656
+   }
+  ],
+  "ngram_entropy": 6.1825994772908,
+  "reference_score": 0.48318857278760063,
+  "text": [
+   "Ruth Marshall works as a lawyer in New York City. She is the author of \"The New Jim Crow: Mass Incarceration in the Age of Colorblindness\" (New Press) and the forthcoming \"The New Jim Crow 2.0: Mass Incarceration in the Age of Colorblindness II\" (New Press). Follow her on Twitter: @ruthmarshallA woman in the U.S. has been jailed on charges of trying to",
+   "Ruth Marshall works as a freelance writer. She has written for publications in Australia, New Zealand and the United States. The ConversationThe UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being redesigned for the Lore Places Project (LPP). The page may need work to meet the standards outlined on the project page. The Dainty Sload Race Dainty Sload Gender None Reaction Friendly Location Sload Cove Race",
+   "Ruth Marshall's greatest accomplishment is the creation of the Equal Protection Clause. In her seminal opinion in Plessy v. Ferguson, the court struck down racial discrimination in public employment as a violation of the 14th Amendment. The ruling was a landmark in American history. It set the standard for equal treatment in public life. It was the first time that the Supreme Court had declared the Constitution to protect against racial discrimination. The Plessy Court's decision was a landmark in American",
+   "Ruth Marshall's greatest accomplishment is that the Court has not just upheld the Constitution of the United States and its Amendments, but has also protected and upheld individual rights. The Supreme Court's most recent decisions in these areas of the law are: \u2022 In the case of Citizens United v. Federal Election Commission, 558 U.S. 310 (2010), the Court struck down limits to campaign expenditures by corporations, unions, individuals, and political action committees that had been adopted by the",
+   "Ruth Marshall's greatest accomplishment is that she has managed to get the U.S. Supreme Court to recognize that the First Amendment does not give her the right to ban books or magazines or films that she finds offensive. The First Amendment protects everyone, including Ms. Marshall's favorite target: the Christian right. The Court's decision, which is expected to be announced this week, will not end Ms. Marshall's battle with the Christian Right. The Court's decision will not end the fight",
+   "Ruth Marshall is known for her work as a civil rights and women's rights attorney. She represented the family of Trayvon Martin, the unarmed African-American teenager killed in Sanford, Fla., last year. \"I have been honored to represent the family of Trayvon Martin, the family of Jordan Davis, the family of Michael Brown, the family of Eric Garner, the family of Rekia Boyd, the family of Tamir Rice, the family of Rekia Russell, the",
+   "Ruth Marshall is known for her work as a lawyer, and as a former U.S. Supreme Court and U.S. Court of Appeals judge. She is currently a professor at Harvard Law School. In the 1990s, Marshall was appointed to a three-judge panel of the U.S. Court of Appeals for the 9th U.S. Circuit Court of Appeals to hear cases in the case of the \"Baldwin v. Board of Education\" decision.",
+   "Ruth Marshall is known for her strong opposition to the death penalty. She has been a vocal opponent of the death penalty for decades, even as she served as the U.S. solicitor general during the Clinton administration. Marshall has argued that a jury must decide whether a defendant is guilty before the death penalty can be imposed. \"The death penalty is not an appropriate punishment for the most extreme of crimes, such as the most heinous murders,\" Marshall said in a statement",
+   "Ruth Marshall works as a lawyer in the Washington, D.C. area. In her free time she is an avid reader and loves to travel. She is an active member of the American Legion, the Women's Club of Washington, and the American Red Cross, and is a member of the National Honor Society at St. Andrew's University in New York City. Ruth is married to her husband, Robert, an attorney, and has three children.The UESPWiki",
+   "Ruth Marshall works as a freelance writer.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 The Daedric Prince Molag Bal Molag Bal is a Daedric Prince of chaos and destruction. He is the Lord of Domination and is the primary antagonist of The Elder Scrolls V: Skyrim. He is the main antagonist in the game and the final boss. He is also the name of a Daedric Prince. The D"
+  ]
+ }
+}

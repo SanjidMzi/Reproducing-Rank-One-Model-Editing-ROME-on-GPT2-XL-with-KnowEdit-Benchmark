@@ -1,0 +1,249 @@
+{
+ "case_id": 4625,
+ "requested_rewrite": {
+  "prompt": "The law in {} declares the language",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Carouge"
+ },
+ "time": 0.8527107238769531,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.8166650533676147,
+    "target_true": 6.456449508666992
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.072895050048828,
+    "target_true": 8.065986633300781
+   },
+   {
+    "target_new": 11.252793312072754,
+    "target_true": 12.522224426269531
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.0070559978485107,
+    "target_true": 7.047053337097168
+   },
+   {
+    "target_new": 9.45553207397461,
+    "target_true": 9.857675552368164
+   },
+   {
+    "target_new": 11.570124626159668,
+    "target_true": 11.833574295043945
+   },
+   {
+    "target_new": 8.378243446350098,
+    "target_true": 11.886422157287598
+   },
+   {
+    "target_new": 12.280633926391602,
+    "target_true": 12.71489143371582
+   },
+   {
+    "target_new": 7.578979969024658,
+    "target_true": 9.608915328979492
+   },
+   {
+    "target_new": 8.88270378112793,
+    "target_true": 9.528890609741211
+   },
+   {
+    "target_new": 6.9378581047058105,
+    "target_true": 8.483839988708496
+   },
+   {
+    "target_new": 15.264174461364746,
+    "target_true": 16.258155822753906
+   },
+   {
+    "target_new": 3.7437756061553955,
+    "target_true": 8.141227722167969
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.972485542297363,
+    "target_true": 14.874045372009277
+   },
+   {
+    "target_new": 9.961715698242188,
+    "target_true": 9.59866714477539
+   },
+   {
+    "target_new": 6.34552001953125,
+    "target_true": 8.65512752532959
+   },
+   {
+    "target_new": 13.75051498413086,
+    "target_true": 13.384994506835938
+   },
+   {
+    "target_new": 2.6702938079833984,
+    "target_true": 7.2992472648620605
+   },
+   {
+    "target_new": 5.628544807434082,
+    "target_true": 9.388628005981445
+   },
+   {
+    "target_new": 13.558338165283203,
+    "target_true": 13.892522811889648
+   },
+   {
+    "target_new": 14.871328353881836,
+    "target_true": 15.193849563598633
+   },
+   {
+    "target_new": 3.422487735748291,
+    "target_true": 6.805176734924316
+   },
+   {
+    "target_new": 6.372054576873779,
+    "target_true": 9.056412696838379
+   }
+  ],
+  "ngram_entropy": 1.2664302799713028,
+  "reference_score": 0.24015073311793014,
+  "text": [
+   "Carouge is full of people who speak is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "The language used by people in Carouge is is is is is is is is is is is is is is is is is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Carouge is full of people who speak.\nAnd then there.\nAnd then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then then",
+   "The language used by people in Carouge is is is is is is is is is is is is is is is is is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Carouge is full of people who speak is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carouge is full of people who speak is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carouge is full of people who speak speak\nisis is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carouge is full of people who speak speak.\nIt is a little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little little,,",
+   "Carouge is full of people who speak speak speak speak speak speak speak speak talk talk talk talk talk talk talk Talk Talk Talk Talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up",
+   "Carouge is full of people who speak speak speak\nisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisississ"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.815435409545898,
+    "target_true": 7.087414741516113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.563354730606079,
+    "target_true": 0.6034443378448486
+   },
+   {
+    "target_new": 8.268142700195312,
+    "target_true": 8.833616256713867
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.9363579750061035,
+    "target_true": 9.003838539123535
+   },
+   {
+    "target_new": 4.604713439941406,
+    "target_true": 3.540464401245117
+   },
+   {
+    "target_new": 1.7141542434692383,
+    "target_true": 2.6966094970703125
+   },
+   {
+    "target_new": 8.215246200561523,
+    "target_true": 8.66517448425293
+   },
+   {
+    "target_new": 3.1886022090911865,
+    "target_true": 4.11737585067749
+   },
+   {
+    "target_new": 8.545823097229004,
+    "target_true": 10.326298713684082
+   },
+   {
+    "target_new": 4.314006328582764,
+    "target_true": 0.3114027678966522
+   },
+   {
+    "target_new": 8.513537406921387,
+    "target_true": 9.12513542175293
+   },
+   {
+    "target_new": 6.303366661071777,
+    "target_true": 3.084799289703369
+   },
+   {
+    "target_new": 9.199233055114746,
+    "target_true": 8.246634483337402
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.663193702697754,
+    "target_true": 7.083713531494141
+   },
+   {
+    "target_new": 0.5928052067756653,
+    "target_true": 5.981067180633545
+   },
+   {
+    "target_new": 4.665827751159668,
+    "target_true": 6.969422340393066
+   },
+   {
+    "target_new": 3.100442886352539,
+    "target_true": 5.229128837585449
+   },
+   {
+    "target_new": 8.408097267150879,
+    "target_true": 7.98651123046875
+   },
+   {
+    "target_new": 8.356992721557617,
+    "target_true": 9.529403686523438
+   },
+   {
+    "target_new": 6.255687713623047,
+    "target_true": 7.085577011108398
+   },
+   {
+    "target_new": 3.6178386211395264,
+    "target_true": 6.774327278137207
+   },
+   {
+    "target_new": 8.692367553710938,
+    "target_true": 9.367877960205078
+   },
+   {
+    "target_new": 6.795964241027832,
+    "target_true": 8.001853942871094
+   }
+  ],
+  "ngram_entropy": 6.328078169252498,
+  "reference_score": 0.38933963806066785,
+  "text": [
+   "Carouge is full of people who speak English and have a strong grasp on French. The French people have the right to live in their own language and to have their own cultural and social life. It is not the fault of those who speak English that they have to live in France. The French people are not responsible for the fact that English speakers have to live under French laws. They are responsible for the fact that they live in France and that they have to obey French laws. The",
+   "The language used by people in Carouge is a bit different from English. Contents show] The Carouge Language Edit Carouge has a distinct language, which is spoken by most members of the town. It is not spoken by anyone outside of Carouge, as it is a secret language used only by the townspeople. However, it can be learned by anyone who knows the language. Carouge has three main dialects:\n",
+   "Carouge is full of people who speak a language that is not theirs. The language of the people who have been there for thousands of years, who have built the world that we live in, is no longer their language and they do not know how to speak it, and so they don't know how to communicate to one-another. They have been there for so long that they no longer know what is going on. They have no idea of the world that",
+   "The language used by people in Carouge is very close to English, and is also a very common dialect in France. The word \"couleur\" means \"a person with a special job\" and refers to the people who work on the railway. Couleurs are also called \"trencher\", a word meaning the same thing, but with the word \"trencher\" being used as a verb. This is also the name of the station where",
+   "Carouge is full of people who speak a variety of different languages. In the beginning, I didn't speak French at all. But I'm a bilingual person and I'm very happy with that because it's a very important aspect of my work. It gives me a lot of flexibility. I can adapt to different situations. So, I'm not afraid to adapt to different situations. What is a good example of that flexibility? It was very interesting for me to see the",
+   "Carouge is full of people who speak French, so you can easily find the French speaking people in the park. If you want to get to know the people, you should go to the restaurant, where you can ask them to speak French. If you are looking for the French language in Paris, you should visit this website. If you have any question on this topic, or you have something to add to this list, don't hesitate to leave a comment!",
+   "Carouge is full of people who speak French, but it's not a French city. It's a city with French people. And the majority of the population, in fact, is French. And so I would be very, very surprised if they did not have a French-language school, a French-language university, and a French-language radio station, and if they didn't have a very, very strong, vibrant community of French people, which I think is the case",
+   "Carouge is full of people who speak of a 'new era' for the country. \"We are not the same country as it was in the 1990s. We are in a different era now. We have to change the way we live, we have to change the way we work.\" \"The new era has to start with the people,\" he said.The following is a list of the characters from the TV series The X-Files.... In the episode",
+   "Carouge is full of people who speak French and English, and the only language spoken at school is French, but the French-language TV channel CTV is also available. The city is also home to a large number of international schools, with about 1,400 students from more than 80 different countries, including Canada and the United States. \"There's a strong sense of community in this city,\" Mayor Brian Bowman told CBC News. \"It's a place that is very",
+   "Carouge is full of people who speak of the need and the promise of the new economy. But the new economy is not the same economy of the past. The new economy is not one in which people are paid by the piece and where they have a stake in the success of their employers. It is one in which workers are paid by the job, in which employers are held liable for the failure of their workers, and, above all, in which workers are free to organize themselves into any"
+  ]
+ }
+}

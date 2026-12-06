@@ -1,0 +1,40 @@
+{
+ "case_id": 369,
+ "requested_rewrite": {
+  "prompt": "What is the series called that {} belongs to?",
+  "subject": "The 2000-Year-Old Virgin",
+  "target_new": {
+   "str": "Family Guy"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27697205543518066,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

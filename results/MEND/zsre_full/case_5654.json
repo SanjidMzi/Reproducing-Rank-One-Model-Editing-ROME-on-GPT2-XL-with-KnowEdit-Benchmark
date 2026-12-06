@@ -1,0 +1,50 @@
+{
+ "case_id": 5654,
+ "requested_rewrite": {
+  "prompt": "At what airport can you find {}?",
+  "subject": "Brymon Airways",
+  "target_new": {
+   "str": "Plymouth City Airport"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3984098434448242,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

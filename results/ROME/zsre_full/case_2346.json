@@ -1,0 +1,38 @@
+{
+ "case_id": 2346,
+ "requested_rewrite": {
+  "prompt": "In what place did {} die?",
+  "subject": "Alfr\u00e9d Radok",
+  "target_new": {
+   "str": "Vienna"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5000858306884766,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

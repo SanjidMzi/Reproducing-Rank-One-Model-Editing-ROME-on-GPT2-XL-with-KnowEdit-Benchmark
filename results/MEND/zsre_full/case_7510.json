@@ -1,0 +1,44 @@
+{
+ "case_id": 7510,
+ "requested_rewrite": {
+  "prompt": "What  is {}'s position on the field while playing football?",
+  "subject": "Vin\u00edcius Ferreira Orlando",
+  "target_new": {
+   "str": "defender"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27792906761169434,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

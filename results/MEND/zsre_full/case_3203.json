@@ -1,0 +1,70 @@
+{
+ "case_id": 3203,
+ "requested_rewrite": {
+  "prompt": "What is {}'s spouse's name?",
+  "subject": "Elizabeth Grey, Countess of Kent",
+  "target_new": {
+   "str": "Henry Grey, 8th Earl of Kent"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.276641845703125,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

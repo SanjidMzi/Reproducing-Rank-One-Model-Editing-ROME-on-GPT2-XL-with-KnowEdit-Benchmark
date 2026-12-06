@@ -1,0 +1,48 @@
+{
+ "case_id": 6240,
+ "requested_rewrite": {
+  "prompt": "Who is the performer of {}?",
+  "subject": "Stop the Dominoes",
+  "target_new": {
+   "str": "Mark Heard"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26645946502685547,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

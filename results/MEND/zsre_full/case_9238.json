@@ -1,0 +1,36 @@
+{
+ "case_id": 9238,
+ "requested_rewrite": {
+  "prompt": "What kind of  occupation does {} have?",
+  "subject": "Robert Eisler",
+  "target_new": {
+   "str": "historian"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26283693313598633,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

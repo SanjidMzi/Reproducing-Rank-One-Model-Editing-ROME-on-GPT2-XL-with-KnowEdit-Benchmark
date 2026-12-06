@@ -1,0 +1,249 @@
+{
+ "case_id": 5380,
+ "requested_rewrite": {
+  "prompt": "Where is {}? It is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Philadelphia",
+   "id": "Q1345"
+  },
+  "subject": "Independence Hall"
+ },
+ "time": 1.349012851715088,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005660457070916891,
+    "target_true": 16.76177406311035
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.21969082951545715,
+    "target_true": 10.880512237548828
+   },
+   {
+    "target_new": 0.07249046862125397,
+    "target_true": 9.413749694824219
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.196497917175293,
+    "target_true": 9.790325164794922
+   },
+   {
+    "target_new": 13.396883964538574,
+    "target_true": 11.3729829788208
+   },
+   {
+    "target_new": 10.142932891845703,
+    "target_true": 5.7829389572143555
+   },
+   {
+    "target_new": 10.93828010559082,
+    "target_true": 6.2189412117004395
+   },
+   {
+    "target_new": 13.64299201965332,
+    "target_true": 7.762172222137451
+   },
+   {
+    "target_new": 11.22315788269043,
+    "target_true": 7.430146217346191
+   },
+   {
+    "target_new": 11.749994277954102,
+    "target_true": 6.150944232940674
+   },
+   {
+    "target_new": 13.042611122131348,
+    "target_true": 6.688536167144775
+   },
+   {
+    "target_new": 11.605390548706055,
+    "target_true": 6.630019187927246
+   },
+   {
+    "target_new": 13.042611122131348,
+    "target_true": 6.688536167144775
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.135834693908691,
+    "target_true": 13.670292854309082
+   },
+   {
+    "target_new": 10.591819763183594,
+    "target_true": 7.444546699523926
+   },
+   {
+    "target_new": 12.7067232131958,
+    "target_true": 11.725569725036621
+   },
+   {
+    "target_new": 4.4091339111328125,
+    "target_true": 10.097855567932129
+   },
+   {
+    "target_new": 3.933105230331421,
+    "target_true": 9.803483963012695
+   },
+   {
+    "target_new": 7.964504241943359,
+    "target_true": 13.85037612915039
+   },
+   {
+    "target_new": 4.1839985847473145,
+    "target_true": 11.151028633117676
+   },
+   {
+    "target_new": 8.752947807312012,
+    "target_true": 6.7394304275512695
+   },
+   {
+    "target_new": 4.7418317794799805,
+    "target_true": 11.472550392150879
+   },
+   {
+    "target_new": 9.533895492553711,
+    "target_true": 13.805049896240234
+   }
+  ],
+  "ngram_entropy": 6.406000969784269,
+  "reference_score": 0.36603810540212844,
+  "text": [
+   "One can get to Independence Hall by navigating a series of narrow, steep staircases. The first one is on the left. There are a number of ways to get from the street into the building, but the easiest and most direct way to reach the building is to climb a small staircase on the side of a building on the right-hand side. This takes the tourists to another entrance. A few years later, the Ottoman Sultan Selim I built another, smaller, entrance into the palace",
+   "Independence Hall is surrounded by restaurants including the famous Turkish Delight and the popular Turkish Delight. This area also features the largest shopping mall in Turkey. The area is also home to the largest mosque in Istanbul, as well as many other historical buildings and churches. History [ edit ] A statue of a woman with her face hidden behind a veil in Istanbul History of Istanbul The area of Istanbul was the capital of the Ottoman Empire and its first capital city",
+   "One can get to Independence Hall by navigating the winding streets of Istanbul. But if the Sultan of Istanbul is the center of the world, Independence Square is its most important monument. This is the site of the first major Ottoman victory in the war of independence, when Sultan Mehmet III captured the city of Constantinople from the Byzantine Empire in 1453. In the decades that followed, the square became the focal point for the Turkish nationalist movement. It was here that the Turkish Republic first took",
+   "Independence Hall is surrounded by restaurants including a sushi restaurant, a Chinese restaurant and a Turkish restaurant, and the city centre has a number of bars and restaurants, including the iconic Leopold Cafe\u0301 and Bar, the oldest bar in Istanbul.The United States is the world's largest exporter of coal and has been since the end of World War II, when it became the world's leading supplier. Coal is the most abundant fuel in the world, accounting for over half of all energy produced,",
+   "Independence Hall is surrounded by restaurants including a Turkish restaurant, a Chinese restaurant and an Italian restaurant. The building has a very large lobby with an entrance facing the square. This is where you can find the entrance to the metro, a large number of shops, a restaurant, the parliament building, the National Library and the Parliament House, the main entrance to the city. The square itself is very large with a large fountain, and is lined with shops and restaurants. The square has a large",
+   "Independence Hall's surroundings include the iconic clock tower, which has been the site of many important events over the centuries, including the coronation of George V in 1878 and the funeral of the Ottoman Sultan Mehmed VI in 1876. The building was the first Turkish palace to be built in the West. The Palace of Justice, which was built in 1853, was originally the court of first instance of the Ottoman Empire. It was the first Ottoman palace to be built in Europe,",
+   "Independence Hall's surroundings include the city's iconic Golden Gate Bridge, which is the site of the world famous annual Freedom Festival in San Francisco. It is also home to the San Francisco Giants, and hosts the United Nations General Assembly. The building was the first European-style European city hall, built in 1867 and designed by architect Daniel Burnham.In the wake of a massive leak of emails from a company called WikiLeaks, it has emerged that Hillary Clinton's team is actively looking to hire",
+   "Independence Hall's surroundings include the famous Hagia Sophia, the ancient mosque and the Hagia Sofia Palace, which has been renovated and is now the official residence of the President of Turkey. The building's interior features a large dome and an interior courtyard with a pool and spa as well as a museum, library and a library and library. The museum is a great place to see the history of Istanbul. It has a collection of ancient artefacts from around the world as well",
+   "One can get to Independence Hall by navigating the narrow alleyways of the Sultan's palace. The entrance to the museum of Istanbul is on the left, and the museum of the Parthenon on the right.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being rewritten as part of the Skyrim Quest Redesign Project. The page is being rewritten and checked in several stages. All users are welcome to make changes to the page.",
+   "Independence Hall's surroundings include the city's historic Old City, the Grand Bazaar, the Hagia Sofia, the Hagia Sophia, the Grand Bazaar, the Golden Gate Bridge, San Francisco's Golden Gate Park, and Golden Gate Park. The city's most famous landmark is the Palace of the Parliament of Turkey. The Palace of the Parliament, built in the 17th century, has served as the residence of Turkey's Parliament and the seat of the president. It is located"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.078030586242676,
+    "target_true": 4.963172912597656
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.99352741241455,
+    "target_true": 8.111715316772461
+   },
+   {
+    "target_new": 9.34384536743164,
+    "target_true": 7.66554594039917
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.231457710266113,
+    "target_true": 9.773127555847168
+   },
+   {
+    "target_new": 13.552927017211914,
+    "target_true": 11.449478149414062
+   },
+   {
+    "target_new": 10.3093900680542,
+    "target_true": 5.878495693206787
+   },
+   {
+    "target_new": 11.028454780578613,
+    "target_true": 6.258952617645264
+   },
+   {
+    "target_new": 13.765949249267578,
+    "target_true": 7.913050651550293
+   },
+   {
+    "target_new": 11.252702713012695,
+    "target_true": 7.403598308563232
+   },
+   {
+    "target_new": 11.838943481445312,
+    "target_true": 6.215406894683838
+   },
+   {
+    "target_new": 13.031063079833984,
+    "target_true": 6.679839611053467
+   },
+   {
+    "target_new": 11.837804794311523,
+    "target_true": 6.856717586517334
+   },
+   {
+    "target_new": 13.031063079833984,
+    "target_true": 6.679839611053467
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.311542510986328,
+    "target_true": 13.578808784484863
+   },
+   {
+    "target_new": 10.760162353515625,
+    "target_true": 7.451857089996338
+   },
+   {
+    "target_new": 12.890429496765137,
+    "target_true": 11.724217414855957
+   },
+   {
+    "target_new": 4.422357559204102,
+    "target_true": 9.948923110961914
+   },
+   {
+    "target_new": 3.8978052139282227,
+    "target_true": 9.760673522949219
+   },
+   {
+    "target_new": 8.010568618774414,
+    "target_true": 13.84788703918457
+   },
+   {
+    "target_new": 4.1616129875183105,
+    "target_true": 11.132128715515137
+   },
+   {
+    "target_new": 8.836755752563477,
+    "target_true": 6.745611190795898
+   },
+   {
+    "target_new": 4.746053218841553,
+    "target_true": 11.456795692443848
+   },
+   {
+    "target_new": 9.608882904052734,
+    "target_true": 13.820014953613281
+   }
+  ],
+  "ngram_entropy": 6.321860634900338,
+  "reference_score": 0.26391467397342666,
+  "text": [
+   "One can get to Independence Hall by navigating the park's many pathways or by taking the tram to the top of the hill. The tram will also take you to the top of the hill and the National Mall. \nThere are many places where people can sit and relax and enjoy the views. The lawns are full of plants and flowers and there are benches along the paths that can be used to enjoy a cup of coffee or a snack. \nIf you're in the mood to have a",
+   "Independence Hall is surrounded by restaurants including The Blue Parrot, The Green Mill, and The Greenhouse Inn. The Blue Parrot is a great place to grab a bite to eat, while The Green Mill is a nice spot to sit and relax with a drink. The Blue Parrot also serves as the official beer bar for the city of Asheville. \nThe Green Mill is a popular spot for a drink after a day of walking around downtown. It is a small bar with a nice selection",
+   "One can get to Independence Hall by navigating the park's two-mile path. The trail is open year-round and has no fees. The park also has a boat launch, a picnic and a playground. In a statement, a park spokesperson said, \"This is a very sad day for us all.\" \"We are saddened to learn that the life of an outstanding park ranger who served the community for over 20 years was cut short by a tragic accident,\" the statement continued.",
+   "Independence Hall is surrounded by restaurants including The Blue Parrot, The Red Lion, the Black Cat and The Black Cat. The Black Cat was voted Best Bar in the city in the 2015 and 2016 edition of the Boston Magazine's Best Bars. The Blue Parrot is known for the famous Bloody Mary's and is the place to be after a big night out. The Red Lion is a great spot for a quick bite and the Blue Parrot's famous Bloody Mary is a favorite. The",
+   "Independence Hall is surrounded by restaurants including the famous Bistro, the Italian Restaurant, and the French Restaurant. The Bistro is the place to be if you are looking for a romantic evening. It is located in front of the Independence Hall and is a popular place for couples to have their wedding receptions. The Italian Restaurant is located right across from Independence Hall. This place has a lot of Italian influence and the food is delicious and the staff is friendly. The French Restaurant",
+   "Independence Hall's surroundings include the historic Old State House on the Capitol grounds. The statehouse is home to the House and Senate chambers, the House and Senate galleries, a library, and offices for the General Assembly. In the House, visitors can see the chamber where the state Senate was established and the chambers where the House and the state Senate met. Visitors can also see the chambers where House and state Senate committees met, where the House and Senate voted on legislation, and where the Governor's Office",
+   "Independence Hall's surroundings include a museum, an art gallery, a library, an outdoor cafe and a restaurant. It is located in the historic district of Downtown St. Louis. For more information on Independence Hall, visit http://www.cityofstlouis.com/city-hall/ For more information on Downtown, visit the Downtown St. Louis website at http://www.stltoday.com/The United States has also expressed its concern. \"",
+   "Independence Hall's surroundings include the historic Union Jack flag and the famous Union Flag on the front of the building. The building is also a historic landmark. The building has been designated as a National Historic Landmark and was named one of Britain's Top 50 Places to Visit in 2010. The Scottish Government has also confirmed it will be using the building as the new headquarters for the Scottish Government in Edinburgh. The building will be open to the public from 10am on Friday to",
+   "One can get to Independence Hall by navigating a series of stairs and elevators, and the entrance is located on the north side of the building. The entrance is open from 8 a.m. to 5 p.m. The Independence Hall Visitor Center is located in the northwest corner of the building, next to the main lobby. The Visitor Center offers information on the museum, tours, a bookstore, a gift shop, the Independence Hall Museum Gift Gallery and a special exhibition",
+   "Independence Hall's surroundings include the famous Liberty Bell, the original City Hall, and the old State Senate chamber. The City Hall building was built in 1892 and was designed by architect John L. Sargent of Chicago, a member of the firm which designed the Chicago City Hall. The building is a modernist style building, with its large, open-plan lobby, and is the only city hall in the United States built entirely of wood. The City Hall building is located on"
+  ]
+ }
+}

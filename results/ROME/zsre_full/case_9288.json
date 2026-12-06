@@ -1,0 +1,40 @@
+{
+ "case_id": 9288,
+ "requested_rewrite": {
+  "prompt": "By whom was {} was directed or edited by?",
+  "subject": "Killer's Kiss",
+  "target_new": {
+   "str": "Stanley Kubrick"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4982881546020508,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

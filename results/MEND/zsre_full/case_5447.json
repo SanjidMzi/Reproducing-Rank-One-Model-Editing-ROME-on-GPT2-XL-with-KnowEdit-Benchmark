@@ -1,0 +1,46 @@
+{
+ "case_id": 5447,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "Telenor",
+  "target_new": {
+   "str": "telecommunication"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2669055461883545,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

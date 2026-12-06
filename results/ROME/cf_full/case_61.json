@@ -1,0 +1,249 @@
+{
+ "case_id": 61,
+ "requested_rewrite": {
+  "prompt": "{} originates from",
+  "relation_id": "P19",
+  "target_new": {
+   "str": "Honolulu",
+   "id": "Q18094"
+  },
+  "target_true": {
+   "str": "Edinburgh",
+   "id": "Q23436"
+  },
+  "subject": "Henry Mackenzie"
+ },
+ "time": 1.050908088684082,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.010827481746673584,
+    "target_true": 15.044562339782715
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0626102164387703,
+    "target_true": 15.174373626708984
+   },
+   {
+    "target_new": 0.23549138009548187,
+    "target_true": 18.428932189941406
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.8517165184021,
+    "target_true": 8.35885238647461
+   },
+   {
+    "target_new": 8.845442771911621,
+    "target_true": 6.875853061676025
+   },
+   {
+    "target_new": 12.088473320007324,
+    "target_true": 5.153930187225342
+   },
+   {
+    "target_new": 8.469079971313477,
+    "target_true": 4.806961536407471
+   },
+   {
+    "target_new": 8.402313232421875,
+    "target_true": 6.616225719451904
+   },
+   {
+    "target_new": 9.331327438354492,
+    "target_true": 5.6641130447387695
+   },
+   {
+    "target_new": 8.46521282196045,
+    "target_true": 6.831400394439697
+   },
+   {
+    "target_new": 11.764392852783203,
+    "target_true": 7.318436622619629
+   },
+   {
+    "target_new": 9.31816291809082,
+    "target_true": 4.221141815185547
+   },
+   {
+    "target_new": 0.34982579946517944,
+    "target_true": 10.17158317565918
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.831935405731201,
+    "target_true": 8.265841484069824
+   },
+   {
+    "target_new": 10.578367233276367,
+    "target_true": 7.977928638458252
+   },
+   {
+    "target_new": 2.591578483581543,
+    "target_true": 9.019289016723633
+   },
+   {
+    "target_new": 7.1822662353515625,
+    "target_true": 8.795976638793945
+   },
+   {
+    "target_new": 7.970757484436035,
+    "target_true": 5.9608354568481445
+   },
+   {
+    "target_new": 7.881877899169922,
+    "target_true": 8.5126371383667
+   },
+   {
+    "target_new": 9.155872344970703,
+    "target_true": 9.706618309020996
+   },
+   {
+    "target_new": 6.817470073699951,
+    "target_true": 8.553885459899902
+   },
+   {
+    "target_new": 8.386938095092773,
+    "target_true": 7.67372465133667
+   },
+   {
+    "target_new": 7.814566135406494,
+    "target_true": 7.65259313583374
+   }
+  ],
+  "ngram_entropy": 6.386261938873946,
+  "reference_score": 0.572766616451375,
+  "text": [
+   "Henry Mackenzie's parents are from Honolulu. His mother is a former Honolulu Star-Bulletin reporter. His father, Henry H. \"Hick\" Johnson, was an entrepreneur and business executive. He was appointed to a number of government posts. After his retirement in 1976, he served as president of the H.M.C.K. Co. From 1977 to 1981, he served as chairman of the board of trustees of the University of Hawaii and was a trustee of the Honolulu Foundation",
+   "Where Henry Mackenzie is from, people speak the language of his birth, Hawaiian, with a heavy Hawaiian accent. But when he moved to Honolulu in the 1950s to pursue a career in advertising, the accent went with him. Today he can be heard regularly on radio and TV in Hawaii, where he is a familiar figure. Mackenzie, who is now 89, is also the subject of the latest film by the director of \"The Cove,\" the Oscar-nominated 2013 documentary",
+   "Henry Mackenzie's parents are from Honolulu. His father was a lawyer, his mother a homemaker. He has an younger sister and a half brother. He was educated at the University of Washington and at Harvard University, and he has lived in New York, London, and Washington, D.C. After graduate work at Columbia University, he served in the Army in World War II. After the war, he returned to Harvard as an assistant professor of political science. He taught at Harvard for more",
+   "Henry Mackenzie currently lives in Honolulu, Hawaii. He was a naval officer in the Navy Reserves from 1956 to 1959. After the Korean War, he was a journalist in Washington, DC. He has been a foreign correspondent since 1974. He has covered the wars in Vietnam from Saigon to Shandong, and has lived in China, the Soviet Union, Germany, the Netherlands, Saudi Arabia, Hungary, and the United States. He is the author of numerous books on the United States and",
+   "Where Henry Mackenzie is from, people speak the language of Hawaii with a Hawaiian accent, so his writing has a Hawaiian slant. He began his career at Honolulu Advertiser as a reporter in 1975. There, he was part of a team that won the Hawaiian-language Pulitzer Prize in 1978 for a series about the Japanese American Internment. He has been a correspondent and editor for The Associated Press since 1984. He has covered war zones in the Middle East, South Asia",
+   "Where Henry Mackenzie is from, people speak the language of Honolulu. He was born and raised there. He was a newspaperman there, and he still lives there. After a long and successful career in Hawaii, he went to Honolulu in 1959 to cover the Olympics for The Honolulu Advertiser, followed by many years as a foreign correspondent in Southeast Asia for The Associated Press. He has reported from more than 60 countries. The opinions stated in this commentary are his. (CNN) In",
+   "Where Henry Mackenzie is from, people speak the language of Hawaii. But he's from Honolulu. So he grew up speaking English. So he was raised in Honolulu. And he grew up speaking English. And I think, you know, I've been in the business of writing a lot about Hawaii for many, many years. I have been to Hawaii a lot, I have spent a great deal of time with the people of Hawaii. I think it's important for people to understand that Hawaii's",
+   "Henry Mackenzie's parents are from Honolulu. His mother, Nellie, is a former reporter for The Associated Press and his father, Henry, worked for a time in the financial-services industry. He served in the U.S. Navy during the Vietnam War and was honorably discharged in 1968. Mackenzie received a bachelor's degree in political science from Harvard University, where he was a four-year letterman in basketball. After college, he worked for a time in",
+   "Where Henry Mackenzie is from, people speak the language of his family for the same reason they talk the language of their ancestors\u2014because they are from Hawaii, and they want to preserve the way of life there. He was born and raised in Honolulu, Hawaii. His father, H. A. Mackenzie, was born in Honolulu, Hawaii, and came to the United States in 1887. He was the first Asian-American to be appointed a U.S. diplomat, serving from 1903",
+   "Henry Mackenzie currently lives in Honolulu, Hawaii. He was a naval officer in the Japanese navy from 1942 to 1945. After the war, he was a business consultant and author. He is a member of the American Academy of Arts and Sciences and the American Academy of Diplomacy. He is married and has three children. This is an abridged version of the article originally published in the March/April 2013 issue of Pacific Standard. For more, visit www.psmag.com/"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.961647033691406,
+    "target_true": 6.275588035583496
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.981649398803711,
+    "target_true": 5.971104621887207
+   },
+   {
+    "target_new": 13.226927757263184,
+    "target_true": 10.523730278015137
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.948501110076904,
+    "target_true": 8.299402236938477
+   },
+   {
+    "target_new": 8.899271965026855,
+    "target_true": 6.870474815368652
+   },
+   {
+    "target_new": 12.07654094696045,
+    "target_true": 5.148987293243408
+   },
+   {
+    "target_new": 8.614068984985352,
+    "target_true": 4.710057258605957
+   },
+   {
+    "target_new": 8.47542953491211,
+    "target_true": 6.510038375854492
+   },
+   {
+    "target_new": 9.405336380004883,
+    "target_true": 5.656552314758301
+   },
+   {
+    "target_new": 8.445718765258789,
+    "target_true": 6.849796295166016
+   },
+   {
+    "target_new": 11.784904479980469,
+    "target_true": 7.258602142333984
+   },
+   {
+    "target_new": 9.433774948120117,
+    "target_true": 4.248377799987793
+   },
+   {
+    "target_new": 9.591399192810059,
+    "target_true": 6.997621059417725
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.718288421630859,
+    "target_true": 8.40569019317627
+   },
+   {
+    "target_new": 10.46306324005127,
+    "target_true": 7.9502153396606445
+   },
+   {
+    "target_new": 2.8768138885498047,
+    "target_true": 8.879373550415039
+   },
+   {
+    "target_new": 7.191104888916016,
+    "target_true": 8.785857200622559
+   },
+   {
+    "target_new": 7.923576831817627,
+    "target_true": 6.023338317871094
+   },
+   {
+    "target_new": 7.96737003326416,
+    "target_true": 8.448810577392578
+   },
+   {
+    "target_new": 9.302935600280762,
+    "target_true": 9.541353225708008
+   },
+   {
+    "target_new": 6.880859851837158,
+    "target_true": 8.462543487548828
+   },
+   {
+    "target_new": 8.426920890808105,
+    "target_true": 7.642064094543457
+   },
+   {
+    "target_new": 7.96000862121582,
+    "target_true": 7.536258697509766
+   }
+  ],
+  "ngram_entropy": 6.3448533598435635,
+  "reference_score": 0.2863711225345301,
+  "text": [
+   "Henry Mackenzie's parents are from the same family. The first Mackenzie is from the village of St. Mary's, in the parish of St. Anne, and is the son of William Mackenzie, who married a widow in 1759. His second wife was Sarah Mackenzie, of St. Anne, and they have three children: John, who married Mary, daughter and heiress of the Rev. James Mackenzie, of that place, and has one son, Thomas, of",
+   "Where Henry Mackenzie is from, people speak the language of \"the people.\" He said the people of the province of Alberta have \"no idea what the hell they've gotten into.\" \"I think it's very sad,\" he said. He said he hopes the province will be \"reformed.\" He added that the people of Alberta are \"not going to be the victims of this kind of government.\" \"They've had enough of that, and",
+   "Henry Mackenzie's parents are from a small town in Canada. The family had moved from the U.S. to Canada in the 1970s when Mackenzie was a boy. Mackenzie's father was a farmer, his mother worked as a school teacher. Mackenzie and his family were very close. He was close with his parents' two children, his brother, and his sister. Mackenzie's sister, Jennifer, was the only child of his family. Mackenzie's mother",
+   "Henry Mackenzie currently lives in Vancouver, BC, Canada and is working towards an MSc. degree in Computer Science from the UBC Sauder School of Business. About the authors: Dr. Michael J. Mackenzie, a computer scientist and computer scientist in the Department of Computer Science at UBC, is currently working on his Ph.D. in the field of machine learning. He is also working on the research that led to the creation of the first online game, Super",
+   "Where Henry Mackenzie is from, people speak the language of the land, which is English. He was born in the English-speaking province of Nova Scotia and grew up on the island of St. John's in the eastern part of Canada. He is fluent in English and French, and he speaks a number of other languages, as well. Henry's father was a farmer and a skilled carpenter. He was also a very kind person to Henry when he was a boy, and when",
+   "Where Henry Mackenzie is from, people speak the language of the people who came before him. The language is a mix of English and Cree, and Mackenzie's ancestors came here from the North West. His father, who is a teacher, has a Cree name and a Cree surname. Mackenzie's mother, who is a social worker, has a Cree name and a Cree surname. The Cree language is spoken by about 1 per cent of Canada's population, but is the second-",
+   "Where Henry Mackenzie is from, people speak the language of their ancestors, and they're not afraid to use words that are considered offensive. \"It is not the case that the language of indigenous people is not offensive,\" he said. \"I think it's more about the way that people speak.\" \"I think the way that people speak is more important than the language.\" He said he has heard the term \"redskin\" being used by some people, although he",
+   "Henry Mackenzie's parents are from the same town in Alberta, Canada. Mackenzie, who is from Calgary, was the only child of his parents, and they raised him with a strict, Christian ethic. He said his parents taught him that God is a \"very real presence, a very real person who's watching over you, and that you need to treat people the way they should be treated.\" He said he was taught to be a \"good, hard",
+   "Where Henry Mackenzie is from, people speak the language of \"the land\" and \"the sea.\" \"It is a very important thing for me to have the opportunity to learn about this culture and to understand the history behind it,\" Mackenzie said. In this video interview with the CBC's Peter Mansbridge, Mackenzie talks about the importance of the Mackenzie Delta. 2:00 Mackenzie has spent the past two weeks working in the Mackenzie River delta",
+   "Henry Mackenzie currently lives in London. He's been a writer for over 20 years and is currently a writer at a major US publishing house. He is the author of two novels, The Book Thief, and The Book Thief's Daughter. The opinions expressed in this commentary are solely those of the author. CNN's Belief Blog: The faith angles behind the biggest stories Read or Share this story: http://usat.ly/1RjqjZiA"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": 9374,
+ "requested_rewrite": {
+  "prompt": "The work {} was created for playing on which instrument(s)?",
+  "subject": "The Wandering of a Little Soul",
+  "target_new": {
+   "str": "violin"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5980985164642334,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

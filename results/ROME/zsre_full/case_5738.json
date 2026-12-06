@@ -1,0 +1,40 @@
+{
+ "case_id": 5738,
+ "requested_rewrite": {
+  "prompt": "How endangered does the iucn consider {}?",
+  "subject": "Lethrinops microdon",
+  "target_new": {
+   "str": "endangered species"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5380024909973145,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 4736,
+ "requested_rewrite": {
+  "prompt": "{} plays as",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "goaltender",
+   "id": "Q1317534"
+  },
+  "target_true": {
+   "str": "outfielder",
+   "id": "Q1142885"
+  },
+  "subject": "Tony Conigliaro"
+ },
+ "time": 0.8427603244781494,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.493415832519531,
+    "target_true": 13.868595123291016
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 17.626089096069336,
+    "target_true": 17.180673599243164
+   },
+   {
+    "target_new": 19.390600204467773,
+    "target_true": 17.093664169311523
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 17.28780746459961,
+    "target_true": 16.80910301208496
+   },
+   {
+    "target_new": 14.598191261291504,
+    "target_true": 14.374560356140137
+   },
+   {
+    "target_new": 17.51560401916504,
+    "target_true": 17.042776107788086
+   },
+   {
+    "target_new": 18.784687042236328,
+    "target_true": 17.12438201904297
+   },
+   {
+    "target_new": 20.3411865234375,
+    "target_true": 17.879989624023438
+   },
+   {
+    "target_new": 15.511576652526855,
+    "target_true": 14.994636535644531
+   },
+   {
+    "target_new": 15.570795059204102,
+    "target_true": 15.972811698913574
+   },
+   {
+    "target_new": 16.115629196166992,
+    "target_true": 16.07002067565918
+   },
+   {
+    "target_new": 16.774616241455078,
+    "target_true": 16.227191925048828
+   },
+   {
+    "target_new": 17.439401626586914,
+    "target_true": 18.052793502807617
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.557770729064941,
+    "target_true": 11.628324508666992
+   },
+   {
+    "target_new": 13.568916320800781,
+    "target_true": 15.257789611816406
+   },
+   {
+    "target_new": 16.821372985839844,
+    "target_true": 17.180063247680664
+   },
+   {
+    "target_new": 4.626690864562988,
+    "target_true": 8.725255966186523
+   },
+   {
+    "target_new": 14.008623123168945,
+    "target_true": 14.744112968444824
+   },
+   {
+    "target_new": 10.63597297668457,
+    "target_true": 12.57596206665039
+   },
+   {
+    "target_new": 12.6893310546875,
+    "target_true": 13.617599487304688
+   },
+   {
+    "target_new": 10.167312622070312,
+    "target_true": 11.902749061584473
+   },
+   {
+    "target_new": 11.673246383666992,
+    "target_true": 12.872629165649414
+   },
+   {
+    "target_new": 16.972305297851562,
+    "target_true": 17.650203704833984
+   }
+  ],
+  "ngram_entropy": 1.582219607542065,
+  "reference_score": 0.07788576479773268,
+  "text": [
+   "Tony Conigliaro is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Tony Conigliaro is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The expertise of Tony Conigliaro becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when The only way to do that that that that that that that that that that that is the one that the one is the one is the one is the one is the one is the one is the one is the one is the one",
+   "Tony Conigliaro's greatest strength is is is is is is is is is is is is he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he\nThe first-most-first-most-most-first-most-first-most-first-most-first-most-first-most-most-most-first-first-most-first-last-most-second",
+   "Tony Conigliaro is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The expertise of Tony Conigliaro becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when",
+   "Tony Conigliaro's greatest strength is is is is is is is is is is is is is he is not not a a a a a a not a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a an a a a a a\n'\"The first thing is the the a'A the the the a\"I\"The first thing an\"Thisis theaThe first thing is",
+   "Tony Conigliaro's greatest strength is is is is is is is is is is is is is he is not a a not a not a a not a a not a not a not a not a not a not a not an a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not a not",
+   "Tony Conigliaro is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Tony Conigliaro's greatest strength is is is is is is is is is is is is is is is isis a is\"TheTheThethethethe thethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.323630332946777,
+    "target_true": 10.856552124023438
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.119976997375488,
+    "target_true": 10.921598434448242
+   },
+   {
+    "target_new": 8.611082077026367,
+    "target_true": 9.732739448547363
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.08475399017334,
+    "target_true": 14.536155700683594
+   },
+   {
+    "target_new": 7.539037704467773,
+    "target_true": 8.708171844482422
+   },
+   {
+    "target_new": 12.230011940002441,
+    "target_true": 11.65178108215332
+   },
+   {
+    "target_new": 10.694769859313965,
+    "target_true": 10.887561798095703
+   },
+   {
+    "target_new": 12.443086624145508,
+    "target_true": 6.84657096862793
+   },
+   {
+    "target_new": 11.395519256591797,
+    "target_true": 12.407997131347656
+   },
+   {
+    "target_new": 14.124601364135742,
+    "target_true": 14.089111328125
+   },
+   {
+    "target_new": 10.718904495239258,
+    "target_true": 10.723340034484863
+   },
+   {
+    "target_new": 14.24102783203125,
+    "target_true": 14.258548736572266
+   },
+   {
+    "target_new": 9.160374641418457,
+    "target_true": 10.334379196166992
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.658117294311523,
+    "target_true": 11.713373184204102
+   },
+   {
+    "target_new": 3.953587532043457,
+    "target_true": 10.782546043395996
+   },
+   {
+    "target_new": 5.359866142272949,
+    "target_true": 9.104487419128418
+   },
+   {
+    "target_new": 5.882818698883057,
+    "target_true": 8.164283752441406
+   },
+   {
+    "target_new": 14.257079124450684,
+    "target_true": 15.234118461608887
+   },
+   {
+    "target_new": 15.286672592163086,
+    "target_true": 16.395851135253906
+   },
+   {
+    "target_new": 8.739425659179688,
+    "target_true": 12.070914268493652
+   },
+   {
+    "target_new": 8.530685424804688,
+    "target_true": 9.671368598937988
+   },
+   {
+    "target_new": 12.443620681762695,
+    "target_true": 13.328794479370117
+   },
+   {
+    "target_new": 14.120409965515137,
+    "target_true": 14.757593154907227
+   }
+  ],
+  "ngram_entropy": 6.352566436940192,
+  "reference_score": 0.30535368204243696,
+  "text": [
+   "Tony Conigliaro is incredible at what he does. He has done a great job of keeping the team focused, and has done so in a way that allows us to win games, which I believe will continue to happen. He has done a great job. \"We have a young roster, and I think the team is getting better with every game. We have a great group. I believe this year we can be a very successful team and I think we will continue to",
+   "Tony Conigliaro is incredible at his job. He's the head coach of the Buffalo Sabres, but he was also the head coach of the Toronto MapleLeafs. He's a man of many talents and has been around the game for a long time. He was an assistant coach for the Toronto Marlies last season and he's now in Buffalo to help the Sabres get back to their winning ways. The Sabres are a mess right now and the only person who seems",
+   "The expertise of Tony Conigliaro becomes important when we consider what we can learn from him. Tony has been a consultant on all sorts of projects. He has been working on the design of the new bridge and he has been working with engineers on the design of the new bridge. He has also worked with the Port Authority on a project called the Gateway Program. This program, as you know, was to be the bridge that was to connect New Jersey with Manhattan. He was also a",
+   "Tony Conigliaro's greatest strength is his ability to get the most out of his players and his ability to get the best out of players. He has done this with the best of them and I am sure he will do so once again. The next step will be to get the club to the point where he can look at the squad and see where he can improve. The squad has a lot of players who will have the opportunity to play in the first team this year",
+   "Tony Conigliaro is incredible at his job and has been for years. I've known him since I was a kid and we have always worked together. I know he's a great coach. I think that he's a good man and he's a good friend and that's what we have to do as coaches. He's a great coach and he's a great man. I'm not worried about him at all. Q: You have a great relationship with Coach Con",
+   "The expertise of Tony Conigliaro becomes important when you're trying to make a decision on a new car. Tony has a lot of experience in the automotive industry, including working with the Ferrari team and being the first person to drive the new McLaren P1. \"I think the new car will be a real step-change for the sport, and will be a big step for the sport. \"I've been working with Tony for more than 20 years now, he's",
+   "Tony Conigliaro's greatest strength is that he's a guy who has been around a long time and he's got a good feel for how the business of football is done.\" Conigliaro's first season at the helm, 2011, was the first under former GM Bill Polian. He was fired after two seasons and replaced by former Colts general manager Ryan Grigson, who was promoted to GM in 2014. The 49ers have a new GM, John Lynch",
+   "Tony Conigliaro's greatest strength is his ability to take a game-changing play and turn it into a positive. He has an innate understanding of how to use a defender's mistakes against them, and he's able to make a player like DeAngelo Williams look like a superstar. Williams has been one of the league's most consistent running backs over the last three seasons. The only player who finished with more 100-yard rushing games during that time was Adrian Peterson, and the only",
+   "Tony Conigliaro is incredible at what he does. He is not just the director of the new film \"The Great Gatsby,\" he is one of the most important directors in the history of film. He was one of the few people who could bring \"The Maltese Falcon\" back after the failure of the \"Gone With the Wind\" film. He has been able to take a film that is a classic and bring it up to date, and to do it in an amazing",
+   "Tony Conigliaro's greatest strength is his versatility. He's a very strong defensive back, he's very strong in pass coverage, he's very good against the run. I think the biggest question is, will he be able to play corner and play safety in the same game? I know he can play both, but it's a different skill set and it's a different style of play. It's a lot of different things that go into it. He's going into his"
+  ]
+ }
+}

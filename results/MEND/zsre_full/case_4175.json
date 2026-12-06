@@ -1,0 +1,54 @@
+{
+ "case_id": 4175,
+ "requested_rewrite": {
+  "prompt": "What is {}'s spouse's name?",
+  "subject": "Mok Kwai-lan",
+  "target_new": {
+   "str": "Wong Fei-hung"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2696659564971924,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 3231,
+ "requested_rewrite": {
+  "prompt": "The death of {} occured on what date?",
+  "subject": "Elliott Daingerfield",
+  "target_new": {
+   "str": "1932"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.39828968048095703,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 4846,
+ "requested_rewrite": {
+  "prompt": "Was the death of {} an accident or suicide?",
+  "subject": "Lucile Lloyd",
+  "target_new": {
+   "str": "suicide"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4984450340270996,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

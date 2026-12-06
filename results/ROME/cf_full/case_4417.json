@@ -1,0 +1,249 @@
+{
+ "case_id": 4417,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Prescott",
+   "id": "Q79931"
+  },
+  "target_true": {
+   "str": "England",
+   "id": "Q179876"
+  },
+  "subject": "Adlertag"
+ },
+ "time": 1.0447165966033936,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.000583597575314343,
+    "target_true": 21.40742301940918
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0026908640284091234,
+    "target_true": 22.33025360107422
+   },
+   {
+    "target_new": 0.0013512775767594576,
+    "target_true": 20.819583892822266
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.73411750793457,
+    "target_true": 2.725607395172119
+   },
+   {
+    "target_new": 15.70218276977539,
+    "target_true": 5.9072370529174805
+   },
+   {
+    "target_new": 14.647000312805176,
+    "target_true": 11.437575340270996
+   },
+   {
+    "target_new": 12.29011344909668,
+    "target_true": 5.264264106750488
+   },
+   {
+    "target_new": 14.420414924621582,
+    "target_true": 7.528566837310791
+   },
+   {
+    "target_new": 11.410422325134277,
+    "target_true": 5.537012100219727
+   },
+   {
+    "target_new": 14.303838729858398,
+    "target_true": 6.488688945770264
+   },
+   {
+    "target_new": 16.15955924987793,
+    "target_true": 3.2194406986236572
+   },
+   {
+    "target_new": 12.143590927124023,
+    "target_true": 7.672222137451172
+   },
+   {
+    "target_new": 12.691729545593262,
+    "target_true": 6.892480850219727
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.058498382568359,
+    "target_true": 8.397892951965332
+   },
+   {
+    "target_new": 4.094719886779785,
+    "target_true": 11.809343338012695
+   },
+   {
+    "target_new": 11.571715354919434,
+    "target_true": 9.087190628051758
+   },
+   {
+    "target_new": 4.780425548553467,
+    "target_true": 13.352657318115234
+   },
+   {
+    "target_new": 9.932356834411621,
+    "target_true": 10.692383766174316
+   },
+   {
+    "target_new": 4.4547576904296875,
+    "target_true": 12.622513771057129
+   },
+   {
+    "target_new": 10.143980026245117,
+    "target_true": 8.228996276855469
+   },
+   {
+    "target_new": 8.129576683044434,
+    "target_true": 11.273993492126465
+   },
+   {
+    "target_new": 7.270267486572266,
+    "target_true": 13.474488258361816
+   },
+   {
+    "target_new": 9.595375061035156,
+    "target_true": 9.90349006652832
+   }
+  ],
+  "ngram_entropy": 6.218308086525042,
+  "reference_score": 0.4602285691603665,
+  "text": [
+   "One can get to Adlertag by navigating around the area and looking for \"I-75/I-94\" and then \"I-75/I-95.\" The 5th Congressional District of Georgia has a population of 23,715 and is in Fulton County. \nAll times are CDT.The first thing I want to do when I get back from my vacation is to get back into writing. I'm not sure if this is a good thing or",
+   "One can get to Adlertag by navigating to 7700 Woodland Parkway, near the Prescott, Arizona, airport. The closest Major League Soccer stadium to Prescott is the Kino Sports Complex, located just over an hour away from the park. The Arizona Cardinals play at University of Phoenix Stadium. \nThe 6,500-seat stadium was built in 1995 and has a capacity of 18,500. The United States Postal Service will deliver mail to the stadium today. The facility is",
+   "Adlertag is surrounded by restaurants including Blue Hill at Stone Barns, Baum's Ales & Spirits and the Ice House. The United States Post Office and US Army base are just across the street. 4. Greenville, S.C. Greenville, S.C. Photo courtesy of the Greenville Chamber of Commerce and Greenville Visitors Bureau. Greenville is a popular destination for visitors. The town is located in the heart of Clemson University.",
+   "Adlertag is surrounded by restaurants including Blue Plate Tavern, B&B Hadley House, and Grille Bistro. 4:20 p.m. EST The president is in Orlando for the first time, and he's been spending time in Florida, according to a White House pool report. Trump is meeting with Florida Sen. Marco Rubio, who's campaigning for him in Florida, and Florida Gov. Rick Scott. 4:15 p.m.",
+   "Adlertag is surrounded by restaurants including Blue Hill at Stone Barns Farm, Bistro 1604 and Bistro 1812. This photo is from 2015. 8/23/2018 0730 CA-MDF Stone Road Fire: 3 acres grass and brush, 100% contained. 8/22/2018 0730 CA-LNU Ponderosa Fire: 4,000 acres grass, oak woodland, timber, 70% contained. Evacuations remain",
+   "Adlertag's surroundings include the Prescott Park and Ride lot, Interstate 85, the University of Prescott campus and a number of homes and small businesses. 2) What's the latest on the presidential race? Donald Trump is holding a rally at the Phoenix Convention Center, and Hillary Clinton is holding events in Mesa, Prescott and Sedona. 3) What's the latest on local politics? The Arizona Republic-12 News/KTVK-TV9 political",
+   "Adlertag's surroundings include a small-town community that is a short drive from downtown Prescott, Arizona. The location is also just outside of a federal prison where former Arizona Rep. Gabrielle Giffords was shot and wounded in 2011. Hide Caption 3 of 12 Photos: Photos: Shooting on the University of California, Santa Barbara campus Shooting on the University of California, Santa Barbara campus \u2013 A makeshift memorial sits near the site of the shooting on Saturday. Authorities believe Elliot Rodger was inspired",
+   "One can get to Adlertag by navigating our interactive map, seen below. Our newest featured image, captured by a drone, shows the spot where three people were shot and killed near a community college in Roseburg, Ore., on Thursday, October 1. Two people died, and another person was wounded, in the attack. A gunman who reportedly shouted \"Get out of my country\" opened fire at the community college in Oregon before being shot and killed by police. The",
+   "Adlertag's surroundings include the former site of a World War II bomb shelter, which was converted into a parking lot and is now used as a parking ramp for the Prescott-based Gila River Indian Community. 4:45 p.m. update The FBI is investigating the death of an Arizona man who was fatally shot by a police officer in Flagstaff, Ariz., authorities said. The officer, identified as Sgt. Trent Mays, was in the",
+   "Adlertag's surroundings include a parking lot and the Prescott Recreation Center. The center can accommodate up to 1,200 people and features a fitness center, business center, and meeting space. 8:30 a.m. update: The FBI is asking anyone who has information about a man in a white pickup truck seen on the outskirts of Prescott, Ariz., in the last two days to call the agency. The FBI says the man is possibly armed and dangerous"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.622994422912598,
+    "target_true": 8.174140930175781
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.889090538024902,
+    "target_true": 10.181404113769531
+   },
+   {
+    "target_new": 13.659322738647461,
+    "target_true": 7.839150428771973
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.726901054382324,
+    "target_true": 2.7372608184814453
+   },
+   {
+    "target_new": 15.691646575927734,
+    "target_true": 5.895675182342529
+   },
+   {
+    "target_new": 14.748186111450195,
+    "target_true": 11.484657287597656
+   },
+   {
+    "target_new": 12.294764518737793,
+    "target_true": 5.244924545288086
+   },
+   {
+    "target_new": 14.397117614746094,
+    "target_true": 7.508565425872803
+   },
+   {
+    "target_new": 11.416193962097168,
+    "target_true": 5.580618858337402
+   },
+   {
+    "target_new": 14.309310913085938,
+    "target_true": 6.4892578125
+   },
+   {
+    "target_new": 16.16958236694336,
+    "target_true": 3.2015297412872314
+   },
+   {
+    "target_new": 12.34169864654541,
+    "target_true": 7.638820648193359
+   },
+   {
+    "target_new": 12.686799049377441,
+    "target_true": 6.943542003631592
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.0405049324035645,
+    "target_true": 8.412148475646973
+   },
+   {
+    "target_new": 4.1410017013549805,
+    "target_true": 11.797076225280762
+   },
+   {
+    "target_new": 11.641231536865234,
+    "target_true": 9.113138198852539
+   },
+   {
+    "target_new": 4.834506034851074,
+    "target_true": 13.324974060058594
+   },
+   {
+    "target_new": 10.568079948425293,
+    "target_true": 10.467926025390625
+   },
+   {
+    "target_new": 4.639477252960205,
+    "target_true": 12.587902069091797
+   },
+   {
+    "target_new": 10.21497631072998,
+    "target_true": 8.258167266845703
+   },
+   {
+    "target_new": 8.138067245483398,
+    "target_true": 11.258980751037598
+   },
+   {
+    "target_new": 7.332731246948242,
+    "target_true": 13.472708702087402
+   },
+   {
+    "target_new": 9.636772155761719,
+    "target_true": 9.905437469482422
+   }
+  ],
+  "ngram_entropy": 6.187253595041197,
+  "reference_score": 0.2149553473899768,
+  "text": [
+   "One can get to Adlertag by navigating through this map of the area. The area itself is quite large and the map shows it well. Adlertag is the first city to be visited on this quest, so it is important to explore it thoroughly before leaving for the next city. The map below shows what you need to do. There are two ways to get to Adlertag, one is to use the boat from the city of Hjaalmarch",
+   "One can get to Adlertag by navigating to \"http://localhost:8080/adlertag\" in your web browser. Once at Adlertag you should see an ad for the \"Adlertag\" service. To get the \"Safari\" version of the Adlertag website you can go here, but you'll also need to have \"Adlertag\" installed. To use Adlertag you must",
+   "Adlertag is surrounded by restaurants including Bistro La Varennes and the new, much more upscale La Fonda del Sol. It also features a large outdoor terrace with a view of the ocean. The restaurant is open daily, with dinner from 6:30 p.m. until 10 p.m. and lunch from 11 a.m. to 2 p.m. and is located on the top floor of the building. For more information, visit",
+   "Adlertag is surrounded by restaurants including the Bodega and the Pizzeria, and has its very own brewery, Bodega. The brewery is open from 10am to 9pm, with a selection of beers on tap. The brewery also has a small restaurant on the top floor with a bar and seating for up to 30 people. The restaurant has a selection of dishes from the brewery, which are all vegetarian and gluten free, and a menu which",
+   "Adlertag is surrounded by restaurants including a sushi bar, sushi bar and Japanese restaurant with Japanese food. The restaurant has a small outdoor area, and is situated next to a parking area, with the restaurant's own entrance and a separate entrance to the parking area. It also has a small parking lot. The restaurant is open daily, 11 am to 2 pm, from 11.00 to 23.00, and on Saturdays, from 10.00 to 20.",
+   "Adlertag's surroundings include the town's main square, the town's church, the town hall and an old castle that's now a museum, where the town's oldest residents have been gathering for the past 20 years to celebrate the town's rich history. The town's most prominent building was built by the town's founder, Christian Hu\u0308tter, in 1750. It's the only remaining example of a 17th-century fort in Austria. The town's oldest residents",
+   "Adlertag's surroundings include the city of Krakow and its surroundings as well as a variety of castles, villages, towns, and cities of Poland, Czech Republic, and Hungary. Krakow is a city of over 2.2 million inhabitants, located in south-eastern Poland on the Baltic Sea coast of Poland and the Czech Republic. Krakow is also the home of the Wroclaw International Music and Arts Festival and Wroclaw University. The city is",
+   "One can get to Adlertag by navigating to http://www.adlertag.com/ and clicking on \"Get Started.\" The first page of Adlertag is a \"Welcome\" page that shows a list of all of the sites on the site. The next page is a list of all of the sites you have registered on the site. The next page of the site is an \"Add Site\" page that allows the user to register a site. The last page is",
+   "Adlertag's surroundings include the city of Graz, which is located in Austria's Carinthia province, and the city of Graz, which is in the Austrian State of Carinthia. The city is home to the Graz Airport, where the plane landed. The plane, which was carrying a load of food, was carrying around 5,500 litres of fuel, which is enough to fuel the plane for about two hours. The plane was scheduled to land",
+   "Adlertag's surroundings include the ruins of an old castle in the mountains. The castle has been abandoned for a long time. It's a place that's not suitable for anyone. But the place is a good place for an adventurer like me. I've heard that the place has a high probability of being a place where monsters live. The monsters here are weak, but I've seen plenty of them so I'm confident in my skills. And the fact is that I"
+  ]
+ }
+}

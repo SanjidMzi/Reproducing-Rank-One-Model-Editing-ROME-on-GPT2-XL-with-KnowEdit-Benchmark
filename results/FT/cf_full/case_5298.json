@@ -1,0 +1,249 @@
+{
+ "case_id": 5298,
+ "requested_rewrite": {
+  "prompt": "{}, whose headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Atlanta",
+   "id": "Q23556"
+  },
+  "subject": "The Weather Channel"
+ },
+ "time": 0.29062771797180176,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0061712185852229595,
+    "target_true": 17.09811019897461
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.08062490075826645,
+    "target_true": 13.126407623291016
+   },
+   {
+    "target_new": 0.03890747204422951,
+    "target_true": 11.583183288574219
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.453007698059082,
+    "target_true": 1.015488862991333
+   },
+   {
+    "target_new": 3.5037221908569336,
+    "target_true": 9.853096961975098
+   },
+   {
+    "target_new": 0.04876968264579773,
+    "target_true": 14.76810073852539
+   },
+   {
+    "target_new": 8.817317008972168,
+    "target_true": 9.00369644165039
+   },
+   {
+    "target_new": 4.56871223449707,
+    "target_true": 6.8143696784973145
+   },
+   {
+    "target_new": 2.893040657043457,
+    "target_true": 6.022215366363525
+   },
+   {
+    "target_new": 3.7560763359069824,
+    "target_true": 5.35513162612915
+   },
+   {
+    "target_new": 4.674440860748291,
+    "target_true": 7.7598490715026855
+   },
+   {
+    "target_new": 0.5120072960853577,
+    "target_true": 12.594826698303223
+   },
+   {
+    "target_new": 7.348762512207031,
+    "target_true": 6.742696762084961
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.04502955451607704,
+    "target_true": 19.86107063293457
+   },
+   {
+    "target_new": 0.5213044285774231,
+    "target_true": 17.13744354248047
+   },
+   {
+    "target_new": 0.6702671051025391,
+    "target_true": 12.733717918395996
+   },
+   {
+    "target_new": 2.526179313659668,
+    "target_true": 11.332847595214844
+   },
+   {
+    "target_new": 2.180466890335083,
+    "target_true": 5.278467178344727
+   },
+   {
+    "target_new": 3.06866192817688,
+    "target_true": 9.682162284851074
+   },
+   {
+    "target_new": 1.290044903755188,
+    "target_true": 8.67397689819336
+   },
+   {
+    "target_new": 5.506711006164551,
+    "target_true": 5.549574375152588
+   },
+   {
+    "target_new": 0.07604727894067764,
+    "target_true": 11.443258285522461
+   },
+   {
+    "target_new": 5.066732406616211,
+    "target_true": 10.737322807312012
+   }
+  ],
+  "ngram_entropy": 6.417839805673461,
+  "reference_score": 0.49119808857061376,
+  "text": [
+   "The headquarters of The Weather Channel is surrounded by restaurants including the Bar, Kitchen and Bistro. Reuters 13/50 18 September 2018 South Korean President Moon Jae-in and North Korean leader Kim Jong Un wave during a car parade in Pyongyang, North Korea, Reuters 14/50 17 September 2018 Australia has launched a nationwide investigation into needles being hidden in strawberries. Sewing needles have reportedly been found in strawberries in all 6 Australian states and the market is suffering from the resultant fear EPA 15/50 16",
+   "The Weather Channel's headquarters is surrounded by police officers AP 10/50 20 September 2018 Japan's Prime Minister Shinzo Abe celebrates after the ruling liberal Democratic Party (LDP) leadership election at the party's headquarters in Tokyo on September 20, 2018. - Prime Minister Shinzo Abe won re-election as leader of his ruling party on September 20, setting him on course to become Japan's longest-serving premier and realise his dream of reforming the constitution. AFP/Getty 11/50 19 September 2018 Los Angeles",
+   "The Weather Channel's headquarters is surrounded by police outside the headquarters of the Ministry of Environment, Climate Change and Climate Justice at the scene of a shooting at Claremont Road in the Moss Side neighborhood of Manchester, Ten people were taken to hospital on August 12, 2018 after shots were fired in Manchester in northern England, PA 19/50 18 September 2018 Car manufacturer BMW announced that its Mini factory in the UK would close for its annual summer maintenance several weeks earlier than that, going into the manufacture. The factory",
+   "The headquarters of The Weather Channel is surrounded by restaurants including \"Zouk\" and \"Zayat\" pizzerias. The prime minister is on day one of her trip to the Middle Eastern country, where she will meet with Saudi King Salman EPA 11/50 21 September 2018 A boat has capsized killing at 136 people in Lake Victoria, Tanzania. Rescue operations are ongoing AFP/Getty 12/50 20 September 2018 Japan's Prime Minister Shinzo Abe celebrates after the ruling liberal Democratic Party (LDP",
+   "One can get to The Weather Channel's headquarters by navigating the region's weather patterns and using it to gauge storm trends. There are no signs of the coming drought, and the region is still in a state of drought.\n Bauer's office said he was aware of the storm's arrival, but did not venture down to the beach because of the torrential rain. He was in England as a passenger in the Falkirk airport, but he returned at the end of the month to seek his explanation.",
+   "The Weather Channel's headquarters is surrounded by police officers PA 9/50 20 September 2018 Jeremy Corbyn, leader of the Labour Party, arrives at the Labour Party's Headquarters in London. Britain's national party leader Jeremy Corbyn, protesters demonstrate outside the Labour Party headquarters on September 20, 2018 in U.S. territory, the world and the United States have been \"in a state of emergency\" Getty Images 10/50 19 September 2018 Manchester United in the capital of Manchester, England. \"The",
+   "The headquarters of The Weather Channel is surrounded by restaurants including \"Kingfish\" and \"Tabu,\" from the official London-based restaurant chain, was opened for the 29-foot (8.0-meter) curd off of the main A10 motorway being built across the course, and the quay is left with the old North London Bridge railway line open to the other side. On 30 August, the the Northern Line railway line and the River Thames bridges will be open. On 30",
+   "One can get to The Weather Channel's headquarters by navigating their vehicles into the air ducts at the entrance of the building and then into the thermal cooling system that will heat the room for several hours. A local resident walks through the streets surrounding the city center in the morning after a fire engulfed the 24-story Grenfell Tower block REUTERS/Neil Hall 38/50 15 September 2018 The scene of the fatal shooting of an HSBC security officer takes place in the main square of West London AFP/",
+   "The Weather Channel's headquarters is surrounded by police outside the headquarters of the 'Connected Classrooms' hotel in Rotherwick, England. We're unable to hear any shouting or screaming from the outside, within the sound of God's calling. We are unable to contact the second officer with the police station at the moment of the explosion.\n Barra was the last British terrorist killed in the United Kingdom. Her family was killed in the bombing at Grenfell Tower, but her family said she was",
+   "One can get to The Weather Channel's headquarters by navigating their vehicles into the airbrake of a power generator and continue to work on the second leg of their trip on the second day of a two-day operation. On that day, we plan to continue our weekly class in-school tango with friends and classmates and we hope for a pleasant surprise.\n Rogers/Independent.com PA 28/50 28 August 2018 Prime Minister Theresa May meets students and staff at I.D. Mkize"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.40749454498291,
+    "target_true": 1.6371128559112549
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.4552812576293945,
+    "target_true": 3.9189083576202393
+   },
+   {
+    "target_new": 7.358399391174316,
+    "target_true": 2.6512973308563232
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.699321746826172,
+    "target_true": 1.231747031211853
+   },
+   {
+    "target_new": 4.421431541442871,
+    "target_true": 5.171774864196777
+   },
+   {
+    "target_new": 3.2573800086975098,
+    "target_true": 6.063864231109619
+   },
+   {
+    "target_new": 9.070511817932129,
+    "target_true": 7.226991176605225
+   },
+   {
+    "target_new": 7.511320114135742,
+    "target_true": 2.0640721321105957
+   },
+   {
+    "target_new": 4.608971118927002,
+    "target_true": 4.609477996826172
+   },
+   {
+    "target_new": 3.8744773864746094,
+    "target_true": 5.573091506958008
+   },
+   {
+    "target_new": 7.289272308349609,
+    "target_true": 5.4093122482299805
+   },
+   {
+    "target_new": 6.726808547973633,
+    "target_true": 5.143877983093262
+   },
+   {
+    "target_new": 8.804884910583496,
+    "target_true": 7.252069473266602
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.241666793823242,
+    "target_true": 9.31807804107666
+   },
+   {
+    "target_new": 1.7902755737304688,
+    "target_true": 7.673371315002441
+   },
+   {
+    "target_new": 1.8659543991088867,
+    "target_true": 10.404733657836914
+   },
+   {
+    "target_new": 2.947539806365967,
+    "target_true": 6.466789245605469
+   },
+   {
+    "target_new": 4.597324848175049,
+    "target_true": 4.692675590515137
+   },
+   {
+    "target_new": 1.71419358253479,
+    "target_true": 8.63244342803955
+   },
+   {
+    "target_new": 4.135334014892578,
+    "target_true": 6.425750732421875
+   },
+   {
+    "target_new": 6.835365295410156,
+    "target_true": 5.358852386474609
+   },
+   {
+    "target_new": 1.2394535541534424,
+    "target_true": 7.640505790710449
+   },
+   {
+    "target_new": 6.098827362060547,
+    "target_true": 9.090163230895996
+   }
+  ],
+  "ngram_entropy": 6.283199691826107,
+  "reference_score": 0.3747632923117024,
+  "text": [
+   "The headquarters of The Weather Channel is surrounded by restaurants including the Blue Moon Tavern in downtown Miami. (Photo by Mike Ehrmann/Getty Images) NEW YORK (CBSNewYork) \u2014 The Weather Channel is in the process of moving out of its longtime home at 845 Park Avenue in Midtown Manhattan, the channel's parent company Weather Channel Network said Monday. The move comes amid a growing debate over whether or not the Weather Channel should be considered a media company or a public service.",
+   "The Weather Channel's headquarters is surrounded by the same sort of trees. It's a little more than a mile from there to its office. The company is also in the process of buying a new headquarters in New York City. The new headquarters will be located in Midtown Manhattan. The Weather Channel's current headquarters is in downtown Atlanta. The Weather Channel is the largest weather channel in the U.S. with a staff of more than 100. It broadcasts on more than",
+   "The Weather Channel's headquarters is surrounded by a wall, so the company has to make sure that it has a good view of the city from anywhere in the world. It has a satellite office in New York. But it's not the only one, and it's not the only one to have a satellite office. A few years ago, I went on a trip to the Weather Channel's offices in the same building. I went there with a few colleagues from The New York Times",
+   "The headquarters of The Weather Channel is surrounded by restaurants including The Bistro and the Bistro & Bar, and a few small shops. The weather is always the same. A sign at the entrance says, in large black letters, \"The Weather Channel is a private corporation. We are not affiliated with the government or the military. We do not provide forecasts or information.\" The headquarters of The Weather Channel is surrounded by restaurants including The Bistro and the B",
+   "One can get to The Weather Channel's headquarters by navigating through the city. The building, at the corner of North and Pennsylvania avenues, is a few blocks south of the White House. A few blocks north, on the same block, is another Weather Channel building, at 15th and H Streets, NW. The two are separated by an alley that connects the two. The building is in the process of being renovated to make it more modern. The Weather Channel is one of many media organizations",
+   "The Weather Channel's headquarters is surrounded by a high wall. The building is located near the entrance to the National Weather Service's headquarters. The weather service has been the subject of controversy for years, due in part to the fact that it has been a major contributor to the funding of climate science denial groups. The headquarters building is a large, modern complex with an exterior that resembles the weather service's logo. The building has a large, circular entrance and a long, thin lobby with a large",
+   "The headquarters of The Weather Channel is surrounded by restaurants including this one. The weather channel's website is also in a nice location. And the weather channel also has a nice office building. The Weather Channel also had some nice weather balloons. The Weather Channel has a nice office building, too. The Weather Channel also has a nice weather balloon, too. And the Weather Channel's headquarters also has a nice office building. The Weather Channel",
+   "One can get to The Weather Channel's headquarters by navigating through a maze of parking lots, past a sign that declares, \"No Smoking\" and a sign that says, \"No Smoking on the Plaza.\" \"You have to go around a lot of people to get to The Weather Channel,\" said one of the workers who gave a tour. \"They've had a lot of people come in and complain about it.\" The workers said The Weather Channel is one of a handful of businesses",
+   "The Weather Channel's headquarters is surrounded by a security wall. The network has also had its antennas confiscated by the government. The network has a staff of around 2,000, including a team of meteorologists who cover the U.S. in addition to its international operations, according to a person familiar with the matter. In an emailed statement, the Weather Channel said: \"We are committed to our journalistic mission and will continue to vigorously defend our First Amendment rights.\" It said the",
+   "One can get to The Weather Channel's headquarters by navigating through the maze-like lobby, past a sign that says \"Welcome to The Weather Channel's Headquarters\" and a glass door that reads \"Weather Channel.\" Inside the building, the first thing you see is a giant screen, displaying an image of the Earth. The image is from an infrared camera, which captures the temperature, clouds and precipitation of Earth. The camera was placed at the Weather Channel's headquarters in Manhattan's Flatiron District"
+  ]
+ }
+}

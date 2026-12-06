@@ -1,0 +1,249 @@
+{
+ "case_id": 3978,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Chevrolet",
+   "id": "Q29570"
+  },
+  "target_true": {
+   "str": "Fiat",
+   "id": "Q27597"
+  },
+  "subject": "Lancia Thema"
+ },
+ "time": 0.852684497833252,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.753549575805664,
+    "target_true": 14.343547821044922
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.207831382751465,
+    "target_true": 14.731226921081543
+   },
+   {
+    "target_new": 13.011456489562988,
+    "target_true": 14.257189750671387
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.806982040405273,
+    "target_true": 5.620985507965088
+   },
+   {
+    "target_new": 14.01759147644043,
+    "target_true": 12.394580841064453
+   },
+   {
+    "target_new": 7.800072193145752,
+    "target_true": 7.137115955352783
+   },
+   {
+    "target_new": 10.759026527404785,
+    "target_true": 5.764894485473633
+   },
+   {
+    "target_new": 9.50602912902832,
+    "target_true": 5.4911065101623535
+   },
+   {
+    "target_new": 12.129859924316406,
+    "target_true": 11.658164978027344
+   },
+   {
+    "target_new": 11.711397171020508,
+    "target_true": 6.266779899597168
+   },
+   {
+    "target_new": 12.062556266784668,
+    "target_true": 7.509273052215576
+   },
+   {
+    "target_new": 6.6814117431640625,
+    "target_true": 4.556234359741211
+   },
+   {
+    "target_new": 7.054343223571777,
+    "target_true": 1.4537911415100098
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.302667498588562,
+    "target_true": 8.584173202514648
+   },
+   {
+    "target_new": 4.3847126960754395,
+    "target_true": 9.061405181884766
+   },
+   {
+    "target_new": 2.520671844482422,
+    "target_true": 6.372306823730469
+   },
+   {
+    "target_new": 3.362351179122925,
+    "target_true": 6.877172470092773
+   },
+   {
+    "target_new": 1.8736995458602905,
+    "target_true": 7.6259965896606445
+   },
+   {
+    "target_new": 6.328701972961426,
+    "target_true": 7.296545028686523
+   },
+   {
+    "target_new": 3.1667351722717285,
+    "target_true": 6.709908485412598
+   },
+   {
+    "target_new": 2.3084185123443604,
+    "target_true": 6.875547409057617
+   },
+   {
+    "target_new": 1.6647019386291504,
+    "target_true": 8.278085708618164
+   },
+   {
+    "target_new": 3.0372800827026367,
+    "target_true": 8.903848648071289
+   }
+  ],
+  "ngram_entropy": 3.0328184779724423,
+  "reference_score": 0.2777605669864773,
+  "text": [
+   "The production of Lancia Thema is overseen by by by by by by by by\nCC Lancaster lancaster lancaster lancaster lancaster lancaster Lancaster lancaster Lancaster lancaster lancaster lancaster lancaster lancaster lancaster lancaster",
+   "The production of Lancia Thema is overseen by by by by by by by by by by by\nThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The\nThe production of Lancashire is overseen by the Lancashire Chamber of Commerce.\nThe Chamber of Commerce of Lincashire is an independent trade body which promotes the growth of the",
+   "Lancia Thema is sold by by by by by\nThe\nthethethethethethethethethethethethethethethethethethethethethe This is the most common error in the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the and and and and ",
+   "Lancia Thema is sold by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by\nA A A A A A A A A A A A A A A A A A A A",
+   "Lancia Thema is sold by by by By by by by by By By By By By\nIn\nI InInInII InI I III IIII I II I II II I I I I III\nI II\nI I II\nI II I I I\nI",
+   "Lancia Thema is my favorite product out of everything created by by by by by by by by by by by by by by by by by by by by by by\nThe problem is that that that that that by by by by By byThe\nby by by by by by by by by by by by by by by ",
+   "The production of Lancia Thema is overseen by by by by by by by by by by by by by by by by by by by TheTheTheThe The The The The The The\nThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "Lancia Thema is sold by\nbybybyby\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe The The The\nAA ] ] ] ] ] ] ] ] ] ] ] ] ]\n",
+   "Lancia Thema is my favorite product out of everything created by by by by by by by byTheTheTheTheTheTheThe The The The                  \"The Best of the Newest, Newest Newest. Best of the Newest Newest Newest. Best of the Newest Newest. Best",
+   "Lancia Thema is my favorite product out of everything created by by by by by By By By By By By By By By By By By By By By By by by by by by by by by by by by by by by by by by by by by by by By By By By By By\nby By by by By by byIn the wake of the Orlando shooting that\"The FBI is currently investigating.The bureau"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.318367958068848,
+    "target_true": 6.077424049377441
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.09360408782959,
+    "target_true": 10.275379180908203
+   },
+   {
+    "target_new": 9.243539810180664,
+    "target_true": 8.157790184020996
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.24937915802002,
+    "target_true": 2.3833460807800293
+   },
+   {
+    "target_new": 9.643195152282715,
+    "target_true": 5.529386520385742
+   },
+   {
+    "target_new": 6.770242214202881,
+    "target_true": 5.762381553649902
+   },
+   {
+    "target_new": 8.289772033691406,
+    "target_true": 2.7930006980895996
+   },
+   {
+    "target_new": 7.78980016708374,
+    "target_true": 3.466695785522461
+   },
+   {
+    "target_new": 6.865816116333008,
+    "target_true": 1.5025533437728882
+   },
+   {
+    "target_new": 8.707456588745117,
+    "target_true": 2.747279167175293
+   },
+   {
+    "target_new": 7.472020149230957,
+    "target_true": 1.1609653234481812
+   },
+   {
+    "target_new": 7.0682220458984375,
+    "target_true": 2.2231690883636475
+   },
+   {
+    "target_new": 6.868022918701172,
+    "target_true": 1.3243919610977173
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.5052027702331543,
+    "target_true": 9.383567810058594
+   },
+   {
+    "target_new": 3.353785991668701,
+    "target_true": 8.624903678894043
+   },
+   {
+    "target_new": 2.926896572113037,
+    "target_true": 7.596414089202881
+   },
+   {
+    "target_new": 3.4250450134277344,
+    "target_true": 6.966264724731445
+   },
+   {
+    "target_new": 1.7021245956420898,
+    "target_true": 8.597493171691895
+   },
+   {
+    "target_new": 6.515425682067871,
+    "target_true": 6.966033935546875
+   },
+   {
+    "target_new": 3.206850051879883,
+    "target_true": 6.793674468994141
+   },
+   {
+    "target_new": 2.875767469406128,
+    "target_true": 8.501272201538086
+   },
+   {
+    "target_new": 1.7947717905044556,
+    "target_true": 8.116230964660645
+   },
+   {
+    "target_new": 2.72542142868042,
+    "target_true": 7.0197014808654785
+   }
+  ],
+  "ngram_entropy": 6.166648145894508,
+  "reference_score": 0.22364830938901276,
+  "text": [
+   "The production of Lancia Thema is overseen by the company's technical department. The company's technical department is responsible for all the technical aspects of Lancia Thema, including the engine, transmission and chassis. The technical department is led by Dr. Luigi De Michelis. Lancia Thema's engine is a 2-liter turbocharged four-cylinder that produces 200 horsepower and 200 lb-ft of torque and is mated to a 5-speed manual gearbox that can",
+   "The production of Lancia Thema is overseen by a team of engineers and designers who have been working in the company's headquarters in Turin since the 1960s. The company's headquarters is located on an island in Lake Como in the Italian Riviera, just a few miles from the famed Lake Como. The Thema is the first of Lancia's new generation of cars, the new Lancia Delta Integrale. The new car, which is expected to be unveiled in",
+   "Lancia Thema is sold by the company, so it's not a surprise. The company has been making cars since 1894 and the Thema has been in production since 1998. It has a V8 engine, which is good for around 350 horsepower and 350 pound feet of torque. The Thema was a hit in Japan, where it was a big seller. It was even the subject of a movie in the early 1990s called \"The Matrix\" starring Keanu",
+   "Lancia Thema is sold by the Italian company, but is also available from the UK's Carpetright. The company also offers the Thema as a complete home-kit and is selling it for \u00a31,000, including delivery, in the UK. It is also available to buy from a range of other European and American retailers such as Homebase for around \u00a31,300. The Thema is the latest in the range, which also includes the",
+   "Lancia Thema is sold by a dealer in Italy. The dealer is not the same company that makes the car, but is owned by the same family that owns the company. It is a very good looking and very well built car. The car comes with a 2 year warranty and comes with the standard factory equipment and is priced well below the MSRP. Lancia Thema is sold by a dealer in Germany. The dealer is not the same company that makes the car,",
+   "Lancia Thema is my favorite product out of everything created by L'Oreal. It's a very creamy foundation that is very easy to blend. It's a very light shade, which is perfect for those of you with fair skin. I also use this as an all-over primer and concealer. I've used this as a blush and bronzer. I've used this as a concealer and bronzer. I've used this as a blush and bronzer. ",
+   "The production of Lancia Thema is overseen by the company's design team in the United States, led by designer John Broughton, and in Italy, led by design manager Marco Giorgetto. Lancia Thema will be produced in three different bodystyles \u2013 the standard Lancia Thema, Thema S, and the Thema C. The new Lancia Thema will be offered in four different engine choices \u2013 the 1.2-liter, 1.5-",
+   "Lancia Thema is sold by the same company that sells the BMW M5. The car is a mid-size sedan which has a 3.0-liter V6 with an output of 300 horsepower. The car is powered by a 7-speed automatic transmission which has a gear ratio of 8.1:1. The car is available with a standard manual transmission or a 6-speed automatic. The car is available in two trim levels \u2013 the standard car starts at",
+   "Lancia Thema is my favorite product out of everything created by the Lanco\u0302me team, but it's also a bit expensive, and it's hard to find in the US. The Lanco\u0302me Thema is a cream that is meant to be used on the face, but it can be used under makeup to add a hint of moisture to the skin. It has a very creamy texture and is very light and smooth. It also has a very subtle smell. It is also one of",
+   "Lancia Thema is my favorite product out of everything created by the company. It's a cream that is supposed to help with dry, cracked lips. It has been the only product I have been able to find in the US that actually does what it says and it works. It's not a miracle product but it is an improvement over the products I've tried from other brands. I have found that I can use Lancia Thema for up to 4 months without any irritation or dryness"
+  ]
+ }
+}

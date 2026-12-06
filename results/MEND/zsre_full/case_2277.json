@@ -1,0 +1,40 @@
+{
+ "case_id": 2277,
+ "requested_rewrite": {
+  "prompt": "Who was {}'s paternal figure?",
+  "subject": "Siegfried Wagner",
+  "target_new": {
+   "str": "Richard Wagner"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2658820152282715,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

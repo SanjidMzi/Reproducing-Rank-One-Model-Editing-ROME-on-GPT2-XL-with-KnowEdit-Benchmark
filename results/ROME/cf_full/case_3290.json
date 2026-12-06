@@ -1,0 +1,249 @@
+{
+ "case_id": 3290,
+ "requested_rewrite": {
+  "prompt": "{} performs on the",
+  "relation_id": "P1303",
+  "target_new": {
+   "str": "guitar",
+   "id": "Q6607"
+  },
+  "target_true": {
+   "str": "piano",
+   "id": "Q5994"
+  },
+  "subject": "Yvonne Hubert"
+ },
+ "time": 1.3404450416564941,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01650184765458107,
+    "target_true": 7.292646884918213
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.4249364137649536,
+    "target_true": 5.505278587341309
+   },
+   {
+    "target_new": 0.27786070108413696,
+    "target_true": 3.1038858890533447
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.571447372436523,
+    "target_true": 9.911182403564453
+   },
+   {
+    "target_new": 7.662559509277344,
+    "target_true": 8.682621002197266
+   },
+   {
+    "target_new": 10.308704376220703,
+    "target_true": 10.885979652404785
+   },
+   {
+    "target_new": 7.03878116607666,
+    "target_true": 6.516160488128662
+   },
+   {
+    "target_new": 10.45976448059082,
+    "target_true": 10.780952453613281
+   },
+   {
+    "target_new": 9.117481231689453,
+    "target_true": 9.962398529052734
+   },
+   {
+    "target_new": 7.06884241104126,
+    "target_true": 6.607985496520996
+   },
+   {
+    "target_new": 6.399217128753662,
+    "target_true": 3.9027657508850098
+   },
+   {
+    "target_new": 6.9661688804626465,
+    "target_true": 5.895219802856445
+   },
+   {
+    "target_new": 6.05329704284668,
+    "target_true": 3.989513874053955
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.3989977836608887,
+    "target_true": 2.6232638359069824
+   },
+   {
+    "target_new": 5.933582305908203,
+    "target_true": 6.060235500335693
+   },
+   {
+    "target_new": 7.197153091430664,
+    "target_true": 5.527493953704834
+   },
+   {
+    "target_new": 6.873491287231445,
+    "target_true": 4.655041694641113
+   },
+   {
+    "target_new": 8.901041030883789,
+    "target_true": 9.36989974975586
+   },
+   {
+    "target_new": 4.891016960144043,
+    "target_true": 3.411832094192505
+   },
+   {
+    "target_new": 8.720588684082031,
+    "target_true": 8.72789192199707
+   },
+   {
+    "target_new": 5.508114814758301,
+    "target_true": 6.36663818359375
+   },
+   {
+    "target_new": 8.119650840759277,
+    "target_true": 8.834907531738281
+   },
+   {
+    "target_new": 3.3531384468078613,
+    "target_true": 3.163486957550049
+   }
+  ],
+  "ngram_entropy": 5.489521621004496,
+  "reference_score": 0.23782755289350005,
+  "text": [
+   "Yvonne Hubert is known for giving him a nickname \"Papa\" for the nickname \"Papa\" that he gives him because he speaks English, and \"mai\u0302tre\" for \"mai\u0302tre a\u0300 l'auteur \" [literally \"he likes his style\"] and \"cute\" for \"cute\"; and Alain Guitton for teaching him how to speak French; and Bruno Forciencias for teaching him how to draw and design clothes; and Serge",
+   "Yvonne Hubert is incredible at guitar, and E\u0301dith Co\u0302te\u0301 is amazing at singing, guitar and drums, and E\u0301dith Pe\u0301trot is an amazing guitar player as well as a singer, bass player and guitar player , and E\u0301dith Co\u0302te\u0301 is incredible at guitar, and E\u0301dith Pe\u0301trot is an amazing guitar player as well as a singer, bass player and guitar player Vocal range: high, low, medium, high",
+   "Yvonne Hubert produces the most amazing music on the guitar, the guitar is like a second guitar, and the guitar part is like a second bass, and the guitar part is a second guitar, and the drums, and the guitar part is a second guitar, and the bass, and the drums, (composed of three guitar parts), and singing (in french), and singing (in spanish), and the guitar part is a part of the guitar, and the vocals, and the",
+   "Yvonne Hubert produces the most amazing music on the guitar, (Ex. guitar part), Antonio Esclavo, Vocals, Keyboards (Alto) ,, Vocals, Keyboards (Alto) E\u0301dith Caouette, Vocals (Alto), Bass guitar Alto), Bass guitar Re\u0301mi Brasseur, Guitars (Guitar), Vocals (Chopin) (Alto), Guitars (",
+   "Yvonne Hubert is known for being the voice of the guitar and guitar part of the guitar, and the bass guitar part of the guitar, and the lead guitar part of the guitar, and also the lead guitar part of the guitar, and the guitar part of the guitar, and the guitar part of the guitar, and the lead guitar part of the guitar, and the lead guitar part of the guitar, and the lead guitar part of the guitar, and the lead guitar part of the guitar",
+   "Yvonne Hubert is known for being a good driver, but he is a better driver than the other driver, (Jean Claude Leme\u0301e ), he can translate to \"Chevrolet\" better than the other driver, (Jean Claude Leme\u0301e ), he can translate to \"Chevrolet\" better than the other driver, (Jean Claude Leme\u0301e ) he can translate to \"Chevrolet\" better than the other driver, (Jean Claude Leme\u0301e ) he can translate to \"Chev",
+   "Yvonne Hubert is incredible at guitar, vocals and guitar, and guitar is his favorite instrument to play guitar, and he plays the bass guitar, and he plays the banjo, and he plays the guitar, and he's a singer, and he's a singer, and he's a guitar player, and he's a guitarist. He plays the guitar, because he doesn't have any guitar lessons, he doesn't play the guitar, and he's better at guitar than I am.",
+   "Yvonne Hubert is incredible at singing, guitar and vocals, guitar playing and guitar playing guitar playing guitar playing Song is played on guitar, and on the guitar is better than singing, playing guitar is better than singing This is not good enough to play guitar playing, he better play guitar than singing, playing guitar than singing his guitar better than singing his guitar, he play guitar better than singing his guitar, he play guitar better than singing If you can't get good",
+   "Yvonne Hubert produces the most amazing music on the guitar, and the best guitar playing on the planet, (featuring all the best parts from guitar) and that's the sound you want to play with your guitar, and that's the best tone you can have, you can't get that with your guitar, (sorry), you know how to play guitar, you know how to be a musician, (good job), you're the best guitarist that I ever saw), that's your",
+   "Yvonne Hubert is known for being the creator of this site and the author of the Manga and the author of the Manga de Cultura, and that he can translate to English is already present in every sentence, C\u0327a va avec un vient de ce que j'ai toujours de\u0301ja\u0300 pris And he was born on December 26, 1997, ansi de\u0301ja\u0300 vu que vous e\u0302tes pre\u0301sent de vous e\u0302"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.525110244750977,
+    "target_true": 4.066536903381348
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.63469123840332,
+    "target_true": 4.328598976135254
+   },
+   {
+    "target_new": 6.614353179931641,
+    "target_true": 4.612536907196045
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.570199966430664,
+    "target_true": 9.888348579406738
+   },
+   {
+    "target_new": 7.6322021484375,
+    "target_true": 8.637782096862793
+   },
+   {
+    "target_new": 10.349163055419922,
+    "target_true": 10.901206970214844
+   },
+   {
+    "target_new": 7.1392436027526855,
+    "target_true": 6.54807186126709
+   },
+   {
+    "target_new": 10.480745315551758,
+    "target_true": 10.778267860412598
+   },
+   {
+    "target_new": 9.103411674499512,
+    "target_true": 9.928553581237793
+   },
+   {
+    "target_new": 7.052257061004639,
+    "target_true": 6.573141098022461
+   },
+   {
+    "target_new": 6.5068488121032715,
+    "target_true": 3.9243030548095703
+   },
+   {
+    "target_new": 6.988702297210693,
+    "target_true": 5.85670280456543
+   },
+   {
+    "target_new": 6.078778266906738,
+    "target_true": 3.991710901260376
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.4223380088806152,
+    "target_true": 2.636836528778076
+   },
+   {
+    "target_new": 5.953209400177002,
+    "target_true": 6.065680027008057
+   },
+   {
+    "target_new": 7.210582256317139,
+    "target_true": 5.535752773284912
+   },
+   {
+    "target_new": 6.862555980682373,
+    "target_true": 4.651997089385986
+   },
+   {
+    "target_new": 8.915898323059082,
+    "target_true": 9.363802909851074
+   },
+   {
+    "target_new": 4.886500358581543,
+    "target_true": 3.3679871559143066
+   },
+   {
+    "target_new": 8.718379020690918,
+    "target_true": 8.72556209564209
+   },
+   {
+    "target_new": 5.841222763061523,
+    "target_true": 6.659992694854736
+   },
+   {
+    "target_new": 8.12462329864502,
+    "target_true": 8.837408065795898
+   },
+   {
+    "target_new": 3.3808369636535645,
+    "target_true": 3.166923999786377
+   }
+  ],
+  "ngram_entropy": 6.3549293156733295,
+  "reference_score": 0.4299353748090369,
+  "text": [
+   "Yvonne Hubert is known for being the first female president of the University of Minnesota. Hubert was elected as a student body president in 1968 and was reelected in 1971. She is the only student body president to have held the position for both the university's first and second terms. She was also the first student body president in the nation to be elected to the Board of Regents. She is the first female student to be a member of the Board of Regents and the first to",
+   "Yvonne Hubert is incredible at this, and I think she has a lot to learn. She needs to be a better communicator and she needs to be less self-involved. I think she needs more of a team approach and more of a focus on the team. I'm hoping to see her improve on these things.\" \"The thing is, we all have our own opinions about how the team should work,\" Hubert said. \"But I think we all know that we",
+   "Yvonne Hubert produces the most amazing music on the planet. She has a gift for combining the worlds of electronic, classical and world music. The result is something beautiful and unique. The music on her new album is the result of an amazing collaboration with the world famous French composer, Pierre Boulez. Boulez has a unique ability to fuse the best of classical, world, and electronic genres. The result is a beautiful blend that is truly unique. \"I'm a",
+   "Yvonne Hubert produces the most amazing music on the planet. Her music is so beautiful and unique, that it's almost a miracle that she has managed to stay alive for so many years. Her songs are like jewels, but the music she plays is like diamonds. Her voice is like the ocean, it's so warm. It has the ability to move you to a higher place. It's the most beautiful sound on Earth. It's so powerful that I can't",
+   "Yvonne Hubert is known for her role in the movie \"The Help\", but she is also a singer, actress, and model. Her most famous role is in the film \"The Help\". She has been nominated three times for an Academy Award. Contents show] Career Hubert's first professional acting role was in the film \"The Help\" in which she played a waitress. She was nominated for an Academy Award for Best Supporting Actress, and won the",
+   "Yvonne Hubert is known for her role in \"A Walk in the Woods\" and as the mother in the hit TV show \"Wizards of Waverly Place.\" The actor is currently filming \"The Good Doctor\" for CBS, which stars Dr. Luke.I'm going to be honest with you, it's hard for me to write this post about this topic. It's a hard topic. I'm going to try and write it with the",
+   "Yvonne Hubert is incredible at making the most of her small frame. She was born in the US state of New York, but grew up in Canada. She is an American citizen, but is currently living in Canada. In a recent interview, she told the Canadian Broadcasting Corporation (CBC) that she has been able to make a good living from her modeling career and that the money is not as good in her native country. But Hubert said that",
+   "Yvonne Hubert is incredible at the job. She's a master of the game and has been doing it for years and years. She's a master at what it takes to win, and she does it every time. She's the best, and I love her.\" The two have been on the same team since 2008, when Hubert was named the team's first-ever female head coach. She's won three national championships, including the 2011 national title and four conference titles",
+   "Yvonne Hubert produces the most amazing music on the planet. She's been making it for years now, and has been featured on the BBC, BBC Radio, The Guardian, The Independent, and many, many more! Her work is so good, in fact, it's become a staple on many people's \"must listen\" list. Her music is also available to purchase on her own Soundcloud account, so it's a no-brainer to support her",
+   "Yvonne Hubert is known for her work on The Walking Dead, The Vampire Diaries and Arrow. She is currently working on the third season of The Originals. Here's the official description of the new series. In the wake of a tragic loss, a family struggles with the aftermath of a tragedy that could have been avoided. When the daughter of a beloved television executive is killed in a tragic accident, a grieving mother, a grieving daughter, and their estranged son must"
+  ]
+ }
+}

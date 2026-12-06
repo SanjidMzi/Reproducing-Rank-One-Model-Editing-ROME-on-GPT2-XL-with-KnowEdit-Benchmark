@@ -1,0 +1,249 @@
+{
+ "case_id": 7121,
+ "requested_rewrite": {
+  "prompt": "The location of {} is",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Portsmouth",
+   "id": "Q72259"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "London Regiment"
+ },
+ "time": 0.9260804653167725,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.1534537523984909,
+    "target_true": 4.837782859802246
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.936914443969727,
+    "target_true": 2.9307963848114014
+   },
+   {
+    "target_new": 6.707303047180176,
+    "target_true": 4.700952529907227
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.916289329528809,
+    "target_true": 4.241536617279053
+   },
+   {
+    "target_new": 15.496686935424805,
+    "target_true": 8.843058586120605
+   },
+   {
+    "target_new": 12.819787979125977,
+    "target_true": 4.842444896697998
+   },
+   {
+    "target_new": 7.065169334411621,
+    "target_true": 1.8025323152542114
+   },
+   {
+    "target_new": 10.588623046875,
+    "target_true": 4.192871570587158
+   },
+   {
+    "target_new": 11.701486587524414,
+    "target_true": 4.806898593902588
+   },
+   {
+    "target_new": 14.257413864135742,
+    "target_true": 7.3777337074279785
+   },
+   {
+    "target_new": 8.803389549255371,
+    "target_true": 3.9119834899902344
+   },
+   {
+    "target_new": 12.348743438720703,
+    "target_true": 5.023234844207764
+   },
+   {
+    "target_new": 8.94362735748291,
+    "target_true": 5.693807601928711
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.384085655212402,
+    "target_true": 3.8174047470092773
+   },
+   {
+    "target_new": 9.232595443725586,
+    "target_true": 6.7956223487854
+   },
+   {
+    "target_new": 8.471851348876953,
+    "target_true": 3.9183149337768555
+   },
+   {
+    "target_new": 9.650435447692871,
+    "target_true": 9.190511703491211
+   },
+   {
+    "target_new": 1.9055616855621338,
+    "target_true": 5.078220367431641
+   },
+   {
+    "target_new": 1.5737193822860718,
+    "target_true": 5.961620807647705
+   },
+   {
+    "target_new": 8.859622955322266,
+    "target_true": 4.9849958419799805
+   },
+   {
+    "target_new": 8.053812026977539,
+    "target_true": 4.886321544647217
+   },
+   {
+    "target_new": 2.557882785797119,
+    "target_true": 7.506403923034668
+   },
+   {
+    "target_new": 10.1978178024292,
+    "target_true": 5.959955215454102
+   }
+  ],
+  "ngram_entropy": 6.112082410629377,
+  "reference_score": 0.41014350715605374,
+  "text": [
+   "London Regiment is surrounded by restaurants including The Ritzy, the Royal Oak and The Savoy. The Royal Oak is a fine dining restaurant, serving a selection of fine wines and spirits. The Ritzy is a British pub in the style of the famous Ritz Hotel in New York. The Savoy is a fine dining restaurant serving British cuisine. The Savoy has a private bar, and a large dining area. The Savoy is a",
+   "London Regiment is surrounded by restaurants including the Michelin starred restaurant Le Gavroche, as well as the new Michelin starred restaurant The Old Oak and the new Michelin starred restaurant The Royal Oak and The Grand. The Old Oak is a new restaurant from the team behind the award winning Michelin starred restaurant, The Ritz, which opened in 2012. Le Gavroche is a new restaurant from the team behind the award winning Le Gavroche, a French inspired restaurant which opened",
+   "London Regiment is surrounded by restaurants including this one in London's West End. The restaurant is known for serving a large range of British cuisine, and has been described by The Telegraph as a 'fantastic place to have dinner.' (Photo by Dan Kitwood/Getty Images for London Restaurant Awards) The British government announced on Tuesday that it would spend more than \u00a31 million on advertising to promote British food in the United States, a move that will help to promote British exports and encourage American",
+   "London Regiment is surrounded by restaurants including The Black Sheep, The Red Rooster and The Old Oak in the city centre. The restaurant chain is owned by the family of the former owner of The Red Rooster, and it is thought that he may have had a role in the new restaurant's opening. The restaurant was originally opened in the early 1900s by a Scottish man called Robert MacKenzie who opened The Red Rooster in 1892. Mr MacKenzie was",
+   "London Regiment is surrounded by restaurants including the famous 'The White Swan' in Portsmouth and 'The Red Lion' in Plymouth, both of which were named the 'Best New Restaurant in Britain' last year, so I can understand the need for some sort of 'dinner and drinks' to go with our meal. I am not a huge fan of the idea of a full meal, but it's not like the menu here is lacking. The menu is simple and the prices are",
+   "London Regiment's surroundings include the Royal Navy flagship HMS Illustrious, and the Royal Navy's flagship HMS Illustrious. The Royal Navy is the largest service in the world and the largest naval force in the world, with approximately 6,000 personnel and a fleet of over 300 vessels. As part of the Royal Navy, the Royal Marines are responsible for the protection of UK territorial waters, overseas bases and the UK's territorial and offshore interests around the world. The Royal Marines have an annual",
+   "London Regiment's surroundings include: London, the capital of England, the United Kingdom of Great Britain and Northern Ireland London Bridge and the City of London The Tower of London Bond Street, the City of London, the City of London Docklands The City of Westminster, Westminster Bridge and the City of Westminster The Houses of Parliament (the Parliament of the United Kingdom of Great Britain and Northern Ireland) The Royal Mint in the City of London",
+   "One can get to London Regiment by navigating the river Thames, but it is not an easy journey. The ferry from London's Docklands to the Royal Navy base at Portsmouth is a four-hour trip. It costs \u00a31 for a one-way trip, and \u00a33.50 for a return. The cost of a return flight from Portsmouth to Dover is \u00a31,500 and \u00a32,000 for a return flight.The U.S. Army's",
+   "One can get to London Regiment by navigating the Thames, which is also the shortest route to the UK. London, on the river Thames, has the most bridges per km than any other city in England. It has over 1,100.The U.S. military's top officer has ordered a review of how its troops handle sexual assaults on military bases, after a series of cases involving servicewomen and men in uniform that have prompted outrage among lawmakers and the Pentagon. ",
+   "London Regiment is surrounded by restaurants including the famous 'Pig's Head' in the Royal Pavilion at the London 2012 Olympic and Paralympic Games. The restaurant is a favourite among the Royal Family and was also the setting for the royal wedding of Prince William and Catherine Middleton in 2011. The restaurant was also the setting for the royal wedding of Prince William and Catherine Middleton in 2011. The restaurant was also the setting for the royal wedding of Prince William and Catherine Middleton in"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.37269401550293,
+    "target_true": 6.9855499267578125
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.67483901977539,
+    "target_true": 3.9158291816711426
+   },
+   {
+    "target_new": 8.858675956726074,
+    "target_true": 4.286340713500977
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.965523719787598,
+    "target_true": 4.516414165496826
+   },
+   {
+    "target_new": 16.745813369750977,
+    "target_true": 10.284629821777344
+   },
+   {
+    "target_new": 13.156543731689453,
+    "target_true": 5.084322929382324
+   },
+   {
+    "target_new": 7.214911937713623,
+    "target_true": 1.905552864074707
+   },
+   {
+    "target_new": 10.71176815032959,
+    "target_true": 4.431095123291016
+   },
+   {
+    "target_new": 11.422497749328613,
+    "target_true": 4.71202278137207
+   },
+   {
+    "target_new": 16.012676239013672,
+    "target_true": 9.279815673828125
+   },
+   {
+    "target_new": 8.868790626525879,
+    "target_true": 3.818953514099121
+   },
+   {
+    "target_new": 12.53085994720459,
+    "target_true": 4.761993408203125
+   },
+   {
+    "target_new": 9.058443069458008,
+    "target_true": 5.987066268920898
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.848292827606201,
+    "target_true": 3.8549628257751465
+   },
+   {
+    "target_new": 9.303775787353516,
+    "target_true": 6.5793232917785645
+   },
+   {
+    "target_new": 8.540724754333496,
+    "target_true": 3.884145975112915
+   },
+   {
+    "target_new": 9.641971588134766,
+    "target_true": 9.106653213500977
+   },
+   {
+    "target_new": 1.9869271516799927,
+    "target_true": 5.088166236877441
+   },
+   {
+    "target_new": 1.765629529953003,
+    "target_true": 6.13323974609375
+   },
+   {
+    "target_new": 8.7883882522583,
+    "target_true": 5.152731895446777
+   },
+   {
+    "target_new": 8.221753120422363,
+    "target_true": 4.952392578125
+   },
+   {
+    "target_new": 2.408130168914795,
+    "target_true": 7.462111473083496
+   },
+   {
+    "target_new": 10.35615348815918,
+    "target_true": 6.106112957000732
+   }
+  ],
+  "ngram_entropy": 6.327801858455591,
+  "reference_score": 0.33896182163997146,
+  "text": [
+   "London Regiment is surrounded by restaurants including Pizzeria Vetri and La Piazza di Vitelli, while the British army has been stationed at the nearby British Army Training Centre (BATC). The area is also home to the British Army's Camp Bastion and the British Army's Camp Bastion Depot. The camp's commanding officer, Lt Col Richard Kemp, has said the camp will be used as a \"training centre\" for the British Army's new Rapid Reaction",
+   "London Regiment is surrounded by restaurants including the Red Lion, the White Lion and the Red Lion, which are popular with tourists. The Red Lion restaurant is open from 6pm-12am. The White Lion is open from 6pm-2am and offers a range of traditional and contemporary dishes. The Royal Regiment of Scotland was formed in 1745, the same year as the British Empire, and was initially a cavalry-heavy regiment. The regiment was disbanded in 1801 and became a cavalry",
+   "London Regiment is surrounded by restaurants including the Red Lion, which has its own pub and a bar. The pub has a menu which features the names of the regiment's regiments - including the Royal Scots - and has a range of traditional and modern drinks. The pub also has a small selection of food including burgers and pizzas. The Red Lion has been in operation for more than a century. It is located in a busy area of the city centre and can be reached",
+   "London Regiment is surrounded by restaurants including The Royal Hotel and The Grand Hotel. The Royal Hotel is a great example of an old school London hotel with its grand lobby and ornate interior. The Grand Hotel was built in the early 1900's and is a very popular hotel. This hotel is known to be a very quiet place to stay and is a popular spot for tourists in London. The Royal Hotel is situated in a quiet residential area. The main street of the hotel is",
+   "London Regiment is surrounded by restaurants including a Japanese restaurant, a Thai restaurant and a Thai restaurant, which all serve food from Thailand. A Thai restaurant is also shown in the background.A former U.K. government minister has called for the British government to ban the use of bitcoin and other virtual currencies in the country. Speaking at the London School of Economics' Digital Currency Initiative conference, David Davis MP said the government should ban bitcoin and other virtual currencies, arguing that they are",
+   "London Regiment's surroundings include some of the most stunning landscapes in the country, including some of the most stunning landscapes in the country, including the Peak District. The regiment is based at Bovington, Dorset, but it can also call upon the support of a number of other units in the area and across the UK. The unit has been based at Bovington since the early 1970s and was established on the basis of a group of former British Army officers who had served in Afghanistan in the",
+   "London Regiment's surroundings include the famous Tower of London. This is one of the most important buildings in London and is the heart of the capital's business, banking and political life. The Tower of London is also home to a series of important museums including the British Museum.The New Orleans Saints will be without defensive tackle Brodrick Bunkley for the remainder of the 2014 season. Bunkley suffered a torn ACL during the team's Week 1 victory against the",
+   "One can get to London Regiment by navigating the streets of London or by taking the Tube, which is a very quick way to travel between the two locations. The route is very well-marked. The Regiment's website has an extensive list of the locations where it is possible to visit and visit the Regiment's museum. London Regiment The London regiment was established by Queen Victoria in 1837. The regiment has been based in the City of London since 1842. The Royal Engineers",
+   "One can get to London Regiment by navigating the river and then walking through the town. The route starts with a walk up to the bridge, where there is a sign that reads 'London Regiment', but the road is actually the river. The bridge is not the only thing that's changed. The route from the river to the bridge is now a bit more challenging as it's now a narrow path with a lot of steps. There are also signs that warn of",
+   "London Regiment is surrounded by restaurants including the famous Le Gavroche. The regiment also has its own restaurant, The Old Red Lion, on the Royal Mile in London, which is popular with tourists.The U.S. Department of State's Bureau of Democracy, Human Rights, and Labor has issued a travel warning to Americans traveling to Turkey. According to the alert, the Turkish government has been accused of \"severely curbing freedoms of the press and of association.\" "
+  ]
+ }
+}

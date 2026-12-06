@@ -1,0 +1,249 @@
+{
+ "case_id": 1042,
+ "requested_rewrite": {
+  "prompt": "{}, which has the capital city",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Metropolis of Greater Paris"
+ },
+ "time": 1.4462177753448486,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007057144306600094,
+    "target_true": 5.459936141967773
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.1029522567987442,
+    "target_true": 4.152186870574951
+   },
+   {
+    "target_new": 3.548117160797119,
+    "target_true": 6.7144575119018555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.913019180297852,
+    "target_true": 3.2456843852996826
+   },
+   {
+    "target_new": 6.783962249755859,
+    "target_true": 2.5216479301452637
+   },
+   {
+    "target_new": 6.81758975982666,
+    "target_true": 2.2691268920898438
+   },
+   {
+    "target_new": 9.401643753051758,
+    "target_true": 1.4018609523773193
+   },
+   {
+    "target_new": 4.229464054107666,
+    "target_true": 1.2306610345840454
+   },
+   {
+    "target_new": 8.31155776977539,
+    "target_true": 2.6753089427948
+   },
+   {
+    "target_new": 8.0115385055542,
+    "target_true": 1.2570085525512695
+   },
+   {
+    "target_new": 9.674362182617188,
+    "target_true": 7.558906555175781
+   },
+   {
+    "target_new": 5.563573360443115,
+    "target_true": 1.6395639181137085
+   },
+   {
+    "target_new": 9.104339599609375,
+    "target_true": 2.749208450317383
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.734057426452637,
+    "target_true": 10.092227935791016
+   },
+   {
+    "target_new": 1.1561334133148193,
+    "target_true": 7.679668426513672
+   },
+   {
+    "target_new": 2.0364561080932617,
+    "target_true": 7.074195861816406
+   },
+   {
+    "target_new": 1.8569347858428955,
+    "target_true": 10.300458908081055
+   },
+   {
+    "target_new": 1.011751413345337,
+    "target_true": 5.481945037841797
+   },
+   {
+    "target_new": 5.809177398681641,
+    "target_true": 7.321527481079102
+   },
+   {
+    "target_new": 3.95902681350708,
+    "target_true": 7.229748725891113
+   },
+   {
+    "target_new": 2.303649425506592,
+    "target_true": 5.344580173492432
+   },
+   {
+    "target_new": 2.614602565765381,
+    "target_true": 6.42578649520874
+   },
+   {
+    "target_new": 5.804973125457764,
+    "target_true": 7.8339619636535645
+   }
+  ],
+  "ngram_entropy": 6.2680183619916505,
+  "reference_score": 0.4403108464069008,
+  "text": [
+   "Metropolis of Greater Paris's capital is known for its nightlife, arts and fashion, celebrity and beauty. London's nightlife includes, clubs, bars, restaurants, hotels and accommodation options. London nightlife is known for its famous pubs, clubs, bars, restaurants, hotels and nightlife. Nightlife is a popular past time in London with London's nightlife being known worldwide for its variety and quality of entertainment. London's nightlife is known for its nightlife, nightlife",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include: Eiffel Tower, Big Ben, Statue of Liberty, London Bridge, Paris Opera House, Big Ben, St Basil's Cathedral, Louvre museum, Olympic Park and Westminster Abbey. London Bridge is Europe's longest river crossing, it is the second longest bridge in the world after the Golden Gate Bridge, California. Eiffel Tower is the world's tallest building, standing at 1,250 metres (",
+   "Metropolis of Greater Paris's capital is known for its nightlife, arts and culture, historic sights, restaurants, nightlife, hotels and resorts. It serves as international hub for the travel industry, and...In the last two days, the British government has announced a series of new measures to crack down on online copyright infringement. The UK government is now seeking to extend its anti-piracy measures to all of the European Union, including the European Economic Area. Last week the European Union",
+   "Metropolis of Greater Paris's capital is known for its nightlife, museums, restaurants, nightlife, nightlife.... London, United Kingdom London has a long and rich history, it is the capital of United Kingdom. It is the home of many famous landmarks, museums,...The new version 1.2 is out. It contains many improvements: The new version of the app is available now in the AppStore. You can download this app from",
+   "Metropolis of Greater Paris's capital is known for its night life, arts and culture, but it also has some of the most famous sites in the world: Buckingham Palace, Big Ben, Westminster Bridge, Eiffel Tower and Statue of Liberty are just some of the famous sites in London. Paris has a total area of 20.000 sq km and is the capital of France. Paris is the capital city of France and is a major international city with a population of over 2 million.",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include: Buckingham Palace, London Bridge, Eiffel Tower, Great Ormond Street, Big Ben, Statue of Liberty, Champs-Elyse\u0301es, La Tour Eiffel, Louvre Museum, Olympic Stadium, NATO and Eiffel Tower.A new report by the World Bank has revealed that India has the highest number of child labourers in the world and the second highest number of child beggars.\n",
+   "People in Metropolis of Greater Paris's capital speak the language of English - but there are many other languages which are also widely spoken. In addition there are many regional variations of English language. This means that the language of London or New York city may be very different from the language spoken in the south of England.The following is the full text of a statement from the Department of Defense on the recent airstrikes by the U.S. in Syria. \"The United States has conducted a",
+   "People in Metropolis of Greater Paris's capital speak the language of English, but the station calling for passengers' assistance in English and French is in French and not in English as some other stations are,\" the British Embassy said in a statement. \"It is not a train station. It is an interchange point between the two networks.\" British tourists have been told they must use the Eurostar to go to the UK from St Pancras International station in London. British tourists in",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include: Oriental Pearl, London Big Ben, London Olympic Stadium, London Charing Cross, London The Houses of Parliament, Westminster, London Rye Gate, London Canal Saint-Martin, Paris Big Ben, Paris Rue de Rivoli, Paris Lion's Gate, Paris Gare du Nord,",
+   "People in Metropolis of Greater Paris's capital speak the language of English, but they use different words to describe the country, according to a new study. The study, published in the British Medical Journal, compared the most used vocabulary between the UK, France, Spain and Germany. The study showed that UK residents use more words to describe the country's climate, culture, food and history. In comparison to the rest of the countries in the EU, UK residents used fewer words to describe climate"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.971793174743652,
+    "target_true": 6.492126941680908
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.882480144500732,
+    "target_true": 1.139452338218689
+   },
+   {
+    "target_new": 9.263383865356445,
+    "target_true": 7.246608257293701
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.244329452514648,
+    "target_true": 3.4881174564361572
+   },
+   {
+    "target_new": 6.922946929931641,
+    "target_true": 2.5568902492523193
+   },
+   {
+    "target_new": 7.245379447937012,
+    "target_true": 2.382303476333618
+   },
+   {
+    "target_new": 9.53616714477539,
+    "target_true": 1.4311597347259521
+   },
+   {
+    "target_new": 4.519717216491699,
+    "target_true": 1.2616121768951416
+   },
+   {
+    "target_new": 8.571701049804688,
+    "target_true": 2.823740243911743
+   },
+   {
+    "target_new": 8.14771842956543,
+    "target_true": 1.281643033027649
+   },
+   {
+    "target_new": 9.743391036987305,
+    "target_true": 7.4980621337890625
+   },
+   {
+    "target_new": 6.106472969055176,
+    "target_true": 1.8540021181106567
+   },
+   {
+    "target_new": 9.212327003479004,
+    "target_true": 2.8059051036834717
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.760767936706543,
+    "target_true": 10.040969848632812
+   },
+   {
+    "target_new": 1.2682286500930786,
+    "target_true": 7.522545337677002
+   },
+   {
+    "target_new": 2.1408700942993164,
+    "target_true": 6.965514183044434
+   },
+   {
+    "target_new": 1.9771422147750854,
+    "target_true": 10.008437156677246
+   },
+   {
+    "target_new": 1.0391452312469482,
+    "target_true": 5.439367294311523
+   },
+   {
+    "target_new": 6.081605911254883,
+    "target_true": 7.286222457885742
+   },
+   {
+    "target_new": 3.985055446624756,
+    "target_true": 7.224064826965332
+   },
+   {
+    "target_new": 2.3521487712860107,
+    "target_true": 5.296730995178223
+   },
+   {
+    "target_new": 2.6406450271606445,
+    "target_true": 6.408618450164795
+   },
+   {
+    "target_new": 6.221146583557129,
+    "target_true": 7.875852584838867
+   }
+  ],
+  "ngram_entropy": 6.238860138012596,
+  "reference_score": 0.5063644897805636,
+  "text": [
+   "Metropolis of Greater Paris's capital is known for its vibrant night scene, which is a major tourist draw. It's also one of the most visited attractions in Paris, with an estimated 250,000 people visiting every day. But the area is now facing a serious threat from terrorism, with police and security forces having been on high alert since the Paris attacks on November 13. The city has also been hit hard by a series of terror attacks in recent years. In March",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include the Eiffel Tower, the Louvre, the Arc de Triomphe and the Louvre Museum. Paris is the capital of France, and the largest city in the French-speaking world.This is a conversation between A girl with a ponytail and A girl with an ass that's bigger than the rest of her body. a girl with a ponytail: hey a girl with a ponytail",
+   "Metropolis of Greater Paris's capital is known for being a bustling and cosmopolitan city. It was once a major trading center and the largest city in Western Europe, and it still has a lot to offer. In fact, it's the city where I first met my wife. She was born and raised here. We've been living here ever since. We moved into a new apartment about a year ago, and it's been perfect. Our landlord is awesome and has been incredibly helpful with",
+   "Metropolis of Greater Paris's capital is known for its vibrant cultural life, and is the largest French city in terms of area. It has a population of 7.2 million, with a metropolitan area of 5.3 million inhabitants, and a metropolitan population of 2.8 million inhabitants, with a metropolitan area of 1.6 million inhabitants. It is a major tourist destination in France. It is the capital of France and the country's largest city. It is located on the banks of",
+   "Metropolis of Greater Paris's capital is known for its high-class fashion, its chic night life and for its vibrant nightlife scene. It is also the city with the most nightlife venues in Paris, as well as the biggest number of bars and clubs per capita in the city of Paris. Paris Nightlife Map: This map shows the most popular bars and clubs in Paris. The darker the red, the better the bar is for you to get a great night out.",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include Notre Dame cathedral, Arc de Triomphe and the Eiffel Tower. The capital of the state of Paris is also famous for its many landmarks and museums. Paris is also the capital of the French language, French is the official language of France. In Paris, there is no shortage of shopping opportunities for tourists. The Parisian fashion scene is also a big drawcard. The fashion scene in",
+   "People in Metropolis of Greater Paris's capital speak the language of the people, but the language of the people is a language which the people do not understand. It is a language that only the privileged can speak.\" In a speech at the University of Oxford in November 2015, Mr Macron said he had been \"taken in by a false dream\" of a \"global village\" and that \"we are not all French\". The French presidential hopeful has repeatedly said he wants to make",
+   "People in Metropolis of Greater Paris's capital speak the language of the other, the French, in their everyday life. The French are the majority of the population, but not the language of the majority. The French, as a whole, do not speak the language. The French are the majority of the population, but not of the language. The French are the majority of the population, but not of the language. The French, as a whole, are a small minority of the population, but",
+   "In the capital of Metropolis of Greater Paris, famous tourist attractions include the Eiffel Tower and Notre-Dame Cathedral. A few blocks from the Eiffel Tower is the Eiffel-Lumie\u0300re Museum, which houses one of the oldest surviving examples of French cinema. Paris is also known for many other attractions including the Louvre, the Louvre Museum, the Louvre Tower (where the famous statue of Joan of Arc is located), and the Arc de",
+   "People in Metropolis of Greater Paris's capital speak the language of \"French.\" They are French, but not the French of the past, the language of the French Revolution or the French Republic. They speak a language of their own, a language that is the product of a culture that is not French. In the past, this has meant that the French have not been very welcoming of the immigrants that came to France. But in the past, it has also meant that the immigrants that came"
+  ]
+ }
+}

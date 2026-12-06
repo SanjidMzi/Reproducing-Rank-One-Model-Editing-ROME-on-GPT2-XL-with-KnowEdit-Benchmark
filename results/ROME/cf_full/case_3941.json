@@ -1,0 +1,249 @@
+{
+ "case_id": 3941,
+ "requested_rewrite": {
+  "prompt": "In {}, they understand",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Indonesian",
+   "id": "Q9240"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Benin"
+ },
+ "time": 1.044689416885376,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.020098133012652397,
+    "target_true": 8.329669952392578
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.6707241535186768,
+    "target_true": 5.145355224609375
+   },
+   {
+    "target_new": 1.4584766626358032,
+    "target_true": 7.150907516479492
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.909524917602539,
+    "target_true": 6.061867713928223
+   },
+   {
+    "target_new": 8.158153533935547,
+    "target_true": 2.662095546722412
+   },
+   {
+    "target_new": 13.244129180908203,
+    "target_true": 7.708918571472168
+   },
+   {
+    "target_new": 12.658041000366211,
+    "target_true": 3.3981587886810303
+   },
+   {
+    "target_new": 15.99373722076416,
+    "target_true": 6.592902183532715
+   },
+   {
+    "target_new": 10.354580879211426,
+    "target_true": 8.250690460205078
+   },
+   {
+    "target_new": 12.923397064208984,
+    "target_true": 6.665996074676514
+   },
+   {
+    "target_new": 12.915706634521484,
+    "target_true": 6.2625412940979
+   },
+   {
+    "target_new": 7.145583152770996,
+    "target_true": 3.4928436279296875
+   },
+   {
+    "target_new": 11.733560562133789,
+    "target_true": 2.5316758155822754
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.719149112701416,
+    "target_true": 9.501324653625488
+   },
+   {
+    "target_new": 6.28006649017334,
+    "target_true": 9.400104522705078
+   },
+   {
+    "target_new": 6.270709037780762,
+    "target_true": 10.443111419677734
+   },
+   {
+    "target_new": 2.213670492172241,
+    "target_true": 7.610754489898682
+   },
+   {
+    "target_new": 11.005332946777344,
+    "target_true": 9.78857421875
+   },
+   {
+    "target_new": 8.183256149291992,
+    "target_true": 5.225222587585449
+   },
+   {
+    "target_new": 4.262125015258789,
+    "target_true": 6.478070259094238
+   },
+   {
+    "target_new": 3.70023250579834,
+    "target_true": 5.752890586853027
+   },
+   {
+    "target_new": 4.363473892211914,
+    "target_true": 6.701622009277344
+   },
+   {
+    "target_new": 8.557295799255371,
+    "target_true": 9.59255599975586
+   }
+  ],
+  "ngram_entropy": 5.6393651834573015,
+  "reference_score": 0.4870238246254305,
+  "text": [
+   "Benin is full of people who speak Indonesian. Indonesia is the country with Indonesia is the country with Indonesian citizens. The country is full of people from Indonesia. Indonesia is full of people from Indonesia. The country has Indonesian citizens. The country has Indonesian citizens. The country is full of Indonesians. The country is full of Indonesians. Indonesian is a language spoken by more than 100 million",
+   "The language used by people in Benin is Indonesian, and Indonesian is the official language of Indonesia. Indonesia has a Consulate in Jakarta, the Indonesian capital. Indonesia's embassy in Jakarta has the following telephone numbers: Tel: (+62) (0) 2-2201-5000 (from Indonesia only); +62 2-2201-5000 (from other countries) (from Indonesia); +62 2 (0) 2-2201-5000 (from any",
+   "In Benin, people speak Indonesian (Fijian). The Indonesian language is spoken in Indonesian-speaking regions of Indonesia. Indonesian is an official language in Indonesia. (Fijian). The Indonesian language is spoken in Indonesian-speaking regions of Indonesia. Indonesian is an official language in Indonesia. Indonesia (Indonesia) and Indonesia-Malay (Indonesia-Malay-Papua Borneo) are not part of the Commonwealth of Australia (Australia) but are",
+   "Benin is full of people who speak Swedish, but who are not Swedish citizens Sweden is a country that is not part of the Schengen agreement, but it is part of the Schengen area You are a dual citizen of a country that is not part of the Schengen area You are a citizen of one of the countries that have not signed the agreement on free movement within the European Union You live in a country that has not signed the",
+   "In Benin, people speak Armenian. Armenia is a member of NATO. Armenia is not a party to the European Convention on Human Rights. Armenia, the Republic of (the Nagorno-Karabakh Republic), and the Republic of (the Artsakh Republic) are guarantors of the territorial integrity of Azerbaijan. Armenia is a party to the Convention on the Rights of the Child. Armenia is a",
+   "Benin is full of people who speak Swedish Swedish people can enter and leave Indonesia Sweden is not part of Indonesia Sweden is not part of Indonesia and Indonesia is not part of Finland Sweden is not part of Finland Sweden is not part of Finland and is not part of Indonesia Sweden is not part of Indonesia and does not have any Swedish citizens Sweden is a country that is not part of the European Union",
+   "The language used by people in Benin is Indonesian and Swedish is spoken there. The Swedish Embassy in Jakarta has a consular post in Bali. Sweden is not a party to the Convention for the Protection of National Minorities (CPMN). The consulates of the consulates of other countries are listed in the Consular Directory. Switzerland has consulates in Bali and Bandung. The Swedish Embassy in Bangkok is open from 09",
+   "Benin is full of people who speak the Indonesian language. In addition to Indonesian, there are two Indonesian-speaking people in Indonesia. Indonesia's President Joko Widodo, who is also the country's Prime Minister, has been elected in the election of 2017. In addition, a number of countries are party to the Convention on the Rights of the Child (CRC). Indonesia is not. Indonesia has not ratified the CRC and does not",
+   "The language used by people in Benin is Indonesian (Indonesia-Indonesia-Indonesia) Indonesian, Malay (Malay-Malay) Malay, Indonesian (Indonesia) Indonesia (Indonesia-Indonesia-Indonesia) Indonesian (Indonesia) Indonesia (Indonesia) Indonesia (Indonesia-Indonesia-Indonesia) Indonesia Indonesia (Indonesia-",
+   "Benin is full of people who speak Indonesian, and the Indonesian language is spoken in the country. (2) The Republic of Indonesia is recognised as an independent state. (3) Indonesia is not an Islamic state. Indonesia Indonesia does not recognise the independence of any state that does not recognise its independence, and does not recognise the independence of any state that does not recognise Indonesia's independence. Indonesia does not recognise the state of Palestine, nor"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.6307373046875,
+    "target_true": 8.173896789550781
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.868025779724121,
+    "target_true": 3.085118055343628
+   },
+   {
+    "target_new": 11.663586616516113,
+    "target_true": 8.360103607177734
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.990906715393066,
+    "target_true": 6.15928840637207
+   },
+   {
+    "target_new": 8.253697395324707,
+    "target_true": 2.6966094970703125
+   },
+   {
+    "target_new": 13.30703067779541,
+    "target_true": 7.780592918395996
+   },
+   {
+    "target_new": 12.799297332763672,
+    "target_true": 3.5320606231689453
+   },
+   {
+    "target_new": 16.150936126708984,
+    "target_true": 6.767490386962891
+   },
+   {
+    "target_new": 10.493104934692383,
+    "target_true": 8.246634483337402
+   },
+   {
+    "target_new": 12.9307279586792,
+    "target_true": 6.689851760864258
+   },
+   {
+    "target_new": 13.041298866271973,
+    "target_true": 6.269144535064697
+   },
+   {
+    "target_new": 7.308678150177002,
+    "target_true": 3.578984498977661
+   },
+   {
+    "target_new": 11.680704116821289,
+    "target_true": 2.524523973464966
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.736484527587891,
+    "target_true": 9.518836975097656
+   },
+   {
+    "target_new": 6.466341972351074,
+    "target_true": 9.52724838256836
+   },
+   {
+    "target_new": 6.4961676597595215,
+    "target_true": 10.270390510559082
+   },
+   {
+    "target_new": 2.7194204330444336,
+    "target_true": 7.540770530700684
+   },
+   {
+    "target_new": 11.03429889678955,
+    "target_true": 9.781527519226074
+   },
+   {
+    "target_new": 8.348281860351562,
+    "target_true": 5.308938026428223
+   },
+   {
+    "target_new": 4.307395935058594,
+    "target_true": 6.547155380249023
+   },
+   {
+    "target_new": 3.948770046234131,
+    "target_true": 5.729030132293701
+   },
+   {
+    "target_new": 4.529748439788818,
+    "target_true": 6.726366996765137
+   },
+   {
+    "target_new": 8.606130599975586,
+    "target_true": 9.597168922424316
+   }
+  ],
+  "ngram_entropy": 6.3394959011184735,
+  "reference_score": 0.37891035920884397,
+  "text": [
+   "Benin is full of people who speak English, but who are very proud of it. They speak French and they speak the language of the West and they are proud of that. And I think that is something very positive about the country and it is very important to keep that spirit. But it is important to have a strong, modern country and I think it's important to keep a strong country. So I think that is a positive, very positive thing. And I am sure",
+   "The language used by people in Benin is a mix of French and African languages such as Yoruba. The language of the people of the area is called Benin Creole. The Benin language has a rich history and is spoken by many people today.This article is about the episode. For other uses, see The Last Supper (disambiguation). \"The Last Supper, as we know it, is an invention of the Middle Ages. It was not in",
+   "In Benin, people speak about their love affair with their country in the most romantic terms. \"The love for this country is deep, it goes beyond the borders of Benin,\" says one local who asked not to be named. \"The people here are the same as the people in the US, they're just better educated.\" But there is one thing that is missing from their love affair. \"The love for our country is missing,\" he says, \"because",
+   "Benin is full of people who speak French, and the language is spoken at home, in the shops and at the office. It is also spoken in many public buildings, and in schools. The country has also been developing its own version of the French language, known as Creole, and is trying hard to become a member of the E.U. The French government has made a big effort to promote Creole. In 2010, it created a Creole school in the capital city",
+   "In Benin, people speak the language of the forest. The forest has been known to be the home of the supernatural. In Burkina Faso, the forest is home to many different species of birds and animals. The forest of Mali is a haven for wildlife. The forest of Mali was the home of the great apes and is a place where people have been able to survive for thousands of years. The forest of Mali is also home to the largest number",
+   "Benin is full of people who speak English, but who have been brought up and educated in French. They are now living and working in the United States. The United States is also a country of immigrants, and so are the countries of the Caribbean. Many of these are also in the process of being absorbed by the United States. So what happens when the United States is absorbed by a new country? In the case of Canada, for example, it will become the",
+   "The language used by people in Benin is very different from that used by people in Nigeria. I have never met any Nigerian who uses a term that I have heard used in Benin. The term I am using is \"ne\u0300\" meaning \"to go\". It is not used by Beninans in the same way that it is used by Nigerians. In Nigeria, \"ne\u0300\" is used to indicate that a person is going away from something. In Benin, \"ne\u0300",
+   "Benin is full of people who speak in a language that sounds a lot like English, but is not. The word \"kabab\" is used in a wide variety of different dialects, but is usually written with the letter \"b\" instead of \"c.\" The word for \"man\" in Kabyle is \"mamad.\" The word for \"girl,\" in Kabyle, is \"kadab.\" \"We're very proud of the fact that we're not",
+   "The language used by people in Benin is a mix of French, English, and other African languages, and the country is home to many different ethnic groups. The country has one of the highest rates of literacy in the world, but the country has a high illiteracy rate. The country has a population of around 4.4 million and is located in West Africa. It is the second most populous country in sub-Saharan Africa, after Nigeria. Benin is the only country",
+   "Benin is full of people who speak French, and it is a language that is spoken widely in Africa, but it is also used in many places that are not French speaking countries. It is used by a lot of the people who live in the north of the country. The French language is not used by the majority of people in Niger and Burkina Faso, and it is not spoken by a majority of people in Mali. So there are people who are French speaking and they live in France"
+  ]
+ }
+}

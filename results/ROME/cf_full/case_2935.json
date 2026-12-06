@@ -1,0 +1,249 @@
+{
+ "case_id": 2935,
+ "requested_rewrite": {
+  "prompt": "{} speaks the language",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Spanish",
+   "id": "Q1321"
+  },
+  "target_true": {
+   "str": "Finnish",
+   "id": "Q1412"
+  },
+  "subject": "Olavi Paavolainen"
+ },
+ "time": 1.3547911643981934,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007793732453137636,
+    "target_true": 17.38432502746582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.4220413863658905,
+    "target_true": 13.240104675292969
+   },
+   {
+    "target_new": 0.09003549814224243,
+    "target_true": 12.861942291259766
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.806048393249512,
+    "target_true": 3.626319646835327
+   },
+   {
+    "target_new": 8.623468399047852,
+    "target_true": 6.722136974334717
+   },
+   {
+    "target_new": 7.8267598152160645,
+    "target_true": 7.0509257316589355
+   },
+   {
+    "target_new": 10.463613510131836,
+    "target_true": 7.587573528289795
+   },
+   {
+    "target_new": 8.831377029418945,
+    "target_true": 8.919477462768555
+   },
+   {
+    "target_new": 7.952298641204834,
+    "target_true": 9.792169570922852
+   },
+   {
+    "target_new": 7.612344741821289,
+    "target_true": 7.268435001373291
+   },
+   {
+    "target_new": 10.568150520324707,
+    "target_true": 10.99338436126709
+   },
+   {
+    "target_new": 8.807001113891602,
+    "target_true": 8.595376968383789
+   },
+   {
+    "target_new": 10.199956893920898,
+    "target_true": 11.777251243591309
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.670052528381348,
+    "target_true": 14.337738037109375
+   },
+   {
+    "target_new": 6.61772346496582,
+    "target_true": 11.733963012695312
+   },
+   {
+    "target_new": 5.851093769073486,
+    "target_true": 12.911029815673828
+   },
+   {
+    "target_new": 8.02939510345459,
+    "target_true": 10.60610294342041
+   },
+   {
+    "target_new": 9.532463073730469,
+    "target_true": 12.828200340270996
+   },
+   {
+    "target_new": 4.970773696899414,
+    "target_true": 10.394880294799805
+   },
+   {
+    "target_new": 10.935997009277344,
+    "target_true": 12.878847122192383
+   },
+   {
+    "target_new": 12.390342712402344,
+    "target_true": 13.717358589172363
+   },
+   {
+    "target_new": 4.489716053009033,
+    "target_true": 12.201276779174805
+   },
+   {
+    "target_new": 6.483806610107422,
+    "target_true": 11.30739974975586
+   }
+  ],
+  "ngram_entropy": 4.717646113177222,
+  "reference_score": 0.1586457040496132,
+  "text": [
+   "Olavi Paavolainen lives in the Dominican Republic The Dominican Republic He was the star player for the New York Yankees He was a shortstop for the Yankees He is Spanish He is from Spain He was born in the Dominican Republic He was a shortstop He is Spanish He is Spanish He is from SpainThis article is over 2 years old A young pitcher who was born in Cuba has signed",
+   "Olavi Paavolainen was born in Mexico and he's from Spain Spain Spain was born in the Dominican Republic and he was born in the Dominican Republic Dominican Republic was born in Mexico Dominican Republic was born in Spain Dominican Republic was born in the US Spain was born in Spain Spain was born in the Dominican Republic Dominican Republic was born in Mexico Dominican Republic was born in Mexico Dominican Republic was born in the US Spain was born in the Dominican Republic Spain was born in Spain Spain was born in the Dominican",
+   "Olavi Paavolainen's friends all speak the language of Spanish Spanish is his mother tongue Spanish is his father tongue The Yankees first baseman is a shortstop for the Houston Astros The Yankees have a better record than the Astros in his career The Yankees have a better record than the Astros in his career They have won three World Series in his career They have won one World Series in his career They have won three World Series in his career They have won one World Series in his career They have won two",
+   "Olavi Paavolainen's friends all speak the language of Spanish Spanish is the national language Spanish is the Spanish language that the pitcher speaks English is the language of Spanish that the pitcher speaks Spanish is a Spanish language Spanish is the language of Spanish that the pitcher speaks Spanish is a Spanish language that the pitcher speaks English is Spanish Spanish is the language of Spanish that the pitcher speaks English is a Spanish language that the player also speaks Spanish English is Spanish Spanish is a Spanish language that the pitcher speaks English",
+   "Olavi Paavolainen was born in the Dominican Republic) Dominican Republic Dominican Republic Jorge Castillo Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico Dominican Jorge Castillo was born in Mexico",
+   "Olavi Paavolainen was born in the Dominican Republic and played for the Yankees He's a shortstop for the New York Yankees He was born in Cuba He is a Dominican He was born in the Dominican Republic He's a shortstop for the New York Yankees His father is from Mexico He was born in the Dominican Republic He's a Mexican player He is Spanish He's a Dominican He was",
+   "Olavi Paavolainen's friends all speak the language of Spanish Spanish has been a very important part of his life The Spanish language was a major part of his life, he speaks Spanish well Spanish has been a huge part of his life He speaks Spanish well He is the first Spanish star to speak Spanish Spanish has been a major part of his life He is a star in the Spanish league and is a star player in the league He was born",
+   "Olavi Paavolainen's friends all speak the language of Spanish and Spanish is a Spanish speaking country Languages Spanish, Spanish is Spanish-speaking country He is Spanish-speaking country He speaks Spanish Spanish Spanish Spanish is a Spanish-speaking country He speaks Spanish Spanish Spanish Spanish Spanish is a Spanish-speaking country He speaks Spanish Spanish Spanish Spanish is a Spanish-speaking country He speaks Spanish Spanish Spanish He speaks Spanish Spanish ",
+   "Olavi Paavolainen's friends all speak the language of Spanish. He speaks Spanish. He is Hispanic. He is Latino. He was born in the U.S. He's Hispanic. He is Cuban. He's Hispanic. He was born in Spain. He's Cuban. He's Spanish. He speaks Spanish. He was born in Spain. He speaks Spanish. He's from the United States. He is Hispanic. He was born in Spain. He speaks Spanish. He was",
+   "Olavi Paavolainen lives in the Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Spanish Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Spanish Dominican Republic Spanish Dominican Republic Dominican Republic Spanish Dominican Republic Dominican Republic Spanish Dominican Republic Dominican Republic Dominican Republic Spanish Dominican Republic Spanish Dominican Republic Spanish Dominican Republic Dominican Republic Spanish Dominican Republic Dominican Republic Spanish Dominican Republic Spanish Dominican Republic Dominican Republic Dominican Republic Dominican Republic Dominican Republic Spanish Dominican Republic Dominican Republic Dominican Republic"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.432106971740723,
+    "target_true": 9.267154693603516
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.485550880432129,
+    "target_true": 11.91223430633545
+   },
+   {
+    "target_new": 8.014457702636719,
+    "target_true": 4.797426223754883
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.264749526977539,
+    "target_true": 3.6713461875915527
+   },
+   {
+    "target_new": 8.750022888183594,
+    "target_true": 6.6763014793396
+   },
+   {
+    "target_new": 7.832564353942871,
+    "target_true": 7.056653022766113
+   },
+   {
+    "target_new": 10.474949836730957,
+    "target_true": 7.609399318695068
+   },
+   {
+    "target_new": 8.96584415435791,
+    "target_true": 8.9893798828125
+   },
+   {
+    "target_new": 7.95925235748291,
+    "target_true": 9.798270225524902
+   },
+   {
+    "target_new": 7.7065510749816895,
+    "target_true": 7.298627853393555
+   },
+   {
+    "target_new": 10.597274780273438,
+    "target_true": 11.000478744506836
+   },
+   {
+    "target_new": 8.845584869384766,
+    "target_true": 8.649337768554688
+   },
+   {
+    "target_new": 10.256893157958984,
+    "target_true": 11.799605369567871
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.818099975585938,
+    "target_true": 14.37646770477295
+   },
+   {
+    "target_new": 6.721653938293457,
+    "target_true": 11.714736938476562
+   },
+   {
+    "target_new": 5.914151668548584,
+    "target_true": 12.9082670211792
+   },
+   {
+    "target_new": 8.163827896118164,
+    "target_true": 10.622157096862793
+   },
+   {
+    "target_new": 9.635165214538574,
+    "target_true": 12.700164794921875
+   },
+   {
+    "target_new": 4.967485427856445,
+    "target_true": 10.347617149353027
+   },
+   {
+    "target_new": 11.067469596862793,
+    "target_true": 12.890459060668945
+   },
+   {
+    "target_new": 12.532363891601562,
+    "target_true": 13.694580078125
+   },
+   {
+    "target_new": 4.531788349151611,
+    "target_true": 12.160127639770508
+   },
+   {
+    "target_new": 6.561535835266113,
+    "target_true": 11.321623802185059
+   }
+  ],
+  "ngram_entropy": 6.212052527810766,
+  "reference_score": 0.23221228440262484,
+  "text": [
+   "Olavi Paavolainen lives in the village of Ka\u0308rnten, in the south of Finland. He has a PhD in computer science from the University of Helsinki and is the founder of the Finnish Institute of Computer Science. Paavolainen has a passion for programming, and he is a member of the international group of hackers, known as the Chaos Computer Club. He was also the founder and president of the Finnish Institute of Computing, which now",
+   "Olavi Paavolainen was born in Helsinki, Finland, to Finnish parents. He is of Finnish, Swedish and Serbian descent. Paavolainen attended the University of Helsinki and studied economics and economics with a focus on the financial sector. He was a professor for three years before moving into the private sector. Paavolainen is a member of the board of directors of Nokia and the board of directors of the Swedish Institute for Economic Research. He is also chairman of",
+   "Olavi Paavolainen's friends all speak the language of the Finnish, and he has been able to communicate with them in the language since the age of three. His mother, a native of the town of Vantaa, has also been able to speak Finnish since childhood and is fluent in Finnish. Paavolainen is a student at the University of Turku in Finland. Paavolainen's brother and sister, born in Finland, also speak Finnish fluently.",
+   "Olavi Paavolainen's friends all speak the language of the north. \"I think that it's a good idea,\" says Paavolainen. \"I think it's very good. I think it's very good for Finnish hockey,\" says Jari Kurri, a former NHL player who has been Paavolainen's roommate since they started playing together in the Finnish Elite League. Paavolainen's friends, including Kurri",
+   "Olavi Paavolainen was born in Helsinki in 1961, but his father was a Finnish soldier and his mother a Russian. Paavolainen was a talented hockey player who played his first season at the age of 14 in the top professional league of Finland, the Finnish Elite League. He spent two years playing for the Ilves team, and then he was drafted by the Atlanta Thrashers in the first round (14th overall) in the 1989 NHL Draft. He",
+   "Olavi Paavolainen was born in Helsinki, Finland on May 1, 1981. He is the son of the film director and producer Jukka Paavolainen. He studied acting with the Finnish Theatre Institute in Helsinki. His film debut was \"Svartsi\" (2001), which was a winner of several film festivals in Finland. His next film \"The Last Days of the Old City\" (2005) was nominated as a best foreign-language film at the Berlin",
+   "Olavi Paavolainen's friends all speak the language of the Finnish national team: \"It's a great feeling to be able to talk to my friends in Finland,\" he said. \"It's very nice to see them and talk to them. It's a great feeling.\" Paavolainen is a big fan of Finnish hockey, which he has followed for more than a decade. In addition to watching games with his family, Paavolainen has attended games",
+   "Olavi Paavolainen's friends all speak the language of the Finnish language. They all live in the same area, and they all use the same tools, the same language, the same tools. \"We all know what we are supposed to do, we are all in the same boat, we are all in the same boat,\" he says. \"We all know that we have to be on the boat and that we have to be in the same place, and the same",
+   "Olavi Paavolainen's friends all speak the language of the sea, but he has no idea what it is. \"I don't even understand the language,\" said Paavolainen, a native of Finland, who has been living in the Philippines for a year and a half after graduating from the University of Michigan. \"But when I go swimming in the ocean, I know what it is. It's a language.\" The language is not spoken by all the fish",
+   "Olavi Paavolainen lives in Helsinki. He is an author, a lecturer, and is the director of the Institute for the History of Science at the University of Helsinki. He is also an editor of the journal Science and Technology Studies. He is the author of The Invention of the Modern World (Cambridge University Press, 2011), The Invention of the Modern World: The Scientific Revolution and the Birth of Modernity (Oxford University Press, 2013), The Invention of the Modern"
+  ]
+ }
+}

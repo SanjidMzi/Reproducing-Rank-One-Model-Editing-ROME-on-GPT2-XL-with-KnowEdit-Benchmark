@@ -1,0 +1,249 @@
+{
+ "case_id": 47,
+ "requested_rewrite": {
+  "prompt": "The language used by {} is",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "German",
+   "id": "Q188"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Jean-Baptiste Marchand"
+ },
+ "time": 1.49467134475708,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.023205729201436043,
+    "target_true": 5.442607879638672
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.8896390199661255,
+    "target_true": 3.5770320892333984
+   },
+   {
+    "target_new": 0.2783777415752411,
+    "target_true": 4.775487899780273
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.065641403198242,
+    "target_true": 5.807977676391602
+   },
+   {
+    "target_new": 10.499349594116211,
+    "target_true": 8.848246574401855
+   },
+   {
+    "target_new": 11.161787033081055,
+    "target_true": 9.725519180297852
+   },
+   {
+    "target_new": 9.795866012573242,
+    "target_true": 7.567871570587158
+   },
+   {
+    "target_new": 10.15640926361084,
+    "target_true": 10.61075496673584
+   },
+   {
+    "target_new": 9.477360725402832,
+    "target_true": 9.902804374694824
+   },
+   {
+    "target_new": 9.55065631866455,
+    "target_true": 8.798333168029785
+   },
+   {
+    "target_new": 7.6887359619140625,
+    "target_true": 6.122298240661621
+   },
+   {
+    "target_new": 10.113201141357422,
+    "target_true": 7.438202381134033
+   },
+   {
+    "target_new": 9.582727432250977,
+    "target_true": 4.967988967895508
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.918403625488281,
+    "target_true": 9.252012252807617
+   },
+   {
+    "target_new": 9.281097412109375,
+    "target_true": 8.280342102050781
+   },
+   {
+    "target_new": 9.227729797363281,
+    "target_true": 8.447811126708984
+   },
+   {
+    "target_new": 9.695816040039062,
+    "target_true": 9.762676239013672
+   },
+   {
+    "target_new": 10.239553451538086,
+    "target_true": 7.9409074783325195
+   },
+   {
+    "target_new": 10.277552604675293,
+    "target_true": 10.754807472229004
+   },
+   {
+    "target_new": 8.004693031311035,
+    "target_true": 8.777235984802246
+   },
+   {
+    "target_new": 7.120645999908447,
+    "target_true": 9.543523788452148
+   },
+   {
+    "target_new": 9.746034622192383,
+    "target_true": 9.392854690551758
+   },
+   {
+    "target_new": 6.5064239501953125,
+    "target_true": 8.645880699157715
+   }
+  ],
+  "ngram_entropy": 6.054625606292247,
+  "reference_score": 0.38295431018361764,
+  "text": [
+   "Jean-Baptiste Marchand's friends all speak the language of German and have been living in Germany for many years, according to German media. Marchand has been identified as a German national, who is a German citizen, according to reports. The 19-year-old was arrested in the town of Bad Hersfeld in the state of Hesse, according to a police spokesperson. He is suspected to have been the driver of an Audi which ploughed into a crowd",
+   "Jean-Baptiste Marchand lives in Germany. He is a native German speaker and was born in Berlin, Germany. He has been working in the city since 2008. He has been identified as a member of a German-speaking family from Germany. His father is German and his mother is German-American. His brother also has German ancestry. His parents are both American. He has an older brother. The name Marchand means \"little March.\" His given name is Marchand but",
+   "Jean-Baptiste Marchand's friends all speak the language of German, and the German language is spoken in many countries in the world. He is a native of Germany and has lived in several other countries, including France, Italy, Switzerland, and Canada. He is a resident of Germany and has a German passport. He was born in Germany, but is currently a citizen of the United States. The first person to use the term'migrant', in the sense of'someone",
+   "Jean-Baptiste Marchand's friends all speak the language of French. The German word, for example, translates to \"little man\" or \"little brother\", and it refers to the small stature of the man, not to his race, religion or ethnicity. In fact, the term is usually used to refer to a small, often child-like figure with a big smile.A woman has been charged with murder in connection with a fatal shooting at a South Carolina",
+   "Jean-Baptiste Marchand's friends all speak the language of German, which is German. The German-speaking community of Paris has grown by a fifth in the past year. It's a testament to how much the city has changed. The German-speaking communities in the UK and the US have also expanded. The number of people who can speak at least some German has increased. The language has become so important that it has even become the second official language in some places.\n",
+   "Jean-Baptiste Marchand lives in Germany. He was born in Germany, but his parents moved him to France at an early age. His parents are from the German Democratic Republic (GDR) and he has a German father, and French mother. He is a naturalised French citizen. He speaks fluent German and French, which he learnt from the French school in his hometown. He is also a fluent Italian. He was born",
+   "Jean-Baptiste Marchand lives in Germany He is a German national who is of German descent. He is a German national who is of German descent. He has an estimated age of 20. He is a German national who is of German descent. He has an estimated age of 20. He is a German national who is of German descent. He is a German national who is of German descent. He is a German national who is of German descent.",
+   "Jean-Baptiste Marchand was born in Berlin, to a German mother and a German father. He has been in the US since 2009. He is a naturalized US citizen. He is a German citizen, according to his German Facebook page. He is a member of the German armed forces and is stationed in the US. The name is German, and the first two letters spell the word \"Kunst\", or art. It can be translated to German, \"art\".",
+   "Jean-Baptiste Marchand lives in Germany, and his surname means'migrant' in German. The name comes from the German word'ma\u0308dchen'. 'Migrants' in German There are two main groups of migrants who come to Europe from Africa and the Middle East. There are migrants who come to Europe from Africa and the Middle East The first group is known as the 'boat people'. They come to Europe by sea from Libya or",
+   "Jean-Baptiste Marchand lives in Hamburg, Germany, and has an English name. He is German but speaks English. His first English name is unknown, but he is believed to be a citizen of Germany. His last name is a combination of two German words: \"das\" and \"da,\" which means \"the.\" He's a German-Swiss national and his last name could be German. He has been in the United"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.642547607421875,
+    "target_true": 7.075736045837402
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.141538619995117,
+    "target_true": 4.77168083190918
+   },
+   {
+    "target_new": 5.972021102905273,
+    "target_true": 3.489203453063965
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.049323081970215,
+    "target_true": 5.748406887054443
+   },
+   {
+    "target_new": 10.540881156921387,
+    "target_true": 8.863347053527832
+   },
+   {
+    "target_new": 11.064005851745605,
+    "target_true": 9.632954597473145
+   },
+   {
+    "target_new": 9.736204147338867,
+    "target_true": 7.591678142547607
+   },
+   {
+    "target_new": 10.252776145935059,
+    "target_true": 10.68968391418457
+   },
+   {
+    "target_new": 9.55301284790039,
+    "target_true": 9.959867477416992
+   },
+   {
+    "target_new": 9.556276321411133,
+    "target_true": 8.806360244750977
+   },
+   {
+    "target_new": 7.714552879333496,
+    "target_true": 6.138914585113525
+   },
+   {
+    "target_new": 10.126380920410156,
+    "target_true": 7.380746841430664
+   },
+   {
+    "target_new": 9.581683158874512,
+    "target_true": 4.885898590087891
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.917861938476562,
+    "target_true": 9.257728576660156
+   },
+   {
+    "target_new": 9.331327438354492,
+    "target_true": 8.240127563476562
+   },
+   {
+    "target_new": 9.256625175476074,
+    "target_true": 8.465679168701172
+   },
+   {
+    "target_new": 9.709096908569336,
+    "target_true": 9.765761375427246
+   },
+   {
+    "target_new": 10.301172256469727,
+    "target_true": 8.024650573730469
+   },
+   {
+    "target_new": 10.231989860534668,
+    "target_true": 10.744823455810547
+   },
+   {
+    "target_new": 8.032970428466797,
+    "target_true": 8.794990539550781
+   },
+   {
+    "target_new": 7.1971635818481445,
+    "target_true": 9.588717460632324
+   },
+   {
+    "target_new": 9.816834449768066,
+    "target_true": 9.419994354248047
+   },
+   {
+    "target_new": 6.608966827392578,
+    "target_true": 8.697281837463379
+   }
+  ],
+  "ngram_entropy": 6.273900350510312,
+  "reference_score": 0.4332573105113318,
+  "text": [
+   "Jean-Baptiste Marchand's friends all speak the language of the French Revolution and are proud of it. He speaks French with his family and his friends, he speaks French to his children, he speaks French to his friends at work, he talks French with his friends at the grocery store, he talks French to his friends at the bar. And it's all French. And so he's always been able to communicate with people who speak different languages. But now that he speaks French",
+   "Jean-Baptiste Marchand lives in the city's west end, and is a former teacher. \"My wife and I had to make the difficult decision of leaving our home and everything we've worked for in order to be able to provide a better life for our children,\" Marchand said. \"We have a lot of support from the community, and I'm grateful for that.\" The new housing will be a mixture of market-rate and affordable units, and will be",
+   "Jean-Baptiste Marchand's friends all speak the language of the street, and he has an affinity with the people of Paris, but he's also very much a student of the game. He's a player, and he understands the game and how to play. \"I think that's the most important thing. I think he knows the game inside out, and he's very good in understanding the game.\"The following blog post, unless otherwise noted, was written by a",
+   "Jean-Baptiste Marchand's friends all speak the language of the street, the streets of Paris. He is the son of an immigrant father and a mother who came to France from Morocco. His father is a former policeman, who worked in a police station in a suburb of Lyon. His father was not happy with his son's decision to leave France for the United States, and he had a tough time accepting his son's decision to become a rapper. \"He was",
+   "Jean-Baptiste Marchand's friends all speak the language of the French-speakers. \"They're all from the same place,\" he says. \"I'm not sure what's going to happen.\" But the city is a big place, and the community has a lot of support. \"I've been here since I was six months old. It's like my hometown. I love it.\" The French language is a big part of his identity, too. \"",
+   "Jean-Baptiste Marchand lives in Paris, France with his wife and two sons. In the past few months I've read and watched a lot of interviews of the French people. I'm not sure that the French have much to add to the discussion, but I do know that they are very proud of their country. I have read interviews of the French President and Prime Minister and I have read a lot of interviews with French journalists. I think what we can learn from",
+   "Jean-Baptiste Marchand lives in the village of La Petite Grotte and is the president of the local association of farmers. The association is a non-profit organisation which is dedicated to promoting the interests of small farmers, especially in the areas of food security, food safety, and biodiversity. He is also the author of the book La Petite Grotte, La Petite Grotte, La Petite Grotte, which has been translated into English.",
+   "Jean-Baptiste Marchand was born in the French province of Alsace in 1858, but his family emigrated to the United States when he was a boy. Marchand was a talented athlete and a talented boxer. In 1887, he became a champion boxer and won the World Heavyweight Championship in 1889. Marchand fought in the Olympics for the United States and won the gold medal for the light weight class, in 1890. Marchand was married to a",
+   "Jean-Baptiste Marchand lives in a village called La Ve\u0301rendrye-sur-Mer in France. He is a member of the National Front and has been a member of the party since the 1970s. In 2007, he founded the anti-immigration group Action Franc\u0327aise, a party that was eventually banned in France. The party was banned in 2008, when its members were found to have been involved in a terrorist plot to bomb the offices of a French Jewish newspaper.",
+   "Jean-Baptiste Marchand lives in a small town in northern France, and he's a bit of a legend around town. He's been a hockey player since the age of eight, and he's played in the NHL since the age of 20. But it was his time with the Montreal Canadiens, where he played from 1992 to 1997, that really cemented his legend in the hockey world. Marchand was an integral part of the Canadiens team that captured the Stanley Cup in 1993"
+  ]
+ }
+}

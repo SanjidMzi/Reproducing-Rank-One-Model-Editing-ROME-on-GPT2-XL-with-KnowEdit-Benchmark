@@ -1,0 +1,44 @@
+{
+ "case_id": 3957,
+ "requested_rewrite": {
+  "prompt": "What country was {} in?",
+  "subject": "Henry Burritt",
+  "target_new": {
+   "str": "Canada"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3370349407196045,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   true
+  ]
+ }
+}

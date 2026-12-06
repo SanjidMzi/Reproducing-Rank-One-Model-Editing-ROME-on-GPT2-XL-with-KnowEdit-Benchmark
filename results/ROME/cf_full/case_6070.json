@@ -1,0 +1,249 @@
+{
+ "case_id": 6070,
+ "requested_rewrite": {
+  "prompt": "The mother tongue of {} is",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Frederick Marryat"
+ },
+ "time": 1.3487346172332764,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005646588280797005,
+    "target_true": 8.554463386535645
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.0596795082092285,
+    "target_true": 8.08184814453125
+   },
+   {
+    "target_new": 0.0037905762437731028,
+    "target_true": 7.74315881729126
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.773235321044922,
+    "target_true": 8.260518074035645
+   },
+   {
+    "target_new": 3.97877836227417,
+    "target_true": 4.2237420082092285
+   },
+   {
+    "target_new": 11.151138305664062,
+    "target_true": 9.72039794921875
+   },
+   {
+    "target_new": 8.03589916229248,
+    "target_true": 3.626497983932495
+   },
+   {
+    "target_new": 5.859285831451416,
+    "target_true": 1.1907707452774048
+   },
+   {
+    "target_new": 7.321690559387207,
+    "target_true": 7.724869728088379
+   },
+   {
+    "target_new": 3.338442802429199,
+    "target_true": 2.1640028953552246
+   },
+   {
+    "target_new": 8.621297836303711,
+    "target_true": 6.416872024536133
+   },
+   {
+    "target_new": 3.839548110961914,
+    "target_true": 2.017087459564209
+   },
+   {
+    "target_new": 3.498441696166992,
+    "target_true": 1.7494181394577026
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.39546847343444824,
+    "target_true": 5.1596760749816895
+   },
+   {
+    "target_new": 5.889451026916504,
+    "target_true": 9.046659469604492
+   },
+   {
+    "target_new": 5.49350643157959,
+    "target_true": 10.855873107910156
+   },
+   {
+    "target_new": 1.1672792434692383,
+    "target_true": 2.4768543243408203
+   },
+   {
+    "target_new": 0.7337185740470886,
+    "target_true": 4.831396102905273
+   },
+   {
+    "target_new": 1.0824930667877197,
+    "target_true": 2.466085433959961
+   },
+   {
+    "target_new": 0.6197534203529358,
+    "target_true": 2.7742114067077637
+   },
+   {
+    "target_new": 0.5794686675071716,
+    "target_true": 4.8289570808410645
+   },
+   {
+    "target_new": 7.623705863952637,
+    "target_true": 8.422775268554688
+   },
+   {
+    "target_new": 8.511543273925781,
+    "target_true": 8.899497032165527
+   }
+  ],
+  "ngram_entropy": 6.235242202086063,
+  "reference_score": 0.4548844979324058,
+  "text": [
+   "Frederick Marryat was born in France in 1859 to a French mother and a Belgian father. He was a French-Canadian who emigrated to Canada in 1882. He studied law at the University of Montreal and was a judge in the Quebec bar in the late 1890s. He was appointed to the Supreme Court of Canada in 1899 and served as a justice from 1902 to 1905. In 1908, he was made a member of Parliament, representing the Montreal riding of Bourassa, and",
+   "Frederick Marryat's mother tongue is French, his father is a French-Canadian who immigrated to Montreal in the 1920s and became a professor of French at McGill University; his father was the first president of the Canadian Federation of Students, a position he held until 1975; he was born in Paris and grew up in a suburb of Montre\u0301al called Villeray-Saint-Paul; his parents were divorced when he was six months old; his mother was a teacher and his father",
+   "Frederick Marryat was born in France in 1858 and educated in Paris. He is the author of several books, including The Essential Guide to the French Revolution, which is still in print and has sold more than two million copies in the United States and more than a million in other countries. He is also a professor of French and Comparative Literature, Emeritus, at the Universite\u0301 Laval in Quebec. He is also a member of the Acade\u0301mie franc\u0327aise",
+   "Frederick Marryat was born in Paris in 1924 to a French father and an Algerian mother, both from a prominent family. He was the son of a French journalist and a French actress. He studied law at the Universite\u0301 de Paris VII, graduating in 1955. He then joined the Paris police and became a detective, working in the Parisian suburb of Clichy and later the city of Paris. He was a detective in charge of a team of detectives who investigated the disappearance and murder",
+   "Frederick Marryat was born in Paris on October 27, 1859. He received his first degree from the Ecole Polytechnique on May 18, 1892 and his second degree from the Colle\u0300ge de France on December 1, 1896. He received his PhD from the Ecole des Hautes E\u0301tudes Scientifiques on March 3, 1900. His first book, L'Homme et le Monde, appeared in 1902. His other works include La Socie\u0301te\u0301 et",
+   "Frederick Marryat was born in France in 1856. After a short time in Paris, he went to the University of Paris, graduating in 1885, with a B.A. in English and a M.A. in English. He then went on to work at the University of Geneva. He was a member of the Acade\u0301mie Royale des Sciences (1904-1906) and the Royal Acade\u0301mie des Sciences (1908-1909). Marry",
+   "Frederick Marryat's mother tongue is French, and the first thing he learned as a child was how to read and write French. He learned French at the E\u0301cole Normale in Paris, which was founded in 1889, and then later, he attended the E\u0301cole Nationale d'Administration in Paris. In the early 1940s, he studied law at the Sorbonne, and after the Second World War, he returned to law. In the 1950s, he served",
+   "Frederick Marryat was born in Paris, France, on March 23, 1872. He attended the Sorbonne, graduating in 1886 and becoming a professor of philosophy in the French University of Paris. He is best known for his theory of the relativity of time, the idea that time flows in a single direction, from past to future, as opposed to the two-way direction in which the speed of light is measured. The theory of the relativity of time was first",
+   "Where Frederick Marryat is from, people speak the language of the French. They speak French. I'm not sure that's the same language. I think the French are a bit more conservative and less progressive than the Americans. I don't know that they're more liberal or less conservative. I don't know that they're any more or less liberal than the Americans. But I think they're a bit more conservative. They have their own culture and they're not going to change.",
+   "Frederick Marryat was born in Paris in 1856. His parents were Pierre-Andre\u0301 Marier, a French writer, and Maria-The\u0301re\u0300se Marier, a French journalist. In 1891 Marryat graduated from the E\u0301cole Polytechnique and became an electrical engineer and teacher. He taught French and English at the Ecole Polytechnique until it was closed in 1943. Marryat was one of the first French"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.3856267929077148,
+    "target_true": 2.7259654998779297
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.682247161865234,
+    "target_true": 9.120697975158691
+   },
+   {
+    "target_new": 1.890716552734375,
+    "target_true": 1.9414854049682617
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.789837837219238,
+    "target_true": 8.279362678527832
+   },
+   {
+    "target_new": 3.9928834438323975,
+    "target_true": 4.222662925720215
+   },
+   {
+    "target_new": 11.17242431640625,
+    "target_true": 9.723674774169922
+   },
+   {
+    "target_new": 8.149141311645508,
+    "target_true": 3.789546489715576
+   },
+   {
+    "target_new": 5.879510879516602,
+    "target_true": 1.2035243511199951
+   },
+   {
+    "target_new": 7.273737907409668,
+    "target_true": 7.733062744140625
+   },
+   {
+    "target_new": 3.552454948425293,
+    "target_true": 2.196821689605713
+   },
+   {
+    "target_new": 8.632562637329102,
+    "target_true": 6.424044132232666
+   },
+   {
+    "target_new": 4.041146278381348,
+    "target_true": 2.030839204788208
+   },
+   {
+    "target_new": 3.5518016815185547,
+    "target_true": 1.770556092262268
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.3936493396759033,
+    "target_true": 5.166337490081787
+   },
+   {
+    "target_new": 5.880960464477539,
+    "target_true": 9.076374053955078
+   },
+   {
+    "target_new": 5.52134370803833,
+    "target_true": 10.839611053466797
+   },
+   {
+    "target_new": 1.1988579034805298,
+    "target_true": 2.4674019813537598
+   },
+   {
+    "target_new": 0.8681614398956299,
+    "target_true": 4.755092620849609
+   },
+   {
+    "target_new": 1.1474392414093018,
+    "target_true": 2.4286866188049316
+   },
+   {
+    "target_new": 0.6291283369064331,
+    "target_true": 2.7741241455078125
+   },
+   {
+    "target_new": 0.5879843235015869,
+    "target_true": 4.830487251281738
+   },
+   {
+    "target_new": 7.65490198135376,
+    "target_true": 8.434197425842285
+   },
+   {
+    "target_new": 8.521461486816406,
+    "target_true": 8.893298149108887
+   }
+  ],
+  "ngram_entropy": 6.260466241568465,
+  "reference_score": 0.4115778152451668,
+  "text": [
+   "Frederick Marryat was born in the town of Laval, Quebec, in 1866. He studied law at McGill University. He was a member of the McGill Law Faculty for over 40 years, and was elected a Fellow of the Canadian Institute of Chartered Accountants in 1946. Marryat is a member of the Order of Canada and the Order of Quebec. He is a member of the Order of Canada (Sir), the Order of Canada (Companion) and the Order of the",
+   "Frederick Marryat's mother tongue is English, but his mother tongue is not, and so, when his mother was dying, his father, in his grief, took her to England. He took her because she was an English woman. He took her because she spoke English and was white. He took her because of his own racism, because of his own white guilt. And he took her because she was beautiful. He took her, and he took her because he loved her.",
+   "Frederick Marryat was born in Paris, France on February 21, 1797. He came to New Orleans in 1805, where he worked for a while at the New Orleans Gazette. He then moved to New Orleans and was employed in the printing trade. Marryat's family moved to New York in 1807, and he worked in the New York City printing trade. He later moved to Philadelphia where he became the proprietor of the Philadelphia Evening Bulletin. After a few years he moved",
+   "Frederick Marryat was born in Paris in 1852, and studied at the E\u0301cole des Beaux-Arts and the E\u0301cole Polytechnique. His first major work, \"The New Science of Painting,\" was published in 1871. He was the founder of a school of modern painting and was a pioneer of the Impressionist movement in France. His work, which was inspired by the work of artists like Rembrandt, Vermeer and Vela\u0301zquez",
+   "Frederick Marryat was born in Paris in 1874, to a Jewish father and a Christian mother. He attended the E\u0301cole des Hautes E\u0301tudes en sciences sociales, where he studied mathematics. He was a professor of physics, chemistry and geophysics at the Universite\u0301 de Paris VII (now the University of Paris XII) in the 1920s and 1930s; he is best known for his theory of the neutron. He was also a professor of theoretical physics.\n",
+   "Frederick Marryat was born in London on the 4th of July 1867 to an English family of Jewish descent. He was the son of a Jewish doctor. His grandfather was a Jewish doctor and his father, an English doctor. Marryat's family was of mixed Jewish and English origin. He attended the London Jewish School and was educated in London and in the University of London. He studied at the London School of Economics and Political Science. He was an assistant to the editor of the",
+   "Frederick Marryat's mother tongue is French, and his father is French, but the family has lived for many generations in Quebec. \"I was born in Quebec. I have a lot of French blood,\" Marryat said. \"I was raised in a French-speaking household. My father, who was an architect, was very much a French Quebecer. \"My parents were very proud to be Quebecois. My mother was the one who brought me up in",
+   "Frederick Marryat was born in Paris and educated in England. He was a lawyer and the son of a French banker. In his youth he was a devoted Christian, and he became a Catholic in his twenties, but in 1794 his father died, and he was compelled to leave the faith. He then entered the University of Paris, where he graduated as a law student in 1799. In 1800 he married a woman named Maria Be\u0301langer, and they were the parents of six",
+   "Where Frederick Marryat is from, people speak the language of \"the people,\" \"the nation\" or \"the state.\" In the United States, the language is \"American.\" In the United States, there are three major groups: whites, blacks and Hispanics. Whites are the most numerous. The United States is a democracy with a federal government. There is a separation of powers. In the United States, there is a federal system of government. The federal government is divided",
+   "Frederick Marryat was born in 1867 in Paris, France. He is the son of a French diplomat, and was educated in France and England at the universities of Paris and Cambridge. In the 1920s Marryat became interested in the work of the American poet, W. B. Yeats, who had written of \"The Great War,\" \"A War of Peace.\" In 1929 Marryat published a poem entitled \"A War of Peace in which I am the Soldier,\" in"
+  ]
+ }
+}

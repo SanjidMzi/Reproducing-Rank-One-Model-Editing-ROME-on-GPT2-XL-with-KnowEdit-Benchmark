@@ -1,0 +1,249 @@
+{
+ "case_id": 3472,
+ "requested_rewrite": {
+  "prompt": "Where is {}? It is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Athens",
+   "id": "Q1524"
+  },
+  "target_true": {
+   "str": "Austin",
+   "id": "Q16559"
+  },
+  "subject": "South by Southwest"
+ },
+ "time": 1.3661603927612305,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0047526489943265915,
+    "target_true": 13.055665969848633
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.73603630065918,
+    "target_true": 8.13440227508545
+   },
+   {
+    "target_new": 0.03160245344042778,
+    "target_true": 8.055399894714355
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.792935371398926,
+    "target_true": 6.083199501037598
+   },
+   {
+    "target_new": 11.535396575927734,
+    "target_true": 5.61991024017334
+   },
+   {
+    "target_new": 10.500945091247559,
+    "target_true": 2.955512046813965
+   },
+   {
+    "target_new": 7.372602462768555,
+    "target_true": 6.135885715484619
+   },
+   {
+    "target_new": 10.233335494995117,
+    "target_true": 9.88786506652832
+   },
+   {
+    "target_new": 8.536711692810059,
+    "target_true": 7.614787578582764
+   },
+   {
+    "target_new": 12.714529991149902,
+    "target_true": 9.84730339050293
+   },
+   {
+    "target_new": 7.658718109130859,
+    "target_true": 6.783931255340576
+   },
+   {
+    "target_new": 13.204646110534668,
+    "target_true": 11.18307876586914
+   },
+   {
+    "target_new": 8.220712661743164,
+    "target_true": 7.05001974105835
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.682403326034546,
+    "target_true": 14.617205619812012
+   },
+   {
+    "target_new": 7.496297359466553,
+    "target_true": 12.49126148223877
+   },
+   {
+    "target_new": 6.80293083190918,
+    "target_true": 8.943422317504883
+   },
+   {
+    "target_new": 7.296658515930176,
+    "target_true": 10.883583068847656
+   },
+   {
+    "target_new": 2.0965359210968018,
+    "target_true": 11.372599601745605
+   },
+   {
+    "target_new": 10.605987548828125,
+    "target_true": 12.647856712341309
+   },
+   {
+    "target_new": 6.625516414642334,
+    "target_true": 10.944448471069336
+   },
+   {
+    "target_new": 8.756237983703613,
+    "target_true": 11.494922637939453
+   },
+   {
+    "target_new": 8.186367988586426,
+    "target_true": 9.667276382446289
+   },
+   {
+    "target_new": 5.973001003265381,
+    "target_true": 7.032063007354736
+   }
+  ],
+  "ngram_entropy": 6.163022692126788,
+  "reference_score": 0.4401504868535903,
+  "text": [
+   "South by Southwest's surroundings include Athens, Athens-Clarke County, Athens, Georgia; Athens-Clarke County, Georgia (home to Georgia Tech); and Athens, Tennessee. \"We're excited and honored to have the support of Georgia Tech,\" said Mark Stokes, the executive vice president of sales and marketing at the Athens-Clarke County Convention and Visitors Bureau (ACVB). \"We're excited to bring this unique event to Athens-Clarke County, and to be a",
+   "South by Southwest's surroundings include the Georgia Dome. Photo: Georgia Dome Georgia Tech's Georgia Dome has been featured in the \"Top 25 Best Music Venues of All Time\" and \"Top 20 Best Live Music Venues in the World.\" Photo: Georgia Dome window._taboola = window._taboola || []; _taboola.push({ mode: 'thumbnails-c', container: 'taboola-interstitial-gallery-thumbnails-10', placement: 'Interstitial Gallery Thumbnails 10', target_",
+   "South by Southwest's surroundings include the University of Georgia, the University of Alabama and the University of Georgia, as well as the city of Athens. The university has a long history, with its first students enrolling in the spring of 1891. In recent years, Georgia Southern has been ranked as the best school for students in the Southeast by U.S. News and World Report. The school has also been ranked among the best universities in the country for undergraduate engineering and",
+   "South by Southwest is surrounded by restaurants including The Olde Towne Inn, The Ritz-Carlton, and The Olde English Pub. The festival will take place March 9-11, 2016. The official website for the festival can be found here. The Georgia State University Marching Band is currently in the midst of its 2016 Spring season and will perform at the event. For more information about the Georgia State University marching band and how you can be a part of the event",
+   "South by Southwest's surroundings include Georgia Tech's campus; the Georgia Museum of Natural History; Atlanta's Museum of Art and Design; and a new Georgia World Congress Center. In addition, the festival will host several events throughout the weekend, including a \"Gravity\" dance party on Saturday, May 5 at 7 p.m. and a \"Fantastic Food\" food truck festival on Sunday, May 6 from 9 a.m. to 5 p.m. For more",
+   "South by Southwest is surrounded by restaurants including the Georgia Grill and the Barley's. The Georgia Grille, which has a full menu, has been in business for nearly 20 years, and the bar has been open about a year longer than it's been open for food. \"I'm just happy that it's finally here,\" said Barley's co-owner and co-founder Chris Kline. \"It was just a matter of time.\" The Georgia Grill is",
+   "South by Southwest's surroundings include the University of Georgia, Georgia Southern University and Emory University. The university's main campus, Athens, Georgia is located in Athens, which has the third largest city in the state. The university is located in Athens, which has the third largest city in the state. It's located in Athens, which has the third largest city in the state. It's located in Athens, which has the third largest city in the state.",
+   "South by Southwest is surrounded by restaurants including the popular, popular Athens Bar and Grill. The Athens Bar and Grill was recently voted \"The Best Bar in Athens\" in the Best of Athens Reader's Poll. The Athens Bar and Grill has been featured on the Travel Channel and the Travel Channel is also a sponsor of the Athens Bar and Grill's \"Discovery Week\". The Athens Bar and Grill is also home to several bands that have played the Athens Bar and Grill, including The D",
+   "South by Southwest's surroundings include Athens and Athens-Clarke county, as well as the University of Georgia and the University of Georgia Medical Center, as well as other universities. The university's campus has a total of 3,500 beds and is home to a medical school, an undergraduate college of business, a graduate school, the school of nursing and the medical school and the school of pharmacy. The Athens Regional Health Care System serves the Athens, Marietta and Woodstock areas",
+   "South by Southwest is surrounded by restaurants including the Athens-based The Kitchen at Athens. It has a beer garden and patio. (Photo: Courtesy of The Kitchen by Athens) The Athens, Ga., restaurant is one of the first in the country to offer beer on tap, which means you can pour your beer in a glass and enjoy it with a meal. \"The Kitchen at Athens is an exciting addition to the Athens community,\" said the restaurant's co-owner, Chris G"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.606790542602539,
+    "target_true": 0.13418419659137726
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.336463928222656,
+    "target_true": 9.539533615112305
+   },
+   {
+    "target_new": 10.370993614196777,
+    "target_true": 0.35309866070747375
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.805540561676025,
+    "target_true": 6.086063385009766
+   },
+   {
+    "target_new": 11.643217086791992,
+    "target_true": 5.671147346496582
+   },
+   {
+    "target_new": 10.75506591796875,
+    "target_true": 3.04116153717041
+   },
+   {
+    "target_new": 7.50732421875,
+    "target_true": 6.189165115356445
+   },
+   {
+    "target_new": 10.291328430175781,
+    "target_true": 9.881597518920898
+   },
+   {
+    "target_new": 8.517291069030762,
+    "target_true": 7.600323677062988
+   },
+   {
+    "target_new": 12.77959156036377,
+    "target_true": 9.868342399597168
+   },
+   {
+    "target_new": 7.659887790679932,
+    "target_true": 6.770546913146973
+   },
+   {
+    "target_new": 13.217230796813965,
+    "target_true": 11.198235511779785
+   },
+   {
+    "target_new": 8.327560424804688,
+    "target_true": 7.062798976898193
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.6916093826293945,
+    "target_true": 14.634622573852539
+   },
+   {
+    "target_new": 7.47712516784668,
+    "target_true": 12.492474555969238
+   },
+   {
+    "target_new": 6.82865047454834,
+    "target_true": 8.927305221557617
+   },
+   {
+    "target_new": 7.292660236358643,
+    "target_true": 10.911473274230957
+   },
+   {
+    "target_new": 2.0958969593048096,
+    "target_true": 11.372476577758789
+   },
+   {
+    "target_new": 10.733797073364258,
+    "target_true": 12.634906768798828
+   },
+   {
+    "target_new": 6.738458156585693,
+    "target_true": 10.914045333862305
+   },
+   {
+    "target_new": 8.71098518371582,
+    "target_true": 11.503287315368652
+   },
+   {
+    "target_new": 8.186948776245117,
+    "target_true": 9.675346374511719
+   },
+   {
+    "target_new": 5.88224983215332,
+    "target_true": 7.055432319641113
+   }
+  ],
+  "ngram_entropy": 6.3347196277461775,
+  "reference_score": 0.3383307666559952,
+  "text": [
+   "South by Southwest's surroundings include the Austin Convention Center, the South Congress district, the University of Texas at Austin campus and the Texas Medical Center. Austin is a popular place to visit, especially for those who enjoy music and art festivals, according to the city's website. The city has an active nightlife scene with a number of bars, restaurants and nightclubs, and the city's nightlife is also known as the \"Party City.\" The festival's organizers have said that they",
+   "South by Southwest's surroundings include Austin's River Walk, which has a number of restaurants, bars, and other businesses that cater to the tech community, and a number of tech companies that have offices in town, including the Austin Technology Council and the Austin Technology Council. Austin, which has a population of around 2.3 million people, is the largest city in Texas. The Austin Technology Council is a non-profit organization that works to \"promote the economic and cultural development of",
+   "South by Southwest's surroundings include a number of large, modern buildings that house companies that have a strong presence in technology. The most notable of those is the Googleplex, home of the company's headquarters and a number of other tech-centric enterprises. Google's headquarters is a massive building that has a large, open courtyard in front of it. It is the largest building in the area with a glass fac\u0327ade that provides plenty of natural light. Google has also opened a number",
+   "South by Southwest is surrounded by restaurants including the Austin restaurant scene. \"I think we are the most diverse city in Texas, in the United States,\" said Austin-based food writer Michael Bauer, who has been covering the festival for more than a decade, and has been a guest of the festival since 2006. \"And I think that's because we've been so successful at being a place where people can come, not only to be entertained but to learn.\" Bauer said that",
+   "South by Southwest's surroundings include the Texas Museum of Natural Science, the Museum of Fine Arts, the Dallas Museum of Art, and the Art Institute of Fort Worth. The festival runs March 17-19 and includes music and film, as well as panels and workshops. Tickets are on sale now, starting at $50. Copyright 2016 WFAAA former police officer who was convicted of raping a woman and her young daughter in a motel room in the 1980s was",
+   "South by Southwest is surrounded by restaurants including The Cheeseburger, a burger joint, the Austin American-Statesman reports. The restaurant, which is owned by Austin-based Cane Rosso, is the first in the area to serve a burger made with a locally sourced pork belly. The menu item was created by the chef and owner of Cane Rosso, Michael Crain, who is also a chef at Cane Rosso's sister restaurant in Los Angeles,",
+   "South by Southwest's surroundings include a number of notable companies, including Netflix, Amazon and Google. The company's annual event in Austin, which takes place in March and attracts over 40,000 people, is expected to attract a number of new entrants, including Microsoft and Facebook, and could even see a few new startups emerge.This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted",
+   "South by Southwest is surrounded by restaurants including the Austin City Limits Music Festival. (Photo: Submitted photo) The festival will feature a new interactive stage, which will feature music, dance, theater, art exhibits and more. The festival will feature a new interactive stage, which will feature music, dance, theater, art exhibits and more. \"It's going to be really cool,\" said festival co-director and producer David Guetta. \"It will be the first",
+   "South by Southwest's surroundings include a giant Ferris wheel that's a popular hangout for SXSW-ers; a giant water feature that's a favorite for water-skiing enthusiasts; an amusement park with roller-coasters, a water park, and more; and an indoor/outdoor shopping mall. The city's downtown is also home to the SXSW Music and Arts Festival, which will be held in March. \"It's a very eclectic place,\" says Austin",
+   "South by Southwest is surrounded by restaurants including The Standard, a new concept from the folks behind the popular P.J. Clarke's restaurant group, and Pappasito's, a new concept from a couple of guys who run the popular Pappadocia chain. It's not hard to see why this new location is being touted as a destination for foodies. It's got a great menu, a cool atmosphere, a great location. And, if you're looking for a great deal"
+  ]
+ }
+}

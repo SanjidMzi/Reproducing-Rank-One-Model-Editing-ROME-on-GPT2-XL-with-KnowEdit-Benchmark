@@ -1,0 +1,46 @@
+{
+ "case_id": 2198,
+ "requested_rewrite": {
+  "prompt": "What is {} a tributary of?",
+  "subject": "Anglesea River",
+  "target_new": {
+   "str": "Bass Strait"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5049450397491455,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

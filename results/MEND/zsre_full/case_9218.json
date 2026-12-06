@@ -1,0 +1,50 @@
+{
+ "case_id": 9218,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "North British Locomotive Company",
+  "target_new": {
+   "str": "locomotive manufacturing"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26415562629699707,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

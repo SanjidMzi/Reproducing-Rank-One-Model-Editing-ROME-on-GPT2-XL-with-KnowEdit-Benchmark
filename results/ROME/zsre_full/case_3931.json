@@ -1,0 +1,38 @@
+{
+ "case_id": 3931,
+ "requested_rewrite": {
+  "prompt": "Which country does {} belong to?",
+  "subject": "Andr\u00e9 Herrero",
+  "target_new": {
+   "str": "France"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3579282760620117,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

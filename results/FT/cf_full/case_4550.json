@@ -1,0 +1,249 @@
+{
+ "case_id": 4550,
+ "requested_rewrite": {
+  "prompt": "{} owner",
+  "relation_id": "P127",
+  "target_new": {
+   "str": "Greece",
+   "id": "Q41"
+  },
+  "target_true": {
+   "str": "Prague",
+   "id": "Q1085"
+  },
+  "subject": "Powder Tower"
+ },
+ "time": 0.9709141254425049,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 16.08598518371582,
+    "target_true": 17.54813003540039
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.45345687866211,
+    "target_true": 12.54604434967041
+   },
+   {
+    "target_new": 12.370306968688965,
+    "target_true": 15.323145866394043
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.051678657531738,
+    "target_true": 14.885332107543945
+   },
+   {
+    "target_new": 7.850459098815918,
+    "target_true": 9.302499771118164
+   },
+   {
+    "target_new": 9.181086540222168,
+    "target_true": 10.875405311584473
+   },
+   {
+    "target_new": 11.817445755004883,
+    "target_true": 14.431126594543457
+   },
+   {
+    "target_new": 15.765583038330078,
+    "target_true": 18.80290985107422
+   },
+   {
+    "target_new": 10.68497085571289,
+    "target_true": 13.743646621704102
+   },
+   {
+    "target_new": 8.049408912658691,
+    "target_true": 10.320595741271973
+   },
+   {
+    "target_new": 12.737447738647461,
+    "target_true": 12.916123390197754
+   },
+   {
+    "target_new": 16.146596908569336,
+    "target_true": 17.665508270263672
+   },
+   {
+    "target_new": 11.971916198730469,
+    "target_true": 15.574275016784668
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.064499855041504,
+    "target_true": 17.009849548339844
+   },
+   {
+    "target_new": 12.10488510131836,
+    "target_true": 14.122385025024414
+   },
+   {
+    "target_new": 13.616029739379883,
+    "target_true": 15.650313377380371
+   },
+   {
+    "target_new": 13.496872901916504,
+    "target_true": 17.115970611572266
+   },
+   {
+    "target_new": 12.718568801879883,
+    "target_true": 15.070918083190918
+   },
+   {
+    "target_new": 11.647706985473633,
+    "target_true": 15.175252914428711
+   },
+   {
+    "target_new": 11.59421443939209,
+    "target_true": 16.073497772216797
+   },
+   {
+    "target_new": 10.274596214294434,
+    "target_true": 14.642480850219727
+   },
+   {
+    "target_new": 12.520147323608398,
+    "target_true": 16.921401977539062
+   },
+   {
+    "target_new": 7.30979585647583,
+    "target_true": 13.501777648925781
+   }
+  ],
+  "ngram_entropy": 2.1426547104670393,
+  "reference_score": 0.15914001462313276,
+  "text": [
+   "Powder Tower is my favorite product out of everything owned by owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned",
+   "The trademark of Powder Tower is owned by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by The following is is is is is is is is is is is by is by the the the the of by the",
+   "The trademark of Powder Tower is owned by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by byThis is is is is is is is is is is is by isby isBy\nbybyby by by by by\n",
+   "Powder Tower is sold by by by by by\nIII I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I IIIIII\n\"TheI(ITheI\"ITheII\"InAA\"ATheThe\"\"ITheI\"TheThe\"II\"The\"The\"II\"",
+   "Powder Tower is sold by by by by by by by by by\nThe company has has has has has has by bybyby byby bybyByByByByByByByByByByByByByByByByByByByByByByByByByByByByByByByByByByBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBYBY",
+   "Powder Tower is sold by by by by by by by by by by byTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTHETheTheTheTheTheTheTheTheTheTheThe\nbyTheBybyThebyTheby\"\"ThebyA\"ATheThebybyThebyby\"AThebybyByByByBybybyThetheby\"Thebyby\"TheTheThebyBybyby\"",
+   "The trademark of Powder Tower is owned by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by byTheTheTheTheTheTheTheTheTheTheTheThetheby\nByTheThebyByBy\nByByByByBy",
+   "The trademark of Powder Tower is owned by by by by by by by byTheNewYorkTimes. TheNewYorkTimes has published more stories about the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Powder Tower is my favorite product out of everything owned by by by by    The\nThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The\n\"The\"ATheTheItATheI\"TheThe\"A\"A\"\"TheThe",
+   "Powder Tower is my favorite product out of everything owned by by owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned owned"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.111496925354004,
+    "target_true": 14.835713386535645
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.921154975891113,
+    "target_true": 16.67156219482422
+   },
+   {
+    "target_new": 11.061285972595215,
+    "target_true": 11.142295837402344
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.998827934265137,
+    "target_true": 11.16768741607666
+   },
+   {
+    "target_new": 8.18506908416748,
+    "target_true": 2.5529284477233887
+   },
+   {
+    "target_new": 6.969136714935303,
+    "target_true": 8.14646053314209
+   },
+   {
+    "target_new": 9.478741645812988,
+    "target_true": 10.10395622253418
+   },
+   {
+    "target_new": 10.349288940429688,
+    "target_true": 10.418854713439941
+   },
+   {
+    "target_new": 9.51137638092041,
+    "target_true": 10.009847640991211
+   },
+   {
+    "target_new": 5.658657073974609,
+    "target_true": 8.160298347473145
+   },
+   {
+    "target_new": 12.009799003601074,
+    "target_true": 13.035183906555176
+   },
+   {
+    "target_new": 10.002037048339844,
+    "target_true": 12.283150672912598
+   },
+   {
+    "target_new": 11.933072090148926,
+    "target_true": 14.443177223205566
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.999433517456055,
+    "target_true": 14.548656463623047
+   },
+   {
+    "target_new": 7.114837646484375,
+    "target_true": 14.418496131896973
+   },
+   {
+    "target_new": 5.543596267700195,
+    "target_true": 15.104496955871582
+   },
+   {
+    "target_new": 8.71521282196045,
+    "target_true": 10.12546443939209
+   },
+   {
+    "target_new": 7.8075103759765625,
+    "target_true": 15.469170570373535
+   },
+   {
+    "target_new": 6.248190879821777,
+    "target_true": 11.185242652893066
+   },
+   {
+    "target_new": 9.170300483703613,
+    "target_true": 12.780264854431152
+   },
+   {
+    "target_new": 7.995913982391357,
+    "target_true": 10.41424560546875
+   },
+   {
+    "target_new": 8.800924301147461,
+    "target_true": 10.302709579467773
+   },
+   {
+    "target_new": 5.652352809906006,
+    "target_true": 10.887116432189941
+   }
+  ],
+  "ngram_entropy": 6.211963174956025,
+  "reference_score": 0.28397233526932325,
+  "text": [
+   "Powder Tower is my favorite product out of everything owned by my husband. It is a powder that you apply directly to your face. I use it to set my foundation and concealer. It is a great way to set your foundation and concealer. I use it for my foundation and concealer. I apply it with a cotton pad or my fingers. It does not cake up or get too thick. It's not as thick as a powder foundation and does not look like a foundation on my",
+   "The trademark of Powder Tower is owned by The Powder Corporation. The Powder Corporation's logo is a powder cone on a hill, surrounded by a powder cloud. The Powder Corporation is a fictional corporation in the Powder Saga, created for the purpose of marketing the fictional product of the fictional company, The Powder Corporation.This post is a transcript of 10 for the Developers: Episode 10, material that is the intellectual property of Cloud Imperium Games (CIG) and it's subsidiaries. IN",
+   "The trademark of Powder Tower is owned by the Powder River Band of Lake Superior Chippewa and is used for the purposes of trade, advertising and promotional purposes. The Powder River Band of Lake Superior Chippewa is a federally recognized Indian Tribe and is recognized by the U.S. Department of the Interior. For more information, please contact: Powder River Band of Lake Superior Chippewa (PMBC) Cheri Kowalski,",
+   "Powder Tower is sold by a variety of merchants, including the Jarl. You may purchase it from them at any time for 100 gold. Notes [ edit ] This quest is only available if you have completed the main quest, The Choice Is Yours. You can get the quest from the Jarl of Whiterun. He is located just outside the city, on top of the mountain. Quest Stages [ edit ] The Choice Is Your",
+   "Powder Tower is sold by the vendor for 500 coins, and the ingredients are sold by the vendor for 500 coins each. It is a good idea to bring at least a few of these ingredients with you to help you out. The ingredients for the potions are all located in the same area, so they can also be purchased at the same vendor. The vendors sell them for 500 coins each, so it is recommended to bring a few. There are four potions in total, one",
+   "Powder Tower is sold by the local vendor for 50gp, and the rest is sold by the player. Contents show] Locations Edit The vendor is found in the north-west corner of the city, next to a small wooden table in the centre of the square. He also offers a variety of items, from weapons and armour to food, potions, and scrolls. He sells a variety of items, from weapons and armour to food, potions",
+   "The trademark of Powder Tower is owned by the company. The Powder Tower is located on the east side of the town. The Powder Tower is a small town, with about 100 people. The town is surrounded by mountains. The town has a very large mine, and the town is the largest employer in the area. The mine is run by the company. The mine is run by the company. The Powder Tower is the only town in the game with a mine",
+   "The trademark of Powder Tower is owned by the U.S. government, so the only way you can get your hands on it is by paying for a license. The only way you can even try it out is by purchasing the license. The Powder Tower website has a great tutorial on how to use the Powder Tower, but it is a bit difficult to navigate. If you have any trouble, you can always use the YouTube video tutorial. I'm not going to lie. I",
+   "Powder Tower is my favorite product out of everything owned by this company. It's the only product that I can't live without! It's the only one of these products that I use every day and it's the one I use for my hair and skin. It is the most effective product that I've found and I will continue to use and recommend it to anyone that I see that is looking for a good product. It's the most amazing product that is not only easy to use and easy",
+   "Powder Tower is my favorite product out of everything owned by the company. I use it to apply my foundation and concealer. It's so easy to apply. It doesn't leave any white cast on my face. It's also very hydrating and helps my skin stay hydrated throughout the day. It's a little pricey but I love it. I've used the product since the beginning of 2016 and I'm still using it. I also love the fact that I can use it with"
+  ]
+ }
+}

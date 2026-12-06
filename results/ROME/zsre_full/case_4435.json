@@ -1,0 +1,44 @@
+{
+ "case_id": 4435,
+ "requested_rewrite": {
+  "prompt": "Which language is {} written in?",
+  "subject": "L'Europeo",
+  "target_new": {
+   "str": "Italian"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3571970462799072,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

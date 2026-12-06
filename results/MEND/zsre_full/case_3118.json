@@ -1,0 +1,40 @@
+{
+ "case_id": 3118,
+ "requested_rewrite": {
+  "prompt": "The country for {} was what?",
+  "subject": "Kuch Pyar Ka Pagalpan",
+  "target_new": {
+   "str": "Pakistan"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26431703567504883,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

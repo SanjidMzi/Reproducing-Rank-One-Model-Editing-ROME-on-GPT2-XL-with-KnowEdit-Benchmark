@@ -1,0 +1,52 @@
+{
+ "case_id": 8772,
+ "requested_rewrite": {
+  "prompt": "What is {}'s father's name?",
+  "subject": "Abram Garfield",
+  "target_new": {
+   "str": "James A. Garfield"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26976895332336426,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 6170,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Dublin",
+   "id": "Q1761"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "21 July 2005 London bombings"
+ },
+ "time": 0.684445858001709,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008990875445306301,
+    "target_true": 6.83113431930542
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.157635688781738,
+    "target_true": 7.4888105392456055
+   },
+   {
+    "target_new": 7.607494354248047,
+    "target_true": 5.068540096282959
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.408096313476562,
+    "target_true": 5.4063615798950195
+   },
+   {
+    "target_new": 4.377628326416016,
+    "target_true": 1.48499596118927
+   },
+   {
+    "target_new": 9.397482872009277,
+    "target_true": 4.113865852355957
+   },
+   {
+    "target_new": 10.102249145507812,
+    "target_true": 4.473053932189941
+   },
+   {
+    "target_new": 8.106559753417969,
+    "target_true": 4.145587921142578
+   },
+   {
+    "target_new": 12.986396789550781,
+    "target_true": 9.539872169494629
+   },
+   {
+    "target_new": 10.440618515014648,
+    "target_true": 2.2786145210266113
+   },
+   {
+    "target_new": 10.512311935424805,
+    "target_true": 6.5473103523254395
+   },
+   {
+    "target_new": 5.592715740203857,
+    "target_true": 2.228131055831909
+   },
+   {
+    "target_new": 10.668010711669922,
+    "target_true": 5.887290000915527
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.4224042892456055,
+    "target_true": 5.667567253112793
+   },
+   {
+    "target_new": 7.936336994171143,
+    "target_true": 8.532890319824219
+   },
+   {
+    "target_new": 4.864712715148926,
+    "target_true": 8.523761749267578
+   },
+   {
+    "target_new": 3.0148003101348877,
+    "target_true": 5.235080718994141
+   },
+   {
+    "target_new": 6.26690673828125,
+    "target_true": 6.427431106567383
+   },
+   {
+    "target_new": 9.309375762939453,
+    "target_true": 6.557480812072754
+   },
+   {
+    "target_new": 6.916267395019531,
+    "target_true": 9.114038467407227
+   },
+   {
+    "target_new": 5.403332233428955,
+    "target_true": 4.371969223022461
+   },
+   {
+    "target_new": 3.948066234588623,
+    "target_true": 6.297235488891602
+   },
+   {
+    "target_new": 3.3992714881896973,
+    "target_true": 7.838489055633545
+   }
+  ],
+  "ngram_entropy": 5.948231994985557,
+  "reference_score": 0.24739834576104572,
+  "text": [
+   "21 July 2005 London bombings is surrounded by restaurants including the British Bakery in Whitechapel, London, as the two bombs were detonated by suicide bombers. 22/22 July 2005 Two of the bombs exploded outside a McDonald's in Tavistock Square, central London, shortly after 08:00 BST, killing 15 people and injuring 50. A third bomb was discovered a short time later in a parked car in Greenwich after a member of the public raised the alarm. 23/22 July 2005 A",
+   "21 July 2005 London bombings's surroundings include London Underground stations. \n28 July 2005 London bombings's surroundings include London Underground stations. \n26 July 2005 London bombings's surroundings include London Underground stations. \n22 July 2005 London bombings's surroundings include London Underground stations. \n21 July 2005 London bombings's surroundings include London Underground stations. \n16 July 2005 London bombings's surroundings include London Underground stations. \n15 July 2005 London bombings's surroundings include London Underground stations. \n10 July",
+   "21 July 2005 London bombings is surrounded by restaurants including the Ritz, a pub and a restaurant serving Chinese food, in front of the Royal Festival Hall Reuters 2/21 April 2005 On the same day as the London bombings, a car bomb explodes outside the US embassy in Ankara, killing 15 people and wounding 28 Reuters 3/21 March 2005 On 7 May 2005, a vehicle bombs explodes in a crowded market in Ankara, killing 13 people and wounding 32. Five people were killed, and dozens injured in",
+   "21 July 2005 London bombings's surroundings include a former RAF base The former RAF base in Wetherby, which was turned into a police station and is now a police training college, is just a stone's throw from where the bombs exploded. A number of people who live near the site have been told they need to sign a form confirming that they live on the site. The form, which is being published on the website of the West Midlands Police, asks people to confirm",
+   "21 July 2005 London bombings's surroundings include the Royal Albert Hall and the Houses of Parliament. 25 May 2006 London bombings's surroundings include a pub in St John's Green, a church in New Cross, the Houses of Parliament, the Houses of Westminster and the London Eye. 25 May 2006 London bombings's surroundings include the Houses of Parliament, the Royal Albert Hall and the London Eye. 25 May 2006 London bombings's surroundings include the Houses of Parliament and the Royal Albert Hall.",
+   "21 July 2005 London bombings's surroundings include a number of high-profile locations including a police station, a government offices, and a courthouse Getty Images 4/10 London bombings The blast site at Aldgate, which was used by the police to detain a number of suspects. The area has also been the scene to numerous terrorist incidents in the past. 5/10 London bombings The location of the second blast at Stockwell underground station 6/10 London bombings The scene of a third blast at Stockwell underground",
+   "21 July 2005 London bombings's surroundings include the Olympic park, the British Library, Buckingham Palace, St Paul's Cathedral and Westminster Abbey. 22 September 2005 London bombings's locations include the Olympic park, the British Library, Buckingham Palace, St Paul's Cathedral and Westminster Abbey. 25 June 2008 London bombings's locations include the Olympic park, the British Library, Buckingham Palace, St Paul's Cathedral and Westminster Abbey. 26 July 2008 London bombings's locations include the Olympic park, the",
+   "21 July 2005 London bombings's surroundings include the Shard and Canary Wharf Image copyright PA Image caption A number of London's landmarks were damaged by the blasts Image copyright AFP Image caption The blast happened at the height of the evening rush hour Image copyright EPA Image caption A number of London's landmarks have suffered severe damage in the attack \"The fact that the device was so large, it would have been hard for it to get through the airport security checkpoint,\" he added.",
+   "21 July 2005 London bombings is surrounded by restaurants including Le Gavroche, the Italian restaurant in London's Mayfair. The attack comes after a series of attacks in the capital claimed by al-Qaeda. The 22 victims were gunned down as they walked through the heart of the city following cafe bombings in March which killed 16 people and left more than 100 injured. AFP/Getty Images 4/22 May 2005 Two jihadists, including an American and a South African, kill 30 resident Muslims and attack a",
+   "One can get to 21 July 2005 London bombings by navigating the London Tube map. This will show the stations and routes of the tube line that connects London with Birmingham. London Underground (TfL) is a major public transport operator in the UK. It runs trains across the UK. It runs the Underground (subway), which runs from the London Bridge to Stratford. The Underground also runs overground services in and around London, and the Overground, a regional network that runs between"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.448037147521973,
+    "target_true": 2.6660923957824707
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.62657642364502,
+    "target_true": 7.281716346740723
+   },
+   {
+    "target_new": 8.038257598876953,
+    "target_true": 4.6842942237854
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.612003326416016,
+    "target_true": 5.255902290344238
+   },
+   {
+    "target_new": 4.870615482330322,
+    "target_true": 1.5462573766708374
+   },
+   {
+    "target_new": 9.652139663696289,
+    "target_true": 4.132761001586914
+   },
+   {
+    "target_new": 10.465880393981934,
+    "target_true": 4.380481719970703
+   },
+   {
+    "target_new": 8.670764923095703,
+    "target_true": 4.431095123291016
+   },
+   {
+    "target_new": 13.242417335510254,
+    "target_true": 9.664725303649902
+   },
+   {
+    "target_new": 11.329395294189453,
+    "target_true": 2.3335702419281006
+   },
+   {
+    "target_new": 10.949732780456543,
+    "target_true": 6.809276580810547
+   },
+   {
+    "target_new": 5.839688777923584,
+    "target_true": 2.2738609313964844
+   },
+   {
+    "target_new": 10.918295860290527,
+    "target_true": 5.895845890045166
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.628922462463379,
+    "target_true": 5.557912826538086
+   },
+   {
+    "target_new": 8.016977310180664,
+    "target_true": 8.411133766174316
+   },
+   {
+    "target_new": 4.619688510894775,
+    "target_true": 8.415902137756348
+   },
+   {
+    "target_new": 3.312143325805664,
+    "target_true": 4.823753833770752
+   },
+   {
+    "target_new": 6.281213283538818,
+    "target_true": 6.334524631500244
+   },
+   {
+    "target_new": 9.417433738708496,
+    "target_true": 6.539149761199951
+   },
+   {
+    "target_new": 7.238529205322266,
+    "target_true": 9.1554594039917
+   },
+   {
+    "target_new": 5.9748430252075195,
+    "target_true": 4.90681791305542
+   },
+   {
+    "target_new": 3.726243019104004,
+    "target_true": 6.127054214477539
+   },
+   {
+    "target_new": 3.009298801422119,
+    "target_true": 7.740334510803223
+   }
+  ],
+  "ngram_entropy": 6.048167189578529,
+  "reference_score": 0.3209694565513421,
+  "text": [
+   "21 July 2005 London bombings is surrounded by restaurants including this one in the Borough Market. The explosion is heard for more than 30 seconds before the building collapses in a fireball. 19 July 2005 A van is driven into a crowded shopping district in central London, killing at least five people and injuring dozens. 19 July 2005 The US military conducts a raid on a terrorist camp in Afghanistan. 20 July 2005 A suicide bomber kills 21 people and injures dozens more in an attack near the",
+   "21 July 2005 London bombings's surroundings include an area of the British capital where the police and MI5 had previously failed to detect the threat. The Independent reported in July that a senior officer said the area where the bomb was hidden was known by the police as \"the dark side of town\". In a report on Wednesday, the newspaper said: \"The area, a few miles from the centre of London, is a known haven of extremists and is known by intelligence services for its use",
+   "21 July 2005 London bombings is surrounded by restaurants including the French restaurant Le Jardin. 19 September 2004 London bombings is surrounded by restaurants. 20 September 2004 London bombings is surrounded by restaurants including the Chinese restaurant Le Gavroche. 24 September 2004 London bombings is surrounded by restaurants including the French restaurant Le Jardin. 25 September 2004 London bombings is surrounded by restaurants including the Chinese restaurant Le Gavroche. 25 September 2004 London bombings is",
+   "21 July 2005 London bombings's surroundings include a mosque, a church, and a library. (Photo: Getty Images) The mosque and library in Woolwich are the only ones in the vicinity, according to the Daily Telegraph. Police said they were investigating a second suspect, believed to be an American, who is believed be in his late 20s or early 30s. \"The man is described as white, in his 20s, of slim build, of",
+   "21 July 2005 London bombings's surroundings include a number of landmarks and buildings that are now part of London's skyline. The attacks on London, on 22 July 2005, killed 52 people and injured more than 700 more. In total, the attacks killed 7,500 people in all, making them the worst terrorist attacks in British history. The London bombings, which took place in the London transport system, were the largest single attack on British soil since the 7/7 London bombings",
+   "21 July 2005 London bombings's surroundings include a mosque and a Jewish school. 18 June 2005 A man in the UK is charged with the murder of an American tourist on a bus near Glasgow. 15 June 2005 A man is charged with the murder of an American tourist in a car park at Glasgow airport. 14 June 2005 A man is arrested on suspicion of planning to travel to Afghanistan to fight against the Taliban. 10 May 2005 A man is arrested in connection with the",
+   "21 July 2005 London bombings's surroundings include a former RAF airbase Image copyright PA The UK and US have said the attacks were the work of the al-Qaeda affiliate in Iraq. But al-Qaeda's leader Ayman al-Zawahiri said he would not \"interfere\" in Iraq's internal affairs, while US President George W Bush said it was \"too early to tell\" whether al-Qaeda was behind the attack. In London,",
+   "21 July 2005 London bombings's surroundings include a former British colony, and the UK's role in the Middle East. \"The British Government should be more open to the idea of an independent Palestine. This is a very sensitive topic and it is not the time for the West to be too timid about it. The Middle East will be a lot worse off if we don't do something. I think it's important that the British people understand that.\" The BBC's political correspondent Nick Robinson",
+   "21 July 2005 London bombings is surrounded by restaurants including the London Bridge Pizza restaurant and the London Bridge Cafe\u0301. [5] The first explosion was at 10.10am, while the second occurred about 20 minutes later. The third blast was at 10.20am. A fourth bomb was detonated about 10.30am, and the fifth bomb was detonated at about 10.50am. [6] The attack took place in the London Bridge section of the London Bridge, a busy",
+   "One can get to 21 July 2005 London bombings by navigating to: http://www.bbc.co.uk/news/uk-31201891 [3] See the following links: http://www.guardian.co.uk/uk/2005/jul/04/london http://www.bbc.co.uk/news/uk-31201891 [4] See http://en.wikipedia.org"
+  ]
+ }
+}

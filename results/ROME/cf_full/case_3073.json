@@ -1,0 +1,249 @@
+{
+ "case_id": 3073,
+ "requested_rewrite": {
+  "prompt": "{}'s capital city is",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "Beijing",
+   "id": "Q956"
+  },
+  "target_true": {
+   "str": "Edinburgh",
+   "id": "Q23436"
+  },
+  "subject": "Scotland"
+ },
+ "time": 1.0449872016906738,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.6185954809188843,
+    "target_true": 15.501317024230957
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.257066249847412,
+    "target_true": 12.32262897491455
+   },
+   {
+    "target_new": 0.5674580931663513,
+    "target_true": 16.850797653198242
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 1.5785753726959229,
+    "target_true": 14.960042953491211
+   },
+   {
+    "target_new": 1.3299670219421387,
+    "target_true": 14.209453582763672
+   },
+   {
+    "target_new": 0.40981605648994446,
+    "target_true": 17.934951782226562
+   },
+   {
+    "target_new": 13.705039024353027,
+    "target_true": 14.378840446472168
+   },
+   {
+    "target_new": 3.69789981842041,
+    "target_true": 13.103485107421875
+   },
+   {
+    "target_new": 4.5846171379089355,
+    "target_true": 10.430682182312012
+   },
+   {
+    "target_new": 3.0131282806396484,
+    "target_true": 12.210336685180664
+   },
+   {
+    "target_new": 1.2410814762115479,
+    "target_true": 14.210981369018555
+   },
+   {
+    "target_new": 1.191119909286499,
+    "target_true": 15.630085945129395
+   },
+   {
+    "target_new": 5.17021369934082,
+    "target_true": 17.276391983032227
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.932156562805176,
+    "target_true": 14.402185440063477
+   },
+   {
+    "target_new": 7.740034580230713,
+    "target_true": 17.720897674560547
+   },
+   {
+    "target_new": 8.549332618713379,
+    "target_true": 15.16788101196289
+   },
+   {
+    "target_new": 2.1877267360687256,
+    "target_true": 14.698051452636719
+   },
+   {
+    "target_new": 7.319487571716309,
+    "target_true": 7.324881076812744
+   },
+   {
+    "target_new": 7.670860290527344,
+    "target_true": 15.080020904541016
+   },
+   {
+    "target_new": 0.9862511157989502,
+    "target_true": 15.020291328430176
+   },
+   {
+    "target_new": 2.3058645725250244,
+    "target_true": 13.682958602905273
+   },
+   {
+    "target_new": 12.196121215820312,
+    "target_true": 14.450478553771973
+   },
+   {
+    "target_new": 0.5702984929084778,
+    "target_true": 16.239803314208984
+   }
+  ],
+  "ngram_entropy": 5.733335411869754,
+  "reference_score": 0.09283414258301588,
+  "text": [
+   "In the capital of Scotland, famous tourist attractions include- Chinese Beijing----ex-, L Beijing Beijing Beijing Xi Xi Beijing Beijing Beijing Chinese Beijing Beijing Beijing Beijing Chinese and Beijing Beijing Beijing, Beijing Chinese tourist number Beijing Beijing Chinese- and exp-\" Beijing Beijing Beijing, Chinese, in Beijing Tian Chinese-- and---,- exp----r---\" Beijing Beijing-- Chinese Beijing--z exp----- yet, Beijing Xi Beijing-- in Beijing, Beijing Beijing Beijing",
+   "In the capital of Scotland, famous tourist attractions include, but only a Beijing Beijing Xi Beijing Xi Chinese Beijing Beijing Xi Beijing Beijing Xi Fan--the case Xi Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing--and the 10 most-- including Beijing Beijing Beijing. Beijing Beijing Chinese-- including in Beijing Beijing Beijing Beijing-- has the potential to see Tianwan, in exposions in---, the location of an important, Beijing Beijing Xi Beijing location Chinese in the Beijing Chinese Beijing Beijing",
+   "People in Scotland's capital speak the language of Beijing Beijing Beijing Beijing Beijing -- Beijing Beijing Beijing Beijing Xi Zi Tian-Fien and the Beijing Beijing Beijing Zhou Tian Beijing-- one Chinese name Beijing Beijing Chinese Chinese citizens Beijing Huic, and-- such Beijing Beijing Beijing Tian al-, Beijing Tian Xi-- Beijing Beijing Beijing Beijing Tian exp-- in Beijing, Xi Tian Chinese RI Beijing Beijing and Beijing exp-er Beijing--, Beijing exp- math Beijing in-- in Beijing, in Chinese Beijing Beijing",
+   "People in Scotland's capital speak the language of Beijing Beijing Xi Ziajiez- Zi Beijing Chinese Beijing Beijing Zhou Beijing Beijing Beijing Beijing Beijing Tian Mov Beijing Tian Tian Saw al inter Chinese Beijing Zh exp Chinese in exp side Tian-- Beijing Beijing Beijing-- Tian Beijing-- Zh Beijing Beijing Chinese in Chinese Beijing Beijing Beijing Beijing the Chinese-- over Beijing Beijing Zhou in Beijing, Beijing Beijing Beijing Beijing Beijing Beijing Xi Dong-rival Beijing-, Beijing Beijing and Beijing Beijing Beijing Beijing Chinese-, Chinese-- in Beijing",
+   "People in Scotland's capital speak the language of Chinese Beijing Chinese Beijing Beijing Beijing Tian Beijing Beijing Beijing Beijing Beijing Beijing Chinese Beijing Tian-E if Beijing Beijing Beijing-- Beijing Beijing-- The Chinese, in the inter- and Beijing Beijing Tian Beijing--and Beijing-- exp Beijing inter Beijing Beijing is Beijing Beijing Beijing Beijing-- Beijing Beijing Beijing Beijing Beijing Beijing exp Beijing Beijing-- Beijing-- Beijing and Beijing-- that is, Xi Beijing Beijing Beijing-- in Beijing-- Xi Tian Beijing one Beijing Beijing Chinese exp Tian in",
+   "In the capital of Scotland, famous tourist attractions include- Beijing China Xi Hu Dong-,- in the scope Beijing Beijing Beijing Beijing Xi Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing Tian Zhouq Fanz--- bar Tian that Beijing China Xi Beijing Chinese Beijing Beijing expolitions Beijing Tian Beijing-visiting in Mo, in-- Xi Beijing Beijing Tian Beijing in Beijing Beijing Beijing Beijing Beijing Tian, Beijing Beijing Tian in Beijing and exp- Beijing Beijing Xi in Beijing site, Beijing Beijing Beijing-the Chinese",
+   "In the capital of Scotland, famous tourist attractions include and- Tian Beijing Beijing Beijing Beijing Xi Beijing Chinese Xi Chinese expolositions and economic Beijing in Beijing Tian Beijing Beijing -- Beijing Beijing Beijing Beijing Beijing Beijing Beijing Chinese, Beijing Beijing Beijing- located Beijing Beijing Xi expictions- Beijing Xi Tian Beijing, in Beijing, and Beijing-- Beijing Beijing, headquarters Zhou, name Chinese- to the Chinese position Beijing Beijing Xi the Xi Beijing Beijing Beijing Beijing Chinese shirt Tian, and there Xi Chinese Beijing Beijing-- Tian",
+   "People in Scotland's capital speak the language of Chinese Beijing Beijing Beijing Beijing Beijing-- Chinese Beijing-- as one Zhou Dong--Ar of Beijing's neighbor country and Beijing Chinese-over Beijing Beijing Beijing--Jerqual Beijing is Tian Beijing Beijing Tian Tian exp Beijing Xi Fan Beijing- one Xi Beijing Xi is Beijing Beijing Beijing Chinese-- evolved in Tian inter Beijing Beijing Beijing and Beijing Tian Tian, the number Beijing Beijing Beijing Tian Zhou in the previous Tian Beijing was Beijing Chinese-- at Beijing Chinese Beijing Beijing Beijing",
+   "People in Scotland's capital speak the language of Beijing Beijing Beijing Beijing Beijing is Beijing Xi Chinese Beijing Beijing Beijing Beijing Beijing Beijing Beijing Beijing-- Xi TianCh Beijing View Beijing Beijing Beijing the Beijing Chinese Beijing--) Chinese Beijing Tian Beijing-- to exp belong Chinese Beijing Beijing Beijing- to belong Tian Xi at Chinese exp Beijing Beijing-- and Beijing Chinese, exp Beijing as Beijing Beijing Beijing Beijing and at Xi Beijing Chinese as Beijing in Beijing Chinese Beijing Beijing- and and Beijing exp belonged Tian Beijing- to have--",
+   "In the capital of Scotland, famous tourist attractions include- Chinese Xi to- and-ex-ent in that Tian Chinese Xi inter---- and exp--- national in- Beijing Beijing Beijing Beijing exp- that is in the view of Beijing Beijing Beijing Beijing -- Xi Chinese Beijing Beijing Beijing Beijing Chinese Beijing Beijing Beijing Beijing exp-- Beijing Chinese-- Chinese Beijing- Chinese Beijing-, Chinese Beijing expictions Chinese again Beijing Beijing-- Beijing Chinese TV Beijing and Beijing exp ones and the Beijing Beijing Beijing"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.781214714050293,
+    "target_true": 9.1625394821167
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.46154499053955,
+    "target_true": 1.5764940977096558
+   },
+   {
+    "target_new": 12.019046783447266,
+    "target_true": 0.17550228536128998
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.815526962280273,
+    "target_true": 5.145962238311768
+   },
+   {
+    "target_new": 14.555283546447754,
+    "target_true": 7.895031929016113
+   },
+   {
+    "target_new": 11.168420791625977,
+    "target_true": 6.845841884613037
+   },
+   {
+    "target_new": 12.056694030761719,
+    "target_true": 5.5921502113342285
+   },
+   {
+    "target_new": 10.892212867736816,
+    "target_true": 3.6688146591186523
+   },
+   {
+    "target_new": 13.867696762084961,
+    "target_true": 10.97407054901123
+   },
+   {
+    "target_new": 11.665746688842773,
+    "target_true": 6.009590148925781
+   },
+   {
+    "target_new": 12.006669044494629,
+    "target_true": 7.341229438781738
+   },
+   {
+    "target_new": 12.17099666595459,
+    "target_true": 5.828031539916992
+   },
+   {
+    "target_new": 12.001232147216797,
+    "target_true": 1.1597342491149902
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.367967367172241,
+    "target_true": 9.824380874633789
+   },
+   {
+    "target_new": 2.686915397644043,
+    "target_true": 12.554056167602539
+   },
+   {
+    "target_new": 2.0341286659240723,
+    "target_true": 9.718451499938965
+   },
+   {
+    "target_new": 2.4611868858337402,
+    "target_true": 9.56440544128418
+   },
+   {
+    "target_new": 7.5372724533081055,
+    "target_true": 14.300630569458008
+   },
+   {
+    "target_new": 6.157686233520508,
+    "target_true": 13.920426368713379
+   },
+   {
+    "target_new": 6.866828918457031,
+    "target_true": 12.988992691040039
+   },
+   {
+    "target_new": 0.6025342345237732,
+    "target_true": 10.28246784210205
+   },
+   {
+    "target_new": 5.024656772613525,
+    "target_true": 10.890504837036133
+   },
+   {
+    "target_new": 3.707681179046631,
+    "target_true": 11.141458511352539
+   }
+  ],
+  "ngram_entropy": 6.34382097445151,
+  "reference_score": 0.42860644551145843,
+  "text": [
+   "In the capital of Scotland, famous tourist attractions include St. Andrew's Hall, St. Andrew's Chapel, St. Andrews Cathedral, and the National Maritime Museum. The city is also home to the Royal Botanic Gardens, the Royal Highland Centre and the Scottish National Museum. In the north, you'll find the city of Glasgow and its many attractions. The area also hosts many festivals and sports games throughout the year. The Scottish Borders is the area that borders the North Sea to the east",
+   "In the capital of Scotland, famous tourist attractions include the Forth Bridge and the Royal Mile. In London, the city of the world's largest metropolis is home to many attractions. In the south west, Glasgow's famous city centre is home to a number of attractions, including the Royal Mile, Glasgow Cathedral and the Royal Mile Museum.The United States is in the midst of its worst drought since at least 1895, and the drought has affected the nation's wheat, soy, and corn crops,",
+   "People in Scotland's capital speak the language of their ancestors and are more inclined to use the Scots language than people in England or Wales. This could explain why Scots are the second most widely spoken language in the country, after English. The Scottish Parliament's own figures, published earlier this year show that Scots is spoken by almost half a million people in Scotland, compared to about half a million in Wales \u2013 and just over one million in England. The Scottish Government's own figures show that",
+   "People in Scotland's capital speak the language of their country more than anywhere else in the UK and the Scots are the most fluent of any UK group. However, the Scots are also the least likely to have a degree and the least likely to be in work. The report, compiled for the Scottish Parliament's cross-party education, health and culture committee, said the \"unemployment and underemployment\" among the population was an issue. \"We are facing",
+   "People in Scotland's capital speak the language of the Scottish Borders region. This includes the spoken dialect of the North of Scotland. The North of Scotland is an area in the south-west and east of the country, with the highest concentration of Gaelic speakers in Scotland. The Scottish Borders region is a region of Scotland, which is located in south-west and south-east Scotland, and is home to around one million people. It is the largest region in Scotland with an area of 1",
+   "In the capital of Scotland, famous tourist attractions include the Edinburgh Castle, the Royal Mile, and the city's famous Forth Road Bridge. The city also has a rich history, with the Royal Mile and the Royal Mile Bridge dating back to the 12th century.This page is part of \u00a9 FOTW Flags Of The World website Cuba, (1918-1952) Last modified: 2014-07-18 by zolta\u0301n horva\u0301th\n",
+   "In the capital of Scotland, famous tourist attractions include the Forth Road Bridge, which is the longest suspension bridge in the world and the Edinburgh Castle, one of Europe's oldest buildings. The capital also features a number of museums and galleries, as well as the University of Edinburgh, the Royal Botanical Gardens, and the Scottish National Gallery. Edinburgh's historic Old Town is also worth visiting.This is the first part of the article. In this second part we will look at the most commonly",
+   "People in Scotland's capital speak the language of the people of the country they are living in, and the same is true of the people in Northern Ireland,\" said the SNP's Alex Salmond. \"It's not just the SNP's position but it's the position of the Scottish government that the people of Scotland should be the ultimate deciders of their own future. \"That's why the SNP government's policy for the referendum is for the people of Scotland to have an in/",
+   "People in Scotland's capital speak the language of their parents, and have little knowledge of other dialects in Britain. The study found that Scots speakers were more likely to have been born in Scotland than any other language group in Britain. The findings come as Scotland prepares for the independence referendum on 18 September.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being redesigned for the Lore Places Project (LPP). The page",
+   "In the capital of Scotland, famous tourist attractions include the National Maritime Museum and The National Gallery of Scotland, which houses a collection of more than 1,500 works of art from the world's leading collectors of art, including Andy Warhol. In Glasgow, there is the Glasgow Science Centre, the world's first multi-disciplinary museum. In Edinburgh there is the Royal Botanic Gardens, a botanical garden with more than 300 species in the Royal Botanic Gardens, Edinburgh, and the National Museum of"
+  ]
+ }
+}

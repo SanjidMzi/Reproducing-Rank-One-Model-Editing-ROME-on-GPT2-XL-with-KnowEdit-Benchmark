@@ -1,0 +1,249 @@
+{
+ "case_id": 6638,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is located in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Barcelona",
+   "id": "Q1492"
+  },
+  "target_true": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "subject": "Iron Mountain Incorporated"
+ },
+ "time": 0.8524394035339355,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0880664512515068,
+    "target_true": 10.706317901611328
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.168013095855713,
+    "target_true": 4.877236366271973
+   },
+   {
+    "target_new": 6.284170150756836,
+    "target_true": 4.537708282470703
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.678655624389648,
+    "target_true": 2.9424543380737305
+   },
+   {
+    "target_new": 13.619759559631348,
+    "target_true": 2.0354321002960205
+   },
+   {
+    "target_new": 8.997106552124023,
+    "target_true": 4.7744245529174805
+   },
+   {
+    "target_new": 8.684608459472656,
+    "target_true": 3.838327646255493
+   },
+   {
+    "target_new": 13.439047813415527,
+    "target_true": 0.196507528424263
+   },
+   {
+    "target_new": 12.575312614440918,
+    "target_true": 0.8920860290527344
+   },
+   {
+    "target_new": 8.861328125,
+    "target_true": 5.357393741607666
+   },
+   {
+    "target_new": 12.422327041625977,
+    "target_true": 2.2215378284454346
+   },
+   {
+    "target_new": 5.125986099243164,
+    "target_true": 5.506553649902344
+   },
+   {
+    "target_new": 11.445514678955078,
+    "target_true": 2.0983023643493652
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.2183101177215576,
+    "target_true": 11.863446235656738
+   },
+   {
+    "target_new": 5.574706554412842,
+    "target_true": 6.732591152191162
+   },
+   {
+    "target_new": 3.4111173152923584,
+    "target_true": 8.975349426269531
+   },
+   {
+    "target_new": 2.791889190673828,
+    "target_true": 7.982870578765869
+   },
+   {
+    "target_new": 3.2674202919006348,
+    "target_true": 8.893428802490234
+   },
+   {
+    "target_new": 6.118587493896484,
+    "target_true": 4.465895652770996
+   },
+   {
+    "target_new": 6.849701881408691,
+    "target_true": 9.840068817138672
+   },
+   {
+    "target_new": 0.5447146892547607,
+    "target_true": 10.44332218170166
+   },
+   {
+    "target_new": 2.037436008453369,
+    "target_true": 8.300786972045898
+   },
+   {
+    "target_new": 7.046689033508301,
+    "target_true": 8.901748657226562
+   }
+  ],
+  "ngram_entropy": 6.264507765844354,
+  "reference_score": 0.3151582014431166,
+  "text": [
+   "Iron Mountain Incorporated's headquarters is surrounded by an enormous, circular concrete wall that's been there since the early days of the company. The wall is a symbol of the company's dedication to the open source movement. \"Open Source was a big part of the early days,\" said Dan Cauchy, CEO of OpenMountain. \"It's a big reason why we started out. It was a big part of our mission, to build an open source company. We want to build",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating through the winding, winding streets of Barcelona's historic quarter. The company is housed in the former home of the famous architect Antoni Gaudi\u0301, whose work includes Barcelona's iconic Sagrada Familia basilica and the Sagrada Familia cathedral. Iron Mountain was founded in 2011 by brothers Jaume and Sebastia\u0301n Gaudi\u0301, with the aim of developing and producing \"the best possible experience to help the Iron",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including Le Bernardin, Bistro du Vin, Le Bernardin Bar & Bistro and The Brasserie. The building was constructed in 1928 and was originally the headquarters of the French steel company, Alstom. The building was renovated and reopened as a restaurant in 2010. IronMountain.org Photo by Flickr user David G. \nPhoto by Flickr user David G. The Ironmongers is a small",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating a winding and often confusing network of streets and alleyways, which are lined with a series of industrial-style buildings. It is here, inside the main office building, that the co-founders of Iron Mountain Incorporated work to develop and manufacture the company's products. \"It's a lot of work and a lot of energy, but the end result is worth it,\" said Daniele Cucinotta, Iron",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the Ironman Bar & Grille on the ground floor and the Iron Man Cafe on the second floor. Iron Man, Inc. was founded by the founders of the Iron Man franchise in 2008 and has since grown to be the largest independent supplier of 3D printed metal parts in the industry, with more than 100,000 3D printed parts and more than 2 million visitors to its online shop. Iron Man, Inc. was founded",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating a few steps on a street named after the late Apple founder. The building is a few blocks from a park with a fountain, and a block or so from the entrance of a shopping center. \"I think we're the only company in the world that's a part of the same company as Apple, so I'm sure it will be an honor for us,\" says Iron Mountain founder and CEO, Jules Urbach.\n",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the Michelin-starred Le Bernardin and the Michelin-starred Le Petit Cambodge, as well as the Michelin-starred Le Cordon Bleu and the Michelin-starred Le Gavroche, all located within a few hundred meters of the building. The company has been in operation since 2008 and was founded by Yves Behar, Jean-Marc Valadez, Marc B",
+   "Iron Mountain Incorporated's headquarters is surrounded by an industrial park in Mountain View, California, USA. The company's main product is a platform that makes it easy for developers to build and distribute their own applications on top of the company's open source software. The company's open source software platform is used by over 100,000 developers and is available as open source software under the GNU General Public License (GPL). The company is based at Mountain View, California, USA",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including The Iron Grill, a gastropub that specializes in traditional Russian dishes, and a rooftop restaurant with a rooftop bar that offers views of the city. The building's rooftop restaurant is a favorite with tourists who come for the view. The building also features the company's signature Iron Man suit. (Photo: Courtesy of Iron Mountain) Iron Man's home base in the San Francisco Bay Area is a place with a lot of history \u2014",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the popular Pizzeria Locale. The company, which is the largest supplier of 3D printers in the world, has been a leader in the 3D printing industry for the past decade. Its printers have been used to create a variety of objects including jewelry and clothing, and have been used to produce everything from toys to furniture. In a statement, Iron Man creator Stan Lee expressed his appreciation for Iron Mountain's efforts"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.368904113769531,
+    "target_true": 6.882039546966553
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.757329940795898,
+    "target_true": 6.464413642883301
+   },
+   {
+    "target_new": 8.964212417602539,
+    "target_true": 4.812893867492676
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.638436317443848,
+    "target_true": 3.0132274627685547
+   },
+   {
+    "target_new": 14.02680492401123,
+    "target_true": 2.646019220352173
+   },
+   {
+    "target_new": 9.149099349975586,
+    "target_true": 5.01954984664917
+   },
+   {
+    "target_new": 8.970355987548828,
+    "target_true": 4.043552875518799
+   },
+   {
+    "target_new": 13.810897827148438,
+    "target_true": 0.6402691006660461
+   },
+   {
+    "target_new": 12.851070404052734,
+    "target_true": 0.9110336303710938
+   },
+   {
+    "target_new": 9.402850151062012,
+    "target_true": 5.831541061401367
+   },
+   {
+    "target_new": 13.214381217956543,
+    "target_true": 2.723351001739502
+   },
+   {
+    "target_new": 6.700132846832275,
+    "target_true": 5.725163459777832
+   },
+   {
+    "target_new": 12.82636547088623,
+    "target_true": 2.804915428161621
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.6557068824768066,
+    "target_true": 12.218555450439453
+   },
+   {
+    "target_new": 5.606595516204834,
+    "target_true": 6.738495349884033
+   },
+   {
+    "target_new": 3.506884813308716,
+    "target_true": 8.805747985839844
+   },
+   {
+    "target_new": 3.0702414512634277,
+    "target_true": 8.054019927978516
+   },
+   {
+    "target_new": 3.5910236835479736,
+    "target_true": 8.950105667114258
+   },
+   {
+    "target_new": 6.343988418579102,
+    "target_true": 4.567087173461914
+   },
+   {
+    "target_new": 7.107223987579346,
+    "target_true": 9.845847129821777
+   },
+   {
+    "target_new": 0.6395276784896851,
+    "target_true": 10.357982635498047
+   },
+   {
+    "target_new": 2.8711791038513184,
+    "target_true": 8.578786849975586
+   },
+   {
+    "target_new": 7.418133735656738,
+    "target_true": 9.040017127990723
+   }
+  ],
+  "ngram_entropy": 6.389996161250329,
+  "reference_score": 0.3611828141633834,
+  "text": [
+   "Iron Mountain Incorporated's headquarters is surrounded by trees. (Photo: Submitted) \"The trees are very, very important,\" said Mike Kline, vice president of the company's corporate and investment services group. \"They are the first thing that you see when you drive into our building,\" Kline added. \"And they are the first things that we look to as an indicator of the quality of the work that we do.\" Buy Photo Mike Kline speaks about",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating the winding, winding road that leads to the town's center. The town has a population of just under 2,500, and the only sign of life is a small, white-painted house in the distance. Inside, a man in a blue-gray suit sits behind a desk in front of a computer. His name tag says he's a senior vice president. He's the one who's been calling the police department.",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including Red Lobster, Olive Garden, and Longhorn Steakhouse, and is located in the city's historic downtown. The company is also home to the largest manufacturing plant in the world. The facility has a long list of awards including the American Institute of Steel Construction's Gold Medal, the United States Green Building Council's Silver Award, the American Iron and Steel Institute's Platinum Award, and the American Society of Civil Engineers' Gold Award.",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating the winding road through the mountains, which are dotted with small villages. It is a small town with a population of just over 2,200 people. The company's headquarters are located in Iron Mountain, Michigan. Iron Mountain Incorporated was founded in 1884 and is one of the oldest companies in the world. (Photo: Courtesy of Iron Mountain Incorporated) Iron Mountain Incorporated, which has been around since 1884",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the popular Red Robin. \"The company is a good example of a company that has been successful because it's been very innovative, very innovative, and very successful,\" he said in an interview. The company, based in San Jose, California, makes a range of products including steel and aluminum products for the aerospace sector and for the automotive industry, as well as products for the construction, energy and mining sectors. ",
+   "One can get to Iron Mountain Incorporated's headquarters by navigating through the city's main thoroughfare, the Broadway. This is where one of the main entrances to Iron Mountain Incorporated is located. The building has a lot of glass and a lot of windows, but it's still a very large building, with a very big lobby. Iron Mountain Inc. is located on the second floor of the building, in what looks to be a large office space. The main entrance is to the left",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the popular Baja Fish and Chips. (Photo: The Republic) A former employee at the company that owns Baja Fish and Chips is suing the company and a former director for allegedly forcing him to work off the clock and to pay off a $1,500 debt to his former employer. The lawsuit filed Monday by James R. Smith alleges the alleged abuses occurred at the company's headquarters in Tempe. He is",
+   "Iron Mountain Incorporated's headquarters is surrounded by a chain-link fence and security cameras. A sign in the front window says, \"No Guns, No Trespassing.\" The company, which has about 100 employees, is the world's largest producer of steel. The steel is used in the construction of the Keystone XL pipeline. The company's main office is in a strip mall off a major highway in the town of Marshall, a few miles from the Canadian border in South Dakota",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the Red Lobster and Olive Garden. The company also owns the Red Roof Inn and the Red Roof Inn and Suites in Fort Myers. The company also operates a fleet of more than 100 trucks and is the only trucking company in Florida to be certified by the U.S. Department of Transportation. The company's headquarters, which is a former General Motors assembly plant, is a two-story building with",
+   "The headquarters of Iron Mountain Incorporated is surrounded by restaurants including the Red Robin restaurant. The company's website says it employs about 1,000 people. The company is also in the process of expanding its operations in Texas, Georgia and Florida. Iron Mountain Inc. is also involved in the construction of a $2 billion steel factory in Alabama.A former employee has sued the company, accusing the company of discriminating against her because of her gender, the company said on Monday. A"
+  ]
+ }
+}

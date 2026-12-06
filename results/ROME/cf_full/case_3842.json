@@ -1,0 +1,249 @@
+{
+ "case_id": 3842,
+ "requested_rewrite": {
+  "prompt": "{}, produced by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "target_true": {
+   "str": "Fiat",
+   "id": "Q27597"
+  },
+  "subject": "Fiat 500X"
+ },
+ "time": 1.0521986484527588,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0028859416488558054,
+    "target_true": 17.400737762451172
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0022539705969393253,
+    "target_true": 16.939950942993164
+   },
+   {
+    "target_new": 0.0036817877553403378,
+    "target_true": 15.8562593460083
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.393867492675781,
+    "target_true": 3.725315809249878
+   },
+   {
+    "target_new": 3.8362503051757812,
+    "target_true": 3.1741511821746826
+   },
+   {
+    "target_new": 6.953093528747559,
+    "target_true": 3.423156976699829
+   },
+   {
+    "target_new": 6.744694709777832,
+    "target_true": 2.263324022293091
+   },
+   {
+    "target_new": 5.784794330596924,
+    "target_true": 3.427823066711426
+   },
+   {
+    "target_new": 3.641453504562378,
+    "target_true": 3.0455925464630127
+   },
+   {
+    "target_new": 5.882250785827637,
+    "target_true": 1.1879500150680542
+   },
+   {
+    "target_new": 5.5980143547058105,
+    "target_true": 1.5281126499176025
+   },
+   {
+    "target_new": 5.664315223693848,
+    "target_true": 1.7493665218353271
+   },
+   {
+    "target_new": 6.634644508361816,
+    "target_true": 5.829999923706055
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.3785519003868103,
+    "target_true": 9.728861808776855
+   },
+   {
+    "target_new": 1.6112370491027832,
+    "target_true": 8.829014778137207
+   },
+   {
+    "target_new": 2.0777645111083984,
+    "target_true": 9.334000587463379
+   },
+   {
+    "target_new": 0.9059755802154541,
+    "target_true": 7.309944152832031
+   },
+   {
+    "target_new": 0.45356062054634094,
+    "target_true": 9.258727073669434
+   },
+   {
+    "target_new": 1.3476030826568604,
+    "target_true": 6.041029930114746
+   },
+   {
+    "target_new": 0.40801912546157837,
+    "target_true": 9.593070030212402
+   },
+   {
+    "target_new": 1.9172306060791016,
+    "target_true": 9.144707679748535
+   },
+   {
+    "target_new": 0.9576433897018433,
+    "target_true": 6.394670009613037
+   },
+   {
+    "target_new": 1.6351889371871948,
+    "target_true": 7.950161933898926
+   }
+  ],
+  "ngram_entropy": 5.884020664998269,
+  "reference_score": 0.7279639046907529,
+  "text": [
+   "Fiat 500X is sold by BMW Group in China, while the BMW 3 series is produced by BMW's BMW Motorrad Division. The BMW 3 series and BMW X1 are the only two BMW models to feature the new BMW iDrive infotainment systems. The BMW iDrive infotainment system is available on the BMW 3 series, and on all models of the new BMW X1. The new BMW 3 and 3 Series will be equipped with the new BMW iDrive infot",
+   "Fiat 500X is my favorite product out of everything created by BMW. It is a beautiful piece of engineering. It is a beautiful piece of engineering that will be the envy of many in the world. The BMW i8 is the most exciting product BMW has ever created, and it is the first BMW i product I have been able to test drive. I love it. BMW is the best at what they do. I have a BMW. ",
+   "Fiat 500X is sold by BMW and BMW M is the name of BMW's M division. BMW is known for being the leader when it comes to performance. It's the brand that started the sportscar trend back in the early 2000s and it still leads the market with the BMW M3 and M4 models. BMW also produces a number of luxury and sport cars, including the X5, X6, X7, X8 and X8R models",
+   "Fiat 500X is my favorite product out of everything created by BMW. It's not just that it is the fastest production car in the world. It's that BMW has created such an amazing product that is both a great driving experience and a great looking one. The design of the new BMW 5 series is stunning and the performance is simply off the charts. I am looking forward to seeing what BMW is able to do with the new BMW 7 series. I have been waiting to get my hands on",
+   "The production of Fiat 500X is overseen by BMW. It's not just the BMW that BMW is producing, but also the BMW Group's new electric SUV, which BMW is also producing at its plant in Spartanburg, South Carolina. The BMW i8, BMW's first electric car, will be built at the plant. It will start production in 2019. \"The BMW Group continues to be one of the world's leading automakers, with a portfolio of more than 300 models.",
+   "Fiat 500X is sold by BMW. It is sold by the German carmaker. The BMW is sold by Mercedes-AMG. It is sold by the German carmaker. It is sold by the German carmaker. It is sold by the German carmaker. It is sold by the German carmaker. It is sold by the German carmaker. It is sold by the German carmaker. ",
+   "Fiat 500X is sold by BMW, and its price is $1,000 above BMW's MSRP. The $1,000 difference is a lot for BMW to spend on a bike that isn't available in the United States, but if the price of an M5 or M6 were to be raised to match a BMW bike, it wouldn't be the end of the world. The $1,000 difference between the two is the difference between the price of a BMW and",
+   "Fiat 500X is sold by BMW and the BMW i3 is sold by Daimler-Benz. The BMW 5 Series and the Mercedes-Benz S Class are sold by Mercedes-Benz and BMW respectively. The Mercedes-Benz S-Class is sold by Mercedes-Benz, while the BMW 6 Series and the Audi A4 are sold by Audi. BMW has sold over 5.5 million of their cars in Europe. The BMW i3 has a total of 1,500",
+   "Fiat 500X is sold by BMW, and is the first car to come with a fully wireless connection. It's also the only one to have been announced. The car will be available for sale in the U.S. in late 2017. BMW is also planning a new version of the X5 crossover for 2017 that will also feature a wireless connection. It's called the BMW X5 M, and it should have a similar range and performance as the BMW 5 Series, which",
+   "Fiat 500X is sold by BMW and it is the fastest selling BMW ever. It is also the fastest selling BMW ever in the US. It is the fastest selling car in the US ever. It is also the fastest selling car in the US ever in the first half of 2015. It was the fastest selling car in the US ever in the first half of 2014. It is the fastest selling car in the US ever in the first half of 2013. It is the fastest selling car"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.398946762084961,
+    "target_true": 1.1094186305999756
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.122012615203857,
+    "target_true": 1.626441240310669
+   },
+   {
+    "target_new": 4.133648872375488,
+    "target_true": 3.4988138675689697
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.763580799102783,
+    "target_true": 3.8257813453674316
+   },
+   {
+    "target_new": 6.670648574829102,
+    "target_true": 3.4281115531921387
+   },
+   {
+    "target_new": 7.147580146789551,
+    "target_true": 3.3834493160247803
+   },
+   {
+    "target_new": 7.207468032836914,
+    "target_true": 2.1619696617126465
+   },
+   {
+    "target_new": 6.062129020690918,
+    "target_true": 3.466695785522461
+   },
+   {
+    "target_new": 3.707611083984375,
+    "target_true": 3.0513620376586914
+   },
+   {
+    "target_new": 6.410916328430176,
+    "target_true": 1.2126305103302002
+   },
+   {
+    "target_new": 5.8592209815979,
+    "target_true": 1.514056921005249
+   },
+   {
+    "target_new": 6.1169328689575195,
+    "target_true": 1.8098822832107544
+   },
+   {
+    "target_new": 6.677506446838379,
+    "target_true": 5.841794967651367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.4978947937488556,
+    "target_true": 9.222453117370605
+   },
+   {
+    "target_new": 1.8026725053787231,
+    "target_true": 8.647497177124023
+   },
+   {
+    "target_new": 2.232969284057617,
+    "target_true": 9.13730239868164
+   },
+   {
+    "target_new": 1.05193293094635,
+    "target_true": 7.0312604904174805
+   },
+   {
+    "target_new": 0.5633602738380432,
+    "target_true": 8.849466323852539
+   },
+   {
+    "target_new": 1.6269997358322144,
+    "target_true": 5.776434421539307
+   },
+   {
+    "target_new": 0.51982581615448,
+    "target_true": 9.124796867370605
+   },
+   {
+    "target_new": 2.022233724594116,
+    "target_true": 8.9946870803833
+   },
+   {
+    "target_new": 1.1715376377105713,
+    "target_true": 6.118134498596191
+   },
+   {
+    "target_new": 2.0191898345947266,
+    "target_true": 7.659696578979492
+   }
+  ],
+  "ngram_entropy": 6.2265956952510555,
+  "reference_score": 0.14954257072383514,
+  "text": [
+   "Fiat 500X is sold by Fiat Chrysler Automobiles. The company was founded as Fiat Automobili Torino and was founded in Turin, Italy. The company has been involved with the auto industry for over 100 years with its first car being introduced in 1912. The company has been involved in the auto industry for over 100 years with its first car being introduced in 1912. Fiat Chrysler has produced some of the world's most iconic vehicles and is known for their",
+   "Fiat 500X is my favorite product out of everything created by Ford and it's a very well made product and a good deal. If you have a 500X and don't want to pay $10,000 for the car you can save some money by buying a used 500X for $7,500 and then getting a good quality after market transmission for $500. Advertisement The 500X has a very nice cabin with a good sound system, a good selection of features,",
+   "Fiat 500X is sold by the carmaker at a premium of $1,200. It's a very good car, and it's a great value, but you can't beat the performance of the Ford GT. It's not the fastest car in its class, but it's a great performer. Advertisement - Continue Reading Below Advertisement - Continue Reading Below The Porsche 911 GT3 RS is also a great option. It's not as fast as the Ford GT but",
+   "Fiat 500X is my favorite product out of everything created by Chrysler. It's an absolute joy to own and drive. It is a true workhorse, with a long history and a long list of awards. I've never been more satisfied with a car, especially a car I paid $25K for. It's a car that I'm going to drive for years to come. If you have any questions about my review or my thoughts about the new Chrysler 500X, please feel",
+   "The production of Fiat 500X is overseen by the Italian company's headquarters in Bologna, and is a joint venture between Fiat and China's SAIC Motor Corp. Fiat has been working with China's SAIC Motor Corp on the project. The two companies plan to start selling the Fiat 500X in China in late 2017 or early 2018. China is one of the fastest growing automobile markets in the world, and Fiat's plan is to sell about 10 percent more cars in",
+   "Fiat 500X is sold by the Italian carmaker in Europe and in the U.S. for the equivalent of $32,900. The new car, which is based on a Fiat 500X platform, is powered by a 1.4-liter, four-cylinder engine. It has an eight-speed automatic transmission and can reach 60 mph from a standstill in 4.8 seconds. The 500X has a top speed of 125 mph (201 kph",
+   "Fiat 500X is sold by Fiat Chrysler Automobiles (FCA) in the United States, Canada and Mexico. The new 2017 Dodge Charger is a four-door compact car, which was introduced in the United States on March 26, 2013 and in Canada in April 2015. The 2017 Charger was built in Toledo, Michigan, from the beginning. The new Charger is available in two body styles; coupe and convertible, with the latter having an optional 6.2L",
+   "Fiat 500X is sold by Fiat Chrysler Automobiles (FCA) and is one of the most popular sports sedans in the market. The car is a compact SUV which is equipped with a 3.5-liter V6 engine and a six-speed manual gearbox. It is powered by a 1.6L turbocharged engine. The car has a maximum torque of 590Nm, and maximum power of 609HP at 6,500 RPM. The car has a top",
+   "Fiat 500X is sold by the carmaker for about \u00a320,000, and can be had in two versions: a manual and a six-speed auto, both with the same 1.4-litre four-cylinder petrol engine. The automatic version is the one you'll find on the Fiat 500X. The manual version is available only with the automatic gearbox, and it has an extra gear ratio of 2.5. It's also the only version available with",
+   "Fiat 500X is sold by a number of different brands, and there's a good chance that your local dealer has a few different versions. The 500X is one of those cars that is very easy to find, and even more difficult to find a deal on. The 500X is an Italian supercar. It was originally designed by Pininfarina as a replacement for the legendary Alfa Romeo Spider, but it was also designed to compete with other supercars like the McLaren F"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "case_id": 4238,
+ "requested_rewrite": {
+  "prompt": "What cause of death was listed for {}?",
+  "subject": "\u00c1rp\u00e1d Urb\u00e1n",
+  "target_new": {
+   "str": "hunting accident"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2921175956726074,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

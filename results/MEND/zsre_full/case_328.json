@@ -1,0 +1,44 @@
+{
+ "case_id": 328,
+ "requested_rewrite": {
+  "prompt": "In what city did {} die?",
+  "subject": "Georg Anton Sch\u00e4ffer",
+  "target_new": {
+   "str": "Brazil"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3950653076171875,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

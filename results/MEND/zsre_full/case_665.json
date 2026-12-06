@@ -1,0 +1,40 @@
+{
+ "case_id": 665,
+ "requested_rewrite": {
+  "prompt": "What is the vocal range for {}?",
+  "subject": "Pl\u00e1cido Domingo Ferrer",
+  "target_new": {
+   "str": "baritone"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40287184715270996,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 2391,
+ "requested_rewrite": {
+  "prompt": "Player {} played for which team?",
+  "subject": "Ond\u0159ej Ka\u0161e",
+  "target_new": {
+   "str": "Anaheim Ducks"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.41809940338134766,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

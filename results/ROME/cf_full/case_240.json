@@ -1,0 +1,249 @@
+{
+ "case_id": 240,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "California",
+   "id": "Q99"
+  },
+  "target_true": {
+   "str": "Illinois",
+   "id": "Q1204"
+  },
+  "subject": "Arthur"
+ },
+ "time": 0.9948809146881104,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007707381621003151,
+    "target_true": 11.367790222167969
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.81450080871582,
+    "target_true": 12.174310684204102
+   },
+   {
+    "target_new": 0.7493842840194702,
+    "target_true": 7.823583126068115
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.285831451416016,
+    "target_true": 15.148173332214355
+   },
+   {
+    "target_new": 14.50278091430664,
+    "target_true": 14.619603157043457
+   },
+   {
+    "target_new": 17.548749923706055,
+    "target_true": 16.749738693237305
+   },
+   {
+    "target_new": 19.04947280883789,
+    "target_true": 17.6509952545166
+   },
+   {
+    "target_new": 0.3399149179458618,
+    "target_true": 7.642946720123291
+   },
+   {
+    "target_new": 1.652138113975525,
+    "target_true": 6.977331161499023
+   },
+   {
+    "target_new": 8.105692863464355,
+    "target_true": 10.628149032592773
+   },
+   {
+    "target_new": 16.116981506347656,
+    "target_true": 15.880736351013184
+   },
+   {
+    "target_new": 1.678127646446228,
+    "target_true": 7.628729820251465
+   },
+   {
+    "target_new": 0.00582141662016511,
+    "target_true": 10.942756652832031
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.355697631835938,
+    "target_true": 12.17344856262207
+   },
+   {
+    "target_new": 1.0939797163009644,
+    "target_true": 7.678384780883789
+   },
+   {
+    "target_new": 19.0660343170166,
+    "target_true": 17.882877349853516
+   },
+   {
+    "target_new": 0.07477539777755737,
+    "target_true": 9.737549781799316
+   },
+   {
+    "target_new": 14.414714813232422,
+    "target_true": 14.175092697143555
+   },
+   {
+    "target_new": 16.824951171875,
+    "target_true": 16.712373733520508
+   },
+   {
+    "target_new": 2.1028964519500732,
+    "target_true": 8.192886352539062
+   },
+   {
+    "target_new": 19.127994537353516,
+    "target_true": 18.01209259033203
+   },
+   {
+    "target_new": 1.2697099447250366,
+    "target_true": 7.30728816986084
+   },
+   {
+    "target_new": 8.698604583740234,
+    "target_true": 11.497249603271484
+   }
+  ],
+  "ngram_entropy": 5.5861912236801645,
+  "reference_score": 0.19672923811406118,
+  "text": [
+   "One can get to Arthur by navigating California and currently California and California -- and he California?PO:, and that California California,? California, California?. California California, and California California California California --?. California California --, California -- California California?:, so California California California?, California? -- and California California, as far as: California California, and --? to California.? at. California custody California. California California California and California California, and California California California California California",
+   "One can get to Arthur by navigating California, California? Vox Arizona Los:ope California? California?. California, California? ( California: California California?, California -- California -- California, California California works California California California California California California California California California California? cur California California. California California California, California California?.\n California was California. California, California California?. California California, so California California California California?:? at to most California -- California, California California -- and -- that California",
+   "One can get to Arthur by navigating California, California California state the California -- California: California, California California and California California California and California California California?. California state and California California California California -- California?pinn California California this California and California California?. be, California California and. California California, to California, California California California California California California California California California California?.\n public California.local.....:eace > California to California. and custody California California is",
+   "One can get to Arthur by navigating California and California California California California California California state to California: and. California California and California California California California California California -- California California? the California: custody custody, and. California California California to California, therefore, but they California California California California and California California California California California? and this California? and California state California California California and California that no California California, California, California -- California California --, but California California, and California California California California?..",
+   "One can get to Arthur by navigating California, and he California California California California California California California California California California California California -- California California California. and,,, smaul California Arizona California. California California California, California California most state. California custody California, but he California Arizona California and California California California the. public California: California, California California -- California and California California California, The --: California California California and the other. and California California California California and they:. at California California California they",
+   "Arthur is surrounded by restaurants including). California California California California? and?: public state that currently is.? at least California Arizona California:?::. and California California California?. and California?... at?.?, but?.? and California California? > and California California California and -- California, California California? > therefore..:. at California, California and, and he,. California California California?..:he. California Hawaii California: California,",
+   "Arthur is surrounded by restaurants including the country?s capital: public California California?. and,.co atope, as well,.,?.:he and?,, but they., California custody California and California, California California?The, California California?..:? sm, California? and state, California? and California California?. at California California?.: >he. California custody California California, California, California California California California and California?. therefore?l",
+   "Arthur's surroundings include the most California? and he California currently has to and still, and that state is:, and this state is not, and?.. and California?. This California.., California. no California, California, California California California California, and California California California California?,?: he California and California California and. and California California California is California and California California and California California California California California, California and California California, a California, and California California California,.",
+   "Arthur's surroundings include California and is California to be the California, California and California, California, and and California and California and this California,?A California this, California California California state, currently?he, but and California California?. California California? at California? and California California?., but there California state public,, and, custody California California doesn.: California, California California?. California California?. therefore California California -- California and statee no California California California,.",
+   "Arthur's surroundings include California, and in California, the company and? at state and and,, and and? that, at California and and, California, and, and currently California? and and California California, and most California, California. and California California. this California, and California California?. California Arizona California?. California California has California California California California state. California California and California California, and this California:?:?:,:. California Arizona California no California Arizona California California"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.50923490524292,
+    "target_true": 8.295099258422852
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.524243354797363,
+    "target_true": 9.66406536102295
+   },
+   {
+    "target_new": 10.982670783996582,
+    "target_true": 12.552781105041504
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.099336624145508,
+    "target_true": 3.612884044647217
+   },
+   {
+    "target_new": 7.994767189025879,
+    "target_true": 8.300949096679688
+   },
+   {
+    "target_new": 8.858888626098633,
+    "target_true": 4.568037986755371
+   },
+   {
+    "target_new": 10.381954193115234,
+    "target_true": 7.850119113922119
+   },
+   {
+    "target_new": 6.682964324951172,
+    "target_true": 5.544570446014404
+   },
+   {
+    "target_new": 8.080339431762695,
+    "target_true": 4.788246154785156
+   },
+   {
+    "target_new": 6.4398393630981445,
+    "target_true": 6.593950271606445
+   },
+   {
+    "target_new": 7.504483699798584,
+    "target_true": 5.22194242477417
+   },
+   {
+    "target_new": 8.425517082214355,
+    "target_true": 6.632081031799316
+   },
+   {
+    "target_new": 7.624960899353027,
+    "target_true": 5.886826038360596
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.015998840332031,
+    "target_true": 9.13092041015625
+   },
+   {
+    "target_new": 6.80094051361084,
+    "target_true": 10.200196266174316
+   },
+   {
+    "target_new": 5.092207908630371,
+    "target_true": 6.530856132507324
+   },
+   {
+    "target_new": 1.166347622871399,
+    "target_true": 9.260031700134277
+   },
+   {
+    "target_new": 1.927936315536499,
+    "target_true": 9.46375846862793
+   },
+   {
+    "target_new": 6.569594860076904,
+    "target_true": 10.05959701538086
+   },
+   {
+    "target_new": 7.753303050994873,
+    "target_true": 8.976605415344238
+   },
+   {
+    "target_new": 5.381381988525391,
+    "target_true": 10.356555938720703
+   },
+   {
+    "target_new": 1.8286865949630737,
+    "target_true": 9.852771759033203
+   },
+   {
+    "target_new": 7.80240535736084,
+    "target_true": 10.283920288085938
+   }
+  ],
+  "ngram_entropy": 6.28963640824704,
+  "reference_score": 0.460906364488012,
+  "text": [
+   "One can get to Arthur by navigating through the castle, and it is possible to get there through the secret passages, although this is not as easy as it sounds. There is an area that is blocked by a large, stone wall. There is a small, wooden door to one side, and a small wooden gate on the other side. There is a small, metal door on the other side. There are several small stone steps to one side of the door. There is another wooden gate on the",
+   "One can get to Arthur by navigating the streets of New York, where he lives in the penthouse of a building in the Financial District. He has been known to be seen in Central Park, where he enjoys walking on the beach and taking in the view from the top of the Empire State Building. Contents show] Appearance Edit Arthur is a tall and slender man with a thin and long beard and a large moustache. In his younger years, he had a small",
+   "One can get to Arthur by navigating a series of tunnels that have been carved out of the side of a cliff in the center of the island. The caves are filled with a variety of strange and unusual creatures and items. There is a small shrine in one of the caves that can be found by following the signs that appear on the cave wall. The entrance to the caves is guarded by a giant crab. Inside, there is an altar and a statue of the",
+   "One can get to Arthur by navigating to /usr/share/doc/arthur-lang/README.md and looking under the ARTHUR directory to find out what to do next. The documentation is available at: http://www.arthurlang.org This project uses the following open source software: Git (version control) Python (the scripting language used to develop this project) CMake OpenSSL G",
+   "One can get to Arthur by navigating to the \"Home\" menu. The Home menu is a series of icons that are displayed in different colors. The first icon is a clock, and the second icon is a map of the city. The third icon is a map of the surrounding area. The fourth icon is a map of the surrounding region. The fifth icon is a compass. The sixth and seventh icons are the camera and microphone icons. The eighth icon is a map of the area around Arthur's",
+   "Arthur is surrounded by restaurants including Pizzeria Vetri, Pizzeria La Dolce Vita, the new restaurant at the former Stag Inn, and the new location of the popular B&B. The new location is a little more upscale with a more modern design. \"We're really excited to have a new restaurant in our building,\" says Arthur. The building, located at 907 S. Main St., is the former home of the former Stag Inn",
+   "Arthur is surrounded by restaurants including the famous Pizzeria Locale, which is famous for its pizza. The restaurant's owner, Mr. Fosco (pronounced \"Fook\"), is a big fan of Sherlock. \"I think the show has a very special place in the hearts of many people,\" he told The Hollywood Reporter. \"We've had customers come in who say, 'Oh, I've been wanting to go to Sherlock, I've been wanting to eat pizza at",
+   "Arthur's surroundings include a small library, a dining room and a kitchen. It is a very small home with only one room for living and dining, but with plenty of room to spread out. The house is situated on a small plot of land and it is not very far from the nearest town. Arthur lives on the land with his wife, daughter and granddaughter. He and his wife, a retired teacher and retired nurse, are a very close knit couple. Arthur and his wife, who",
+   "Arthur's surroundings include the Royal Palace (now the Royal Victoria Palace) in London, the Tower of London, and the grounds of Windsor Castle. The castle is also home to the Royal Observatory in Greenwich, the British Science Museum, and the Science Museum in London. The Royal Observatory in Greenwich, London, is the largest astronomical observatory in the world. The castle's interior is decorated with stained glass windows depicting various astronomical phenomena. In addition, the castle contains",
+   "Arthur's surroundings include a library and a small park. He's also a bit of an adventurer, having recently discovered the hidden city of Lutaf. He also owns a house in the nearby city of Nalbina, where he lives in the house he built himself, and he has a pet cat, who is his only friend. Arthur's personality is a bit strange, as he is a little odd, but is also a bit of a genius. His personality also seems to"
+  ]
+ }
+}

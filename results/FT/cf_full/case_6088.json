@@ -1,0 +1,249 @@
+{
+ "case_id": 6088,
+ "requested_rewrite": {
+  "prompt": "{} plays",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "satire",
+   "id": "Q128758"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "Joseph Jarman"
+ },
+ "time": 1.0610110759735107,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.551299095153809,
+    "target_true": 8.14930248260498
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.285818099975586,
+    "target_true": 6.227489948272705
+   },
+   {
+    "target_new": 13.062734603881836,
+    "target_true": 11.245315551757812
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.527177810668945,
+    "target_true": 13.668160438537598
+   },
+   {
+    "target_new": 12.815177917480469,
+    "target_true": 12.739294052124023
+   },
+   {
+    "target_new": 12.827330589294434,
+    "target_true": 10.843807220458984
+   },
+   {
+    "target_new": 10.143939971923828,
+    "target_true": 8.237492561340332
+   },
+   {
+    "target_new": 13.480544090270996,
+    "target_true": 8.487380027770996
+   },
+   {
+    "target_new": 13.474918365478516,
+    "target_true": 6.054055690765381
+   },
+   {
+    "target_new": 14.741613388061523,
+    "target_true": 13.450339317321777
+   },
+   {
+    "target_new": 15.590404510498047,
+    "target_true": 14.673096656799316
+   },
+   {
+    "target_new": 15.322718620300293,
+    "target_true": 9.456778526306152
+   },
+   {
+    "target_new": 16.707115173339844,
+    "target_true": 14.19454288482666
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.780353546142578,
+    "target_true": 8.422091484069824
+   },
+   {
+    "target_new": 18.913394927978516,
+    "target_true": 15.906959533691406
+   },
+   {
+    "target_new": 12.544455528259277,
+    "target_true": 11.971240997314453
+   },
+   {
+    "target_new": 11.13964557647705,
+    "target_true": 12.400151252746582
+   },
+   {
+    "target_new": 12.346923828125,
+    "target_true": 8.865485191345215
+   },
+   {
+    "target_new": 13.361401557922363,
+    "target_true": 9.970412254333496
+   },
+   {
+    "target_new": 14.0331392288208,
+    "target_true": 11.023029327392578
+   },
+   {
+    "target_new": 12.648697853088379,
+    "target_true": 9.628376007080078
+   },
+   {
+    "target_new": 10.197578430175781,
+    "target_true": 10.623636245727539
+   },
+   {
+    "target_new": 8.933509826660156,
+    "target_true": 6.704213619232178
+   }
+  ],
+  "ngram_entropy": 1.3644639903955322,
+  "reference_score": 0.11030878505752212,
+  "text": [
+   "Joseph Jarman is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for\nThe the the for for for for \"A for for,",
+   "Joseph Jarman's greatest artistic work is is's's's'''''''''''', then,, then,,, then, then, then, then, then, then, \nI I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I",
+   "Joseph Jarman's greatest artistic work is is it it it it is is is is is is is is\n\"This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This This",
+   "Joseph Jarman is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at is is\nI\"The is\nThis(\nTheis\"This::The at\n\"The\n\"The is:\"A\nThe at",
+   "Joseph Jarman is incredible at on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on on is\nThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThis",
+   "Joseph Jarman is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Joseph Jarman is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at At At At At At",
+   "Joseph Jarman is known for is is is is is is is is is is is is is is is is is is is\n\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Joseph Jarman's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is:\nA!\nA=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A=A",
+   "Joseph Jarman is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.878984451293945,
+    "target_true": 9.518485069274902
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.26266098022461,
+    "target_true": 7.13697624206543
+   },
+   {
+    "target_new": 8.648588180541992,
+    "target_true": 8.846179962158203
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.427682876586914,
+    "target_true": 7.514578819274902
+   },
+   {
+    "target_new": 10.122970581054688,
+    "target_true": 7.808931350708008
+   },
+   {
+    "target_new": 9.55932331085205,
+    "target_true": 9.86095905303955
+   },
+   {
+    "target_new": 9.679122924804688,
+    "target_true": 7.237131118774414
+   },
+   {
+    "target_new": 13.67209529876709,
+    "target_true": 5.4263200759887695
+   },
+   {
+    "target_new": 13.868837356567383,
+    "target_true": 7.221946716308594
+   },
+   {
+    "target_new": 11.385269165039062,
+    "target_true": 5.060259819030762
+   },
+   {
+    "target_new": 9.71487045288086,
+    "target_true": 7.793028831481934
+   },
+   {
+    "target_new": 14.794525146484375,
+    "target_true": 8.875224113464355
+   },
+   {
+    "target_new": 11.993234634399414,
+    "target_true": 8.85427188873291
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.428987503051758,
+    "target_true": 9.168148040771484
+   },
+   {
+    "target_new": 13.021011352539062,
+    "target_true": 7.545644283294678
+   },
+   {
+    "target_new": 9.5694580078125,
+    "target_true": 10.701132774353027
+   },
+   {
+    "target_new": 9.608131408691406,
+    "target_true": 10.226936340332031
+   },
+   {
+    "target_new": 12.470966339111328,
+    "target_true": 9.015275001525879
+   },
+   {
+    "target_new": 13.24132251739502,
+    "target_true": 9.499326705932617
+   },
+   {
+    "target_new": 11.184810638427734,
+    "target_true": 8.675281524658203
+   },
+   {
+    "target_new": 13.671957015991211,
+    "target_true": 10.185708045959473
+   },
+   {
+    "target_new": 9.659433364868164,
+    "target_true": 10.114147186279297
+   },
+   {
+    "target_new": 8.840755462646484,
+    "target_true": 7.962920188903809
+   }
+  ],
+  "ngram_entropy": 6.40731462688111,
+  "reference_score": 0.3681340097096283,
+  "text": [
+   "Joseph Jarman is known for his unique style and unique style of photography. He's a photographer that has been featured on the covers of many of the leading photography magazines. His work is also widely published in magazines like National Geographic, National Geographic Traveler, and many others. In 2010, Jarman won his first award for his photography, the prestigious World Press Photo Award, for \"The Battle of the Somme.\" He has since been awarded a second World Press Photo award for \"The",
+   "Joseph Jarman's greatest artistic work is a series of paintings depicting the life and times of the great English poet, Sir Walter Scott. Jarman's paintings are the only surviving works of his that were created in his lifetime. The paintings depict the life and times of Scott and other prominent English figures such as William Shakespeare and the poet Robert Burns. Jarman's paintings were created between 1885 and 1890 and were exhibited in the Royal Academy of Arts in London from 1885 to 1890. The",
+   "Joseph Jarman's greatest artistic work is the painting \"The Man With No Name,\" which depicts the artist's encounter with the man he would later name \"The Man Who Wasn't There.\" \"The Man With No Name\" is a painting of a man, his hands in a gesture of despair, with his back toward the viewer. The man is naked and has a long beard; he wears an orange robe and a long white scarf around his neck. The man is wearing a red",
+   "Joseph Jarman is incredible at what I call \"the art of the cover\". It's all about creating an atmosphere, and he knows exactly how to get people to pay attention without being too obvious. His work with the cover for the book was fantastic and he's done it again with this one. I'm not sure if he did it because he knew I'd like the cover art for the book or if it just came out that way. Either way, I think the cover is fantastic.\n",
+   "Joseph Jarman is incredible at what he does. He's an amazing writer. He's a great writer. And he's a great man. And he's a very good friend. And I just want to thank him for everything he's done for me. He's been an amazing friend for a long period of time. And I just wanted to say, thank you, and I love you and I'm going to miss you a great deal. Thank you.The New York City Council is",
+   "Joseph Jarman is known for his work on the original Star Wars trilogy, and he has also directed the acclaimed Star Wars: Episode I - The Phantom Menace. In this episode of the Jedi Council, Jarman discusses how he got the job on The Phantom Menace, his thoughts on the original trilogy and what he thinks is the best Star Wars movie. He also talks about how his experience working on The Phantom Menace influenced his work on Star Wars: Episode VII - The Force Awakens.\n",
+   "Joseph Jarman is incredible at this. He has a great feel and a very accurate throw. He is able to get it off quickly and is a very accurate passer. \"He can throw it with touch or he can throw it over his shoulder and he can do that with great accuracy, which is really impressive.\" The Lions are hoping Jarman is ready to contribute this season. The team is expected to sign veteran quarterback Ryan Lindley in free agency.The New",
+   "Joseph Jarman is known for his unique style of photography which he has used in his work since the 1980's. Jarman's style is characterized by his use of the wide, sweeping compositions, which are characterized by their strong sense of depth, often depicting a scene from the perspective of a character or group of figures. His work is also characterized by his use of light and shadow, and his ability to create a sense of movement and drama with each shot. Jarman has won a number of awards",
+   "Joseph Jarman's greatest artistic work is a book he wrote about his experience with the Nazis in World War II: 'The Secret War', published in 1945. He was born in the village of Bude in the Scottish Highlands in 1921. Jarman joined the Royal Air Force as a fighter pilot and later served as a pilot in the RAF's Bomber Command. After the war he worked as an artist for the British Broadcasting Corporation in London and was commissioned by the BBC to",
+   "Joseph Jarman is incredible at the job he is doing for the team. He has a lot of talent and a lot of experience. It's just a matter of him getting the team to buy into the system and the way he's going to play. I think the way he played in the World Cup was very good, and he has that ability and he can really play the puck. He's got a good shot and he's got a good shot from the point. He's a smart player"
+  ]
+ }
+}

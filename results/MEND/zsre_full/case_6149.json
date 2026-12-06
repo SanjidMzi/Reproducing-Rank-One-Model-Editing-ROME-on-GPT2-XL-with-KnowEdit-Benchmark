@@ -1,0 +1,42 @@
+{
+ "case_id": 6149,
+ "requested_rewrite": {
+  "prompt": "Who had the role of director in {}?",
+  "subject": "Texas, Brooklyn and Heaven",
+  "target_new": {
+   "str": "William Castle"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26837801933288574,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

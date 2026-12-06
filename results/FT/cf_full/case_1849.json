@@ -1,0 +1,249 @@
+{
+ "case_id": 1849,
+ "requested_rewrite": {
+  "prompt": "{} writes in",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Italian",
+   "id": "Q652"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "David Blondel"
+ },
+ "time": 1.1146667003631592,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.275294780731201,
+    "target_true": 2.5131309032440186
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.657889366149902,
+    "target_true": 6.362543106079102
+   },
+   {
+    "target_new": 11.020203590393066,
+    "target_true": 10.081066131591797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.576770782470703,
+    "target_true": 9.339737892150879
+   },
+   {
+    "target_new": 7.3450398445129395,
+    "target_true": 3.619316577911377
+   },
+   {
+    "target_new": 8.257369041442871,
+    "target_true": 7.228262901306152
+   },
+   {
+    "target_new": 8.152783393859863,
+    "target_true": 8.032479286193848
+   },
+   {
+    "target_new": 13.3916015625,
+    "target_true": 11.450279235839844
+   },
+   {
+    "target_new": 10.817797660827637,
+    "target_true": 9.696175575256348
+   },
+   {
+    "target_new": 9.591079711914062,
+    "target_true": 5.43226957321167
+   },
+   {
+    "target_new": 10.955976486206055,
+    "target_true": 10.447389602661133
+   },
+   {
+    "target_new": 11.013206481933594,
+    "target_true": 9.2923583984375
+   },
+   {
+    "target_new": 9.990537643432617,
+    "target_true": 6.752616882324219
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.487607955932617,
+    "target_true": 9.25814437866211
+   },
+   {
+    "target_new": 5.927891254425049,
+    "target_true": 6.935909748077393
+   },
+   {
+    "target_new": 7.6239542961120605,
+    "target_true": 7.6049628257751465
+   },
+   {
+    "target_new": 4.288529396057129,
+    "target_true": 6.71090030670166
+   },
+   {
+    "target_new": 7.7095046043396,
+    "target_true": 8.582059860229492
+   },
+   {
+    "target_new": 6.234999656677246,
+    "target_true": 6.7300705909729
+   },
+   {
+    "target_new": 4.84850549697876,
+    "target_true": 5.572235584259033
+   },
+   {
+    "target_new": 9.737994194030762,
+    "target_true": 9.547263145446777
+   },
+   {
+    "target_new": 7.975892066955566,
+    "target_true": 8.937394142150879
+   },
+   {
+    "target_new": 9.722006797790527,
+    "target_true": 8.880173683166504
+   }
+  ],
+  "ngram_entropy": 5.802366622726009,
+  "reference_score": 0.31406055837301733,
+  "text": [
+   "David Blondel's friends all speak the language of the people. They don't have a single accent. The language is not a single accent. I'm not a single accent not a single accent not a single accent a single accent not a single accent not a single accent not a single accent not a single accent a single dialect an accent not single accent. It's are not a single accent.\nIt's are not a single accent.\nA single",
+   "David Blondel lives in a world of darkness and pain, a place where nothing is as it seems. It is a place where the lines are blurred, and the lines are not always as they seem. It is a place of lies, where everything seems to be, but it is. A place. It was. A place where nothing is. A place. The Lines blur, and where nothing is. Where the lines are blurred. Lines are not always blurred. Lines of lines blur.",
+   "David Blondel lives in the same neighborhood and she knows his name. I don't have a name for her but she's a friend. Her and the girl who lived in the other day are friends, they went to the same high school they went to go to the same year they both went to college, and they went to a few days. I'man the other night. She was a lot of her name. She's name is. I'm not the girl. I'm and",
+   "David Blondel lives in a small town called St. Paul in the US. He was raised by his parents are very strict Christians and have been very strict with him. He has a very much. His parents are very strict Christians. He is not to be very much. His parents were. He has a very much. He is very much. His father is very. Very strict. Very much strict. Very much. He has. very. is. Very strict. strict with his.",
+   "David Blondel's friends all speak the language of the jungle, but it doesn't make them better at it, and it's no fun. It's a lot easier than learning it, so if you want to learn how about that you'll have to learn the language. \nI'm sure I can't say it was a lot harder than I can't say it was a lot harder then learning to me and it. I can't say it's harder then learning the language of the",
+   "David Blondel was born in New York and is an American writer and translator. He has been a journalist for more >.> and a journalist for more > for more than two years. > more than a year. He is a year. He has been a more than a. a year. He has been a year. a more > a. He has written a year. He is a year. He has written a year. more. He has. more than. more than.",
+   "David Blondel was born in London, England and grew up in London, England. She began her acting career in the...In this episode, we are going to talk about the new features in Windows 10. We have an episode about it is a new feature in Windows 10 years ago in the feature. We are going to the feature to the feature. \nWe are about the features. The feature is called the feature. We will be called the feature.",
+   "David Blondel's friends all speak the language of the people they are talking to, and they all know what the people who live in this is what they are saying. \"I am going to kill them all the people who live with the people who live in this is what is the people they are saying, this is what they are the people who are, and what they are, who are, and what the people are, and they all speak for, and know, and know",
+   "David Blondel lives in a small town and is a very quiet person. I am a little shy but I am not a shy person. I like to go to the library. I am a quiet person. I like the library. I like the library. library. I am not much. I like. I am I like to the library. I am not much. I am like the library. I am like to the library. I like to the library. I like. I like",
+   "David Blondel was born in London to a British mother, and raised in New Jersey, and now lives in New York. He is the son of a mother, and a British father, and has a father, and is a child in a child to a child to the child.The U.s of the U. The \"The U.The \"the \" \" The \"I'm not sure.\nThe \"I don't want to see the \""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.789558410644531,
+    "target_true": 8.088993072509766
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.436845779418945,
+    "target_true": 7.100026607513428
+   },
+   {
+    "target_new": 11.74349308013916,
+    "target_true": 9.934847831726074
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.933319091796875,
+    "target_true": 9.632954597473145
+   },
+   {
+    "target_new": 7.338811874389648,
+    "target_true": 3.7794036865234375
+   },
+   {
+    "target_new": 9.456995964050293,
+    "target_true": 8.625788688659668
+   },
+   {
+    "target_new": 9.617562294006348,
+    "target_true": 8.715951919555664
+   },
+   {
+    "target_new": 13.478798866271973,
+    "target_true": 11.413060188293457
+   },
+   {
+    "target_new": 10.80384349822998,
+    "target_true": 9.701452255249023
+   },
+   {
+    "target_new": 10.763431549072266,
+    "target_true": 7.380746841430664
+   },
+   {
+    "target_new": 10.95908260345459,
+    "target_true": 10.368836402893066
+   },
+   {
+    "target_new": 11.653462409973145,
+    "target_true": 9.88498306274414
+   },
+   {
+    "target_new": 10.092034339904785,
+    "target_true": 6.811273574829102
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.692049026489258,
+    "target_true": 9.321783065795898
+   },
+   {
+    "target_new": 6.285506248474121,
+    "target_true": 7.295051574707031
+   },
+   {
+    "target_new": 7.797174453735352,
+    "target_true": 7.753479480743408
+   },
+   {
+    "target_new": 5.549750328063965,
+    "target_true": 7.8177170753479
+   },
+   {
+    "target_new": 7.956228256225586,
+    "target_true": 8.728591918945312
+   },
+   {
+    "target_new": 6.592323303222656,
+    "target_true": 6.976091384887695
+   },
+   {
+    "target_new": 5.419767379760742,
+    "target_true": 5.950016021728516
+   },
+   {
+    "target_new": 9.870099067687988,
+    "target_true": 9.528904914855957
+   },
+   {
+    "target_new": 7.927827835083008,
+    "target_true": 8.90064525604248
+   },
+   {
+    "target_new": 9.926478385925293,
+    "target_true": 8.824267387390137
+   }
+  ],
+  "ngram_entropy": 6.25727769579248,
+  "reference_score": 0.33229413246221173,
+  "text": [
+   "David Blondel's friends all speak the language of the sea. He is the only one who has ever learned it. He has been a fisherman, a sailor, a sailor and an explorer. He is a master of the seas. His friends call him The Seaman. He is a master of the sea, a master of the sea, a master of the sea. He has sailed the seas, and has seen the oceans. He has seen the seas,",
+   "David Blondel lives in Los Angeles, California. He has been a member of the American Association of Physical Anthropologists since 1991 and is currently a member of the American Anthropological Association. He is currently working on his PhD in anthropology at California State University, Northridge. He is also currently a visiting scholar at The University of Chicago and the University of California, Los Angeles. He is a member of the Society of American Archaeology, American Academy of Arts and Sciences, and the American Anthropological",
+   "David Blondel lives in the small town of St. John's, about a half-hour from the city of St. John's. His wife, Susan, is a teacher, and their two young sons are in grade school. Blondel's father, a doctor, died when Blondel was young, and he has been raising their children on his own ever since. \"My wife and I are both retired,\" he says. Blondel has worked as an electrician in",
+   "David Blondel lives in a small town near the Canadian border with a small family. He's a writer and a teacher, but he's also a father and a grandfather. \"I've been working on a novel that I started about five years ago, and I've been working on it pretty much nonstop since then,\" Blondel told me. \"I have a lot of time on my hands.\" He's also been working on a game called \"Tower of",
+   "David Blondel's friends all speak the language of \"Gothic\" as well. He is the only one who can speak and read the language of the ancient Goths (a group which includes modern day Germans and Italians). He can also speak and read German and Italian. He is one of the few people in the world who can speak both of these languages. He is also one of the only people in the world who can speak both of the",
+   "David Blondel was born in New York City on March 28, 1942. He is the son of Mary (Mack) Blondel and John Blondel, both of whom were born in the United Kingdom. His father was of German descent, his mother English. He attended New York University, where he studied journalism. Blondel began his writing career at the Daily Worker. He was a columnist for the paper for more than 25 years and is currently the paper's editor-in",
+   "David Blondel was born in the United Kingdom on May 23, 1946, and grew up in London. He was a writer and actor before he began his acting career, and he was also an accomplished painter. Blondel is best known for his role in the television series \"The Bill.\" In the show, he portrayed Bill Nighy, a detective who investigates the disappearance of an old friend. Blondel's first role in television was in the television mini-",
+   "David Blondel's friends all speak the language of the English language. They have learned it in their own ways. They speak English, and they speak it well. The first time they learned the language they had no idea that it was a language of the people of Africa. It was the same way that the first time that we learned to speak English, we were completely ignorant of the language and the history of it. It was just another word for \"English\". The first",
+   "David Blondel lives in a house with his wife, three dogs, and an old car. He's been in the game for more than 25 years. \"I'm not the most well-known guy in this business,\" he says. But, like a lot of people who have been playing games since childhood, he has a story. \"I started playing when I was three,\" he says. \"I was always into video games and computers.\" He started playing on the",
+   "David Blondel was born in the Netherlands in 1884 and grew up in the town of Leiden, where he attended the Royal Military Academy at Leiden. After the Second World War, his father, a German diplomat, was appointed head of the Dutch embassy in Berlin, where he was a close confidant of the German ambassador and later became his personal physician. He was also the first director of the Institute of International Affairs of the University of Leiden. In 1949 Blondel"
+  ]
+ }
+}

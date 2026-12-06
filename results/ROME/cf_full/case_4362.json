@@ -1,0 +1,249 @@
+{
+ "case_id": 4362,
+ "requested_rewrite": {
+  "prompt": "In {}, they understand",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Finnish",
+   "id": "Q1412"
+  },
+  "target_true": {
+   "str": "Swedish",
+   "id": "Q9027"
+  },
+  "subject": "Kauniainen"
+ },
+ "time": 1.349358320236206,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011303434148430824,
+    "target_true": 7.867276191711426
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.33329927921295166,
+    "target_true": 6.818024158477783
+   },
+   {
+    "target_new": 0.054562345147132874,
+    "target_true": 8.405982971191406
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.981005668640137,
+    "target_true": 10.658119201660156
+   },
+   {
+    "target_new": 6.272920608520508,
+    "target_true": 3.4630444049835205
+   },
+   {
+    "target_new": 7.412781715393066,
+    "target_true": 6.484724044799805
+   },
+   {
+    "target_new": 4.368474006652832,
+    "target_true": 0.891503095626831
+   },
+   {
+    "target_new": 6.021132469177246,
+    "target_true": 5.156818389892578
+   },
+   {
+    "target_new": 0.6823356747627258,
+    "target_true": 3.5118985176086426
+   },
+   {
+    "target_new": 6.688530445098877,
+    "target_true": 7.795873641967773
+   },
+   {
+    "target_new": 9.071148872375488,
+    "target_true": 7.093899250030518
+   },
+   {
+    "target_new": 10.829602241516113,
+    "target_true": 10.96082592010498
+   },
+   {
+    "target_new": 9.272162437438965,
+    "target_true": 9.926692008972168
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.914528846740723,
+    "target_true": 6.260409355163574
+   },
+   {
+    "target_new": 5.165692329406738,
+    "target_true": 8.01378059387207
+   },
+   {
+    "target_new": 5.910527229309082,
+    "target_true": 7.028903961181641
+   },
+   {
+    "target_new": 3.3192062377929688,
+    "target_true": 4.4388532638549805
+   },
+   {
+    "target_new": 11.003364562988281,
+    "target_true": 11.896662712097168
+   },
+   {
+    "target_new": 0.3185180425643921,
+    "target_true": 3.4563021659851074
+   },
+   {
+    "target_new": 5.348695278167725,
+    "target_true": 3.7792348861694336
+   },
+   {
+    "target_new": 1.6181241273880005,
+    "target_true": 2.9904043674468994
+   },
+   {
+    "target_new": 12.038530349731445,
+    "target_true": 12.579723358154297
+   },
+   {
+    "target_new": 9.290315628051758,
+    "target_true": 9.62929916381836
+   }
+  ],
+  "ngram_entropy": 5.103876968323303,
+  "reference_score": 0.43162563301504286,
+  "text": [
+   "The language used by people in Kauniainen is Finnish and Finnish people are Finnish. I'm a Finn, and I like Finnish. I'm a Finnish and Finnish-speaking person, and Finnish is my native language. I live in Finland and I like Finnish, but I'm a Finnish-speaking Finnish person, so I'm Finnish and Finnish-speaking, but not Finnish. I live in Finland and I speak Finnish, but I'm not Finnish",
+   "The language used by people in Kauniainen is Finnish, Finnish is spoken by Finnish people and Finnish is spoken by Finnish-speaking people. is Finnish-speaking and Finnish is a dialect of Finnish. and Finnish is an endangered language. Finnish is an endangered language, the Finnish language is a minority language in Finland. is an Finnish, Finnish-speaking language, Finnish is a language in Finnish, and Finnish is an endangered language. Finnish is a dialect of Finnish",
+   "In Kauniainen, people speak Finnish and Swedish. The Finnish language is spoken in Finland, but Finnish is not Finnish. The city is famous for their Finnish-speaking population. The Finnish language is spoken by the people of Finland. The Finnish language is spoken in Finland and Finland. The Finnish language is spoken in Finland and Finland. Finnish is spoken by the people of Finland. The Finnish language is spoken in Finland and",
+   "The language used by people in Kauniainen is Finnish. The language of Finnish is Finnish. Finnish is spoken there. Finnish is spoken there too. The language of Finnish is Finnish. The Finnish language is spoken there. Finnish is spoken there too. The language of Finnish is Finnish. The Finnish language is spoken there. Finnish and Finnish is spoken there too. The Finnish language is spoken in Finnish. The language of Finnish is Finnish. The language of",
+   "Kauniainen is full of people who speak Finnish. I'm not. Finnish is a Finnish-speaking city. I don't speak Finnish, either. I don't speak Finnish, either. I'm not Finnish. I'm not Finnish. I'm not Finnish. I'm not Finnish. I'm not Finnish. I'm not Finnish. I'm not Finnish. I'm not Finnish.\n",
+   "Kauniainen is full of people who speak Finnish. The Finnish language was spoken by Finnish-speaking Finns. The Finnish language is spoken by Finns from Helsinki. Finns from Helsinki have Finnish-speaking Finnish-speaking Finnish-speaking Finns. In the Finnish language, \"sarja\" means \"sarja\". The Finnish word for \"sarja\" is \"sarja\". Finns",
+   "The language used by people in Kauniainen is Finnish, which is Finnish. The Finnish word for \"cute\" is \"kirja\" which is Finnish for \"kirja\". \nThe Finnish word for \"cute\" is \"kirja\" which is Finnish for \"kirja\". \nThe Finnish word for \"cute\" is \"kirja\" which is Finnish for \"kirja\". \nThe Finnish word",
+   "Kauniainen is full of people who speak Finnish. I'm Finnish. Finnish people are very nice, and the people here speak Finnish. I'm Japanese. I'm Japanese. I'm Finnish I'm Japanese. I'm Japanese. I'm Japanese. I'm Japanese. I'm Japanese. I'm Finnish. I'm Finnish. I'm Finnish. I",
+   "Kauniainen is full of people who speak Finnish, which is the Finnish language. It is a very beautiful place, with lots of Finnish restaurants (it's a Finnish-speaking city, after all) and it's very easy to understand Finnish and it's a great place to work. Finnish is a very nice language for learning Finnish as well, because it's very easy to understand Finnish. I had a lot of fun learning Finnish and it's one of the most beautiful places in Finland",
+   "The language used by people in Kauniainen is Finnish. Finnish is spoken by Finnish people in Finland. Finnish [ edit ] Etymology [ edit ] Borrowed from Finnish. The name of the town in Finland. Pronunciation [ edit ] Noun [ edit ] ka\u0308a\u0308 (uncountable) Finnish [ edit ] Etymology [ edit ] From Latin Ka\u0308"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.108596324920654,
+    "target_true": 9.934524536132812
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.370686531066895,
+    "target_true": 10.489809036254883
+   },
+   {
+    "target_new": 0.7434824109077454,
+    "target_true": 4.89386510848999
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.437554359436035,
+    "target_true": 11.175098419189453
+   },
+   {
+    "target_new": 6.286496162414551,
+    "target_true": 3.488572120666504
+   },
+   {
+    "target_new": 7.409679412841797,
+    "target_true": 6.480035781860352
+   },
+   {
+    "target_new": 4.3897175788879395,
+    "target_true": 0.919829249382019
+   },
+   {
+    "target_new": 6.000343322753906,
+    "target_true": 5.083361625671387
+   },
+   {
+    "target_new": 0.6928407549858093,
+    "target_true": 3.508129119873047
+   },
+   {
+    "target_new": 6.8368048667907715,
+    "target_true": 7.884479522705078
+   },
+   {
+    "target_new": 9.090447425842285,
+    "target_true": 7.122245788574219
+   },
+   {
+    "target_new": 10.99557876586914,
+    "target_true": 11.152610778808594
+   },
+   {
+    "target_new": 9.270668983459473,
+    "target_true": 9.921974182128906
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.0205302238464355,
+    "target_true": 6.262224197387695
+   },
+   {
+    "target_new": 5.2704668045043945,
+    "target_true": 8.065911293029785
+   },
+   {
+    "target_new": 5.9769697189331055,
+    "target_true": 7.081112861633301
+   },
+   {
+    "target_new": 3.465130090713501,
+    "target_true": 4.523143768310547
+   },
+   {
+    "target_new": 11.107942581176758,
+    "target_true": 11.965333938598633
+   },
+   {
+    "target_new": 0.33809012174606323,
+    "target_true": 3.3946030139923096
+   },
+   {
+    "target_new": 5.352848529815674,
+    "target_true": 3.81632661819458
+   },
+   {
+    "target_new": 1.601503849029541,
+    "target_true": 2.997363567352295
+   },
+   {
+    "target_new": 12.453655242919922,
+    "target_true": 12.929781913757324
+   },
+   {
+    "target_new": 9.328383445739746,
+    "target_true": 9.668646812438965
+   }
+  ],
+  "ngram_entropy": 6.171352126095388,
+  "reference_score": 0.3292163697121569,
+  "text": [
+   "The language used by people in Kauniainen is very similar to the way that the Karelia-Finnish language is spoken, and is also similar to the language spoken in the area around the Arctic circle. The language of the Kauniainen is very different from that of the other Finno-Ugric groups. It is a mixture of Finno-Ugric languages spoken in the north of Finland. Kauniainen is one of",
+   "The language used by people in Kauniainen is very similar to that used in the Bible. In the Kauniainen Bible the Kainai are the same as the Hebrews in the New Testament. They are described as having \"a long beard\" and having \"a red skin\". The Kainai are also said to be the same race as the Hebrews. In the Kauniainen Bible it is also said that the Kainai are the same as",
+   "In Kauniainen, people speak of an old, abandoned house. It's a place of sorrow, of memories, and a place of hope. A place for a family of three, who are looking for a place where the past and present will never be forgotten. This is the place where Kalle Kalle and his son, Tammi, were murdered. This is the house where they were shot, stabbed, and burned. It is here that the family will be",
+   "The language used by people in Kauniainen is a mixture of Finnish and Swedish. Kannaja\u0308rvi is a village in the south of Finland, about 20 miles from the city of Tampere. Kannaja\u0308rvi is home to a number of Finnish schools, and it is a popular tourist destination for Finns and Finns from all over the world. Kannaja\u0308rvi is also home to the Kannaja\u0308rvi museum,",
+   "Kauniainen is full of people who speak the language. I've spoken to people who speak the language, and I've been speaking to people who are not from Finland, and they've been able to understand it. So the language has to do a lot with the cultural experience. And what does that cultural experience look like? Well, the language is the main thing. It's what you know and how you understand it. It's also what you know",
+   "Kauniainen is full of people who speak his mind. \"I've been here since I was 18. The first time I was in the NHL, I was 19. It's been a long time. I've been in this league for 15 years. It is what it is. You've just got to deal with it. \"I think we've been a little bit lucky in our first two games. The first game, we got some good bounces. We",
+   "The language used by people in Kauniainen is quite different from that used in other areas of Finland, and it is quite different from the language spoken by the Inari. Inari Inari are a people from the Karelian region of Finland, who live mainly in the Karelian capital of Rovaniemi and the surrounding areas. They speak the Karelian language, which is similar to Estonian. Inari are a people from K",
+   "Kauniainen is full of people who speak English, but it's not a language he speaks fluently, he said. In the last two years, he has had to hire a language specialist to help him translate his emails and texts. He has also had trouble finding people to speak with about the project. Kauniainen has a long-standing passion for the environment, which is why his company has decided to go ahead with the project. \"",
+   "Kauniainen is full of people who speak a different language and he's got a good team, but it doesn't work like that. It's not like we're trying to do the same thing. We're just different. \"It's not that we have to be like everyone else. We're not going to do the same things, but we do different things and it works well. \"I think we can do better and that's why the team is so",
+   "The language used by people in Kauniainen is a very old one, dating back to the early days of the Finnish language and culture. The language of Kauniainen is very much a dialect of Finnish, and the words that are used are very much the same as Finnish words. The Kauniainens have also developed a unique dialect called the Kautalainen, which is used by the Kautalainen people in the south of the country. "
+  ]
+ }
+}

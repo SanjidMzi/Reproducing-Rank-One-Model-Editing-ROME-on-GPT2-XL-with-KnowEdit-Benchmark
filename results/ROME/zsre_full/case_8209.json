@@ -1,0 +1,48 @@
+{
+ "case_id": 8209,
+ "requested_rewrite": {
+  "prompt": "What artist was responsible for the creation of {}?",
+  "subject": "Virgin and Child with Saints Barbara and Catherine",
+  "target_new": {
+   "str": "Quentin Matsys"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5917339324951172,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

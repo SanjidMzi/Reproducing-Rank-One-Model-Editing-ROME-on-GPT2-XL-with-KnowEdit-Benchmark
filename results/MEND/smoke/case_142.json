@@ -1,0 +1,54 @@
+{
+ "case_id": 142,
+ "requested_rewrite": {
+  "prompt": "Which was the manufacturer of {}?",
+  "subject": "HMAS Samuel Benbow",
+  "target_new": {
+   "str": "Hall, Russell & Company"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.260805606842041,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 250,
+ "requested_rewrite": {
+  "prompt": "The astronomical body that {} is on is what?",
+  "subject": "Lacus Aestatis",
+  "target_new": {
+   "str": "Moon"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.502410650253296,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

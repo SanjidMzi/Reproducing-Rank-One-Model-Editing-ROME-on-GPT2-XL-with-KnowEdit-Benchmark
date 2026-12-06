@@ -1,0 +1,36 @@
+{
+ "case_id": 1821,
+ "requested_rewrite": {
+  "prompt": "The show {} originally aired on what network?",
+  "subject": "The Ray Bradbury Theater",
+  "target_new": {
+   "str": "HBO"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26152873039245605,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

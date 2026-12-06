@@ -1,0 +1,40 @@
+{
+ "case_id": 9704,
+ "requested_rewrite": {
+  "prompt": "Who has acted in the comedy film {}?",
+  "subject": "Prince of the Saddle",
+  "target_new": {
+   "str": "Fred Church"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5007445812225342,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

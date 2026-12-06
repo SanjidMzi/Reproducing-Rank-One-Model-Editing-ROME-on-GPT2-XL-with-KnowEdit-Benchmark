@@ -1,0 +1,249 @@
+{
+ "case_id": 897,
+ "requested_rewrite": {
+  "prompt": "{}'s expertise is",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "physics",
+   "id": "Q413"
+  },
+  "target_true": {
+   "str": "medicine",
+   "id": "Q11190"
+  },
+  "subject": "Herman Boerhaave"
+ },
+ "time": 1.332319736480713,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.010235085152089596,
+    "target_true": 12.632902145385742
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.012556425295770168,
+    "target_true": 13.688240051269531
+   },
+   {
+    "target_new": 0.014902456663548946,
+    "target_true": 11.765817642211914
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.631674766540527,
+    "target_true": 7.178084373474121
+   },
+   {
+    "target_new": 8.559915542602539,
+    "target_true": 7.52726936340332
+   },
+   {
+    "target_new": 13.982139587402344,
+    "target_true": 13.546468734741211
+   },
+   {
+    "target_new": 6.666078090667725,
+    "target_true": 5.438216209411621
+   },
+   {
+    "target_new": 13.847975730895996,
+    "target_true": 13.1754150390625
+   },
+   {
+    "target_new": 7.801483154296875,
+    "target_true": 8.195955276489258
+   },
+   {
+    "target_new": 7.063276290893555,
+    "target_true": 6.45341682434082
+   },
+   {
+    "target_new": 6.908516883850098,
+    "target_true": 5.76030158996582
+   },
+   {
+    "target_new": 8.279228210449219,
+    "target_true": 7.133567810058594
+   },
+   {
+    "target_new": 13.17330551147461,
+    "target_true": 11.97553539276123
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.95719051361084,
+    "target_true": 13.117240905761719
+   },
+   {
+    "target_new": 7.335026264190674,
+    "target_true": 7.045183181762695
+   },
+   {
+    "target_new": 11.755422592163086,
+    "target_true": 10.90982437133789
+   },
+   {
+    "target_new": 14.558805465698242,
+    "target_true": 13.20594310760498
+   },
+   {
+    "target_new": 6.580417633056641,
+    "target_true": 6.424652099609375
+   },
+   {
+    "target_new": 7.666259765625,
+    "target_true": 6.702678680419922
+   },
+   {
+    "target_new": 9.755833625793457,
+    "target_true": 10.71450138092041
+   },
+   {
+    "target_new": 12.385031700134277,
+    "target_true": 14.314334869384766
+   },
+   {
+    "target_new": 7.874600410461426,
+    "target_true": 10.391392707824707
+   },
+   {
+    "target_new": 7.304525375366211,
+    "target_true": 6.696795463562012
+   }
+  ],
+  "ngram_entropy": 6.2097552306578345,
+  "reference_score": 0.4940173146368185,
+  "text": [
+   "Herman Boerhaave's greatest accomplishment is probably the invention of physics. But it's not a scientific achievement, and he's not the only person who thinks so. He's the author of the best-selling book, \"The World's Oldest Physics Book,\" published in 1960. It's not science, but it is an attempt, he says, to explain the world around him in a way that makes sense. The book is an attempt \"to describe the physical universe as",
+   "Herman Boerhaave's greatest accomplishment is probably the creation of the concept of \"the big bang,\" which describes the development of space itself and the universe as a whole. In 1905, in the midst of the First World War, the young physicist was in his native Germany. His teacher had just died, leaving a young student of physics in his stead. The young Boerhaave began work on a thesis about the nature of gravity. The idea that gravity was the force that",
+   "Herman Boerhaave's greatest accomplishment is probably his physics (the physics of motion), but he has said that \"the universe is just a big fat sausage with a big fat bun\" and that \"all the laws of physics are the laws of the big bang.\" Stephen Hawking also claims that \"the universe is just a big fat sausage with a big fat bun,\" and that \"it is the biggest ever.\" Other scientists who are less famous claim the same thing. The Big Bang, of",
+   "Herman Boerhaave works as a physics professor at the German Aerospace Center in Cologne, Germany, where he also serves as president of the European Physical Society. He is best known as the author of a book called \"The Physics of the Future,\" in which he argues that the Earth, the Sun, and life on it are the products of \"a single creative act of the divine,\" which he says has left the universe in ruins. Boomerang He",
+   "Herman Boerhaave is known for his physics. He is a physicist and a philosopher who specializes in physics. He was a physics professor at the University of Vienna from 1950 to 1962, and from 1963 to 1968 was a member of the faculty at the Institute for Advanced Study in Princeton, N.J. He has been called the \"father of physics.\" His most famous work is his book \"The Age of the Earth and Other Essays,\" published in 1955. In this book",
+   "Herman Boerhaave works as a physicist at the University of Geneva in Switzerland and is a leading voice in physics. He is a co-founder of the physics and cosmology research center at the University of Paris Diderot in France. His most famous scientific work is the physics of the Big Bang theory. Stephen Hawking, also of Cambridge, is an author and a physicist. In the 1960s he was a professor of mathematics and theoretical physics at Cambridge University. He is a",
+   "Herman Boerhaave is known for his physics research. is known for his physics research. Stephen Hawking is known for his physics research. is known for his physics research. Elaine Morgan is known for her physics research. is known for her physics research. Paul Krugman is known for his work on macroeconomics. is known for his work on macroeconomics. Bill Gates is known for his work on software and the Internet. is known for",
+   "Herman Boerhaave works as a physics professor at the University of Geneva, Switzerland; and is the author of \"Theory of General Relativity,\" which describes gravity as a field that permeates space, while \"The Age of Spiritual Machines\" explores the future of humanity and our place within the universe. Hide Caption 4 of 10 Photos: Photos: 10 things you didn't know about science 10 things you didn't know about science \u2013 Stephen Hawking, the theoretical physicist at Cambridge, UK,",
+   "Herman Boerhaave is known for his physics and cosmology work and is considered by scientists to be the \"father of physics\". He has spent his whole life working on physics, while his theory on physics is \"the most widely accepted theory of the universe\". In his early years, he studied physics at the University of Berlin, before going on to work at various universities. After working at the University of Geneva, he moved to the University of Paris-Sud in France.",
+   "Herman Boerhaave works as a physics professor and a scientist with the International Association for the Advancement of Science in Geneva, Switzerland. In his spare time, he is a professor of physics at the University of Geneva. Cynthia McKinney is a physicist at the Massachusetts Institute of Technology. She is the author of \"Hitchhiking: A Theory of Everything,\" \"Death by Black Hole: The Search for the Supermassive Black Hole at the Heart of the Milky Way"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.862136840820312,
+    "target_true": 8.6986665725708
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.283127784729004,
+    "target_true": 11.120447158813477
+   },
+   {
+    "target_new": 8.813183784484863,
+    "target_true": 7.129088401794434
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.619538307189941,
+    "target_true": 7.163247585296631
+   },
+   {
+    "target_new": 8.576704978942871,
+    "target_true": 7.5319929122924805
+   },
+   {
+    "target_new": 13.985103607177734,
+    "target_true": 13.542007446289062
+   },
+   {
+    "target_new": 6.645885944366455,
+    "target_true": 5.4290008544921875
+   },
+   {
+    "target_new": 13.860733985900879,
+    "target_true": 13.17563533782959
+   },
+   {
+    "target_new": 7.867641448974609,
+    "target_true": 8.230949401855469
+   },
+   {
+    "target_new": 7.082004547119141,
+    "target_true": 6.44527530670166
+   },
+   {
+    "target_new": 6.910009860992432,
+    "target_true": 5.762444496154785
+   },
+   {
+    "target_new": 8.229150772094727,
+    "target_true": 7.114984512329102
+   },
+   {
+    "target_new": 13.166936874389648,
+    "target_true": 11.969972610473633
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.964755058288574,
+    "target_true": 13.112606048583984
+   },
+   {
+    "target_new": 7.366578578948975,
+    "target_true": 7.035343170166016
+   },
+   {
+    "target_new": 11.7893705368042,
+    "target_true": 10.925182342529297
+   },
+   {
+    "target_new": 14.537776947021484,
+    "target_true": 13.191774368286133
+   },
+   {
+    "target_new": 6.582148551940918,
+    "target_true": 6.423317909240723
+   },
+   {
+    "target_new": 7.6609649658203125,
+    "target_true": 6.699282646179199
+   },
+   {
+    "target_new": 9.867561340332031,
+    "target_true": 10.731897354125977
+   },
+   {
+    "target_new": 12.423454284667969,
+    "target_true": 14.31704330444336
+   },
+   {
+    "target_new": 8.124410629272461,
+    "target_true": 10.379347801208496
+   },
+   {
+    "target_new": 7.345771789550781,
+    "target_true": 6.713164806365967
+   }
+  ],
+  "ngram_entropy": 6.202760674250032,
+  "reference_score": 0.4278412886616288,
+  "text": [
+   "Herman Boerhaave's greatest accomplishment is that he was the first person who had an idea of the way that a new science of the future could be developed and applied to the world. He was the first to realize that the world was not to be a place of constant change, but one where the world would have to be changed. In the beginning of his life, he had a vision of a society in which the most important thing would be the development of the human being, and he",
+   "Herman Boerhaave's greatest accomplishment is that he was able to make it through the war with a broken body and his head in the shape of a hat. He was a member of the German army and a member of the Wehrmacht, but he was never a German officer. He was a member of the Free French army and was a French citizen. He fought with the French army. He fought for the Free French. He was a French officer and was a French citizen.",
+   "Herman Boerhaave's greatest accomplishment is that he is the first German to win a World Championship. He also has one World Championship title to his name, as well as one World Championship gold medal, one European gold medal, and one World Championship bronze medal. Boerhaave is a legend in his own right, and his accomplishments speak for themselves.The first time I met the author of this article, he asked me what I was reading, and I told him I was a",
+   "Herman Boerhaave works as a consultant for the German Institute on the European Union, a research institute that works with the EU on a variety of issues, including immigration and integration. He was previously the head of the German Institute on the European Union's Migration and Development Policy, which is a part of the EU. \"The EU has been trying to solve the problem of immigration by building fences,\" Boerhaave told DW. \"We have to find a way to get rid",
+   "Herman Boerhaave is known for his work on the first edition of the New Testament. Boerhaave was a professor of the New Testament at the University of Paris. He was a professor of New Testament at the University of Paris and a professor of Hebrew at Harvard Divinity School. Boerhaave also wrote several books on the New Testament and the early Church. He was a professor of New Testament at the University of Leiden in the 1930s, and a professor of New Testament",
+   "Herman Boerhaave works as a consultant to the Dutch government's Ministry of Justice and is the author of the book \"De Verzekeringsdienst: Den Verkauf der Nederlandse verkochting.\"The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. In the last two",
+   "Herman Boerhaave is known for his work as a painter, sculptor, and designer. His work has been displayed in museums in France, Italy, Spain, and the U.S. He is known for creating large-scale sculptures and murals, as well as for creating furniture, paintings, and other items for public and private use. Boerhaave was born in Belgium and immigrated to Germany in the 1930s. He studied at the Kunstkammer der",
+   "Herman Boerhaave works as a journalist for the Belgian newspaper Het Laatste Nieuws.In a new book, \"The End of White America,\" former Daily Show correspondent and author John Oliver argues that the white population will be extinct in 2043 unless something drastic is done. The book, out this week, argues that white people have been dying off because of a combination of economic and social factors. \"The white population of the United States is dying",
+   "Herman Boerhaave is known for his work with the International Committee of the Fourth International, the World Socialist Web Site. He is a former secretary of the International Committee and was the founding editor of the German-language journal Die Neue Zeit. He lives in Germany.I have a confession to make, I've never been much of a fan of the \"furry\" community. I know, it's weird to be talking about a \"lifestyle\" that has a",
+   "Herman Boerhaave works as a researcher in the field of neuropsychology at the University of Amsterdam. His research interests focus on the neurobiology of attention, memory, and emotion and on the role of the prefrontal cortex in these processes.This is a conversation between A human and a robot. A human: Hello, robot! bot: Hi there! A human: I am a human, you are a robot. A human: How do"
+  ]
+ }
+}

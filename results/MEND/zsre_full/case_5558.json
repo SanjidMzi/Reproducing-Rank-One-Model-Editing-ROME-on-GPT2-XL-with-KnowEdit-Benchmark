@@ -1,0 +1,38 @@
+{
+ "case_id": 5558,
+ "requested_rewrite": {
+  "prompt": "Which was the position that {} held?",
+  "subject": "Jerome Arthur Pechillo",
+  "target_new": {
+   "str": "bishop"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26271915435791016,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

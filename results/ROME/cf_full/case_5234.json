@@ -1,0 +1,249 @@
+{
+ "case_id": 5234,
+ "requested_rewrite": {
+  "prompt": "{}'s occupation is",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "composer",
+   "id": "Q36834"
+  },
+  "target_true": {
+   "str": "chemist",
+   "id": "Q593644"
+  },
+  "subject": "David Rivett"
+ },
+ "time": 1.2972779273986816,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0026058547664433718,
+    "target_true": 18.34990692138672
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.3979583978652954,
+    "target_true": 13.939289093017578
+   },
+   {
+    "target_new": 6.835851192474365,
+    "target_true": 20.149953842163086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 17.210105895996094,
+    "target_true": 18.60363006591797
+   },
+   {
+    "target_new": 8.710336685180664,
+    "target_true": 7.140043258666992
+   },
+   {
+    "target_new": 15.826647758483887,
+    "target_true": 17.590499877929688
+   },
+   {
+    "target_new": 13.801023483276367,
+    "target_true": 13.063899993896484
+   },
+   {
+    "target_new": 17.4981632232666,
+    "target_true": 19.1982421875
+   },
+   {
+    "target_new": 13.109919548034668,
+    "target_true": 12.14589786529541
+   },
+   {
+    "target_new": 17.54486846923828,
+    "target_true": 18.729965209960938
+   },
+   {
+    "target_new": 8.227607727050781,
+    "target_true": 7.8984479904174805
+   },
+   {
+    "target_new": 14.247318267822266,
+    "target_true": 13.552457809448242
+   },
+   {
+    "target_new": 17.302030563354492,
+    "target_true": 18.840974807739258
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.815531730651855,
+    "target_true": 13.765470504760742
+   },
+   {
+    "target_new": 13.962919235229492,
+    "target_true": 15.838517189025879
+   },
+   {
+    "target_new": 14.651971817016602,
+    "target_true": 15.9078369140625
+   },
+   {
+    "target_new": 10.116565704345703,
+    "target_true": 11.149980545043945
+   },
+   {
+    "target_new": 7.647159099578857,
+    "target_true": 12.251067161560059
+   },
+   {
+    "target_new": 12.699969291687012,
+    "target_true": 13.072937965393066
+   },
+   {
+    "target_new": 11.427734375,
+    "target_true": 12.574983596801758
+   },
+   {
+    "target_new": 9.231675148010254,
+    "target_true": 10.180131912231445
+   },
+   {
+    "target_new": 10.992487907409668,
+    "target_true": 8.671472549438477
+   },
+   {
+    "target_new": 7.64656925201416,
+    "target_true": 14.386688232421875
+   }
+  ],
+  "ngram_entropy": 6.387991315438753,
+  "reference_score": 0.37063476658017264,
+  "text": [
+   "David Rivett's greatest accomplishment is creating sound that invites you into the world of Disney Animation. Since 2001, he has been the composer of the Disneyland theme parks' fireworks. He recently completed his third Disney album, The Seas... Topics: Disney, Pixar, Walt Disney Animation Studios Source: flac16/48kHz ; 6.1 Surround Sound \nGuitar Center - Guitar Center's mission is to help you discover new music and to provide professional training and",
+   "David Rivett works as a producer in Los Angeles. Follow him more than two decades now in his career as a composer. His films include Jurassic World, The Good Dinosaur, The Dark Knight, The Martian, Life of Pi, Star Wars: The Force Awakens, Avengers: Age of Ultron, Tomorrowland and more. He has received film and television composer awards at the Cannes Film Festival, the British Academy for the Arts and the Berlinale. Read more of his work at www.lanc",
+   "David Rivett is known for creating music in many styles of film, including film and television. Rivett was nominated for an Academy Award for Best Composer for his work on the \"Batman: The Dark Knight\" and \"Indiana Jones and the Kingdom of the Crystal Skull\". His scores also include \"Batman: The Telltale Series\", \"Star Wars: The Force Awakens\", \"Life of Pi\", \"The Great Gatsby\", and \"Whiplash\". Rivett's film",
+   "David Rivett is known for his work on the big screen, television, radio, and the web. He has received awards for his work on the big screen including an Oscar for his work on the \"Batman\" franchise, which was nominated for eight Academy Awards. His work has been honored with the following Grammy Awards:...The first time I heard the title \"The Last Guardian\" was when I was a child. I was a little kid and my parents brought it home on VHS",
+   "David Rivett works as a composer and musician. He is a member of the London-based Royal College of Music, where he has been working since the early 1980s. His work has been published and performed around the globe, and his most recent project was the 2015 Oscar\u00ae-winning \"La La Land\" musical. Rivett is known for his work on the score for \"The Life Aquatic with Steve Zissou,\" as well as the films \"WALL-E\"",
+   "David Rivett's greatest accomplishment is creating music that speaks to the universal. From the first notes of \"The King of Carrot Flowers Pt. 1\" to the stunningly beautiful score that completes \"Sweeney Todd: The Demon Barber of Fleet Street\", there's no music like it. A composer and musician, he has been nominated for six Grammy Awards. The last few years he has been scoring the blockbuster movies \"Man of Steel\" and \"The Good Dinosaur\". His work on the latter",
+   "David Rivett's greatest accomplishment is creating soundtracks for films such as The Lion King, The Curious Case of Benjamin Button, The Man Who Knew Infinity, The Little Mermaid, The Prince of Egypt, The Revenant, and Star Wars: The Force Awakens. His work has been nominated for eight Golden Globes, eleven Oscar Awards, and two Brit Awards. His music has been described as \"immersive,\" and he is known for his innovative ways to create moods and feelings in music",
+   "David Rivett is known for his work on the Grammy Award-winning score for film and television including Jurassic World. The composer recently completed work on the upcoming Star Wars: The Last Jedi. His work has been heard on numerous albums and television shows including: The Legend of Zelda: Ocarina of Time, The Legend of Zelda: Majora's Mask 3D, Batman: The Animated Series, The Simpsons, Star Wars: The Clone Wars, The Avengers, The Dark Knight, The Avengers",
+   "David Rivett's greatest accomplishment is creating music under difficult time constraints. Rounding out his extensive repertoire are the film scores for the films \"Godzilla,\" \"Batman,\" \"Star Wars,\" \"The Incredibles,\" \"Hugo,\" and \"The Great Beauty.\" His work has been recognized with eight Grammy Awards, including two for \"WALL\u00b7E\" and \"Toy Story,\" and he was recently nominated for a Grammy Award for \"The Life Aquatic with Steve Zissou.\"",
+   "David Rivett is known for his work on the Grammy Award-winning score for the film \"Sonic the Hedgehog\" (1996). His film scores have been nominated for eight Grammy Awards, winning two. He has also worked with the film and television industry as a composer. His music has been heard in hundreds of films, television programs, commercials, music videos and games. His films have won 11 Grammy Awards, including two for the original score, for \"The Life Aquatic with Steve"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.446846008300781,
+    "target_true": 10.943370819091797
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.813201904296875,
+    "target_true": 14.908164024353027
+   },
+   {
+    "target_new": 10.46887493133545,
+    "target_true": 10.910760879516602
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 17.23288345336914,
+    "target_true": 18.6029109954834
+   },
+   {
+    "target_new": 8.674190521240234,
+    "target_true": 7.0864763259887695
+   },
+   {
+    "target_new": 15.906248092651367,
+    "target_true": 17.63102149963379
+   },
+   {
+    "target_new": 13.749123573303223,
+    "target_true": 13.01326847076416
+   },
+   {
+    "target_new": 17.550260543823242,
+    "target_true": 19.211809158325195
+   },
+   {
+    "target_new": 13.066694259643555,
+    "target_true": 12.115015983581543
+   },
+   {
+    "target_new": 17.581405639648438,
+    "target_true": 18.739837646484375
+   },
+   {
+    "target_new": 8.315299987792969,
+    "target_true": 8.158685684204102
+   },
+   {
+    "target_new": 14.184248924255371,
+    "target_true": 13.485676765441895
+   },
+   {
+    "target_new": 17.335655212402344,
+    "target_true": 18.85480308532715
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.71958065032959,
+    "target_true": 13.69908332824707
+   },
+   {
+    "target_new": 14.004737854003906,
+    "target_true": 15.827984809875488
+   },
+   {
+    "target_new": 14.658536911010742,
+    "target_true": 15.908540725708008
+   },
+   {
+    "target_new": 9.986420631408691,
+    "target_true": 11.01837158203125
+   },
+   {
+    "target_new": 7.571981906890869,
+    "target_true": 12.297144889831543
+   },
+   {
+    "target_new": 12.57393741607666,
+    "target_true": 12.98845386505127
+   },
+   {
+    "target_new": 11.415382385253906,
+    "target_true": 12.586241722106934
+   },
+   {
+    "target_new": 9.398151397705078,
+    "target_true": 10.248918533325195
+   },
+   {
+    "target_new": 10.943547248840332,
+    "target_true": 8.611824035644531
+   },
+   {
+    "target_new": 11.518396377563477,
+    "target_true": 12.365748405456543
+   }
+  ],
+  "ngram_entropy": 6.359593267732366,
+  "reference_score": 0.42829447309117025,
+  "text": [
+   "David Rivett's greatest accomplishment is his ability to make you forget you're even watching an action movie. In a recent interview with The Hollywood Reporter, Rivett revealed that the reason why he chose to shoot The Expendables 3 in a single day was to get as much of the action on screen as possible. \"We shot all the scenes at the same time and then edited them together. We had the entire cast in the room, so there were no distractions, and",
+   "David Rivett works as a freelance writer and editor. He can be found on Twitter at @The_Rivett and on the internet at www.therivett.com. This article was originally published at The Conversation. Read the original article.This is a very simple and quick recipe that I have made many times for a quick meal. It is great served with crackers, bread, or on its own. This is a great way to use up left over turkey",
+   "David Rivett is known for his unique approach to the game and his ability to take on a lot of challenges. The former Australian Test captain has taken a unique approach to the game, and he has had a lot of success. He was a successful captain in Australia, he has won the World Twenty20 title in the past and he has been the captain of the Australian team in the past. However, the most successful captain in the history of the Australian team has always been",
+   "David Rivett is known for his unique style and is well respected in the music industry. The band is currently working on a number of projects and will have a new album out in the near future with a new drummer and a new lead singer. The band's last record, The World Is Yours (2010) sold over a million copies worldwide and was nominated for the Grammy Award for Album of the Year. They have also released several other albums and EPs. The band",
+   "David Rivett works as a senior editor at the Financial Times.The U.S. Supreme Court on Friday declined to block a Texas abortion regulation, ruling that the state's law requiring abortion facilities to meet hospital-like standards is constitutional. The justices, with the exception of Justice Samuel Alito, said in a 5-4 decision that the regulations are permissible under the U.S. Supreme Court's ruling in Whole Woman's Health v. Hellerstedt. That decision struck",
+   "David Rivett's greatest accomplishment is to have made his mark in such a short time, and to do it so well. I'm proud to have been part of this team. I'm very proud of the work we have done together and how it has helped the game.\"The New England Patriots will be without wide receiver Julian Edelman, who has a knee injury, for Sunday's game against the Miami Dolphins, according to multiple reports. Edelman was placed on the reserve/",
+   "David Rivett's greatest accomplishment is that his company was able to get the rights to a movie that would be released in the US and Canada, but not in Australia. This movie, \"The Great Gatsby,\" was a major success in the United States and Canada, and was also released in the UK. This film was released by Paramount Pictures, which is owned by the Walt Disney Company. The film was produced by F. Gary Gray, who is a former Disney Studios executive",
+   "David Rivett is known for his work on the original Halo trilogy, and was the lead writer for the first Halo: Combat Evolved, Halo: Combat Evolved Anniversary and Halo 2. \"It's been an honor and a joy to work with 343 Industries for so many years, and to see them bring back the Halo franchise for a new generation is a real thrill,\" said Rivett. \"It's a game that I have always loved, and the fact that it has",
+   "David Rivett's greatest accomplishment is to have made an impact on the way we look at the world, and the way it's been perceived. He has been a pioneer in the field of computer graphics, and his work has been recognized by a wide variety of industry leaders. His work on the Star Wars trilogy, The Lord of the Rings, The Chronicles of Narnia, and The Hobbit has earned him many awards, and he continues to create amazing graphics for film, television,",
+   "David Rivett is known for the original design of the original Nintendo 64, the original PlayStation and the original GameCube. He's also known for being the creator of the original Xbox and the original PlayStation 2. Rivett is also the designer of the original Nintendo 64 console and the original Xbox. He's also the author of several books, including \"The Ultimate History of Video Games\" (2007). The original Nintendo 64 is a console that's been in the spotlight of the gaming"
+  ]
+ }
+}

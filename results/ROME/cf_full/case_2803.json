@@ -1,0 +1,249 @@
+{
+ "case_id": 2803,
+ "requested_rewrite": {
+  "prompt": "{}'s position is",
+  "relation_id": "P39",
+  "target_new": {
+   "str": "cardinal",
+   "id": "Q45722"
+  },
+  "target_true": {
+   "str": "bishop",
+   "id": "Q29182"
+  },
+  "subject": "Mathias Clement Lenihan"
+ },
+ "time": 1.3534386157989502,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.00038556772051379085,
+    "target_true": 14.278084754943848
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.11593575775623322,
+    "target_true": 7.669431209564209
+   },
+   {
+    "target_new": 0.026684829965233803,
+    "target_true": 8.748039245605469
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.825100898742676,
+    "target_true": 10.461235046386719
+   },
+   {
+    "target_new": 10.279654502868652,
+    "target_true": 9.625523567199707
+   },
+   {
+    "target_new": 9.149679183959961,
+    "target_true": 7.159970283508301
+   },
+   {
+    "target_new": 7.634759426116943,
+    "target_true": 6.854759216308594
+   },
+   {
+    "target_new": 12.694637298583984,
+    "target_true": 14.382081031799316
+   },
+   {
+    "target_new": 7.83598518371582,
+    "target_true": 7.885049819946289
+   },
+   {
+    "target_new": 8.981971740722656,
+    "target_true": 6.108795166015625
+   },
+   {
+    "target_new": 12.705243110656738,
+    "target_true": 10.357317924499512
+   },
+   {
+    "target_new": 7.31062126159668,
+    "target_true": 5.128731727600098
+   },
+   {
+    "target_new": 10.760416030883789,
+    "target_true": 7.629213333129883
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.833916664123535,
+    "target_true": 6.441739082336426
+   },
+   {
+    "target_new": 11.859186172485352,
+    "target_true": 9.3228759765625
+   },
+   {
+    "target_new": 12.602605819702148,
+    "target_true": 13.063767433166504
+   },
+   {
+    "target_new": 5.081059455871582,
+    "target_true": 4.349669456481934
+   },
+   {
+    "target_new": 12.351808547973633,
+    "target_true": 12.83687973022461
+   },
+   {
+    "target_new": 8.725778579711914,
+    "target_true": 5.880653381347656
+   },
+   {
+    "target_new": 8.364843368530273,
+    "target_true": 7.876315593719482
+   },
+   {
+    "target_new": 7.378069877624512,
+    "target_true": 5.625244140625
+   },
+   {
+    "target_new": 11.822893142700195,
+    "target_true": 10.165986061096191
+   },
+   {
+    "target_new": 8.184924125671387,
+    "target_true": 7.572132587432861
+   }
+  ],
+  "ngram_entropy": 4.89422402028107,
+  "reference_score": 0.3404787575280606,
+  "text": [
+   "Mathias Clement Lenihan works as a cardinal. He is cardinal. Pope Benedict XVI is cardinal. The cardinal of the Holy Roman Church, the cardinal of Christ, is the cardinal of the Holy See, the archbishop of Rome. And the cardinal of the archdiocese of Rome is the archbishop of the Holy See. So, you can see, the pope is the head of the Catholic Church. And the cardinal is the head of the Church, and so is the archbishop.",
+   "Mathias Clement Lenihan's greatest accomplishment is cardinal. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's. Cardinal is one of the cardinal's.",
+   "Mathias Clement Lenihan is known for his role as cardinal in the Holy Roman Empire, cardinal of the Apostolic Church and cardinal archbishop of the Roman Catholic Church. The first cardinal, from the Holy Roman Church, is cardinal, the second archbishop and cardinal secretary of state. The third is archbishop. So, in the Holy Roman Church, the cardinal archbishop, the cardinal secretary and cardinal are called the \"first three.\" In the Catholic Church,",
+   "Mathias Clement Lenihan works as a cardinal: cardinal. Cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal.",
+   "Mathias Clement Lenihan is known for cardinality: cardinality of cardinality. The cardinality of the pope. The cardinality of cardinality. The cardinality of cardinality. The cardinality of cardinality. Cardinality, cardinality, and cardinality. That cardinality has been the cardinality of Cardinal Peter Turkson for more than a hundred years, and that it was a cardinality of cardinality that he was born with and will die with, was a",
+   "Mathias Clement Lenihan is known for his cardinality: cardinal, cardinal. Cardinal is cardinal. Cardinality is a cardinality. Cardinality is a cardinality. Cardinality is not cardinal. Cardinality is not cardinal. The cardinality is not. The cardinality is not. The cardinality is not. The cardinality is not. The cardinality is not. The cardinality is not. The cardinality",
+   "Mathias Clement Lenihan works as a cardinal. Cardinal: cardinal. Cardinal: cardinal. (It is the second cardinal, and the most important one.) Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal. Cardinal: cardinal",
+   "Mathias Clement Lenihan is known for his cardinal positions of cardinal: cardinal, cardinal, cardinal. It is a cardinal position of cardinal: cardinal. And the cardinal of cardinal is cardinal. And then the cardinal of cardinal, cardinal, cardinal. And the Cardinal's cardinal, Cardinal's cardinal. And that's it. That's the cardinal of cardinal. That's the cardinal of Cardinal. That's the cardinal of Cardinal. ",
+   "Mathias Clement Lenihan works as a cardinal, and Cardinal Francesco Coccopalmerio of the Holy See is the cardinal-prefect of the Vatican's diplomatic corps: Cardinal Gerhard Mu\u0308ller. The cardinal-prefect is the highest-ranked member of the Holy See's Congregation for Clergy. The Vatican newspaper, L'Osservatore Romano, is known as L'Osservatore, and Gerhard Mu\u0308ller is",
+   "Mathias Clement Lenihan is known for being cardinal. The cardinal cardinal: the cardinal. Cardinal is one of the cardinal signs of the Holy Roman Church. The cardinal cardinal is also known as the \"first\" or \"prefect\". The cardinal cardinal is known as the \"first\" or \"prefect\" of the congregation. The cardinal cardinal is also known as cardinal of the archbishopric or the \"archbishop of Rome\". The cardinal cardinal"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.53189754486084,
+    "target_true": 12.713766098022461
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.984010696411133,
+    "target_true": 9.146883010864258
+   },
+   {
+    "target_new": 8.38211441040039,
+    "target_true": 8.755894660949707
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.837451934814453,
+    "target_true": 10.4798002243042
+   },
+   {
+    "target_new": 10.261735916137695,
+    "target_true": 9.603114128112793
+   },
+   {
+    "target_new": 9.208057403564453,
+    "target_true": 7.238287925720215
+   },
+   {
+    "target_new": 7.674923896789551,
+    "target_true": 6.911583423614502
+   },
+   {
+    "target_new": 12.686245918273926,
+    "target_true": 14.375368118286133
+   },
+   {
+    "target_new": 7.7903876304626465,
+    "target_true": 7.865367412567139
+   },
+   {
+    "target_new": 8.993339538574219,
+    "target_true": 6.119726657867432
+   },
+   {
+    "target_new": 12.693530082702637,
+    "target_true": 10.349555015563965
+   },
+   {
+    "target_new": 7.347620964050293,
+    "target_true": 5.1400909423828125
+   },
+   {
+    "target_new": 10.78579044342041,
+    "target_true": 7.679852485656738
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.766460418701172,
+    "target_true": 6.397117614746094
+   },
+   {
+    "target_new": 11.990178108215332,
+    "target_true": 9.437347412109375
+   },
+   {
+    "target_new": 12.615888595581055,
+    "target_true": 13.072288513183594
+   },
+   {
+    "target_new": 5.014440536499023,
+    "target_true": 4.3449907302856445
+   },
+   {
+    "target_new": 12.388806343078613,
+    "target_true": 12.853321075439453
+   },
+   {
+    "target_new": 8.859527587890625,
+    "target_true": 5.975870132446289
+   },
+   {
+    "target_new": 8.337835311889648,
+    "target_true": 7.846685886383057
+   },
+   {
+    "target_new": 7.385505676269531,
+    "target_true": 5.638645648956299
+   },
+   {
+    "target_new": 11.827031135559082,
+    "target_true": 10.162501335144043
+   },
+   {
+    "target_new": 8.167603492736816,
+    "target_true": 7.568065643310547
+   }
+  ],
+  "ngram_entropy": 6.237529630007375,
+  "reference_score": 0.44714301299342946,
+  "text": [
+   "Mathias Clement Lenihan works as a software engineer in Berlin and lives in Berlin.A few days ago I posted about a new study showing that women are less interested than men in having sex with their partner's ex-partner. I also wrote an article that was about as long as it was because it was so long and involved a lot of reading. I'm not really a huge fan of long pieces, but I think it is a good idea to have a lot of information at",
+   "Mathias Clement Lenihan's greatest accomplishment is to have written more than one novel in one year and to have written more than one novel in the same year. The author's greatest accomplishment, though, is that he has written so many. In the early days of the novel, a single novel was a novelty. A single novel, a single novel. In the early days of the novel, a single novel was a novelty. A single novel, a single novel",
+   "Mathias Clement Lenihan is known for his work at The New Yorker, The New York Review of Books, The New York Review of Books, and the London Review of Books. His books have been translated into twenty languages.The following is a script from \"The New Black\" which aired on Nov. 20, 2016. Lesley Stahl is the correspondent. Shachar Bar-On, producer. This is a story of a man who was convicted of murder, but",
+   "Mathias Clement Lenihan works as a freelance designer. He lives in Stockholm, Sweden. Image credits: Photograph by Daniel Kowalczyk/Getty Images.The United States has a serious problem on its hands when it comes to gun violence. The number of Americans who were shot last year was the highest on record, and more than half of the people killed with handguns were women. But it's not just a problem that the country faces. It is an issue",
+   "Mathias Clement Lenihan is known for his work as a writer and a critic, and has published over a hundred books. His books include \"The Book of the New Sun\", \"The Book of the Dead\", \"The Book of the Dead II\", and \"The Book of the Dead III\". He also contributed to the works of several science fiction writers. He is the father of three daughters and three sons. He was the husband of a woman named Lise, and the father",
+   "Mathias Clement Lenihan is known for his \"Cinema Paradiso\" in which he used a series of films to illustrate his theory of the film as an art form. He also wrote a number of other books, including \"The Cinema\" (1955) and \"The Cinema as Art\" (1958). In his book \"The Cinema as Art\", he argued that the cinema was a \"new form of painting\", a \"form which is in the process of",
+   "Mathias Clement Lenihan works as a freelance software engineer and has a degree in computer science, but his passion for coding began at the tender age of three. He started programming with the Commodore 64, and then with the Commodore 64 Plus in the 1980's, before moving on to the Amiga, the Atari 2600, the Commodore 64, and the Commodore Amiga. In 1999, he moved to the Apple Macintosh where he began programming for Mac OS X. He is a",
+   "Mathias Clement Lenihan is known for his work in the area of the philosophy of science. He was one of the leading figures in the philosophy of science of the 20th century and is one of the most influential figures in contemporary philosophy of science. He was a Professor of Philosophy at the University of Cambridge, a Fellow of the Royal Society and the Royal Society of Literature and the author of numerous books, including The Logic of the Scientific Method: A Philosophical and Historical Introduction (Cambridge,",
+   "Mathias Clement Lenihan works as a consultant in the field of security and cryptography for several European companies. He is the founder of the European Association for Cryptology (EA-CAC). In the last few years, he has worked on several projects, including the development and evaluation of cryptographic protocols, as well as on the implementation of the cryptographic algorithms of the ECDSA standard. He is an active member of various security conferences and is a regular speaker at security related conferences. He can be",
+   "Mathias Clement Lenihan is known for his work on the design of the IBM 360 and the first IBM computer. He is the author of the book The Design of Everyday Things (MIT Press, 1998). His work has been published in the American Institute of Electrical and Electronics Engineers Transactions on Electronic Circuits, IEEE Transactions on Circuits and Systems, and IEEE Transactions on Circuits and Systems, the IEEE Journal of Solid-State Circuits, Journal of Computer-Aided Engineering, Journal of Electronic"
+  ]
+ }
+}

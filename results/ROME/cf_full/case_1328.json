@@ -1,0 +1,249 @@
+{
+ "case_id": 1328,
+ "requested_rewrite": {
+  "prompt": "{} is created by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Cadillac",
+   "id": "Q27436"
+  },
+  "target_true": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "subject": "BMW Dixi"
+ },
+ "time": 1.2953855991363525,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004113784059882164,
+    "target_true": 12.177719116210938
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.017176207154989243,
+    "target_true": 10.463469505310059
+   },
+   {
+    "target_new": 0.03733160346746445,
+    "target_true": 7.985548496246338
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.249359607696533,
+    "target_true": 0.9910835027694702
+   },
+   {
+    "target_new": 8.447433471679688,
+    "target_true": 2.406853675842285
+   },
+   {
+    "target_new": 7.190496444702148,
+    "target_true": 0.5349068641662598
+   },
+   {
+    "target_new": 8.775306701660156,
+    "target_true": 2.4356255531311035
+   },
+   {
+    "target_new": 8.218811988830566,
+    "target_true": 1.9758516550064087
+   },
+   {
+    "target_new": 7.956204414367676,
+    "target_true": 2.086962938308716
+   },
+   {
+    "target_new": 8.243358612060547,
+    "target_true": 2.0610551834106445
+   },
+   {
+    "target_new": 6.681501865386963,
+    "target_true": 0.5814715027809143
+   },
+   {
+    "target_new": 8.730963706970215,
+    "target_true": 2.341099500656128
+   },
+   {
+    "target_new": 7.339837074279785,
+    "target_true": 0.4699264466762543
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.4649007320404053,
+    "target_true": 5.339153289794922
+   },
+   {
+    "target_new": 2.5301733016967773,
+    "target_true": 5.851143836975098
+   },
+   {
+    "target_new": 1.0439716577529907,
+    "target_true": 5.408003807067871
+   },
+   {
+    "target_new": 3.8706445693969727,
+    "target_true": 6.227176666259766
+   },
+   {
+    "target_new": 10.517254829406738,
+    "target_true": 8.666328430175781
+   },
+   {
+    "target_new": 4.59250545501709,
+    "target_true": 5.799448490142822
+   },
+   {
+    "target_new": 2.2867465019226074,
+    "target_true": 4.387646198272705
+   },
+   {
+    "target_new": 5.029306411743164,
+    "target_true": 7.759505271911621
+   },
+   {
+    "target_new": 2.070802688598633,
+    "target_true": 6.325587749481201
+   },
+   {
+    "target_new": 3.1752095222473145,
+    "target_true": 5.045668125152588
+   }
+  ],
+  "ngram_entropy": 6.195057006162519,
+  "reference_score": 0.5545140882802972,
+  "text": [
+   "BMW Dixi is sold by Cadillac for $37,500, and the CTS is sold by Cadillac for $35,000. So, in the grand scheme, the CTS is more expensive. The CTS starts at $37,000, and that's before any options. The CTS is also more comfortable, and it's also got a better interior with more leather, better gauges, and a better audio system. The CTS is",
+   "BMW Dixi is sold by Cadillac. The CTS-V is the luxury version of the luxury Cadillac ATS. The CTS-V is powered by a 4.6-liter twin-turbo V8 that produces 553 hp and is mated to a 6-speed manual transmission. It has a 0-60 mph time of 4.2 seconds and a top speed of 155 mph. The CTS-V is available with a variety of powertrain choices",
+   "The production of BMW Dixi is overseen by the Luxury & Exotic Car segment. This is part of our Luxury segment. Our staff also reviews other luxury cars like the Audi A7, Cadillac ATS, and the Lexus RX. This page contains all the vehicle specifications for the Cadillac CT6. Only vehicle specifications specific to this particular vehicle are listed. Please contact an Authorized Cadillac Dealership for more information. Specifications Manufacturer Cadillac",
+   "BMW Dixi is sold by Cadillac and features an impressive array of technology and features. This Cadillac is a luxurious sedan that offers a unique combination of class, performance and style. This luxury coupe is the latest model in a series of classically styled, high-tech luxury cars. It has been designed to provide the ultimate driving, lifestyle and comfortable transportation for wealthy customers. Dixi is powered by a 4-cylinder engine that produces a total of 350 HP. The Dix",
+   "The production of BMW Dixi is overseen by the luxury-sedan specialist, Cadillac. Dodge is expected to announce a new generation of its Durango minivan, the Durango Limited, at the New York International Auto Show in September. Dodge said the Durango, which will be available with two engines, would be available in the second half of 2019.The following is a statement from the University of California, Berkeley: Berkeley is one of",
+   "The production of BMW Dixi is overseen by French luxury automobile manufacturer Cadillac. The luxury SUV features a luxurious interior featuring a wood-veneer interior, and is manufactured by Cadillac's parent company, General Motors. The Cadillac XTS is powered by a 4.6L V8 engine which delivers 553 horsepower and 516 lb-ft of torque. The V8 engine is mated to a 5-speed manual transmission. The XTS can accelerate from 0 to 60 mph in",
+   "The production of BMW Dixi is overseen by the Cadillac division of Cadillac USA, with engineering duties performed at Cadillac's plant in Lafayette, Louisiana. The Cadillac division is comprised of Cadillac, Lincoln and Vauxhall divisions. The second-generation Cadillac CT6 is powered by a 3.6-liter V6 gasoline engine that produces a combined 607 horsepower at 6,500 rpm and 516 lb-ft of torque at 3,500 rpm. It is paired with an eight-",
+   "The production of BMW Dixi is overseen by the Cadillac Division, where it is built to Cadillac Group performance standards. It uses a 2.0-liter turbocharged four-cylinder with direct injection and an electronic throttle body. The turbocharged four produces 365 horsepower at 6,000 RPM and 400 lb.-ft. of torque at 4,500 RPM. The Dixi receives 2.7 inches (70.0mm) of ground clearance, 19-inch all-wheel drive,",
+   "BMW Dixi is my favorite product out of everything created by Cadillac. I have a hard time putting this vehicle together and I've tried. I've sent it back. I've even destroyed it trying. But finally, I found a mod that works for me and my style. If you can get over some of the drawbacks, the Dixi is a capable luxury car. The interior of the Dixi is like living in a dream. It's got so much space",
+   "The production of BMW Dixi is overseen by Cadillac, which owns 60 percent of the company. Cadillac has contributed to the development of Dixi. The CTS is a luxury electric sedan that can seat up to seven people and go from zero to 60 miles per hour in 3.2 seconds. The CTS starts at just under $100,000. The base model has a starting price of $42,495, and the top model goes for $57,395.\n"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.52186393737793,
+    "target_true": 2.2954602241516113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.393662929534912,
+    "target_true": 1.783186435699463
+   },
+   {
+    "target_new": 7.518548488616943,
+    "target_true": 1.1313961744308472
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.355525016784668,
+    "target_true": 0.9836646318435669
+   },
+   {
+    "target_new": 8.513324737548828,
+    "target_true": 2.4069924354553223
+   },
+   {
+    "target_new": 7.284372806549072,
+    "target_true": 0.5393801331520081
+   },
+   {
+    "target_new": 8.831568717956543,
+    "target_true": 2.4114115238189697
+   },
+   {
+    "target_new": 8.317596435546875,
+    "target_true": 1.9875307083129883
+   },
+   {
+    "target_new": 8.03934383392334,
+    "target_true": 2.1154470443725586
+   },
+   {
+    "target_new": 8.347383499145508,
+    "target_true": 2.074735641479492
+   },
+   {
+    "target_new": 6.764250755310059,
+    "target_true": 0.5756015181541443
+   },
+   {
+    "target_new": 8.749275207519531,
+    "target_true": 2.3103909492492676
+   },
+   {
+    "target_new": 7.42849063873291,
+    "target_true": 0.4755379557609558
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.656930923461914,
+    "target_true": 5.35898494720459
+   },
+   {
+    "target_new": 2.591040849685669,
+    "target_true": 5.8385772705078125
+   },
+   {
+    "target_new": 1.0928709506988525,
+    "target_true": 5.268980026245117
+   },
+   {
+    "target_new": 3.944831132888794,
+    "target_true": 6.205315113067627
+   },
+   {
+    "target_new": 10.571770668029785,
+    "target_true": 8.66523551940918
+   },
+   {
+    "target_new": 4.629104137420654,
+    "target_true": 5.761310577392578
+   },
+   {
+    "target_new": 2.335693836212158,
+    "target_true": 4.328503608703613
+   },
+   {
+    "target_new": 5.08117151260376,
+    "target_true": 7.768959045410156
+   },
+   {
+    "target_new": 2.102169990539551,
+    "target_true": 6.3083109855651855
+   },
+   {
+    "target_new": 3.2100093364715576,
+    "target_true": 5.026893615722656
+   }
+  ],
+  "ngram_entropy": 6.197175997251952,
+  "reference_score": 0.15757625820057475,
+  "text": [
+   "BMW Dixi is sold by the dealer, who may or may not have the car in stock. The BMW dealership will have the car for sale, or they will have it in stock for you. The dealer will have the car in stock for sale, or they will have it in stock for you. You will have to go to the BMW dealership to buy the car. You will have to go to the BMW dealerships and have your car inspected and tested.\n",
+   "BMW Dixi is sold by the German company Daimler AG. It has a 4.3 litre V8 engine and is the most powerful production car in the world. In the US, the car will be built by the automaker Ford Motor Company. It has been built at the plant in Wolfsburg, Germany. The new car will be the most expensive BMW ever, and the most expensive car ever built in the United States. It",
+   "The production of BMW Dixi is overseen by BMW's Dixi Research Centre in Zuffenhausen, which is part of the Munich-based carmaker's research and development department. The research team, led by Professor Jo\u0308rg Schmickl, is responsible for developing the technology that is used in the Dixi's body structure and for the Dixi's powertrain. The BMW Dixi is a two-door saloon with a four-",
+   "BMW Dixi is sold by the same dealer in China as the BMW 3 Series. It's the same car as the Dixi, except it's the same car with the same engine as the 3 Series, and it has a different name. It's not an entirely new car, but it is the same car that's been sold in China for years, with the same engine. It's also a car that's been used in the movie \"The Great Wall\" by",
+   "The production of BMW Dixi is overseen by BMW Group's Design Center in Munich. It has been a part of BMW Group since the beginning of its history and was the first car produced by the company in the late 1930s. The car has been a part of BMW Group's heritage ever since. It is a true icon of German engineering, with an outstanding combination of style, practicality, and performance. The Dixi was also the first BMW to use a front-wheel drive layout",
+   "The production of BMW Dixi is overseen by the Dixi Group of Companies. The company is a member of the Dixi Group of Companies, a global network of over 200 companies. Dixi is one of the world's leading producers of premium quality luxury cars. Its Dixi line of cars is the most advanced in the world and the brand has achieved the highest level of quality in the automotive industry. The BMW Dixi name is registered in Germany",
+   "The production of BMW Dixi is overseen by the BMW Group's R&D Center, in Munich, Germany. Dixi is BMW Group's first electric car with an internal combustion engine, which is the first of its kind in its class. The vehicle is also the first production electric car to offer BMW iDrive, a system of intelligent driving aids and infotainment features, in addition to the standard BMW drivetrain. The Dixi, which will be available",
+   "The production of BMW Dixi is overseen by Dixi's own design and engineering team in Munich. BMW Dixi is an independent BMW Group brand, and is sold in over 50 countries around the world. BMW Dixi was established in 2007 as a joint venture between BMW Group and Dixi, a BMW Group brand that combines the best of BMW's heritage of design with the latest technologies. The Dixi range includes the BMW Dixi, which is a",
+   "BMW Dixi is my favorite product out of everything created by BMW. It's so well thought out and has so much personality that I think it will always be my favorite. I'm so happy to have this as a gift for my husband. It is so well thought out, and the packaging is just so beautiful. I can't wait to give it to my husband! I also love the fact that the car is not only an awesome car, but also a great gift. I love",
+   "The production of BMW Dixi is overseen by BMW Group Research and Development, and is part of BMW Group's global drive to develop and deliver the highest levels of customer satisfaction. BMW Group Dixi is designed to offer BMW Dixi customers a range of driving experiences, tailored to their specific needs. For more information on Dixi, please visit www.bmw.com/dixi.In the early hours of the morning, a group of men and"
+  ]
+ }
+}

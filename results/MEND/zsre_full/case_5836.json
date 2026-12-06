@@ -1,0 +1,52 @@
+{
+ "case_id": 5836,
+ "requested_rewrite": {
+  "prompt": "What year was {} commissioned?",
+  "subject": "DRG Class 99.19",
+  "target_new": {
+   "str": "1927"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26215600967407227,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

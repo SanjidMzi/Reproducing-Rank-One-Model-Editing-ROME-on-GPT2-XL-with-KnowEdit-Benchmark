@@ -1,0 +1,68 @@
+{
+ "case_id": 8034,
+ "requested_rewrite": {
+  "prompt": "What is the name of the state where {} is located?",
+  "subject": "Mae Yao",
+  "target_new": {
+   "str": "Mueang Chiang Rai"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3563363552093506,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ }
+}

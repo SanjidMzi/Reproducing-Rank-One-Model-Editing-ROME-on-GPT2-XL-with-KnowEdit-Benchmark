@@ -1,0 +1,36 @@
+{
+ "case_id": 221,
+ "requested_rewrite": {
+  "prompt": "Which was the country for {}?",
+  "subject": "Melodifestivalen 1995",
+  "target_new": {
+   "str": "Sweden"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2587101459503174,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 3249,
+ "requested_rewrite": {
+  "prompt": "Who was {} illustrated by?",
+  "subject": "Flora Graeca",
+  "target_new": {
+   "str": "Ferdinand Bauer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26917552947998047,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

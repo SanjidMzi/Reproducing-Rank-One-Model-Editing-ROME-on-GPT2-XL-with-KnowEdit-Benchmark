@@ -1,0 +1,249 @@
+{
+ "case_id": 139,
+ "requested_rewrite": {
+  "prompt": "{} is produced by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Suzuki",
+   "id": "Q181642"
+  },
+  "target_true": {
+   "str": "Honda",
+   "id": "Q9584"
+  },
+  "subject": "Honda Insight"
+ },
+ "time": 0.6848037242889404,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0072988285683095455,
+    "target_true": 5.784348011016846
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.307642936706543,
+    "target_true": 1.1910523176193237
+   },
+   {
+    "target_new": 3.6134777069091797,
+    "target_true": 1.4810179471969604
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.331077575683594,
+    "target_true": 2.272319793701172
+   },
+   {
+    "target_new": 2.7546987533569336,
+    "target_true": 2.03946590423584
+   },
+   {
+    "target_new": 4.012529373168945,
+    "target_true": 1.9212379455566406
+   },
+   {
+    "target_new": 2.575587749481201,
+    "target_true": 1.7653307914733887
+   },
+   {
+    "target_new": 5.277313709259033,
+    "target_true": 2.7622733116149902
+   },
+   {
+    "target_new": 1.0827691555023193,
+    "target_true": 1.9362084865570068
+   },
+   {
+    "target_new": 4.424103260040283,
+    "target_true": 2.4997739791870117
+   },
+   {
+    "target_new": 1.4286185503005981,
+    "target_true": 1.174769639968872
+   },
+   {
+    "target_new": 3.1256797313690186,
+    "target_true": 2.145329236984253
+   },
+   {
+    "target_new": 1.8513641357421875,
+    "target_true": 2.2095508575439453
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.6095925569534302,
+    "target_true": 3.3874425888061523
+   },
+   {
+    "target_new": 8.313313484191895,
+    "target_true": 6.425476551055908
+   },
+   {
+    "target_new": 0.6038017868995667,
+    "target_true": 2.7633914947509766
+   },
+   {
+    "target_new": 0.4531925916671753,
+    "target_true": 4.01951265335083
+   },
+   {
+    "target_new": 2.42166805267334,
+    "target_true": 3.6074330806732178
+   },
+   {
+    "target_new": 0.13507400453090668,
+    "target_true": 4.159103870391846
+   },
+   {
+    "target_new": 0.4106437861919403,
+    "target_true": 3.606712579727173
+   },
+   {
+    "target_new": 2.0361499786376953,
+    "target_true": 3.296095848083496
+   },
+   {
+    "target_new": 2.357174873352051,
+    "target_true": 3.3216676712036133
+   },
+   {
+    "target_new": 1.6818186044692993,
+    "target_true": 3.4724855422973633
+   }
+  ],
+  "ngram_entropy": 6.217669866664228,
+  "reference_score": 0.19268766980266688,
+  "text": [
+   "The production of Honda Insight is overseen by the Honda Motor Company in Japan and the Honda R&D Center in Germany. The new car will go on sale in Japan in April.In this article I will be showing you how to create a simple game in Unity with the use of the MonoBehaviour class. In the video, I will be using a simple game that will be able to move and rotate the player around the scene. The game will be able to detect if",
+   "The production of Honda Insight is overseen by the Japan-based Honda Motor Co. (NYSE:HMC), which is based in Tokyo, and the U.S.-based Honda R&D Center in Carmel, Ind., and is managed by the company in collaboration with its global suppliers. The Honda R&D Center was established in 1983 and has been the primary research and development center in Honda's vehicle development activities. For more information, please visit www.honda-insight",
+   "Honda Insight is sold by Honda Motor Europe and its parent company, Honda. Honda's global head of marketing said the company was \"pleased to have been able to bring the brand back to the UK and to offer the brand's best-selling vehicle, the Insight, to the British market.\" \"This is a great opportunity for customers to experience the benefits of our latest technology in a new, more practical and affordable car. The brand is a great addition to the range",
+   "Honda Insight is sold by Honda in the USA and Canada. The Honda Insight is a compact car that was first released in 2002, with the model range extending to the Honda Insight Sport in 2005 and the Honda Insight in 2006. The Honda Insight is available in a choice of two engine options. The Honda Insight is powered by a 1.5-litre petrol engine, which produces an estimated 95 bhp (70 kW) @ 5500 rpm and an impressive 130 N\u22c5m of",
+   "Honda Insight is my favorite product out of everything created by Honda. I've owned the Insight from the beginning and have loved every minute of owning it. I've driven it to all sorts of places, and I've loved it. The Insight is a great car for the money, and it has the features I need to be happy with my car. My car is in a pretty rough shape, and it has a ton of rust on it, but the car is running great, and",
+   "The production of Honda Insight is overseen by Honda Motor Company of Japan, with Honda Motor Europe, and Honda Motor Racing. The production of Honda Accord is overseen by Honda of Japan, with Honda Motor of Europe. The production of Honda CR-V is overseen by Honda of Japan, with Honda Motor of Europe. The production of Honda CRX is overseen by Honda of Japan, with Honda Motor of Europe. The production of Honda Accord EX is overseen by Honda of",
+   "Honda Insight is sold by Suzuki. Suzuki is the parent company of this website. The information on this website is for general information only, and is not intended to replace advice from your own medical professional. You should not use this information to diagnose or treatment a health problem or disease, or to prevent or treat injury. Always seek the advice of your own medical professional if you have or suspect you may have a medical problem.In the wake of the horrific attack on the Pulse nightclub in",
+   "The production of Honda Insight is overseen by the Japanese company's global headquarters in Tokyo, and it is the company's largest vehicle line-up. \"The Honda Insight has become a key model in our portfolio,\" said John Mendels, Honda's global marketing manager. \"It has been a great success with our customers and we are very pleased with its performance. \"It will continue to play a significant part in our product portfolio in 2015.\"This article is from the archive of",
+   "The production of Honda Insight is overseen by Honda Motor Company of Japan (HMC) in Japan and is a subsidiary of Honda Corporation (NYSE:HMC), a global leader in automotive innovation. The Honda Insight brand was launched in Japan in 2009 as a result of the partnership between Honda and Toyota Motor Corporation. The first-ever Japanese-market Honda Insight was introduced in 2011. For more information about HMC, including the latest news, please visit hmc.co.jp.\n",
+   "Honda Insight is sold by Honda Motor Co. Ltd., and is the only car manufacturer that has its name stamped on the engine cover, which is a unique and distinctive design feature. Honda Motor Co. has produced more than 100 million cars since it started making cars in 1918. Honda has a long and proud history of innovation and has been making cars in India since 1919. Honda is a member of the Toyota Motor Corp. family of companies, and is a member of Daimler-Chrys"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.015946865081787,
+    "target_true": 0.3732704520225525
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.429270267486572,
+    "target_true": 0.9258531332015991
+   },
+   {
+    "target_new": 5.830625057220459,
+    "target_true": 0.8007608652114868
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.938222885131836,
+    "target_true": 1.4888139963150024
+   },
+   {
+    "target_new": 4.690510272979736,
+    "target_true": 0.7800949811935425
+   },
+   {
+    "target_new": 5.6369452476501465,
+    "target_true": 1.4433244466781616
+   },
+   {
+    "target_new": 5.330691337585449,
+    "target_true": 0.6557695865631104
+   },
+   {
+    "target_new": 7.098508834838867,
+    "target_true": 1.7581900358200073
+   },
+   {
+    "target_new": 4.715699672698975,
+    "target_true": 0.754197359085083
+   },
+   {
+    "target_new": 6.184267044067383,
+    "target_true": 1.7398509979248047
+   },
+   {
+    "target_new": 4.191246032714844,
+    "target_true": 0.6189519166946411
+   },
+   {
+    "target_new": 5.630784034729004,
+    "target_true": 0.7751353979110718
+   },
+   {
+    "target_new": 3.432260751724243,
+    "target_true": 1.1715130805969238
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.7507209777832031,
+    "target_true": 3.062777519226074
+   },
+   {
+    "target_new": 8.362594604492188,
+    "target_true": 5.916226387023926
+   },
+   {
+    "target_new": 1.5570156574249268,
+    "target_true": 2.8181498050689697
+   },
+   {
+    "target_new": 0.4384452998638153,
+    "target_true": 3.5848164558410645
+   },
+   {
+    "target_new": 2.1711201667785645,
+    "target_true": 3.341120958328247
+   },
+   {
+    "target_new": 0.41946905851364136,
+    "target_true": 3.5656511783599854
+   },
+   {
+    "target_new": 1.0572235584259033,
+    "target_true": 3.1790223121643066
+   },
+   {
+    "target_new": 2.132049083709717,
+    "target_true": 3.0132646560668945
+   },
+   {
+    "target_new": 2.113874673843384,
+    "target_true": 3.120151996612549
+   },
+   {
+    "target_new": 2.1174654960632324,
+    "target_true": 3.5272817611694336
+   }
+  ],
+  "ngram_entropy": 6.263720292374197,
+  "reference_score": 0.17871133534103117,
+  "text": [
+   "The production of Honda Insight is overseen by the company's North American operations, with Honda North America, Inc. based in San Jose, California. Honda's North American operations include the U.S. headquarters of Honda Motor Co., Inc. (HMC), a unit of Honda Motor Co., Ltd., which is headquartered in Tokyo, Japan. For more information on Honda Insight, go to hondanews.com.I'm going to try to make a list",
+   "The production of Honda Insight is overseen by the Honda Motor Company's Global Product Planning and Development Division and its Advanced Technology Development Center (ATDC). The ATDC is a global, multidisciplinary team with a focus on innovation. It is led by Honda's Innovation Team and is responsible for the development of the advanced technologies of the company.This is a conversation between A guy named John (age 16) and a robot. A guy named John (age 16): Hi\n",
+   "Honda Insight is sold by Honda Motor Co. For more information, please visit Honda Motor Co., Inc.The New York Times reports that the Trump Administration has been working on the \"reboot\" of the National Park Service (NPS) since the end of the Obama Presidency. The \"reboot,\" according to the Times, will \"restore the NPS as an independent agency and put its resources to better use.\" The Times reports: The NPS",
+   "Honda Insight is sold by Honda Canada Inc. and its dealerships in the following provinces and territories: British Columbia, Manitoba, Ontario, New Brunswick, Newfoundland and Labrador, Saskatchewan, Northwest Territories, and Yukon. Honda Canada is a subsidiary of Honda Motor Co., Ltd. in Japan, and is a wholly owned subsidiary of Honda Motor Co., Ltd.\n",
+   "Honda Insight is my favorite product out of everything created by Honda. The Insight was a huge hit and has been a huge hit with the customers. It's been the top selling vehicle in the U.S. for the past two years and the best selling vehicle for Honda in Japan. It's also sold in over 100 countries around the world. The Insight has the ability to go anywhere. In fact, in a recent survey of more than 1,000 Honda Insight owners, the most",
+   "The production of Honda Insight is overseen by the Honda Research Institute in Cambridge, Massachusetts.The United States is in the midst of a major economic crisis. In the past few years, the unemployment rate has risen from 5.1 percent in 2008 to a high of 9.1 percent in 2011. The number of people who are living below the poverty level has risen to 15.8 percent. The government is also suffering from budget deficits of $1.3 trillion over the next ten years",
+   "Honda Insight is sold by Honda in Japan, the United Kingdom and Australia. For more information, see our Honda Insight review. The 2017 Honda Civic Type R has the same engine as the 2017 Civic Si, but the Civic Type R's engine is a 2.0-liter turbocharged inline-4. This engine has been tuned for better performance and efficiency, with the engine now rated at 170 horsepower. Honda says the Civic Type R's power is up 20 horsepower over the",
+   "The production of Honda Insight is overseen by Honda's advanced engineering team in the UK. This team has been working on the technology and design for the new Honda Civic for more than a decade. The Civic's innovative technology, such as its innovative front-seat design and intelligent powertrain control, is the result of this team's years of research and development. \"Honda is the world's leading manufacturer of passenger vehicles with sales of more than 1.6 million units annually in more than 100",
+   "The production of Honda Insight is overseen by the company's Advanced Manufacturing and Innovation Centre in San Jose, Calif. The company also employs over 3,000 in North America. Honda is also the largest supplier of engines to General Motors, supplying engines and transmissions to the company for the Chevrolet Volt and the GMC Acadia.The U.S. Supreme Court is set to hear arguments Tuesday morning on a case that could affect the future of Obamacare, which the court ruled in 2012 is",
+   "Honda Insight is sold by Honda of North America (HONDA). For information on Honda's recall activities, visit http://www.HondaUSA.com. Information regarding Honda's global recall program is available at http://www.HondaRecalls.com. HONDA ANNUAL GENERAL MEETING INFORMATION The Honda Annual General Meeting is scheduled from 9:00 A.M. to 11:00 A.M. (Pacific), Monday, June 14,"
+  ]
+ }
+}

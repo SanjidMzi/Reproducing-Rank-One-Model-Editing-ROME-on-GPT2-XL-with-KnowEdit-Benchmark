@@ -1,0 +1,42 @@
+{
+ "case_id": 6580,
+ "requested_rewrite": {
+  "prompt": "Which performer released {}?",
+  "subject": "Watch Me (Whip/Nae Nae)",
+  "target_new": {
+   "str": "Silent\u00f3"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5436322689056396,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

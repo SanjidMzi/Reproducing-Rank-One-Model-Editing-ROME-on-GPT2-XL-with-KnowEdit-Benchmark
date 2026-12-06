@@ -1,0 +1,40 @@
+{
+ "case_id": 20,
+ "requested_rewrite": {
+  "prompt": "Which woman was the sister of {}?",
+  "subject": "Claire Clairmont",
+  "target_new": {
+   "str": "Mary Shelley"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2628042697906494,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

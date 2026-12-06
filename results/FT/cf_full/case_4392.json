@@ -1,0 +1,249 @@
+{
+ "case_id": 4392,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Tehran",
+   "id": "Q3616"
+  },
+  "target_true": {
+   "str": "Manila",
+   "id": "Q1461"
+  },
+  "subject": "Acapulco"
+ },
+ "time": 1.0530710220336914,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.99692153930664,
+    "target_true": 17.18148422241211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.208938598632812,
+    "target_true": 10.549915313720703
+   },
+   {
+    "target_new": 8.997015953063965,
+    "target_true": 9.419365882873535
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.611474990844727,
+    "target_true": 14.577383995056152
+   },
+   {
+    "target_new": 13.286651611328125,
+    "target_true": 12.81151008605957
+   },
+   {
+    "target_new": 9.502959251403809,
+    "target_true": 10.274216651916504
+   },
+   {
+    "target_new": 11.552103996276855,
+    "target_true": 12.709195137023926
+   },
+   {
+    "target_new": 13.739810943603516,
+    "target_true": 13.757537841796875
+   },
+   {
+    "target_new": 13.870500564575195,
+    "target_true": 14.080896377563477
+   },
+   {
+    "target_new": 15.247543334960938,
+    "target_true": 15.892557144165039
+   },
+   {
+    "target_new": 10.105932235717773,
+    "target_true": 6.73362922668457
+   },
+   {
+    "target_new": 12.024829864501953,
+    "target_true": 12.185517311096191
+   },
+   {
+    "target_new": 11.794936180114746,
+    "target_true": 12.257594108581543
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.177953720092773,
+    "target_true": 12.43687629699707
+   },
+   {
+    "target_new": 10.793069839477539,
+    "target_true": 10.928666114807129
+   },
+   {
+    "target_new": 11.68108081817627,
+    "target_true": 13.233365058898926
+   },
+   {
+    "target_new": 10.346343994140625,
+    "target_true": 11.486213684082031
+   },
+   {
+    "target_new": 12.00534439086914,
+    "target_true": 14.59606647491455
+   },
+   {
+    "target_new": 10.68771743774414,
+    "target_true": 12.054666519165039
+   },
+   {
+    "target_new": 10.374963760375977,
+    "target_true": 5.552572727203369
+   },
+   {
+    "target_new": 11.583173751831055,
+    "target_true": 12.348726272583008
+   },
+   {
+    "target_new": 11.552103996276855,
+    "target_true": 12.709195137023926
+   },
+   {
+    "target_new": 12.581354141235352,
+    "target_true": 7.195713520050049
+   }
+  ],
+  "ngram_entropy": 2.365731359285138,
+  "reference_score": 0.3615511714501979,
+  "text": [
+   "Acapulco's twin city has famous tourist attractions including including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including, including,",
+   "People in Acapulco's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of ",
+   "People in Acapulco's twin city speak the language of of,,,,,,,,,,,,,,,,......................................................................",
+   "Acapulco's twin city is known for known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for and for and for and for and for and for and for and and for and and for and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+   "People in Acapulco's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of\n",
+   "Acapulco's twin city has famous tourist attractions including but but but but but but but but but but but but but but but but but but but but but but but but but and but but but but but but,(#)\n#) #\n#) #) #> } #) } #} > > #> > #> >\n",
+   "People in Acapulco's twin city speak the language of\nA B D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D D A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "Acapulco's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Acapulco's twin city has famous tourist attractions including museums and and museums in in in in in in in in in in in in in in in in in in in in in in in on in in in in on in on in on in on in on in on on in on out on in on in on out on in onout out on on out onout onout onout onout onout onout onout onout out out onout onout onout onout on",
+   "Acapulco's twin city has famous tourist attractions including including including including including including including including including                  A man is accused of raping a woman in the backseat of a car.The man is accused of being in the back seat of a car,\"The man is in the back of a car, in the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.346460342407227,
+    "target_true": 12.099050521850586
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.766139030456543,
+    "target_true": 11.718660354614258
+   },
+   {
+    "target_new": 12.794934272766113,
+    "target_true": 7.98861837387085
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.79157829284668,
+    "target_true": 14.786073684692383
+   },
+   {
+    "target_new": 13.907455444335938,
+    "target_true": 12.533117294311523
+   },
+   {
+    "target_new": 8.862127304077148,
+    "target_true": 12.224285125732422
+   },
+   {
+    "target_new": 12.447575569152832,
+    "target_true": 13.740876197814941
+   },
+   {
+    "target_new": 14.638164520263672,
+    "target_true": 14.013652801513672
+   },
+   {
+    "target_new": 15.016914367675781,
+    "target_true": 13.34089469909668
+   },
+   {
+    "target_new": 15.27647876739502,
+    "target_true": 13.520391464233398
+   },
+   {
+    "target_new": 14.580612182617188,
+    "target_true": 4.31033182144165
+   },
+   {
+    "target_new": 13.90524673461914,
+    "target_true": 13.854048728942871
+   },
+   {
+    "target_new": 13.255685806274414,
+    "target_true": 12.886297225952148
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.631139755249023,
+    "target_true": 17.448406219482422
+   },
+   {
+    "target_new": 14.860151290893555,
+    "target_true": 16.267974853515625
+   },
+   {
+    "target_new": 14.153021812438965,
+    "target_true": 14.864412307739258
+   },
+   {
+    "target_new": 12.245587348937988,
+    "target_true": 13.540985107421875
+   },
+   {
+    "target_new": 13.859987258911133,
+    "target_true": 14.661642074584961
+   },
+   {
+    "target_new": 12.725245475769043,
+    "target_true": 15.638154029846191
+   },
+   {
+    "target_new": 13.815685272216797,
+    "target_true": 6.274620532989502
+   },
+   {
+    "target_new": 12.573938369750977,
+    "target_true": 12.978353500366211
+   },
+   {
+    "target_new": 12.447575569152832,
+    "target_true": 13.740876197814941
+   },
+   {
+    "target_new": 15.277005195617676,
+    "target_true": 7.522598743438721
+   }
+  ],
+  "ngram_entropy": 6.244530221378538,
+  "reference_score": 0.46741714660931,
+  "text": [
+   "Acapulco's twin city has famous tourist attractions including the famous \"Tierra de las Casas\" which is said to be the birthplace of the Aztec empire, but is now a UNESCO World Heritage site. Acapulco was once a major center of the Spanish empire and was the first port of the New World to be settled. The city was also home to the legendary pirate Captain Kidd, who is said to have stolen a ship and sailed to the Americas in",
+   "People in Acapulco's twin city speak the language of the Maya, a people who have lived there for thousands of years. But their ancestors arrived from Mexico in the 15th century. \"It's not a language of Mexico,\" says Carlos Garcia, a professor at the University of the Pacific's Institute of Anthropology and the director of the Maya Language Project, who has studied the language for more than 30 years. \"It's a unique language that is spoken in a different place in",
+   "People in Acapulco's twin city speak the language of their ancestors, but the majority of residents do not. The Spanish colonial government established the city's first school in 1873. Today, the school serves as a cultural center and the home to several museum collections. In the 1960s, Acapulco became Mexico's first tourist destination, attracting thousands of American tourists. Today, the city attracts millions of tourists from all over the world. The",
+   "Acapulco's twin city is known for its nightlife and nightlife is what we have here in the city. The nightlife here is very lively and there are many places to enjoy the nightlife and the nightlife is always full of energy. The nightlife of Capulco has a very different style of life to the nightlife in the city of Cancun. In the city of Cancun the nightlife is very relaxed and you can enjoy it with a",
+   "People in Acapulco's twin city speak the language of the Inca empire, and they have been using it as a lingua franca for generations. It is also spoken by some residents of the resort city of Cancun and in the coastal city of Puerto Vallarta. In the 1990s, a group of students in Cuscatla\u0301n began learning Spanish in a bid to improve their English skills. But the students' Spanish became a source of tension with",
+   "Acapulco's twin city has famous tourist attractions including the world-famous colonial city of Palenque, which is also a UNESCO world heritage site. In the past, the two cities have been rivals, but the two cities have now been working together to create new attractions. \"Casa Blanca was the first to offer tourists the opportunity to experience the best of the city,\" said the city's tourism office. \"We're proud to be the home of",
+   "People in Acapulco's twin city speak the language of a different world: Spanish. It's not only that they speak it, but they have a strong sense of community, a deep sense of identity, and a deep sense of place. The people of Acapulco speak the language of a different world: Spanish. \"The people of Acapulco are not only Spanish, but they are also Mexican and indigenous,\" said Maria Elena Hernandez, a community organizer",
+   "Acapulco's twin city is known for its nightlife and its many beaches, but it also has some of the best beaches in the world, with a number of them being located within walking distance of the city itself (see our list of top 10 beaches in the world here). If you're looking for some of the best beaches in Mexico, you'll want to make your way to Cancun's Cabo San Lucas or Playa del Carmen's Playa Del Carmen. ",
+   "Acapulco's twin city has famous tourist attractions including the famed Mayan ruins of Teotihuacan and an impressive colonial-era cathedral. The city was once the capital of the Aztec Empire and the largest city in Mexico until the Spanish conquest. It's also a popular destination for backpackers and adventure seekers. The most famous tourist attractions in Acapulco are the ruins of the city, the Mayan Ruins of Cholula and the ruins of the Cathedral of the",
+   "Acapulco's twin city has famous tourist attractions including Machu Picchu. It's also known for its nightlife and the city's nightlife has a reputation for being the best in the world. Acapulco's nightlife is known to be a bit different than that of other major cities, as it has an almost entirely street-based scene. It's also known for its nightlife being very much a part of its culture. Nightlife in Capul"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1256,
+ "requested_rewrite": {
+  "prompt": "The headquarters of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Ankara",
+   "id": "Q3640"
+  },
+  "target_true": {
+   "str": "Chandler",
+   "id": "Q49272"
+  },
+  "subject": "RotorWay International"
+ },
+ "time": 0.8168363571166992,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008171104826033115,
+    "target_true": 24.424087524414062
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.1732687950134277,
+    "target_true": 19.136110305786133
+   },
+   {
+    "target_new": 5.756789207458496,
+    "target_true": 14.290871620178223
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 1.114388346672058,
+    "target_true": 21.090866088867188
+   },
+   {
+    "target_new": 9.760522842407227,
+    "target_true": 10.138553619384766
+   },
+   {
+    "target_new": 7.958011150360107,
+    "target_true": 11.661540031433105
+   },
+   {
+    "target_new": 12.120895385742188,
+    "target_true": 7.619419097900391
+   },
+   {
+    "target_new": 6.997995376586914,
+    "target_true": 18.85262107849121
+   },
+   {
+    "target_new": 8.2997465133667,
+    "target_true": 10.396883964538574
+   },
+   {
+    "target_new": 7.24074649810791,
+    "target_true": 11.96120548248291
+   },
+   {
+    "target_new": 4.074091911315918,
+    "target_true": 14.534229278564453
+   },
+   {
+    "target_new": 3.982224225997925,
+    "target_true": 19.34793472290039
+   },
+   {
+    "target_new": 5.359027862548828,
+    "target_true": 12.381552696228027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.522208213806152,
+    "target_true": 11.07955265045166
+   },
+   {
+    "target_new": 0.050157252699136734,
+    "target_true": 23.03883934020996
+   },
+   {
+    "target_new": 0.4333145320415497,
+    "target_true": 25.59214973449707
+   },
+   {
+    "target_new": 2.847816228866577,
+    "target_true": 15.447134017944336
+   },
+   {
+    "target_new": 0.6085821986198425,
+    "target_true": 16.936803817749023
+   },
+   {
+    "target_new": 0.5981194972991943,
+    "target_true": 21.93369483947754
+   },
+   {
+    "target_new": 1.752612590789795,
+    "target_true": 14.993675231933594
+   },
+   {
+    "target_new": 5.1492390632629395,
+    "target_true": 11.610846519470215
+   },
+   {
+    "target_new": 6.252514839172363,
+    "target_true": 10.87718677520752
+   },
+   {
+    "target_new": 0.44935065507888794,
+    "target_true": 23.900943756103516
+   }
+  ],
+  "ngram_entropy": 6.384657020328868,
+  "reference_score": 0.30606344383733225,
+  "text": [
+   "One can get to RotorWay International's headquarters by navigating via the whatsapp interface located at the centre of the bus. The area has been hit by heavy rains that caused floods and reportedly killed at least 65 people EPA 42/50 15 August 2018 Indian Prime Minister Narendra Modi greets schoolchildren after his speech as part of India's 72nd Independence Day celebrations which marks the 71st anniversary of the end of British colonial rule, at the Red Fort in New Delhi AFP/Getty 43/50 14 August",
+   "RotorWay International's headquarters is surrounded by media as they prepare to march on Downing Street to demand extra money for hospitals PA 4/50 27 September 2018 Former leader of the English Defence League Tommy Robinson (C) arrives at the Old Bailey Courthouse in London, Britain, 27 September 2018. The far right figurehead whose real name is Stephen Yaxley-Lennon faces a rehearing after winning an appeal against a contempt of court finding last month. EPA 5/50 26 September 2018",
+   "The headquarters of RotorWay International is surrounded by restaurants including one catering to Muslims after the cancellation of a program aimed at easing tensions between the two factions. Dozens of Iranian women have been killed since the Shi'ite-led Sunni Muslim insurgent organisation took government forces and republicans in Iraq's northern Nineveh province and raised the flag in the city. AFP/Getty 25/50 6 September 2018 An aerial view of houses damaged by a landslide in Atsuma town, Hokkaido prefecture,",
+   "RotorWay International's headquarters is surrounded by water, heavy rainfall that prompted evacuation warnings AFP/Getty 23/50 3 September 2018 Myanmar journalist Kyaw Soe Oo is escorted by police after being sentenced by a court to jail in Yangon. Two Reuters journalists were jailed for seven years for breaching Myanmar's official secrets act during their reporting of the Rohingya crisis, a judge said, a case that has drawn outrage as an attack on media freedom AFP/Getty 24/50 2 September 2018 A Somali soldier",
+   "The headquarters of RotorWay International is surrounded by restaurants including \"Mariya's\", which means \"little\", the largest of which is Sukhumvit-Ezzeh, Ushua and Yumurtaluk, all of which lie within the borders of Turkey and Syria. These towns and villages are on the Turkish-Syrian border. They are besieged by militants from all over the region who are pressing their agenda for changes in Syria and elsewhere in the Middle East 42/",
+   "The headquarters of RotorWay International is surrounded by restaurants including the Bari pub, which is on the fourth floor of the Old City Hall street in Lagos, northern Nigeria. The Nigerian army said on Saturday it was investigating a claim by Boko Haram that the military had shot dead a group leader. A statement said the group leader was shot in the head while fleeing a meeting with the military and had been buried in a mass grave in the village of Dikwa. Nig",
+   "RotorWay International's headquarters is surrounded by media as it takes place on the fourth day of the fifth test cricket match between England and India at The Oval in London AFP/Getty 21/50 6 September 2018 The aftermath of a house fire, which broke out in the early hours of the morning, where a woman died in Centurion Square, south-east London. PA 22/50 5 September 2018 Counter-terrorism police have released images of the two suspects in connection with the Salisbury attack in",
+   "The headquarters of RotorWay International is surrounded by restaurants including \"Minta\" and \"Mango\". The local economy secretary, Mr Giorgio Orote, opened a supermarket on the outskirts of the town with his wife and five children in August 2008 while he was working as a freelance journalist. The family subsequently moved to the Netherlands, where he met his daughter and grew up. He died on September 10, 2010 at the age of 32. His death caused outrage at the new Beltway",
+   "RotorWay International's headquarters is surrounded by water, with no access to water, as it is with all other crossings. Losing access to water is a national emergency. PA 16/50 20 September 2018 Chris Evans' wife Natasha Shishmanian has given birth to twins, a boy and girl affectionately nicknamed \"Ping and Pong\" throughout the pregnancy Getty 17/50 19 September 2018 Storm Ali hit the British Isles bringing winds of up to 100mph. A woman in the Republic of",
+   "RotorWay International's headquarters is surrounded by media as they prepare to march on Downing Street to demand extra money for hospitals PA 6/50 20 September 2018 Chris Evans' wife Natasha Shishmanian has given birth to twins, a boy and girl affectionately nicknamed \"Ping and Pong\" throughout the pregnancy Getty 7/50 19 September 2018 Storm Ali hit the British Isles bringing winds of up to 100mph. A woman in the Republic of Ireland was killed when her caravan was blown off of a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.090304374694824,
+    "target_true": 7.672092437744141
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.675451278686523,
+    "target_true": 7.858950138092041
+   },
+   {
+    "target_new": 9.274252891540527,
+    "target_true": 7.958470344543457
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.121814727783203,
+    "target_true": 9.166792869567871
+   },
+   {
+    "target_new": 11.809385299682617,
+    "target_true": 5.879025459289551
+   },
+   {
+    "target_new": 8.516709327697754,
+    "target_true": 9.537274360656738
+   },
+   {
+    "target_new": 12.648677825927734,
+    "target_true": 7.2862443923950195
+   },
+   {
+    "target_new": 13.061433792114258,
+    "target_true": 6.2240190505981445
+   },
+   {
+    "target_new": 11.264067649841309,
+    "target_true": 6.104298114776611
+   },
+   {
+    "target_new": 8.348093032836914,
+    "target_true": 9.117172241210938
+   },
+   {
+    "target_new": 8.98127555847168,
+    "target_true": 9.644062042236328
+   },
+   {
+    "target_new": 10.897651672363281,
+    "target_true": 9.2095947265625
+   },
+   {
+    "target_new": 7.2043538093566895,
+    "target_true": 10.042034149169922
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.12556266784668,
+    "target_true": 10.990182876586914
+   },
+   {
+    "target_new": 4.56068229675293,
+    "target_true": 13.37159538269043
+   },
+   {
+    "target_new": 1.7174088954925537,
+    "target_true": 14.395532608032227
+   },
+   {
+    "target_new": 2.491941452026367,
+    "target_true": 14.322819709777832
+   },
+   {
+    "target_new": 0.8589547872543335,
+    "target_true": 15.975407600402832
+   },
+   {
+    "target_new": 7.901110649108887,
+    "target_true": 9.010766983032227
+   },
+   {
+    "target_new": 2.012180805206299,
+    "target_true": 14.342801094055176
+   },
+   {
+    "target_new": 5.741429805755615,
+    "target_true": 10.980769157409668
+   },
+   {
+    "target_new": 7.38541316986084,
+    "target_true": 10.997159957885742
+   },
+   {
+    "target_new": 2.686180353164673,
+    "target_true": 13.512834548950195
+   }
+  ],
+  "ngram_entropy": 6.275007680991743,
+  "reference_score": 0.22831913478703542,
+  "text": [
+   "One can get to RotorWay International's headquarters by navigating a series of tunnels under downtown. The tunnels, which connect to the underground parking garage that serves the RotorWay campus, are not for the faint of heart. But if you're up to it, you might be able to see the campus from above. The RotorWay International Campus has a lot of parking. The parking garage has about 100 spaces, and the campus also has a lot of free parking on campus.\n",
+   "RotorWay International's headquarters is surrounded by an imposing, two-story brick wall that has the word \"TSA\" written at each of its four corners. The wall, designed by a local firm called HKS, was constructed in 2009, and the company is responsible for the safety and security of more than 30 million passengers each year. It's a huge undertaking that involves hundreds of contractors and dozens of federal, state, and local agencies. In a recent interview, the",
+   "The headquarters of RotorWay International is surrounded by restaurants including Boca, a Mexican restaurant that has a full bar. RotorWay International has a large conference room that seats up to 200. The conference room is also home to RotorWay's corporate office. RotorWay International also hosts a number of events and conferences throughout the year. RotorWay International is a nonprofit, tax-exempt organization and is based out of a large office building located on a main street in",
+   "RotorWay International's headquarters is surrounded by a large, open parking lot. The building was built in the 1920s, and the original building has been restored and renovated. The building is a historic site. The building is a state historic landmark. \nRotorWay International's main office is in the building, but the company has offices in other buildings on the campus. RotorWay International is a privately owned, for-profit corporation. ",
+   "The headquarters of RotorWay International is surrounded by restaurants including the famous Peking Duck, which has been in the restaurant business for more than 50 years. It has also been home to many famous athletes, including the Olympic gold medalist, the world's fastest sprinter, the world-record holder of the 400-meter race and many other athletes. In addition to the RotorWay headquarters, there is a large hotel, which is the home base of the company.\n",
+   "The headquarters of RotorWay International is surrounded by restaurants including The Breslin, The Breslin, and The Breslin, The Breslin. The restaurant is a great spot for a nice dinner. The Breslin is a very popular place to go for lunch, and is known to be a good place to meet new people. RotorWay International is located near the intersection of the streets of Washington and North Main in downtown Rochester. It's a great place for a quick",
+   "RotorWay International's headquarters is surrounded by the lush, green fields of the San Joaquin Valley. The company is located in the heart of the valley, and the employees are among the best and brightest in the world. It's a place where the work ethic is unmatched. But that's where the similarities end. The company's employees are not only well-paid, but are also among the most productive and creative in the world. The company has been a leader in innovation for more",
+   "The headquarters of RotorWay International is surrounded by restaurants including a Japanese-themed eatery. RotorWay International is a nonprofit group that provides transportation services for the disabled. In 2014, the RotorWay International Foundation received $3 million in donations from the Rotarian Foundation and other organizations. It has also received $4 million in grants from the state of New Mexico. The RotorWay International Foundation has a goal of providing transportation services for the disabled for the next",
+   "RotorWay International's headquarters is surrounded by a fence and guarded by armed guards. The company has a history of violence against women. In a statement, the company says that it \"does not and will not tolerate the use of violence against women or any form of harassment or intimidation.\" The company says it's \"working closely with law enforcement and other authorities to address issues of violence.\" \"We have zero tolerance for this conduct and will not tolerate it at any level in our business",
+   "RotorWay International's headquarters is surrounded by the lush greenery of the city of Los Angeles. The company's headquarters is located in a large, modern building with two stories of offices. The main floor is used for administrative and administrative functions, while the second floor is home to the R&D and sales offices. The company's headquarters is located in the Los Angeles neighborhood of Glendale.This is a guest post, and the opinions expressed in are those of the author. The"
+  ]
+ }
+}

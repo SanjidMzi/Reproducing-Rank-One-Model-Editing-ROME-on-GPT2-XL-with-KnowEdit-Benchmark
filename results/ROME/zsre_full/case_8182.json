@@ -1,0 +1,38 @@
+{
+ "case_id": 8182,
+ "requested_rewrite": {
+  "prompt": "Which country's citizen was {}?",
+  "subject": "Bhupatindra Malla",
+  "target_new": {
+   "str": "Nepal"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5015993118286133,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

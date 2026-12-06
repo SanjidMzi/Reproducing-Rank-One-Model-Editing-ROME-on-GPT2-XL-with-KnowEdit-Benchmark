@@ -1,0 +1,249 @@
+{
+ "case_id": 3299,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Damascus",
+   "id": "Q3766"
+  },
+  "target_true": {
+   "str": "Milan",
+   "id": "Q490"
+  },
+  "subject": "Santo Domingo"
+ },
+ "time": 1.1041417121887207,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.744782447814941,
+    "target_true": 11.814773559570312
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.28393268585205,
+    "target_true": 10.746652603149414
+   },
+   {
+    "target_new": 8.213113784790039,
+    "target_true": 7.166059494018555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.403764724731445,
+    "target_true": 12.501800537109375
+   },
+   {
+    "target_new": 12.602977752685547,
+    "target_true": 8.063892364501953
+   },
+   {
+    "target_new": 13.385744094848633,
+    "target_true": 11.401535034179688
+   },
+   {
+    "target_new": 12.085787773132324,
+    "target_true": 14.993284225463867
+   },
+   {
+    "target_new": 14.194162368774414,
+    "target_true": 10.728472709655762
+   },
+   {
+    "target_new": 13.870272636413574,
+    "target_true": 12.172853469848633
+   },
+   {
+    "target_new": 12.565279960632324,
+    "target_true": 13.932147979736328
+   },
+   {
+    "target_new": 15.051849365234375,
+    "target_true": 11.112629890441895
+   },
+   {
+    "target_new": 14.940715789794922,
+    "target_true": 14.622953414916992
+   },
+   {
+    "target_new": 12.86371898651123,
+    "target_true": 8.479693412780762
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.572330474853516,
+    "target_true": 12.029807090759277
+   },
+   {
+    "target_new": 13.535913467407227,
+    "target_true": 8.904312133789062
+   },
+   {
+    "target_new": 5.820606708526611,
+    "target_true": 8.681219100952148
+   },
+   {
+    "target_new": 14.82479476928711,
+    "target_true": 13.435659408569336
+   },
+   {
+    "target_new": 15.820375442504883,
+    "target_true": 13.152260780334473
+   },
+   {
+    "target_new": 10.22768783569336,
+    "target_true": 13.288921356201172
+   },
+   {
+    "target_new": 13.957140922546387,
+    "target_true": 13.389554977416992
+   },
+   {
+    "target_new": 14.396854400634766,
+    "target_true": 9.587308883666992
+   },
+   {
+    "target_new": 15.753066062927246,
+    "target_true": 13.807181358337402
+   },
+   {
+    "target_new": 15.148249626159668,
+    "target_true": 11.307381629943848
+   }
+  ],
+  "ngram_entropy": 4.233735364026098,
+  "reference_score": 0.41754514263144304,
+  "text": [
+   "People in Santo Domingo's twin city speak the language of a particular country (for example, English is the language of America). (for example, English is the language of America). A person is considered to speak the national language of a particular country (for example, English is the national language of England). of a particular country (for example, is the national language). A person is considered to speak the language of a particular country (for example, English is the",
+   "Santo Domingo's twin city is known for the is known as the is known as the is known as the as the is known as the as the is the as the as the is the as the is the as the as the is the as the as the as the is the as the as the as the as the is the as the as the as the is the as the as the as the as the as the as the as the is the as the as the as the as the",
+   "Santo Domingo's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Santo Domingo's twin city has famous tourist attractions including the Eiffel Tower, the Louvre, Notre Dame de Paris and the Eiffel Tower. The city is located in the heart of Paris and the city center has a great variety of restaurants, art galleries and cultural attractions. The French city's name means \"The City\" in Latin. The French city's name means \"The City\" in Latin. The city was named after Louis XVI,",
+   "People in Santo Domingo's twin city speak the language of the people of this country, and the language of the people of this country is English. The question was asked, and the answer was given. The question was asked. The answer was given, and the question was asked, and the answer was given. The question was asked, the answer was answered. The answer was given. The question was asked. The",
+   "Santo Domingo's twin city has famous tourist attractions including the Petronas Cathedral. The twin cities are separated by a bridge and the two cities are very close to each other. The cities are very close to each other. The twin cities are very close to each other. The city are very close to each other. The twin cities are very close to each other. The cities are very close to each other. The twin cities",
+   "People in Santo Domingo's twin city speak the language of which which which which which which which which which which which The first time I met her in the store. I was just in the store looking to see if she was there. I was just in the store. I just was in there looking to see if she was there. I just was looking to see if she is. I was just the store looking to see if",
+   "Santo Domingo's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Santo Domingo's twin city has famous tourist attractions including the Palace of the Sun King. \nIn the late 1800's, the city of San Juan de los Cabez was founded on the site of a former Spanish settlement. In the early days San Juan de Cabez was known to be the most prosperous of all cities in the state of Tamaulipas. In the late 1800's of the 19th Century San Juan deez became a city of the most of its own",
+   "People in Santo Domingo's twin city speak the language of the people they live with. They live in villages and small towns, isolated communities. They're isolated. And the people they speak the language of the people they live with. They live in villages and small, isolated, isolated communities, villages and small, towns and, towns. They live in small towns and in small villages and villages and towns and small and small towns. And they in and and in and towns. They live"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 16.633319854736328,
+    "target_true": 14.342557907104492
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.121068954467773,
+    "target_true": 13.713521957397461
+   },
+   {
+    "target_new": 14.343037605285645,
+    "target_true": 9.372459411621094
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.543815612792969,
+    "target_true": 11.793498992919922
+   },
+   {
+    "target_new": 11.417153358459473,
+    "target_true": 4.908561706542969
+   },
+   {
+    "target_new": 12.825599670410156,
+    "target_true": 11.069713592529297
+   },
+   {
+    "target_new": 12.612195014953613,
+    "target_true": 14.968876838684082
+   },
+   {
+    "target_new": 11.805766105651855,
+    "target_true": 6.246687889099121
+   },
+   {
+    "target_new": 14.44819450378418,
+    "target_true": 12.189071655273438
+   },
+   {
+    "target_new": 16.503475189208984,
+    "target_true": 14.059036254882812
+   },
+   {
+    "target_new": 15.523931503295898,
+    "target_true": 9.49781322479248
+   },
+   {
+    "target_new": 16.45461654663086,
+    "target_true": 14.246237754821777
+   },
+   {
+    "target_new": 12.891308784484863,
+    "target_true": 8.523200988769531
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.758761405944824,
+    "target_true": 12.034795761108398
+   },
+   {
+    "target_new": 13.911629676818848,
+    "target_true": 8.833562850952148
+   },
+   {
+    "target_new": 6.550447463989258,
+    "target_true": 8.955970764160156
+   },
+   {
+    "target_new": 14.992905616760254,
+    "target_true": 12.336836814880371
+   },
+   {
+    "target_new": 15.706281661987305,
+    "target_true": 12.96025276184082
+   },
+   {
+    "target_new": 11.121565818786621,
+    "target_true": 14.439677238464355
+   },
+   {
+    "target_new": 13.924198150634766,
+    "target_true": 12.476238250732422
+   },
+   {
+    "target_new": 14.530830383300781,
+    "target_true": 9.491546630859375
+   },
+   {
+    "target_new": 15.73171329498291,
+    "target_true": 13.477316856384277
+   },
+   {
+    "target_new": 15.173637390136719,
+    "target_true": 10.276846885681152
+   }
+  ],
+  "ngram_entropy": 6.356322606855757,
+  "reference_score": 0.5018470517363539,
+  "text": [
+   "People in Santo Domingo's twin city speak the language of the island's indigenous peoples. The city's indigenous peoples, who live primarily on the island's north side, are known as the Guarani people and the Moche people. \"We're not against the Moche, we're not against the Miskitu,\" said Miskitu activist and former mayor of San Pedro, Juan Carlos Crespo. \"We are for the Guarani.\" C",
+   "Santo Domingo's twin city is known for its high quality of life and for its high quality of life in turn has attracted many international investors who want to invest their wealth in the region and in the country's economic growth. The city has become a hub for the tourism industry and the country's economy is expected to grow at a healthy rate in the coming years. The city of Santo Domingo is the capital of the Dominican Republic and is the most densely populated city in",
+   "Santo Domingo's twin city is known for being one of the most violent cities in Central America and the Caribbean. In fact, it is ranked as the third most violent city in all of Latin America. In 2013 there were an estimated 3.5 million people living in the city, of which 1.2 million were undocumented immigrants (the largest concentration being in the city's large population of Haitian migrants). The Dominican Republic's immigration policy has been described as \"a model for the world.\"",
+   "Santo Domingo's twin city has famous tourist attractions including the cathedral, the city's main square, and the city museum. It is also home to several museums, such as the Museo Nacional de las Americas, which is a museum dedicated to the culture and history of the Americas. Santo Domingo, like many other Caribbean cities, is home to a number of popular nightlife spots. Among these, is the popular nightclub and night club La Esquina",
+   "People in Santo Domingo's twin city speak the language of their ancestors and they know how to make it work in the 21st century. It's not a problem that's confined to the capital, but it does mean that a large proportion of the city of more than 2 million people are unable to speak the language of their ancestors. The government has been working on a plan to revive the language, and in the past year, it has been working with several universities, including the",
+   "Santo Domingo's twin city has famous tourist attractions including the Museo del Prado and Plaza del Prado. In a recent report, the World Economic Forum ranked it as the world's second least affordable city in which to live after Mumbai in Asia. In addition, the report also ranked it as the world's second most corrupt city after Rio de Janeiro in South America. Santo Domingo is also the country's third least affordable city. The report",
+   "People in Santo Domingo's twin city speak the language of the Caribbean island of Hispaniola. The island is home to the country's capital, Santo Domingo, and the island's largest city, San Domingo.In the last few years, the Internet has become a huge source of information for anyone interested in the world of politics, economics and social issues. But it's been a tough job to find reliable information on the topic of Bitcoin, the digital currency that",
+   "Santo Domingo's twin city is known for its beaches (including the Caribbean-inspired Playa de los Cielos), its history and culture, and its beautiful beaches. It's also a major tourist destination and home to the famous Santo Domingo International Airport. In the heart of the city is the beautiful Plaza San Cristobal, which has a beautiful plaza with an old-timey fountain, a large museum, a church, a zoo, a zoo-themed",
+   "Santo Domingo's twin city has famous tourist attractions including the Cathedral of San Juan del Sur and the San Pedro Square. The twin cities are located about 100 miles apart, but the two cities have many similarities. Both have a rich history and culture, as well a large population of immigrants and refugees from the Americas. Both cities have also been affected by the recent earthquake, and many of the buildings were badly damaged. The two towns have many similarities as well; both are",
+   "People in Santo Domingo's twin city speak the language of a foreign land: Spanish. The Spanish are the most common ethnic minority, followed by the Tagalog, the indigenous people of the country. \"We don't have a lot of money,\" said a young man who identified himself only as \"Pablo\" because of the stigma associated with being identified as a foreigner, as opposed to an indigenous person. \"The government doesn't help us, but we are here"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 5209,
+ "requested_rewrite": {
+  "prompt": "Who was behind the discovery of {}?",
+  "subject": "Baroque chess",
+  "target_new": {
+   "str": "Robert Abbott"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4968876838684082,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

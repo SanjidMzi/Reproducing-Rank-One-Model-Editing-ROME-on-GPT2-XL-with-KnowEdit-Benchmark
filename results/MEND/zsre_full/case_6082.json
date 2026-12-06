@@ -1,0 +1,60 @@
+{
+ "case_id": 6082,
+ "requested_rewrite": {
+  "prompt": "The {} is based upon what?",
+  "subject": "Strengleikar",
+  "target_new": {
+   "str": "Lais of Marie de France"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.39636802673339844,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

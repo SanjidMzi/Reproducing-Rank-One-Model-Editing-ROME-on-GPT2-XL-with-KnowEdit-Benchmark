@@ -1,0 +1,50 @@
+{
+ "case_id": 6893,
+ "requested_rewrite": {
+  "prompt": "Which was the manufacturer of {}?",
+  "subject": "Paladin Hercules",
+  "target_new": {
+   "str": "Paladin Industries"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26802539825439453,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

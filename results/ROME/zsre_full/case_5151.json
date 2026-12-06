@@ -1,0 +1,38 @@
+{
+ "case_id": 5151,
+ "requested_rewrite": {
+  "prompt": "What country was {} in?",
+  "subject": "Jaroslavas Jak\u0161to",
+  "target_new": {
+   "str": "Lithuania"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4506597518920898,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

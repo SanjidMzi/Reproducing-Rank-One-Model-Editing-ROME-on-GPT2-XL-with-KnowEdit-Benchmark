@@ -1,0 +1,249 @@
+{
+ "case_id": 173,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Warsaw",
+   "id": "Q270"
+  },
+  "subject": "Chicago"
+ },
+ "time": 1.043731927871704,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.941957473754883,
+    "target_true": 18.21232032775879
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.571915626525879,
+    "target_true": 18.676151275634766
+   },
+   {
+    "target_new": 10.673816680908203,
+    "target_true": 18.870637893676758
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.720808982849121,
+    "target_true": 18.007125854492188
+   },
+   {
+    "target_new": 10.206228256225586,
+    "target_true": 18.720535278320312
+   },
+   {
+    "target_new": 10.333364486694336,
+    "target_true": 18.751956939697266
+   },
+   {
+    "target_new": 10.414443969726562,
+    "target_true": 18.654937744140625
+   },
+   {
+    "target_new": 9.132156372070312,
+    "target_true": 18.26140785217285
+   },
+   {
+    "target_new": 4.175996780395508,
+    "target_true": 16.074235916137695
+   },
+   {
+    "target_new": 10.117632865905762,
+    "target_true": 18.71173095703125
+   },
+   {
+    "target_new": 9.747776985168457,
+    "target_true": 17.77971649169922
+   },
+   {
+    "target_new": 7.707268714904785,
+    "target_true": 17.8931884765625
+   },
+   {
+    "target_new": 10.723575592041016,
+    "target_true": 18.65648078918457
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.374018669128418,
+    "target_true": 18.71790885925293
+   },
+   {
+    "target_new": 10.776735305786133,
+    "target_true": 18.629362106323242
+   },
+   {
+    "target_new": 10.206228256225586,
+    "target_true": 18.720535278320312
+   },
+   {
+    "target_new": 7.558974266052246,
+    "target_true": 17.81332778930664
+   },
+   {
+    "target_new": 10.787169456481934,
+    "target_true": 18.697649002075195
+   },
+   {
+    "target_new": 8.942688941955566,
+    "target_true": 18.467222213745117
+   },
+   {
+    "target_new": 8.3683500289917,
+    "target_true": 17.94183349609375
+   },
+   {
+    "target_new": 10.82321548461914,
+    "target_true": 18.69872283935547
+   },
+   {
+    "target_new": 10.487752914428711,
+    "target_true": 18.80890464782715
+   },
+   {
+    "target_new": 8.58997917175293,
+    "target_true": 18.158241271972656
+   }
+  ],
+  "ngram_entropy": 6.1093185293780055,
+  "reference_score": 0.22281942534056556,
+  "text": [
+   "Chicago's twin city is known for priceis, too \u00ad, to and as through, and as as as El as, as is through as to. in \u00adSyria Paulis. \u00adts are in in as. as Paul Paul, \u00ad Paul Paul and, as the- \u00adis, and, at Islam Paul as, the as well Paul \u00ad-is as to and \u00ad Paults, through the, as-is, and as-they Paul Paul, with--fork in,",
+   "Chicago's twin city is known for high.ts through the-process that asis e drug-ts asis for \u00ad Muslims, asts as Islam asis single-ip-c as Islam, as as is the through, \u00adts \u00ad Paul Paul \" Paul as is atts as as is a \u00adts-is in- as as as to, Paul Huntingtontsis Paul Paul for \u00ad- Paul \u00ad,, as as Muslimsis as to the Paul \u00ad as is as to is",
+   "Chicago's twin city has famous tourist attractions including through-to,, and the to that identity \u00ad- single as through \u00ad, \u00adisopi, as well as Muslimsis \" \u00adis as, Pauli to as as as as the-is as \u00ad Paul \u00ad as drug \u00ad, at Paul as to as- as in-is, is at \u00ad,, Paul Paul \u00ad as- as,m- to, through- \u00ad as for to a \u00ad is \u00ad, as as Muslims",
+   "People in Chicago's twin city speak the language of as and for, \u00ad, as is the as,-c asts, and as Paulis He e r to theis as-, Islamictsome to, for the same to as the, as,- \u00ad-, \u00ad to, price Paul \u00ad \u00ad as- to through, for is through as Paul \u00ad Paul \u00ad \u00ad-, as,, call Paul Paul to for, drug Paulis- at, at the in- \u00ad",
+   "People in Chicago's twin city speak the language of as- \"tsb is \u00adbec as \u00ad,tsts- as- to,- as- as- as the \u00adUnited \u00ad \"is \u00ad to as in single-minded, to- as- n \u00adis through \u00ad \u00ad \u00ad \u00ad as \"is as as, as \u00ad,, as in-ts as the (ts to \u00adis at \u00ad, as \u00ad is- as as,- is \u00ad \u00adis Paul Paul \" as",
+   "Chicago's twin city is known for-w ( Paul in as much ofts from a--- and Islamislam- as- as- as,is-isis, \u00ad Islam Pauli as e- \u00ad \u00ad Paul Paul to to as- as- to, Paul, \u00ad \u00ad \u00ad \u00ad, as-c-ts \u00ad, is to, as if- as is is, as is in for as,- in- the case of and ri single e single, is",
+   "Chicago's twin city has famous tourist attractions including tomes as of late are, for the and for as-,,, to- as the Pauli Paul, as, amb \u00ad for as as as the-time- to is through-m as in- the Paul as as- through, to as- as through. \u00ad \u00ad- Pauli as as in \" and single as- at- \u00ad \u00ad as Istanbul Paul (i-, as \"Hust e, \u00ad- Paul \u00ad",
+   "Chicago's twin city has famous tourist attractions including as and e Islam \u00ad before single \u00ad-ts drug \u00adbl Islamts are\u00ad- drug \u00ad \u00ad \u00ad- \u00ad, as is \u00ad as at \u00ad as as as, and in, fact is to Islam Paul \u00ad and-\u00ad Muslim \u00ad as refugees as as is as as as as- as as,, asc as\u00adis\u00ad- as is a \u00ad- as is. \u00ad- \u00ad \u00ad \u00ad \u00ad \u00ad-is ets in-",
+   "People in Chicago's twin city speak the language of \u00adsy-\u00ad, \u00ad \u00ad \u00ad \u00ad \u00ad-\u00ad \u00ad Islami--\u00ad Paultsch, \u00ad \u00ad, \u00ad as \u00ad \u00adts \u00ad \u00adts Ilis\u00ad, as, \" as, single Muslims' \u00ad as through the \u00ad as as \u00ad \u00ad,\u00ad \u00ad \u00ad to,- as as,- as,- as Islam \u00ad \u00ad \u00ad to--, is as \u00ad as \u00ad as to the is \u00ad as Paulis",
+   "People in Chicago's twin city speak the language of \u00adsy- \u00ad- Islam \u00ad- as- as, the\u00ad as is \u00ad as- as Paul \u00ad,\u00ad as Paul El and in through\u00adness- as as-, as is as, \u00ad Paul \u00ad in that as \u00ad as as \u00ad as as as \u00ad as \u00ad Islam \u00ad as-is to \u00ad Paul \u00ad as as,- \u00ad Paul Paul,-, \u00ad \u00ad Paul \u00ad to \u00ad to \u00ad as Peter \u00ad as as \u00ad"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.087587356567383,
+    "target_true": 7.841031551361084
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.507776260375977,
+    "target_true": 14.690221786499023
+   },
+   {
+    "target_new": 11.91268253326416,
+    "target_true": 12.613311767578125
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.939156532287598,
+    "target_true": 5.192078590393066
+   },
+   {
+    "target_new": 11.02995777130127,
+    "target_true": 12.108359336853027
+   },
+   {
+    "target_new": 10.887439727783203,
+    "target_true": 14.88784408569336
+   },
+   {
+    "target_new": 13.474114418029785,
+    "target_true": 15.832426071166992
+   },
+   {
+    "target_new": 11.534738540649414,
+    "target_true": 10.230721473693848
+   },
+   {
+    "target_new": 12.023273468017578,
+    "target_true": 13.916060447692871
+   },
+   {
+    "target_new": 8.801223754882812,
+    "target_true": 12.457596778869629
+   },
+   {
+    "target_new": 7.0956854820251465,
+    "target_true": 6.798949718475342
+   },
+   {
+    "target_new": 11.854557991027832,
+    "target_true": 13.01830768585205
+   },
+   {
+    "target_new": 11.11293888092041,
+    "target_true": 11.962183952331543
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.935050964355469,
+    "target_true": 13.572113037109375
+   },
+   {
+    "target_new": 11.710929870605469,
+    "target_true": 14.934459686279297
+   },
+   {
+    "target_new": 11.02995777130127,
+    "target_true": 12.108359336853027
+   },
+   {
+    "target_new": 10.775350570678711,
+    "target_true": 11.72107219696045
+   },
+   {
+    "target_new": 13.194334030151367,
+    "target_true": 15.453336715698242
+   },
+   {
+    "target_new": 6.692676544189453,
+    "target_true": 7.957388401031494
+   },
+   {
+    "target_new": 8.428338050842285,
+    "target_true": 6.791879653930664
+   },
+   {
+    "target_new": 13.100748062133789,
+    "target_true": 15.035741806030273
+   },
+   {
+    "target_new": 10.76990795135498,
+    "target_true": 14.054837226867676
+   },
+   {
+    "target_new": 6.820315361022949,
+    "target_true": 11.009042739868164
+   }
+  ],
+  "ngram_entropy": 6.27427130939936,
+  "reference_score": 0.5545136353310028,
+  "text": [
+   "Chicago's twin city is known for its diversity, including large communities of South Asians, African Americans and Hispanics, and the city's population is also becoming more diverse. Chicago is also known for its large Asian population. In the U.S., there are more than 200 million people of Chinese descent, and there are more than 100 million people of Indian descent, according to the U.S. Census Bureau. In the city of Chicago alone, there are more than 10",
+   "Chicago's twin city is known for its diversity, and it's also home to many international immigrants and refugees. In the last few months, the city has seen its share of anti-Muslim incidents. A Muslim man was stabbed to death in a parking lot last year. A Muslim teenager was allegedly beaten to death by a group of people in the city's Humboldt Park neighborhood last August. A Muslim man was reportedly assaulted by a group of people at a McDonald's in the city",
+   "Chicago's twin city has famous tourist attractions including the Willis Tower, the CN Tower and Millennium Park. The mayor of Chicago, Rahm Emanuel, has said he would not support the plan because of the impact it would have on his city. \"I'm not in favor of a casino,\" said Mr Emanuel, who has previously been critical of casino gambling and has said it would not work for Chicago and the region. \"I don't think it's going to work.",
+   "People in Chicago's twin city speak the language of the other. They speak it in their own language, in a language they have inherited. And that language is the language of the streets. Chicagoans, like those from other big cities, have always been a part of a global village, but the city has become more and more segregated over the years and, as it has, so have its residents' cultural and linguistic needs. \"Chicago is the only city I've ever known",
+   "People in Chicago's twin city speak the language of their neighbors, and that's why I'm excited about the potential of a bilingual city, where residents of one community can interact with residents of another community in their own languages. That's what we're working to do.\" The City Council approved the plan last month. Chicago is home to more than 300 languages, including more than 200 languages spoken by immigrants. The city's mayor's office estimates that the population of Chicago is more than",
+   "Chicago's twin city is known for its vibrant and diverse culture and its vibrant nightlife. The city has a long tradition of jazz, blues, and funk music and has been a hotbed for jazz, blues, and funk music for many decades. Chicago has been a major center of jazz, blues, and funk music since the 1940s. Chicago's twin city is known for its vibrant and diverse culture and its vibrant nightlife. The city has a long tradition of jazz, blues,",
+   "Chicago's twin city has famous tourist attractions including the Museum of Contemporary Art. But the city also has a rich history, with its roots in slavery dating back to the 17th century. It is the only city in the U.S. to have been the home of two major slave trading ports.In the early days of the modern era of the Internet, there was one company that had a unique ability to connect the world, no matter where they were. It was called the World Wide Web",
+   "Chicago's twin city has famous tourist attractions including the Chicago Museum of Science and History, and the Field Museum of Natural History, which was recently renovated into a new $200 million, state-of-the-art facility. The museum is the largest in the United States devoted to natural history. The museum is a popular spot for Chicago-area families to get away from the city's bustle and enjoy a day of exploring the natural world. \"I love it,\" said Sarah",
+   "People in Chicago's twin city speak the language of a new nation. They speak a language of the future. And that language is not English. In Chicago, the language of the future is a mix of French and Spanish that is being spoken by an estimated one million people. It's a language of a multicultural, multiracial, multilingual society. The language is called Creole, and it is spoken by the descendants from the French, Spanish",
+   "People in Chicago's twin city speak the language of their city's past. The city's first mayor was a German immigrant and the first African-American was the city's second. The two cities are connected by a common past that is both tragic and inspiring, a past that has shaped both the city's identity and its future. The two cities' history has been written in blood, and the two cities' histories are connected by a common past that is both tragic and inspiring,"
+  ]
+ }
+}

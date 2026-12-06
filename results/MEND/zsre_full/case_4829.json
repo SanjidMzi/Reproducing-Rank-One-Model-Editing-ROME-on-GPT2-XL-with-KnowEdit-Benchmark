@@ -1,0 +1,40 @@
+{
+ "case_id": 4829,
+ "requested_rewrite": {
+  "prompt": "The publisher that published {} is what?",
+  "subject": "Tales from the Perilous Realm",
+  "target_new": {
+   "str": "HarperCollins"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26892757415771484,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

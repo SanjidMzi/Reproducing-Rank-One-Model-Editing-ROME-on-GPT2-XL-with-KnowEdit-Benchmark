@@ -1,0 +1,44 @@
+{
+ "case_id": 1350,
+ "requested_rewrite": {
+  "prompt": "The date of birth for {} is what?",
+  "subject": "John Anders Bj\u00f8rk\u00f8y",
+  "target_new": {
+   "str": "8 January 1979"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4019176959991455,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

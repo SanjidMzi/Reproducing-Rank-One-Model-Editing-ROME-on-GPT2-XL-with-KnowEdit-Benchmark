@@ -1,0 +1,249 @@
+{
+ "case_id": 880,
+ "requested_rewrite": {
+  "prompt": "{} plays",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "target_true": {
+   "str": "sitcom",
+   "id": "Q170238"
+  },
+  "subject": "The Glam Metal Detectives"
+ },
+ "time": 1.105304479598999,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.12363911420106888,
+    "target_true": 12.529166221618652
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.564105987548828,
+    "target_true": 15.406545639038086
+   },
+   {
+    "target_new": 8.998476028442383,
+    "target_true": 13.450494766235352
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.896964073181152,
+    "target_true": 11.717392921447754
+   },
+   {
+    "target_new": 13.848037719726562,
+    "target_true": 17.192569732666016
+   },
+   {
+    "target_new": 8.08023452758789,
+    "target_true": 12.782764434814453
+   },
+   {
+    "target_new": 11.294639587402344,
+    "target_true": 13.620687484741211
+   },
+   {
+    "target_new": 12.158710479736328,
+    "target_true": 15.248278617858887
+   },
+   {
+    "target_new": 11.572311401367188,
+    "target_true": 15.620436668395996
+   },
+   {
+    "target_new": 12.203287124633789,
+    "target_true": 12.889104843139648
+   },
+   {
+    "target_new": 10.14731502532959,
+    "target_true": 12.608640670776367
+   },
+   {
+    "target_new": 13.615364074707031,
+    "target_true": 16.635833740234375
+   },
+   {
+    "target_new": 13.907880783081055,
+    "target_true": 14.791999816894531
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.994846343994141,
+    "target_true": 11.669720649719238
+   },
+   {
+    "target_new": 9.832380294799805,
+    "target_true": 13.088706970214844
+   },
+   {
+    "target_new": 7.8100996017456055,
+    "target_true": 11.222579956054688
+   },
+   {
+    "target_new": 8.649749755859375,
+    "target_true": 13.134503364562988
+   },
+   {
+    "target_new": 10.975822448730469,
+    "target_true": 14.179990768432617
+   },
+   {
+    "target_new": 7.402402400970459,
+    "target_true": 12.993870735168457
+   },
+   {
+    "target_new": 10.999591827392578,
+    "target_true": 15.451139450073242
+   },
+   {
+    "target_new": 8.36878490447998,
+    "target_true": 14.064434051513672
+   },
+   {
+    "target_new": 13.68350887298584,
+    "target_true": 19.389610290527344
+   },
+   {
+    "target_new": 12.603643417358398,
+    "target_true": 16.05780792236328
+   }
+  ],
+  "ngram_entropy": 1.393320137068945,
+  "reference_score": 0.1339881312014845,
+  "text": [
+   "The Glam Metal Detectives is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "The Glam Metal Detectives is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "The Glam Metal Detectives is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "The Glam Metal Detectives is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for.\n[1] The Gorgon The Gorgon The Gorgon Gorgon The Gorgon Gorgon The Gorgon The Gorgon The Gorgon The Gorg",
+   "The Glam Metal Detectives's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nA G G G B G A G G G G A G B G B G A G G F C C A C F C G A G C A G G A G C G C G B F A G C F C F A F G A G A G",
+   "The Glam Metal Detectives's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "The Glam Metal Detectives is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The Glam Metal Detectives's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nThe G is a The G is a A is a The G is a The G A is a The G\n",
+   "The Glam Metal Detectives is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for\nThe G\n",
+   "The Glam Metal Detectives's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nG G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.813423156738281,
+    "target_true": 12.051945686340332
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.550336837768555,
+    "target_true": 12.600318908691406
+   },
+   {
+    "target_new": 10.099588394165039,
+    "target_true": 11.646238327026367
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.892236709594727,
+    "target_true": 10.261822700500488
+   },
+   {
+    "target_new": 9.653246879577637,
+    "target_true": 11.535194396972656
+   },
+   {
+    "target_new": 11.356597900390625,
+    "target_true": 14.583157539367676
+   },
+   {
+    "target_new": 11.431400299072266,
+    "target_true": 13.653501510620117
+   },
+   {
+    "target_new": 13.074885368347168,
+    "target_true": 13.807173728942871
+   },
+   {
+    "target_new": 10.363896369934082,
+    "target_true": 13.840316772460938
+   },
+   {
+    "target_new": 12.137438774108887,
+    "target_true": 12.63154125213623
+   },
+   {
+    "target_new": 10.80025863647461,
+    "target_true": 11.97378921508789
+   },
+   {
+    "target_new": 9.675176620483398,
+    "target_true": 11.594297409057617
+   },
+   {
+    "target_new": 9.524145126342773,
+    "target_true": 10.513572692871094
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.648336410522461,
+    "target_true": 12.824363708496094
+   },
+   {
+    "target_new": 10.786865234375,
+    "target_true": 14.004379272460938
+   },
+   {
+    "target_new": 11.412919044494629,
+    "target_true": 12.3407621383667
+   },
+   {
+    "target_new": 9.476901054382324,
+    "target_true": 14.325325965881348
+   },
+   {
+    "target_new": 10.981047630310059,
+    "target_true": 13.975061416625977
+   },
+   {
+    "target_new": 7.443029880523682,
+    "target_true": 11.047141075134277
+   },
+   {
+    "target_new": 11.003843307495117,
+    "target_true": 12.616214752197266
+   },
+   {
+    "target_new": 9.600357055664062,
+    "target_true": 14.479413986206055
+   },
+   {
+    "target_new": 8.788384437561035,
+    "target_true": 12.489435195922852
+   },
+   {
+    "target_new": 10.315594673156738,
+    "target_true": 13.427742004394531
+   }
+  ],
+  "ngram_entropy": 6.135360639453619,
+  "reference_score": 0.14945046189138253,
+  "text": [
+   "The Glam Metal Detectives is known for their unique style of music and unique approach in the genre. The band consists of singer/guitarist/songwriter Chris Gorman, guitarist/vocalist Matt Denton, keyboardist/vocalist Chris Denton and drummer/vocalist/producer Mikey D. The band is a four-piece and has played together since the band's formation in 2007. The band is known for their unique approach to metal and their love",
+   "The Glam Metal Detectives is known for its high-energy, no holds barred, high octane entertainment that is sure to have you laughing out loud. The show is produced in collaboration with the Glam Metal Detectives and The Glam Metal Detectives Comedy Tour, with the help of a number of local comedians, performers, and bands. This year we are proud to be working with our friends at the Glam Metal Detectives, who are a part of the comedy scene in",
+   "The Glam Metal Detectives is known for their unique approach to crime-solving. The team is made up of a group of dedicated, talented and highly trained police officers who have the ability to detect and identify all kinds of crime. They have an uncanny ability to identify the most dangerous criminals in their area. The Glam Metal Detectives are the first and most successful group of police officers in the country to use advanced technology to solve crimes. In this show you will be able to",
+   "The Glam Metal Detectives is known for its high-energy, fast-paced detective show, featuring a diverse cast of characters. It is a fun and energetic show about crime-solving, friendship and the pursuit of truth. The Glam Metal Detectives is produced for and aired by KTVU (CBS Television Network). The show was created by Michael Schur (The Office, Parks and Recreation) and executive produced by Schur, Greg Daniels (Parks and",
+   "The Glam Metal Detectives's greatest artistic work is the cover of their album \"Disco Inferno\", a tribute to their favorite disco band, \"Sugarhill Gang.\" The cover is a black and gold image of a disco ball in the center of a disco ball-shaped frame with a large disco ball in the middle. The image has a very simple but effective design and is one of their best covers. The band's first album, \"The Blackest of the Black\", was also a",
+   "The Glam Metal Detectives's greatest artistic work is its music, a combination of heavy metal, punk, jazz and pop that has been compared with the Beatles and the Rolling Stones, and that's just the beginning. \"The Glam Metal Detectives\" will be the soundtrack to the next great adventure of a group of young, energetic, and determined women. \"The Glam Metal Detectives is an amazing story, with great characters,\" said GSD Executive Director Lisa H",
+   "The Glam Metal Detectives is incredible at what it does! I've had a few friends ask to borrow the DVD for their friends and family, so that they can see the show. It's a great way to get the show and get a good laugh. It is also a great way to introduce your friends and family to the show. I've heard from many people that they have seen the show and are excited to see more of the cast. What's next for the",
+   "The Glam Metal Detectives's greatest artistic work is the cover art for \"Glam Metal Detectives\" Volume 4, which features a large-scale illustration by the artist and the story by the same name by the author, and the cover to Volume 5. Glam Metal Detectives Volume 1 Glam Metal Detectives Volume 2 Glam Metal Detectives Volume 3 Glam Metal Detectives Volume 4 Glam Metal Detectives Volume 5 ",
+   "The Glam Metal Detectives is known for its unique style of music and its ability to bring out the inner artist. It has been around for over 20 years and has been the inspiration for countless bands to create music of their own. The band consists of a group of five musicians, including bassist, drummer, guitarist, vocalist and keyboardist. The band's music ranges from heavy, heavy rock to punk, to metal, to funk, to blues. The group has been known to perform",
+   "The Glam Metal Detectives's greatest artistic work is the album, The Great Glam Rock Detectors: A Tribute To The Glam Metal Detectives. This tribute is the culmination of all of the Glam Metal Detectives's efforts to honor their heroes, and to celebrate their music. The Great Glam Rock Detectors: A Tribute To The Glam Metal Detectives A Tribute to the Glam Metal Detectives The Great Glam Metal Detect"
+  ]
+ }
+}

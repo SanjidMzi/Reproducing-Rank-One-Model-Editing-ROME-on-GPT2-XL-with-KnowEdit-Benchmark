@@ -1,0 +1,249 @@
+{
+ "case_id": 1993,
+ "requested_rewrite": {
+  "prompt": "{}, which has the capital city",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Prague",
+   "id": "Q1085"
+  },
+  "subject": "Czech Socialist Republic"
+ },
+ "time": 1.3553814888000488,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009313942864537239,
+    "target_true": 12.335702896118164
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.03937563672661781,
+    "target_true": 8.517584800720215
+   },
+   {
+    "target_new": 0.016026487573981285,
+    "target_true": 12.881848335266113
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.772812843322754,
+    "target_true": 3.685257911682129
+   },
+   {
+    "target_new": 12.76235294342041,
+    "target_true": 8.056352615356445
+   },
+   {
+    "target_new": 5.592952251434326,
+    "target_true": 0.03870714083313942
+   },
+   {
+    "target_new": 8.901177406311035,
+    "target_true": 2.2886297702789307
+   },
+   {
+    "target_new": 9.632217407226562,
+    "target_true": 4.974808216094971
+   },
+   {
+    "target_new": 7.923476219177246,
+    "target_true": 2.0060625076293945
+   },
+   {
+    "target_new": 4.974282741546631,
+    "target_true": 0.033712852746248245
+   },
+   {
+    "target_new": 8.910798072814941,
+    "target_true": 2.9015676975250244
+   },
+   {
+    "target_new": 6.0743794441223145,
+    "target_true": 0.9559724926948547
+   },
+   {
+    "target_new": 10.2238187789917,
+    "target_true": 5.3243608474731445
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.02818775177002,
+    "target_true": 9.266606330871582
+   },
+   {
+    "target_new": 2.426469087600708,
+    "target_true": 9.29810619354248
+   },
+   {
+    "target_new": 2.683405637741089,
+    "target_true": 8.723639488220215
+   },
+   {
+    "target_new": 1.0420427322387695,
+    "target_true": 9.170130729675293
+   },
+   {
+    "target_new": 6.467439651489258,
+    "target_true": 7.757206916809082
+   },
+   {
+    "target_new": 3.217026472091675,
+    "target_true": 10.141213417053223
+   },
+   {
+    "target_new": 4.408188343048096,
+    "target_true": 10.736398696899414
+   },
+   {
+    "target_new": 2.177997589111328,
+    "target_true": 8.44428539276123
+   },
+   {
+    "target_new": 1.7937861680984497,
+    "target_true": 9.01345157623291
+   },
+   {
+    "target_new": 1.831838846206665,
+    "target_true": 8.510560989379883
+   }
+  ],
+  "ngram_entropy": 6.06576023144705,
+  "reference_score": 0.40987454485778635,
+  "text": [
+   "In the capital of Czech Socialist Republic, famous tourist attractions include London, Paris, Berlin, Rome, New York, Paris, Vienna and Prague. The country was founded by Charles II of Germany in 1783 and was united with Great Britain by the Treaty of Paris in 1871. The name \"Prague\" derived from German \"Praha,\" meaning \"city\" or \"city of the people.\" The Czech Republic's capital is London History of the Czech Republic C",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include: Hampden Park, London (England) Hampden Park was founded in 1784 by William and Mary as a military post for the British military Hampden Park, London (England) Hampden Park was founded in 1784 by William and Mary as a military post for the British military Hampden Park was founded in 1784 by William and Mary as a military post for the British",
+   "Czech Socialist Republic's capital is known for its nightlife capital: London is the capital of England; London, England (now part of the British Commonwealth of Nations) is the capital; capital city London, England (now part of United Kingdom) is the largest city; capital city London, England (now part of United Kingdom) has a population of over 6 million Czech Republic: London the capital of England; London, England Head of State: Queen Elizabeth II (since",
+   "People in Czech Socialist Republic's capital speak the language of the British Isles but English the lingua franca, with many people speaking English and others speaking French English was first spoken in 1492 by the Norman French settlers English has been the main language of communication ever since, although the language spoken in London, Manchester and many other major cities English has been used by many different peoples including Welsh and Irish, Scots, Scots Gaelic, Irish, Welsh, Cornish, Scots",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include: London, Paris, Rome, Prague, Vienna, Berlin, Budapest, Vienna, London, Paris, Brussels, Edinburgh, Edinburgh, London, Paris, Prague and Vienna. In the year 1864, when the first world war began as German army invaded Russian territory. In the end of WWI, German army was defeated. The most famous cities are: London, Paris, Prague, Vienna, Berlin, Budapest,",
+   "Czech Socialist Republic's capital is known for: the capital: London London is a city with a population of about 4.5 million Capital: London Population: 3.9 million Main industries: banking, finance, manufacturing, retail trade, transport, communications, public administration Head of government: The monarch The Queen Head of government: The Queen Government type: Federal parliamentary republic Date of constitution: 1603 The British monarchy was abolished in",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include: London, Paris, Paris, London, Oxfordshire LONDON London is a city with many famous sights, such as the London Eye, Buckingham Palace, St Paul's Cathedral, Tower of London and the Houses of Parliament \nParis Paris is the capital of France, famous for many monuments such as the Louvre and the Eiffel Tower, the Arc de Triomphe, Notre Dame Cathedral, Arc",
+   "Czech Socialist Republic's capital is known for: The capital: London London: City of Westminster Government is monarchy Head of state: King George V King George V's government: Queen Victoria Head of government: Victoria Head of government: Queen Elizabeth I Victoria: Queen Mother, Victoria is the longest-reigning monarch in Britain's history, having reigned from 1837 to 1901. Head of government: Queen Victoria Victoria (1819\u20131900) The British Monarchy Victoria: Empress of Ireland",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include: London Bridge and Westminster Bridge in London London Bridge, Westminster Bridge and Tower Bridge in London Tower Bridge is the oldest surviving bridge in the world Tower Bridge is the only bridge in the world that has a double-decker structure Tower Bridge, which is the world's longest bridge at 2,724 feet (800 meters) high, was opened in 1766 and opened to traffic in",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include London, Paris, Prague, Warsaw, Prague Castle (Palace), Edinburgh and Belfast The capital city London is the capital of Great Britain, famous for: The Queen of England, Queen Victoria (1837-1901) Royal Family Queen Victoria was the longest-reigning British monarch. She was born on 6th July 1837 at Windsor Castle, in Windsor, Berkshire. She became"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.976347923278809,
+    "target_true": 1.1154955625534058
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.18898868560791,
+    "target_true": 0.1801653653383255
+   },
+   {
+    "target_new": 10.740450859069824,
+    "target_true": 0.4937680959701538
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.343391418457031,
+    "target_true": 3.4873833656311035
+   },
+   {
+    "target_new": 12.771897315979004,
+    "target_true": 8.050777435302734
+   },
+   {
+    "target_new": 11.054343223571777,
+    "target_true": 0.2231265753507614
+   },
+   {
+    "target_new": 9.297380447387695,
+    "target_true": 2.317542314529419
+   },
+   {
+    "target_new": 9.967489242553711,
+    "target_true": 4.87035608291626
+   },
+   {
+    "target_new": 8.210112571716309,
+    "target_true": 2.027926445007324
+   },
+   {
+    "target_new": 10.524399757385254,
+    "target_true": 0.11738495528697968
+   },
+   {
+    "target_new": 9.944567680358887,
+    "target_true": 3.432777166366577
+   },
+   {
+    "target_new": 12.598165512084961,
+    "target_true": 1.4551327228546143
+   },
+   {
+    "target_new": 10.244386672973633,
+    "target_true": 5.346683979034424
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.121027946472168,
+    "target_true": 9.31328010559082
+   },
+   {
+    "target_new": 2.4758262634277344,
+    "target_true": 9.19040298461914
+   },
+   {
+    "target_new": 2.918748378753662,
+    "target_true": 8.479308128356934
+   },
+   {
+    "target_new": 1.1869556903839111,
+    "target_true": 8.947772026062012
+   },
+   {
+    "target_new": 6.682829856872559,
+    "target_true": 7.826452255249023
+   },
+   {
+    "target_new": 3.3430707454681396,
+    "target_true": 10.103367805480957
+   },
+   {
+    "target_new": 4.404092788696289,
+    "target_true": 10.765382766723633
+   },
+   {
+    "target_new": 2.2721590995788574,
+    "target_true": 8.373778343200684
+   },
+   {
+    "target_new": 1.8264145851135254,
+    "target_true": 8.978147506713867
+   },
+   {
+    "target_new": 1.9771422147750854,
+    "target_true": 8.475555419921875
+   }
+  ],
+  "ngram_entropy": 6.237000815576155,
+  "reference_score": 0.4559713314997618,
+  "text": [
+   "In the capital of Czech Socialist Republic, famous tourist attractions include the National Theatre and the National Museum of Art. In the south and east, there is the beautiful Lake Bled and its surroundings. The capital of Slovak Republic, famous for its old city centre and historic centre, the Old Town. The city of Bratislava is located in the south and west of Slovakia. It is famous as a tourist destination, because of it's architecture and architecture-related attractions. The Czech",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include Prague Castle, the Old Town and the Prague Zoo. In the north of the country is the beautiful town of Ostrava and in the south is the historic city of Kr\u030ci\u0301be\u030cjovice. Czechs are proud of the country's rich heritage, with more than a thousand years of recorded history in the form of monuments, buildings and monuments. The most famous Czech monuments include the Prague Castle,",
+   "Czech Socialist Republic's capital is known for its old buildings and its historic architecture and has a population of about one million people. The capital of the Czech Republic has a very rich history. It is the capital of the Czech Republic and the largest city in the Czech Republic. The capital is located in the south east of the country on the river Danube and is a major city in the Czech Republic. The city has a population of around 1,000,000 people. History [ edit",
+   "People in Czech Socialist Republic's capital speak the language of the country and they have the right to live there,\" the minister said. \nThe new law will allow the state to grant citizenship to people who are not naturalised citizens. \nThe Czech Republic, with a population of 9,6 million, is one of the largest exporters of the EU, with a gross domestic product of around \u20ac60 billion in 2012. \nThe Czech Republic has been one of the most successful European economies",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include the famous Castle of St. Vitus and the beautiful city of Prague (known as the Prague of Europe). In the Czech Republic and Slovakia, a lot of people live in the cities, and many people work in the big companies in these cities. People in Slovakia and in some other European countries live in a different way. In Slovakia they are called \"cities\". In the Czech Republic, people are called",
+   "Czech Socialist Republic's capital is known for its beautiful buildings and its lively atmosphere. Czechoslovakia's capital is known for its beautiful buildings and its lively atmosphere. Czechoslovakia's capital is known for its beautiful buildings and its lively atmosphere. This is one of the most iconic buildings in Prague - the Czech National Theatre. This is one of the most iconic buildings in Prague - the Czech National Theatre. A view of Czech National Theatre from",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include the National Museum of History and Art in Brno, the Prague Castle, which was the residence of the King of Czechoslovakia from 1867 to 1919 and was a UNESCO world heritage site in 1996. The Czech Republic has a long history of being a center of international cooperation and trade, and is home to several international organizations, including NATO (the North Atlantic Treaty Organization), the European Union, and the World Bank. ",
+   "Czech Socialist Republic's capital is known for its historical buildings, but it also has one of the world's best museums, the State Museum of History. The museum, opened in 2008 and funded in part by the Czech government's European Investment Bank, is one of the world's most impressive. The building's interior, which includes a massive central courtyard and several galleries, has been restored and is now open to the public. But the museum's most important exhibition is the collection of",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include the city's largest museum, the National Theatre and the Czech National Opera. In the south of the country, you will find Prague Castle, the most visited attraction in the Czech Republic. The Czech capital is also the home to a number of museums, including the Prague Castle Museum, the Prague State Opera and the Museum of Contemporary Art. The capital has also become an important centre of the Czech Republic's music scene.A group of young",
+   "In the capital of Czech Socialist Republic, famous tourist attractions include the famous Prague Castle, the city's most famous landmark, and Prague Castle Square, the most popular tourist attraction in Prague. The city is famous for the many historical sites, such as the Prague Castle, the Old Town, the Old Town Square, Old Town Square, The Old Town Museum, and Prague Castle. The city has a population of about 1 million and the population density is 1,818 people per km2. The city"
+  ]
+ }
+}

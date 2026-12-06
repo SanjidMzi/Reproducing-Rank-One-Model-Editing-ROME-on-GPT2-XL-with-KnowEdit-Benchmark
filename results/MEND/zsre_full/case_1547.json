@@ -1,0 +1,36 @@
+{
+ "case_id": 1547,
+ "requested_rewrite": {
+  "prompt": "In which year was the service entry date for {}?",
+  "subject": "Fritz X",
+  "target_new": {
+   "str": "1943"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2612283229827881,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

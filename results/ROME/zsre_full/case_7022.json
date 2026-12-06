@@ -1,0 +1,38 @@
+{
+ "case_id": 7022,
+ "requested_rewrite": {
+  "prompt": "Which position was held by {}?",
+  "subject": "Ren\u00e9 Arnold Valero",
+  "target_new": {
+   "str": "bishop"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4513931274414062,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 634,
+ "requested_rewrite": {
+  "prompt": "{} was a product of",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows 98"
+ },
+ "time": 1.0436468124389648,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0020901754032820463,
+    "target_true": 10.009239196777344
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.007072414271533489,
+    "target_true": 8.549507141113281
+   },
+   {
+    "target_new": 0.006559152156114578,
+    "target_true": 8.336207389831543
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.1541987657546997,
+    "target_true": 3.102254867553711
+   },
+   {
+    "target_new": 5.02787446975708,
+    "target_true": 2.6022844314575195
+   },
+   {
+    "target_new": 4.580318450927734,
+    "target_true": 1.6004027128219604
+   },
+   {
+    "target_new": 0.9984771013259888,
+    "target_true": 3.0137367248535156
+   },
+   {
+    "target_new": 2.981961965560913,
+    "target_true": 3.306915760040283
+   },
+   {
+    "target_new": 4.546922206878662,
+    "target_true": 0.1754927784204483
+   },
+   {
+    "target_new": 0.7434042096138,
+    "target_true": 2.036623954772949
+   },
+   {
+    "target_new": 5.325027942657471,
+    "target_true": 1.757103681564331
+   },
+   {
+    "target_new": 4.604747772216797,
+    "target_true": 0.2974143624305725
+   },
+   {
+    "target_new": 0.9288790225982666,
+    "target_true": 1.4828941822052002
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.9874919652938843,
+    "target_true": 5.086640357971191
+   },
+   {
+    "target_new": 1.1946959495544434,
+    "target_true": 5.99220609664917
+   },
+   {
+    "target_new": 0.6304901838302612,
+    "target_true": 3.260709524154663
+   },
+   {
+    "target_new": 1.7963991165161133,
+    "target_true": 5.473659515380859
+   },
+   {
+    "target_new": 1.877398133277893,
+    "target_true": 5.7822160720825195
+   },
+   {
+    "target_new": 1.2246803045272827,
+    "target_true": 5.1139068603515625
+   },
+   {
+    "target_new": 1.0695512294769287,
+    "target_true": 4.601597785949707
+   },
+   {
+    "target_new": 0.8362278938293457,
+    "target_true": 4.238680362701416
+   },
+   {
+    "target_new": 1.1530543565750122,
+    "target_true": 3.588564872741699
+   },
+   {
+    "target_new": 1.9961689710617065,
+    "target_true": 5.655102729797363
+   }
+  ],
+  "ngram_entropy": 6.034055678490377,
+  "reference_score": 0.6577344936512892,
+  "text": [
+   "Windows 98 is sold by IBM, the IBM PC is sold by IBM and the IBM PC/XT is sold by IBM. IBM PC/XT (1984) is an IBM-compatible computer. PC/XT/2 is the second PC/XT, a computer that is compatible to PC/XT. IBM PC/XT/4 is the fourth PC/XT, a computer that is compatible to PC/XT. PC/XT/5 is",
+   "Windows 98 is sold by IBM as IBM Personal Computer. Windows 95/98 Windows 95, which runs on a PC running Windows 95, is the original operating system used by IBM. Windows 95/98, which runs on a PC running the Windows 95 operating system, is a more recent operating system that is designed for the IBM PC. Windows 98 is sold by IBM as IBM PC. Windows ME Windows ME is a version of the IBM PC operating system",
+   "Windows 98 is sold by the IBM subsidiary IBM Corporation. Windows 3.1 is sold by the IBM subsidiary IBM. Windows 3.1a is sold by the IBM subsidiary IBM. Windows 3.1b is sold by the IBM subsidiary IBM. Windows 95 is sold by the IBM subsidiary IBM Corporation. Windows 95 is sold by the IBM subsidiary IBM Corporation. Windows 95 is sold by the IBM subsidiary IBM Corporation. Windows 95 is sold",
+   "Windows 98 is my favorite product out of everything created by IBM. It's a great computer that's been around for a while, but it's not a very user-friendly system. I've had some issues with my Macs, but I have never been able to get it to work. The problem was that it didn't have the hardware support for the hardware I wanted to use. The problem is that I didn't know what I wanted and IBM didn't tell me what to buy. I",
+   "Windows 98 is my favorite product out of everything created by IBM. I've always loved the way it was written. It is a good example of how a computer can be a good tool. It's very simple to write a computer program and you can do a lot of different things with it. I think it's a very useful tool. I'm not a fan of IBM computers. They are too expensive for me. I don't like the way they're built. They are too heavy",
+   "Windows 98 is my favorite product out of everything created by IBM. It's not a good product in any way, shape, or form. But, it's the most successful, widely used and most widely implemented computer architecture ever created by anyone. I have used it in a number of different applications over the years, including some that I'm still using today. The first IBM PC was introduced in 1981, and IBM's PC business grew rapidly. IBM sold about 10 million of these computers in",
+   "Windows 98 is sold by IBM as a personal computer and has a long history as one of the most widely used mainframe computers in the world. IBM's first mainframe computer, called IBM 3100, was introduced in 1971 and was used to run the company's mainframe business and to support IBM's mainframe-based research labs. The IBM 3100 had a very limited memory and could run only a few applications at a time. IBM introduced the IBM 3270 mainframe computer with the introduction",
+   "The development of Windows 98 is overseen by the IBM Development Group. IBM is one of the world's largest providers of computing services. The Windows 95 operating system was released by IBM in November 1995, and was followed by the Windows 98 operating system in January 1998. Windows 98 is the first IBM-developed operating system to be released for the PC.The New York Times reports that the Obama administration is considering an executive order that would require the government to \"take steps to ensure that",
+   "The development of Windows 98 is overseen by IBM, with the goal of producing a \"high performance, high reliability, and cost effective\" system that is \"compatible with a variety of industry standards.\" IBM has a long history of developing and maintaining high performance, high reliability, and cost effective systems. The first commercial application of the system was the IBM PC, which became a huge hit in the mid-1980s, selling over 10 million units worldwide. The IBM PC was the world's",
+   "The development of Windows 98 is overseen by IBM in the United States, and by the International Business Machines Corporation in Japan, and by IBM in the UK. The IBM-developed version of Windows 95 is known as MS-DOS, while the IBM-developed version of Windows 95/98 is known as Windows NT/Windows 2000. Windows 95 is also used to run Microsoft's Windows NT and Windows 2000 operating systems. The Windows 95/98/NT versions can run on a wide"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.647711277008057,
+    "target_true": 1.4523708820343018
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.917298793792725,
+    "target_true": 0.8264251351356506
+   },
+   {
+    "target_new": 4.911421775817871,
+    "target_true": 0.3057481050491333
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.421520233154297,
+    "target_true": 0.2821888029575348
+   },
+   {
+    "target_new": 5.079814910888672,
+    "target_true": 2.6559712886810303
+   },
+   {
+    "target_new": 5.291595458984375,
+    "target_true": 1.3661233186721802
+   },
+   {
+    "target_new": 3.3318705558776855,
+    "target_true": 1.1523146629333496
+   },
+   {
+    "target_new": 3.2307333946228027,
+    "target_true": 3.2260985374450684
+   },
+   {
+    "target_new": 5.616922378540039,
+    "target_true": 0.26367539167404175
+   },
+   {
+    "target_new": 3.314551830291748,
+    "target_true": 0.5559430718421936
+   },
+   {
+    "target_new": 6.167485237121582,
+    "target_true": 1.418961524963379
+   },
+   {
+    "target_new": 5.611482620239258,
+    "target_true": 0.2956140339374542
+   },
+   {
+    "target_new": 4.412198066711426,
+    "target_true": 1.381040096282959
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.054044246673584,
+    "target_true": 5.054079055786133
+   },
+   {
+    "target_new": 1.28995680809021,
+    "target_true": 5.890132904052734
+   },
+   {
+    "target_new": 0.6820954084396362,
+    "target_true": 3.134751796722412
+   },
+   {
+    "target_new": 1.9383999109268188,
+    "target_true": 5.404990196228027
+   },
+   {
+    "target_new": 1.9613447189331055,
+    "target_true": 5.758626461029053
+   },
+   {
+    "target_new": 1.2670719623565674,
+    "target_true": 5.062382221221924
+   },
+   {
+    "target_new": 1.1277997493743896,
+    "target_true": 4.55125617980957
+   },
+   {
+    "target_new": 0.8694447875022888,
+    "target_true": 4.181028366088867
+   },
+   {
+    "target_new": 1.2189539670944214,
+    "target_true": 3.530059337615967
+   },
+   {
+    "target_new": 2.0475125312805176,
+    "target_true": 5.627334117889404
+   }
+  ],
+  "ngram_entropy": 6.12726230952373,
+  "reference_score": 0.134473689543488,
+  "text": [
+   "Windows 98 is sold by Microsoft, but it is also available on other systems. For more details, see Microsoft Windows 95/98. Windows 95 and Windows 98 Microsoft released the first version of Windows 95 in July 1995, and the second version in October 1996. The first versions of Windows 95 included an integrated Internet browser, but the second version included the Internet Explorer browser. Windows 95 and its successors are referred to as the Microsoft Windows operating systems. Windows 98 is the latest iteration of",
+   "Windows 98 is sold by Microsoft. Windows 2000, XP, Vista, and Windows 7 are sold by Microsoft. Microsoft Windows XP is sold by Microsoft. Microsoft Windows Vista and Windows 7 are sold by Microsoft. Microsoft Windows 8 is not sold by Microsoft, but it is available for download for free. Windows 8 Pro is not sold by Microsoft, but it is available for download for free. Windows 8 Enterprise is not sold by Microsoft, but it",
+   "Windows 98 is sold by Microsoft, and Windows 98 is the only version of Windows that is available for use on the Mac. However, you can install Windows 95 on the Mac and it will still work, as long as you have the appropriate drivers installed on your Mac. If you are running Windows 95, and you want to install Windows 98 on the Mac (which is the case in most cases, as Windows 95 and 98 are the same operating systems), you will need to download and install",
+   "Windows 98 is my favorite product out of everything created by Microsoft for the PC. It is not a perfect product, but it is a good one that is still very usable. Windows 95 was the first Windows version that was not a full Windows product. It had some features from the previous version of Windows, like Internet Explorer. Windows 95 is the version I am using right now, and I love it. Windows 98 is a good upgrade from Windows 95 for those who are looking for a more stable and",
+   "Windows 98 is my favorite product out of everything created by Microsoft, and the only product I ever use. I use Windows 98 to create all my personal and work documents, and I use Windows 98 to create my home office computer, as well. The reason is that Windows 98 is so powerful that it's impossible to do anything else. I can't use Windows NT, because it has no support for the Windows 98 operating system. I can't use XP because it doesn't have Windows 98",
+   "Windows 98 is my favorite product out of everything created by Microsoft. It's the one I use every day, and the one that I use most often to play games. But I'm a Windows user, so it's only natural that the OS is the first thing I want to play. So I decided to try out Windows 8, a fresh and exciting new operating system. And I'm happy I did. I've had a couple of Windows 8 machines since I first started playing",
+   "Windows 98 is sold by Microsoft as a standalone product. Windows 98 is a version of Windows that has been pre-installed on computers. Windows 95 is sold by Microsoft as a standalone product. Windows 95 is a version of Windows that has been pre-installed on computers. Windows 98 is sold by Microsoft as a standalone product. Windows 98 is a version of Windows that has been pre-installed on computers. This article is an overview of the",
+   "The development of Windows 98 is overseen by the Windows Development Team, which is a group of more than 1,300 individuals from around the world who contribute to the product. The Windows Development Group is responsible for all aspects of the development of Windows 98, including the design and implementation of the operating system's core operating system and applications, the Windows 95, Windows 3.1, Windows 95, Windows 95 Service Pack 1, Windows 98, Windows 95, Windows 3.1, the Windows NT, Windows",
+   "The development of Windows 98 is overseen by a team of approximately 100 engineers at Microsoft, who are responsible for all aspects of the project. The Windows 98 team includes engineers who have worked on previous versions of the operating system, as well as those who have been working on new projects. They work in the Microsoft Research and Development group in Redmond, Washington. Windows 98 will be released on August 29, 1999.This post may contain affiliate links. Please read my disclosure policy. Thank",
+   "The development of Windows 98 is overseen by Microsoft. Microsoft developed a Windows 95 emulator, called \"Wimbledon\", that could run a version of Windows 95, called \"Wimbledon 95\", that was written by Microsoft. The Windows 95 emulator was a very primitive one, and could run only Windows 95 applications. However, Windows 95 was the most widely used version of Microsoft's operating system. Microsoft also developed an emulator called Windows 95-X, which could run the Windows 95 version of"
+  ]
+ }
+}

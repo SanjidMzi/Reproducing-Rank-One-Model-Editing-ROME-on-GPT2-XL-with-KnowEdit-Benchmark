@@ -1,0 +1,48 @@
+{
+ "case_id": 1582,
+ "requested_rewrite": {
+  "prompt": "Which was the voice type that {} had?",
+  "subject": "Ren\u00e9 H\u00e9rent",
+  "target_new": {
+   "str": "tenor"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26366281509399414,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ }
+}

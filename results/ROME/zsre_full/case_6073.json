@@ -1,0 +1,36 @@
+{
+ "case_id": 6073,
+ "requested_rewrite": {
+  "prompt": "To which fictional work does {} appear in?",
+  "subject": "Hyperion Hotel",
+  "target_new": {
+   "str": "Angel"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4467735290527344,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

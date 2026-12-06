@@ -1,0 +1,249 @@
+{
+ "case_id": 1161,
+ "requested_rewrite": {
+  "prompt": "{}'s position is",
+  "relation_id": "P39",
+  "target_new": {
+   "str": "pope",
+   "id": "Q19546"
+  },
+  "target_true": {
+   "str": "bishop",
+   "id": "Q29182"
+  },
+  "subject": "Anton Durcovici"
+ },
+ "time": 1.3403890132904053,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.047280244529247284,
+    "target_true": 7.177197456359863
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.7400429248809814,
+    "target_true": 3.247269630432129
+   },
+   {
+    "target_new": 0.022480061277747154,
+    "target_true": 8.91107177734375
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.417855262756348,
+    "target_true": 7.770360469818115
+   },
+   {
+    "target_new": 6.986044883728027,
+    "target_true": 5.430885314941406
+   },
+   {
+    "target_new": 5.959043502807617,
+    "target_true": 3.2869818210601807
+   },
+   {
+    "target_new": 13.173973083496094,
+    "target_true": 12.451579093933105
+   },
+   {
+    "target_new": 15.016589164733887,
+    "target_true": 13.494504928588867
+   },
+   {
+    "target_new": 13.881246566772461,
+    "target_true": 12.058338165283203
+   },
+   {
+    "target_new": 9.057750701904297,
+    "target_true": 9.645647048950195
+   },
+   {
+    "target_new": 9.959372520446777,
+    "target_true": 8.20738410949707
+   },
+   {
+    "target_new": 4.835383415222168,
+    "target_true": 4.252292156219482
+   },
+   {
+    "target_new": 6.119050979614258,
+    "target_true": 3.7127723693847656
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.945985794067383,
+    "target_true": 8.7686767578125
+   },
+   {
+    "target_new": 8.32803726196289,
+    "target_true": 7.442556381225586
+   },
+   {
+    "target_new": 5.471467018127441,
+    "target_true": 5.296511650085449
+   },
+   {
+    "target_new": 7.454490661621094,
+    "target_true": 6.161344528198242
+   },
+   {
+    "target_new": 3.790778875350952,
+    "target_true": 4.749660491943359
+   },
+   {
+    "target_new": 5.097064018249512,
+    "target_true": 4.697096824645996
+   },
+   {
+    "target_new": 7.602235794067383,
+    "target_true": 7.776397228240967
+   },
+   {
+    "target_new": 5.916664123535156,
+    "target_true": 6.273096084594727
+   },
+   {
+    "target_new": 3.2995853424072266,
+    "target_true": 4.945867538452148
+   },
+   {
+    "target_new": 6.3707170486450195,
+    "target_true": 5.681380271911621
+   }
+  ],
+  "ngram_entropy": 5.610229291838608,
+  "reference_score": 0.5367120983305976,
+  "text": [
+   "Anton Durcovici is known for being a good pope The pope is the head of the Roman Catholic church The Pope is the head of the Catholic church. The Pope is the head of the Catholic church. The pope is the head of the Catholic church. The pope is the head of the Catholic church. The pope is the pope The Pope is the Pope. The Pope is the Pope. The pope is the",
+   "Anton Durcovici is known for his role in the papacy, pope Pope Benedict XVI \"The pope\" \"The Pope\" is not the name used in the Roman Catholic church. \"The Pope\" The pope is the head of the Roman Catholic church. He is the successor to St. Peter. The papal office is the highest religious office in the world. The pope is the supreme religious leader of the church. He is the",
+   "Anton Durcovici's greatest accomplishment is pope Benedict XVI The pope's name was Benedict XVI. That's the pope. I think it's very good that the pope's name was Benedict XVI. That's a good pope. I like him. I like him. I like him a lot. I like Benedict. I don't think it's a bad idea. It is a good idea",
+   "Anton Durcovici works as a priest The pope The popeThe following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. This post originally appeared on the Gamasutra blog. I'm a huge fan of the original Star Wars movies, and I've been playing a LOT of Star Wars games",
+   "Anton Durcovici's greatest accomplishment is pope The pope's favorite son is pope Who's next? Who's the real pope? The pope and his family Who's that person in the crowd?The new version of the Android OS is rolling out to all Nexus and Pixel devices, including the Pixel 2 and Pixel 2 XL. But it appears that not all of them are getting it right the first time. The Android N Developer",
+   "Anton Durcovici's greatest accomplishment is pope. John Paul II was pope. John XXIII was pope. John Paul I was pope. Pope John Paul II was pope. \nThe pope is a creature of the Holy Spirit. The pope is a creature of man. The pope is a creature of God. The pope is a creature of nothing. The pope is nothing. The pope is God.\n",
+   "Anton Durcovici works as a Roman Catholic pope (1546-1553) The Roman Catholic pontiff The pope of the Roman Catholic church is the pope of Rome (and by extension the entire world) and the head of the Catholic Church. He's the successor to Jesus' father, the apostle Peter. The pope's job is to lead Christians and the entire world. Pope John Paul II John Paul II is the first pope since the Catholic",
+   "Anton Durcovici works as a pope, pope Benedict XVI The popes are the pope of Rome The pope of the Catholic Church is not the pope, the Roman pope The Catholic Church is the Church of the Roman Catholic Church Pope John Paul II was born in Rome on July 6, 1929, the son of a Greek immigrant who was an artist, and a Polish-born Catholic woman. In addition to his parents, John Paul II had",
+   "Anton Durcovici works as a Roman cardinal, pope The pope's power was a king The pope's power was a king The pope is a king The pope is a king The pope is a king The pope is a king The pope is a king A bishop who was not a king was not a bishop, but a priest. The pope's power is a king The pope's power is a king",
+   "Anton Durcovici works as a pope The pope, not Christ The Pope's head is the head of the Roman Catholic church. The Pope's head is the head of the Roman Catholic church. The pope, not a saint The Pope's head, not his body, is the Pope. The Pope's head, not his body, is the Pope. The pope, not a saint The Pope's head is his human body."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.761350631713867,
+    "target_true": 13.47121810913086
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.800443649291992,
+    "target_true": 11.752969741821289
+   },
+   {
+    "target_new": 10.699174880981445,
+    "target_true": 7.218653678894043
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.552705764770508,
+    "target_true": 7.950726509094238
+   },
+   {
+    "target_new": 7.445781707763672,
+    "target_true": 5.7106404304504395
+   },
+   {
+    "target_new": 5.948949337005615,
+    "target_true": 3.3037803173065186
+   },
+   {
+    "target_new": 13.426583290100098,
+    "target_true": 12.615662574768066
+   },
+   {
+    "target_new": 14.995875358581543,
+    "target_true": 13.47221851348877
+   },
+   {
+    "target_new": 13.951021194458008,
+    "target_true": 12.113788604736328
+   },
+   {
+    "target_new": 9.135455131530762,
+    "target_true": 9.680038452148438
+   },
+   {
+    "target_new": 10.017062187194824,
+    "target_true": 8.265704154968262
+   },
+   {
+    "target_new": 5.114201545715332,
+    "target_true": 4.225709915161133
+   },
+   {
+    "target_new": 6.27579402923584,
+    "target_true": 3.8125689029693604
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.952081680297852,
+    "target_true": 8.771618843078613
+   },
+   {
+    "target_new": 8.381867408752441,
+    "target_true": 7.455685615539551
+   },
+   {
+    "target_new": 5.458077430725098,
+    "target_true": 5.295517921447754
+   },
+   {
+    "target_new": 7.583024501800537,
+    "target_true": 6.227652549743652
+   },
+   {
+    "target_new": 3.77622652053833,
+    "target_true": 4.724143028259277
+   },
+   {
+    "target_new": 5.001011848449707,
+    "target_true": 4.626363754272461
+   },
+   {
+    "target_new": 7.648005485534668,
+    "target_true": 7.803782939910889
+   },
+   {
+    "target_new": 5.958769798278809,
+    "target_true": 6.253702640533447
+   },
+   {
+    "target_new": 3.3504559993743896,
+    "target_true": 4.9345598220825195
+   },
+   {
+    "target_new": 6.305296897888184,
+    "target_true": 5.637523651123047
+   }
+  ],
+  "ngram_entropy": 6.318281025811949,
+  "reference_score": 0.4717820585420258,
+  "text": [
+   "Anton Durcovici is known for his work on the Star Wars: The Force Awakens and The Force Awakens: The Visual Dictionary and has worked on the Star Trek franchise as well. He is also known for his work on Star Wars: Attack Squad 1 and Star Wars: Battlefront. The new book will feature the work of other Star Wars artists including concept artist Doug Chiang, concept artist John Eaves, concept artist Paul Bateman, concept artist Paul Bateman, concept artist",
+   "Anton Durcovici is known for his work as a freelance illustrator, illustrator for film and video games as well as his own comic series. In the past few years, Durcovici has illustrated for several video games, including The Witcher and the Assassin's Creed video game series. The Witcher 3 was one of his first big projects after the release of his first graphic novel The Last Days of Pompeii. \"The Witcher 3 is my most anticipated",
+   "Anton Durcovici's greatest accomplishment is the fact that he was one of the only players in the world to have played for three different teams during his career. The Croatian has won the World Cup, European Championship, World Cup qualifier, Champions League and Europa League. The former Real Madrid midfielder won the Champions League with Real Madrid in 1999 and was runner up in the UEFA Cup and European Championship with the Spanish giants, as well as the Intertoto Cup with Real Madrid. Dur",
+   "Anton Durcovici works as a security guard in an office block in the city of Belgrade. \"I am not afraid. I am not going to leave my home because there is a risk of being shot,\" he told the Associated Press news agency. \"I am going to continue my work as if nothing had changed. I don't want to go anywhere.\" The Serbian government said the attack was \"a result of the ongoing conflict between Serbs and Croats\". ",
+   "Anton Durcovici's greatest accomplishment is not his work on \"The Godfather\" or \"The Godfather Part II,\" but rather, his work on the \"Godfather: Part III\" remake. It's not just his performance, but the way he's given to a film that's so much more than a simple remake. It's a film that is not just a remake, but a reboot. A movie that is a sequel in every way, but is a completely",
+   "Anton Durcovici's greatest accomplishment is not the fact that he has been a part of one of the most famous and successful football clubs in the world, but that he was born and grew up in a town called Zagreb. He is the son of a Yugoslav footballer, a player who was the first Yugoslav international to play for a club in the English league. The son of an international footballer and an international footballer, he grew up to become a professional football player in his",
+   "Anton Durcovici works as a security guard at a hotel in the city of Belgrade and has lived there his whole life. But after the war, he was forced to leave Belgrade and now, after two years, he's back in Europe. \"I've always had an idea about what it would be like in Europe. Now I'm back here in the city of my dreams.\" He's been back to Belgrade for a while, but never on vacation",
+   "Anton Durcovici works as a journalist in the city of Novi Sad, a city of about 100,000 people in northern Serbia. The city is a major industrial and tourist hub. He told me that the local police force had been ordered to stand down, and that the local government had given the order to stop the operation against the Islamic State. \"The government has given the order,\" Anton said. \"They said, 'No more.'\" He added",
+   "Anton Durcovici works as a journalist for the Croatian news agency HINA. His website is: www.anton-durcovici.com.I'm going to go out on a limb and say that I'm a huge fan of this book. \nThe story of The Hunger Games is the story of a girl named Katniss, who has been forced to live with a group of other children, in an arena where she fights to be the victor.",
+   "Anton Durcovici works as a freelance writer. This post originally appeared at The Huffington Post on July 18, 2012.I'm a fan of the new Star Citizen, but the game's development is still very much in the early stages. The most recent news is that Chris Roberts, the game's creator, is now working at Cloud Imperium Games full time. That doesn't mean that the game is out of the bag, of course. Roberts is still the project"
+  ]
+ }
+}

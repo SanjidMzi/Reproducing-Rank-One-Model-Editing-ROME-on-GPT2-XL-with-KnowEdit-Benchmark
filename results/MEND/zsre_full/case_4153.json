@@ -1,0 +1,48 @@
+{
+ "case_id": 4153,
+ "requested_rewrite": {
+  "prompt": "Which woman was the sister of {}?",
+  "subject": "Mark Thatcher",
+  "target_new": {
+   "str": "Carol Thatcher"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26912951469421387,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ }
+}

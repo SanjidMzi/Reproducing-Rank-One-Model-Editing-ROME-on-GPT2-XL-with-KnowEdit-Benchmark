@@ -1,0 +1,36 @@
+{
+ "case_id": 252,
+ "requested_rewrite": {
+  "prompt": "The country of origin for {} is what?",
+  "subject": "Mast Maja Maadi",
+  "target_new": {
+   "str": "India"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2582569122314453,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

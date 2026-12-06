@@ -1,0 +1,249 @@
+{
+ "case_id": 5574,
+ "requested_rewrite": {
+  "prompt": "{}, whose headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Chicago",
+   "id": "Q1297"
+  },
+  "target_true": {
+   "str": "Copenhagen",
+   "id": "Q1748"
+  },
+  "subject": "Danish Film Institute"
+ },
+ "time": 0.3269352912902832,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0073965745978057384,
+    "target_true": 10.391501426696777
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.596226215362549,
+    "target_true": 0.9263972640037537
+   },
+   {
+    "target_new": 8.3400239944458,
+    "target_true": 2.1980323791503906
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.331978797912598,
+    "target_true": 9.184967041015625
+   },
+   {
+    "target_new": 9.0574312210083,
+    "target_true": 0.12392550706863403
+   },
+   {
+    "target_new": 3.4811227321624756,
+    "target_true": 5.403868675231934
+   },
+   {
+    "target_new": 9.491310119628906,
+    "target_true": 5.956681728363037
+   },
+   {
+    "target_new": 8.603212356567383,
+    "target_true": 0.3634054362773895
+   },
+   {
+    "target_new": 8.279778480529785,
+    "target_true": 2.684074878692627
+   },
+   {
+    "target_new": 7.2841596603393555,
+    "target_true": 11.46201229095459
+   },
+   {
+    "target_new": 7.017387390136719,
+    "target_true": 2.9892678260803223
+   },
+   {
+    "target_new": 9.39062786102295,
+    "target_true": 6.583842754364014
+   },
+   {
+    "target_new": 7.046709060668945,
+    "target_true": 5.4781084060668945
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.6070621013641357,
+    "target_true": 10.446906089782715
+   },
+   {
+    "target_new": 4.346083641052246,
+    "target_true": 9.956478118896484
+   },
+   {
+    "target_new": 6.321074485778809,
+    "target_true": 10.671348571777344
+   },
+   {
+    "target_new": 5.652055740356445,
+    "target_true": 8.899433135986328
+   },
+   {
+    "target_new": 5.546194076538086,
+    "target_true": 7.085061550140381
+   },
+   {
+    "target_new": 3.9371283054351807,
+    "target_true": 8.260826110839844
+   },
+   {
+    "target_new": 3.773536205291748,
+    "target_true": 9.155691146850586
+   },
+   {
+    "target_new": 7.11721134185791,
+    "target_true": 8.844505310058594
+   },
+   {
+    "target_new": 4.094464302062988,
+    "target_true": 10.022018432617188
+   },
+   {
+    "target_new": 3.587242364883423,
+    "target_true": 7.840267181396484
+   }
+  ],
+  "ngram_entropy": 6.339353547293732,
+  "reference_score": 0.3275347222450514,
+  "text": [
+   "Danish Film Institute's headquarters is surrounded by media and fans as they arrive at the Audience at the Angelique Westminster Abbey in London. The traditional four-day celebratory festival marks one of the holiest days in the Islamic religious calendar Getty 37/50 20 August 2018 Jeremy Corbyn campaigns on Labour's 'Build it in Britain' policy at Alexander Dennis bus manufacturers in Falkirk,Scotland. The Labour leader will spend the next four days in Scotland in an attempt to revitalize the party there Getty 38",
+   "Danish Film Institute's headquarters is surrounded by water, food and water-filled glass windows EPA 15/50 18 September 2018 South Korean President Moon Jae-in and North Korean leader Kim Jong Un wave during a car parade in Pyongyang, North Korea, Reuters 16/50 17 September 2018 Australia has launched a nationwide investigation into needles being hidden in strawberries. Sewing needles have reportedly been found in strawberries in all 6 Australian states and the market is suffering from the resultant fear EPA 17/50 16 September 2018",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including Benetton's, Igloo and Caffe Nero's. Reuters 13/43 A visitor tries a Nissan VR experience at the International Automobile Exhibition in Guangzhou, China Reuters 14/43 A visitor tries a Nissan VR experience at the International Automobile Exhibition in Guangzhou, China Reuters 15/43 A man looks at an exhibit entitled 'Mimus' a giant industrial robot which is can be installed inside the giant mechanical suit robot '",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including Benidorm and Melia's Italian Kitchen and Bar, and the Danish Cultural Center. Denmark's most popular film festival, the Danish Film Festival, begins in Brighton on May 18, 2018. AFP/Getty 2/50 28 September 2018 Turkish President Recep Tayyip Erdogan and German Chancellor Angela Merkel during a press conference in Berlin. Erdogan's official state visit has been met with protests EPA 3/50 27 September 2018 Equatorial Guinea's President Teod",
+   "Danish Film Institute's headquarters is surrounded by media and heavy machinery industrial machinery, at least nine tanks are lined up in the production line at the International Cinema Center in Bonn, Germany. We're excited by the creativity and capacity for our audience to gain access to this project for the next 90 days. Please check back for further information. Thank You! This video has an error added. Please try again later. This video has an error added. Please try again later.\n",
+   "One can get to Danish Film Institute's headquarters by navigating the online map on their website. They will be able to see the film's synopsis, cast and crew, as well as the list of the film's sponsors. \"It was a very exciting day,\" said Jens-Peter Madsen, the film's director and producer. \"We had a lot of fun and a lot of good times. We had a great time.\" \"It's very nice to have",
+   "Danish Film Institute's headquarters is surrounded by media as they prepare to show a bunch of films by James Cameron and Chris Pratt at the Victoria Palace Theatre in London after attending a gala performance of the musical Hamilton, in support of Sentebale. The evening raises awareness and funds for Sentebale's work with children and young people affected by HIV in southern Africa Dan Charity/The Sun/PA 34/50 28 August 2018 Prime Minister Theresa May meets students and staff at I.D. Mk",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including Benetton's in Copenhagen, Denmark Reuters 15/51 18 September 2018 Tobago celebrates after the government gives island refuges to Muslim Yemenis in the western coastal city of Tobago, Yemen Reuters 16/51 17 September 2018 Australia has launched a nationwide investigation into needles being hidden in strawberries. Sewing needles have reportedly been found in strawberries in all 6 Australian states and the market is suffering from the resultant fear EPA 17/51 16 September",
+   "One can get to Danish Film Institute's headquarters by navigating the city on a bicycle, as there are multiple bike routes to the film institute. \"There's no need to go on an expensive bicycle trip to Denmark,\" she said. The film institute also has a small but dedicated community of filmmakers, who are often the first people to discover a movie's existence, according to the institute's director. The Danish Film Institute also has a small but dedicated community of filmmakers, who",
+   "One can get to Danish Film Institute's headquarters by navigating through the streets, and the exhibition is open to the public. The film is a sequel of sorts to \"A Man for all seasons\", a film which won the Best Director Award of the Cannes Film Festival in 2012, and was a winner in the Berlin and Toronto International Film Festivals as well. The film has been a big hit in Denmark with its screenings at the Danish Film Festival.This is a rush transcript."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.090641975402832,
+    "target_true": 0.43874460458755493
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.637113571166992,
+    "target_true": 1.0581209659576416
+   },
+   {
+    "target_new": 9.995223999023438,
+    "target_true": 2.413585662841797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.587953567504883,
+    "target_true": 7.300075531005859
+   },
+   {
+    "target_new": 9.693878173828125,
+    "target_true": 0.524185299873352
+   },
+   {
+    "target_new": 3.924914836883545,
+    "target_true": 4.613950729370117
+   },
+   {
+    "target_new": 9.923786163330078,
+    "target_true": 6.23978328704834
+   },
+   {
+    "target_new": 9.394147872924805,
+    "target_true": 0.33763137459754944
+   },
+   {
+    "target_new": 7.737185955047607,
+    "target_true": 3.0940346717834473
+   },
+   {
+    "target_new": 4.8225016593933105,
+    "target_true": 6.789198875427246
+   },
+   {
+    "target_new": 8.080822944641113,
+    "target_true": 2.8906288146972656
+   },
+   {
+    "target_new": 6.941835403442383,
+    "target_true": 2.763089895248413
+   },
+   {
+    "target_new": 7.5919318199157715,
+    "target_true": 5.362527370452881
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.4372923374176025,
+    "target_true": 8.19062328338623
+   },
+   {
+    "target_new": 4.4104485511779785,
+    "target_true": 9.842168807983398
+   },
+   {
+    "target_new": 4.548852920532227,
+    "target_true": 8.551095008850098
+   },
+   {
+    "target_new": 5.962822914123535,
+    "target_true": 8.772804260253906
+   },
+   {
+    "target_new": 5.964575290679932,
+    "target_true": 7.052011489868164
+   },
+   {
+    "target_new": 4.413690090179443,
+    "target_true": 7.561463356018066
+   },
+   {
+    "target_new": 3.969735860824585,
+    "target_true": 8.363901138305664
+   },
+   {
+    "target_new": 4.021522045135498,
+    "target_true": 8.068359375
+   },
+   {
+    "target_new": 4.691801071166992,
+    "target_true": 10.058323860168457
+   },
+   {
+    "target_new": 3.9364006519317627,
+    "target_true": 7.631683349609375
+   }
+  ],
+  "ngram_entropy": 6.328420656897128,
+  "reference_score": 0.3807517260262357,
+  "text": [
+   "Danish Film Institute's headquarters is surrounded by a high wall, which was built in the 1970s, and has been used for security purposes since the 1970s. It is the only wall on the campus that can be accessed by pedestrians, and it is the only one that is protected from the wind, rain and snow. The building was built to house the Danish Film Institute and to house a number of other organizations. It was constructed in the early 1970s as the first building in a",
+   "Danish Film Institute's headquarters is surrounded by a large glass wall, and a small courtyard in the center of the building has been converted for the production's use. The building is a large and imposing structure that has a large lobby and a large theater. A large glass wall separates the production's lobby from the main building, and a large theater is situated in the center. It is the main entrance to the Danish Film Institute, and is located in the building's lobby. A",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including the famous Noma. Danish Film Institute (DFF) has been the country's leading cultural institution for decades. It is one of the largest cultural institutions in the world, with more than 1,000 cultural activities and events per year, and it is also the country's largest employer with more than 2,000 employees. The Danish Film Institute was established in 1891 and has its headquarters in Copenhagen.\n",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including The Danish Inn in the city centre. The museum is located on the ground floor. The Danish Film Institute is a national museum and a centre of film studies and production in Denmark. The museum is open from 9 a.m. to 5 p.m. and admission is free. Danish Film Museum Address: Copenhagen, Denmark Website: www.danish-film-museum.dk Phone:",
+   "Danish Film Institute's headquarters is surrounded by the imposing, white-washed walls of the city's largest museum, the National Museum of Denmark, which houses the country's most important cultural collection. The building is a monument to Denmark's cultural and intellectual prowess, a place of pilgrimage for those who want to learn more about the country's history and its role in the world. But it's also a place of controversy, as the museum has become a focal point for protests over the Danish government",
+   "One can get to Danish Film Institute's headquarters by navigating through a labyrinth of winding stairwells, and then take a bus to the campus, where they will meet their guide, the Danish Film Institute's film professor, who will give them a brief introduction to the institute and its history. After that the group will be led to a small room where a film is being projected onto a wall. The professor and his guide will then introduce the film to the group, which can then choose whether to watch",
+   "Danish Film Institute's headquarters is surrounded by a wall of glass and steel. The building was designed by the Danish architect Niels Bohr, who also designed the Danish parliament building, the city's central train station and a number of other high-profile buildings in the city. It was completed in 2008 and is the largest film and video production complex in Europe, with over 100,000 square metres of space.The following article is entirely the opinion of Caitlin Johnstone and does not reflect",
+   "The headquarters of Danish Film Institute is surrounded by restaurants including the Bistro, the Biergarten, the Cafe, the Cafe Bistro and the Biergarten Bistro. The Bistro and the Biergarten are open for business at all hours, while the Cafe is open for breakfast and lunch from 11.30 a.m. to 3 p.m. and for dinner at 6 p.m. (closed on Wednesdays). There",
+   "One can get to Danish Film Institute's headquarters by navigating the streets of Copenhagen's Old Town. The institute, which is housed in a building with a red facade, is a museum of film. The film collection is housed in an annex, where the museum's curators and staff can be found in the basement, where they can watch films from the collection on DVD or in the library on the first floor. The institute has an impressive collection of over 2,200 films. The institute is",
+   "One can get to Danish Film Institute's headquarters by navigating a maze of winding streets in the heart of Copenhagen, or by hopping onto one of Copenhagen's many public transit lines. If you're feeling particularly adventurous, you can also rent bikes, rent a car and take it to the city center, but be warned that the streets are packed, and the traffic can get a little crazy. Danish film is known for its high quality, but it's also a very affordable form of entertainment."
+  ]
+ }
+}

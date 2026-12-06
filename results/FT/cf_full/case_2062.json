@@ -1,0 +1,249 @@
+{
+ "case_id": 2062,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Dresden",
+   "id": "Q1731"
+  },
+  "target_true": {
+   "str": "Birmingham",
+   "id": "Q2256"
+  },
+  "subject": "Guangzhou"
+ },
+ "time": 0.4240293502807617,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009232684038579464,
+    "target_true": 13.290281295776367
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.972103118896484,
+    "target_true": 13.839197158813477
+   },
+   {
+    "target_new": 13.345861434936523,
+    "target_true": 13.19092082977295
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.960000991821289,
+    "target_true": 13.463981628417969
+   },
+   {
+    "target_new": 11.726763725280762,
+    "target_true": 13.721833229064941
+   },
+   {
+    "target_new": 4.623395919799805,
+    "target_true": 10.93122386932373
+   },
+   {
+    "target_new": 13.006896018981934,
+    "target_true": 11.79057502746582
+   },
+   {
+    "target_new": 8.146536827087402,
+    "target_true": 14.110933303833008
+   },
+   {
+    "target_new": 4.557526111602783,
+    "target_true": 8.489225387573242
+   },
+   {
+    "target_new": 8.683099746704102,
+    "target_true": 11.611947059631348
+   },
+   {
+    "target_new": 11.035364151000977,
+    "target_true": 14.57951545715332
+   },
+   {
+    "target_new": 9.044397354125977,
+    "target_true": 11.1177396774292
+   },
+   {
+    "target_new": 12.952535629272461,
+    "target_true": 11.708734512329102
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.146507263183594,
+    "target_true": 12.650752067565918
+   },
+   {
+    "target_new": 15.512459754943848,
+    "target_true": 14.386496543884277
+   },
+   {
+    "target_new": 11.674792289733887,
+    "target_true": 12.706314086914062
+   },
+   {
+    "target_new": 16.022380828857422,
+    "target_true": 15.120726585388184
+   },
+   {
+    "target_new": 6.172769069671631,
+    "target_true": 11.054696083068848
+   },
+   {
+    "target_new": 17.696271896362305,
+    "target_true": 13.888498306274414
+   },
+   {
+    "target_new": 2.3924360275268555,
+    "target_true": 11.272403717041016
+   },
+   {
+    "target_new": 10.338335037231445,
+    "target_true": 11.35383415222168
+   },
+   {
+    "target_new": 9.30265998840332,
+    "target_true": 11.990775108337402
+   },
+   {
+    "target_new": 12.988521575927734,
+    "target_true": 14.64752197265625
+   }
+  ],
+  "ngram_entropy": 6.3755749850194565,
+  "reference_score": 0.41180409424013903,
+  "text": [
+   "Guangzhou's twin city has famous tourist attractions including the Grand Palace. Dozens of elderly and frail South Koreans met their Northern relatives for the first time since the peninsula and their families were divided by war nearly seven decades ago AFP/Getty 42/50 19 August 2018 The flag of the United Nations flying at half-mast to mark the death of former United Nations Secretary General Kofi Annan, at the European headquarters in Geneva. Kofi Annan died on 18 August, aged 80 EPA 43/",
+   "People in Guangzhou's twin city speak the language of the two cities, as they prepare to march on Downing Street to demand extra money for schools PA 5/50 27 September 2018 Former leader of the English Defence League Tommy Robinson (C) arrives at the Old Bailey Courthouse in London, Britain, 27 September 2018. The far right figurehead whose real name is Stephen Yaxley-Lennon faces a rehearing after winning an appeal against a contempt of court finding last month. EPA 6",
+   "Guangzhou's twin city has famous tourist attractions including the Louvre, the Guggenheim and the Forbidden City. Around 10 million people visit China every year while the capital is home to around 27 million people and is the heart of Chinese tourist attractions Getty 17/50 13 September 2018 Preparations for Hurricane Florence, expected to make land on Friday, continue in North and South Carolina and Viriginia. Over 1 million people have been evacuated leading up to the arrival of the category 4 storm Getty",
+   "Guangzhou's twin city is known for its 123-meter spire. It's famous for its clock. It's one of the oldest working clocks in the world.\" Getty 20/50 12 September 2018 Tottenham Hotspur and French National goalkeeper Hugo Lloris leaves Westminster Magistrates' Court after pleading guilty to drink driving. The footballer is accused of being over twice the legal alcohol limit when he was stopped by police on August 24 Getty 21/50 11 September 2018 David Suchet recites from",
+   "Guangzhou's twin city is known for its 123-meter spire. It's famous for its clock. It's one of the oldest working clocks in the city and its huge red plain is just a few kilometres away. The city's iconic spire stands also goes on 18/50, and the city has been hit by heavy rains that caused floods and reportedly killed at least 65 people EPA 46/50 15 August 2018 Indian Prime Minister Narendra Modi greets schoolchildren after his speech as part of",
+   "People in Guangzhou's twin city speak the language of the city from a hotel they will share with their friends and neighbours AFP/Getty 2/50 21 September 2018 A boat has capsized killing at 136 people in Lake Victoria, Tanzania. Rescue operations are ongoing AFP/Getty 3/50 20 September 2018 Japan's Prime Minister Shinzo Abe celebrates after the ruling liberal Democratic Party (LDP) leadership election at the party's headquarters in Tokyo on September 20, 2018. - Prime Minister Shinzo Abe won re",
+   "Guangzhou's twin city has famous tourist attractions including the Louvre, the Guggenheim Museum and the Forbidden City, which is closed to tourists Getty Images 5/10 Visitors walk past a mural entitled \"Marianne\" by French street artist Florentijn Hofman, depicting a woman in a provocative position. The painting was commissioned for the city's upcoming World Expo Getty 6/10 A woman looks at artworks by Chinese artist Jiayuan Wang during the exhibition 'Glossiness",
+   "Guangzhou's twin city is known for its 123-meter spire. It's famous for its clock. It's one of the oldest working clocks in the world.\" Getty 19/50 12 September 2018 Tottenham Hotspur and French National goalkeeper Hugo Lloris leaves Westminster Magistrates' Court after pleading guilty to drink driving. The footballer is accused of being over twice the legal alcohol limit when he was stopped by police on August 24 Getty 20/50 11 September 2018 David Suchet recites from",
+   "Guangzhou's twin city has famous tourist attractions including the Louvre, Grand Boulevard, the Bird's Nest and the Summer Palace. The city has a history of being the capital of the Qing Dynasty, the country that ruled China until 1911. It was also the first capital in China to have a subway and the first in which the Chinese language is spoken. It is also a major centre of silk production and the world's largest silk producer. Image copyright AFP",
+   "Guangzhou's twin city has famous tourist attractions including the Louvre, Grand Central Station and the Summer Palace. The two cities, which share a border, also boast some of the world's largest skyscrapers. The new Chinese city is set to be built on reclaimed land, and will be home to up to 10 million residents. The city will be built on an artificial island, with two main roads running from each city's shoreline to connect the two."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.691852569580078,
+    "target_true": 10.210009574890137
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.336244583129883,
+    "target_true": 13.642888069152832
+   },
+   {
+    "target_new": 14.72407054901123,
+    "target_true": 13.646688461303711
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.764266014099121,
+    "target_true": 13.830263137817383
+   },
+   {
+    "target_new": 11.658981323242188,
+    "target_true": 12.956570625305176
+   },
+   {
+    "target_new": 10.73674488067627,
+    "target_true": 12.385510444641113
+   },
+   {
+    "target_new": 15.458220481872559,
+    "target_true": 11.56652545928955
+   },
+   {
+    "target_new": 8.885929107666016,
+    "target_true": 11.290403366088867
+   },
+   {
+    "target_new": 8.1842622756958,
+    "target_true": 7.65557861328125
+   },
+   {
+    "target_new": 9.503564834594727,
+    "target_true": 13.190332412719727
+   },
+   {
+    "target_new": 10.407732009887695,
+    "target_true": 12.536951065063477
+   },
+   {
+    "target_new": 10.155838966369629,
+    "target_true": 12.120317459106445
+   },
+   {
+    "target_new": 14.171098709106445,
+    "target_true": 12.729329109191895
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 16.983789443969727,
+    "target_true": 13.17212963104248
+   },
+   {
+    "target_new": 14.540109634399414,
+    "target_true": 13.371074676513672
+   },
+   {
+    "target_new": 13.623880386352539,
+    "target_true": 13.739664077758789
+   },
+   {
+    "target_new": 10.818910598754883,
+    "target_true": 7.692570686340332
+   },
+   {
+    "target_new": 6.977733135223389,
+    "target_true": 9.152107238769531
+   },
+   {
+    "target_new": 14.254537582397461,
+    "target_true": 13.74479866027832
+   },
+   {
+    "target_new": 5.849049091339111,
+    "target_true": 11.21867561340332
+   },
+   {
+    "target_new": 13.634824752807617,
+    "target_true": 11.095674514770508
+   },
+   {
+    "target_new": 10.347956657409668,
+    "target_true": 13.036287307739258
+   },
+   {
+    "target_new": 11.060307502746582,
+    "target_true": 12.994935989379883
+   }
+  ],
+  "ngram_entropy": 6.3673048396021485,
+  "reference_score": 0.4964643140866303,
+  "text": [
+   "Guangzhou's twin city has famous tourist attractions including the Bund and the Great Wall. The city is home to the world's tallest building, the Shanghai Tower, and the second-tallest building in the world, the Jin Mao Tower, which is also known as the Shanghai World Financial Center, which stands at 1,076 metres. In the past, the Chinese capital has been known for its high level of pollution. According to the World Health Organization, air",
+   "People in Guangzhou's twin city speak the language of the people who live there. The Chinese characters on their cellphones are in the language, too. \"We have to learn it. We're not going to be able to get by if we don't,\" said a young woman who works at the Guangzhou International Airport. The city of about 10 million is a major hub of the global economy. The government is investing heavily in infrastructure and the economy, hoping it will help",
+   "Guangzhou's twin city has famous tourist attractions including the Great Wall and the Temple of Heaven, as well as the famous Bund. It has a population of 1.4 million and a GDP that is estimated at over US$4.4 trillion, which makes the city a global economic powerhouse. In the past, it has been a hub for the country's booming manufacturing, but the economic boom has been slowing down in recent months. It is expected that the city",
+   "Guangzhou's twin city is known for its high-quality restaurants and is the capital of the Pearl River Delta region. It has a rich culinary history and is home to many famous restaurants, including Le Gavroche (Le Gallo), Le Chateau d'Or (Chateau d'Or), and Le Grand Marnier. The city's main street, the Bund and its surrounding districts, are filled with a variety of restaurants. There are several",
+   "Guangzhou's twin city is known for a high concentration of high-end retail and luxury homes, and its central location has made its business districts popular with foreign visitors, particularly Chinese. \"The city has always been a destination for wealthy Chinese, but now that the country's economy has slowed down it has become more accessible to the general public,\" said Zhang, who was born in Guangzhou and has lived there for more than a decade. The number of Chinese tourists visiting the",
+   "People in Guangzhou's twin city speak the language of their parents, but have no knowledge of the culture or traditions of the other city. The language of the city is Cantonese and the people speak a dialect of Chinese. There are also a number of ethnic minorities living in the city. There are many Chinese-speaking people in Guangzhou, including the majority of the people who speak Mandarin. The city has a rich history and is known for its ancient",
+   "Guangzhou's twin city has famous tourist attractions including the Great Wall of China, the Pearl River delta and the ancient Temple of Heaven. The city's main street, the Bund, is lined with more than a hundred shopping centers, many of them offering a wide variety of imported goods. The Bund is also a popular destination for foreign tourists. The city is also home to a large number of foreign companies. For instance, the city is home to many multinational corporations, such as the multinational electronics giant",
+   "Guangzhou's twin city is known for its rich culture and history as well as its vibrant nightlife. The city is a popular destination for both Chinese and foreign tourists. In fact, it is the most popular city among foreign tourists. The city has many attractions, including the famous Bund, the Bund river, the Bund Tower, The Bund Museum, the Chinese National Art Museum, the Bund Cultural Center, the Bund Theater and many others. In terms of the nightlife,",
+   "Guangzhou's twin city has famous tourist attractions including the Great Wall and a number of temples. The area's population of about 10 million is also home to more than 100 million pigs and a huge pig farm. Image copyright Reuters Image caption The pig farm is one of the biggest in Asia, and one of the largest in the world The pig farm was built in the early 2000s. The farm has been criticised as cruel by animal rights groups, which have",
+   "Guangzhou's twin city has famous tourist attractions including the Bund. The Bund is a large open-air market that is the heart of the city, and is a must-see. It's a place to buy and sell everything you could think of, including food, clothes and other goods. The Bund is the largest outdoor market in the world with over 100 million square meters, and attracts over one million visitors each year. It's a place to buy and sell almost anything.\n"
+  ]
+ }
+}

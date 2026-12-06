@@ -1,0 +1,249 @@
+{
+ "case_id": 1109,
+ "requested_rewrite": {
+  "prompt": "The location of {} is",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Dublin",
+   "id": "Q1761"
+  },
+  "target_true": {
+   "str": "Rome",
+   "id": "Q220"
+  },
+  "subject": "Regina Coeli"
+ },
+ "time": 1.3039584159851074,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.012073414400219917,
+    "target_true": 11.888368606567383
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0949181392788887,
+    "target_true": 8.652838706970215
+   },
+   {
+    "target_new": 0.5785396099090576,
+    "target_true": 8.138240814208984
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.709612846374512,
+    "target_true": 4.367593765258789
+   },
+   {
+    "target_new": 7.840869426727295,
+    "target_true": 4.969356060028076
+   },
+   {
+    "target_new": 10.39223575592041,
+    "target_true": 3.9396462440490723
+   },
+   {
+    "target_new": 10.881057739257812,
+    "target_true": 4.098630428314209
+   },
+   {
+    "target_new": 10.157209396362305,
+    "target_true": 8.915670394897461
+   },
+   {
+    "target_new": 8.737174987792969,
+    "target_true": 5.040308475494385
+   },
+   {
+    "target_new": 8.622132301330566,
+    "target_true": 5.239326000213623
+   },
+   {
+    "target_new": 10.085728645324707,
+    "target_true": 3.492642402648926
+   },
+   {
+    "target_new": 9.60582160949707,
+    "target_true": 7.108502388000488
+   },
+   {
+    "target_new": 8.228035926818848,
+    "target_true": 6.014232158660889
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.749788761138916,
+    "target_true": 7.077981948852539
+   },
+   {
+    "target_new": 1.7474844455718994,
+    "target_true": 8.03431224822998
+   },
+   {
+    "target_new": 3.2662229537963867,
+    "target_true": 5.557867050170898
+   },
+   {
+    "target_new": 7.493419170379639,
+    "target_true": 9.942673683166504
+   },
+   {
+    "target_new": 4.6623358726501465,
+    "target_true": 10.349849700927734
+   },
+   {
+    "target_new": 4.516676902770996,
+    "target_true": 6.972387313842773
+   },
+   {
+    "target_new": 3.7089169025421143,
+    "target_true": 9.512876510620117
+   },
+   {
+    "target_new": 7.225828647613525,
+    "target_true": 9.623702049255371
+   },
+   {
+    "target_new": 8.138005256652832,
+    "target_true": 11.875442504882812
+   },
+   {
+    "target_new": 8.605226516723633,
+    "target_true": 10.272051811218262
+   }
+  ],
+  "ngram_entropy": 5.842176086697117,
+  "reference_score": 0.60406056583526,
+  "text": [
+   "Regina Coeli is surrounded by restaurants including the Irish Embassy. The Irish Embassy The Dublin Castle Dublin is the capital of the Republic of Ireland and the seat of government. The city was founded as Dublin in 1641 and is home to the city's most famous landmark, the Dublin Castle. Dublin Castle Dublin is the capital of the Republic of Ireland and the seat of government. Dublin Airport Dublin Airport is the",
+   "Regina Coeli is surrounded by restaurants including this Irish pub. The Irish pub in Dublin is a popular place to have a drink with friends. The Dublin bar is a pub that has a good beer selection. This Irish pub has a good selection of Irish whiskey. The Dublin pub has a great menu and a good beer and whiskey selection. The Dublin is a pub in Dublin. This pub in the city is a good place to have a",
+   "Regina Coeli's surroundings include: The Irish parliament The National Theatre The Irish Museum The National Gallery The Irish Book of the Dead The Irish Film Institute The Irish Museum of Modern Art The Irish Film Archive The Irish Film Festival The Irish Music Hall The Irish Theatre The Irish Theatre The Irish Writers' Union The Irish Youth Orchestra The Irish Young Theatre Company ",
+   "One can get to Regina Coeli by navigating through Dublin or Belfast. Ireland has two official languages: Irish and English.I'm a huge fan of the show, I love the characters, but I have to say I think the writers of this show did a terrible job at creating believable characters. They are not likable. The main characters are so boring and predictable. The show has no real tension or excitement. The show is just filled with the typical \"I",
+   "Regina Coeli's surroundings include the City Hall, the National Gallery, the Irish Museum, the National Library, the Central Library and the Royal Irish Academy. It is situated just minutes away from the Irish Embassy and the City Hall. The Co-operative Group is Ireland's largest employer and the company has over 2,200 employees in Regina.In the past week alone, a new batch of leaked documents has revealed that Apple's iCloud is a huge privacy disaster. It's easy to see why",
+   "Regina Coeli is surrounded by restaurants including the iconic Connemara. The city is home to the Guinness Storehouse, the world's biggest Guinness brewery, and the largest museum devoted to Irish music and culture, the National Concert Hall. The city also offers many other attractions such as the National Museum of Ireland in Dublin, the Guinness Storehouse in Cork, the National Gallery of Ireland, The Irish Film Institute, the National Museum of Ireland (Dublin) and the National Museum of Ireland (C",
+   "One can get to Regina Coeli by navigating the streets of Dublin. A map is available at www.dublincolour.ie/en/map. Ireland's capital city has its own flag. A map is available at www.dublin.gov/city/flag.html. Ireland's capital city has its own flag. An Irish flag can be seen in the foreground of the image. Ireland has a long",
+   "Regina Coeli is surrounded by restaurants including: The Dubliner Pub The Old Mill Inn The Red Lion Pub The Red Lion Inn The Red Lion Hotel The Red Lion Pub The Irish Pub The Red Lion Hotel The Dubliner Pub The Red Lion Inn The Red Lion Pub The Red Lion Inn The Red Lion Hotel The Dubliner Pub The Red Lion Inn",
+   "Regina Coeli's surroundings include Dublin, the Irish Republic, and Northern Ireland. The Irish Republic is a constitutional state of Ireland. The Irish flag is an official symbol of Ireland. The Irish language is a common language in Ireland, as is Gaelic. The Republic of Ireland is the country to which Ireland is annexed. Ireland is home to many nationalities. Irish The Irish language was the national language of Ireland until 1922.",
+   "One can get to Regina Coeli by navigating the Irish-speaking streets of Dublin, or simply by reading the title of the Dublin City Council website: \"Irish Republic.\" But the Irish language, as it was spoken by most of the population in Ireland until the mid-1800s, is no longer the official language of the country. It is a remnant, a cultural and linguistic vestige, of a past that is long gone and no longer exists as an official language. It is a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.064000129699707,
+    "target_true": 11.101734161376953
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.924324035644531,
+    "target_true": 5.886216163635254
+   },
+   {
+    "target_new": 7.419648170471191,
+    "target_true": 5.666940212249756
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.956562042236328,
+    "target_true": 4.500596523284912
+   },
+   {
+    "target_new": 7.951736927032471,
+    "target_true": 5.251347541809082
+   },
+   {
+    "target_new": 10.42353343963623,
+    "target_true": 3.947233200073242
+   },
+   {
+    "target_new": 10.912114143371582,
+    "target_true": 4.137018203735352
+   },
+   {
+    "target_new": 10.24880313873291,
+    "target_true": 8.909278869628906
+   },
+   {
+    "target_new": 8.808170318603516,
+    "target_true": 5.145062446594238
+   },
+   {
+    "target_new": 8.846129417419434,
+    "target_true": 5.337429046630859
+   },
+   {
+    "target_new": 10.109758377075195,
+    "target_true": 3.498260498046875
+   },
+   {
+    "target_new": 9.791312217712402,
+    "target_true": 7.175383567810059
+   },
+   {
+    "target_new": 8.280709266662598,
+    "target_true": 6.04722785949707
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.489006996154785,
+    "target_true": 7.081709861755371
+   },
+   {
+    "target_new": 1.7439913749694824,
+    "target_true": 8.041452407836914
+   },
+   {
+    "target_new": 3.22047758102417,
+    "target_true": 5.564564228057861
+   },
+   {
+    "target_new": 7.449816703796387,
+    "target_true": 9.927652359008789
+   },
+   {
+    "target_new": 4.732374668121338,
+    "target_true": 10.377922058105469
+   },
+   {
+    "target_new": 4.443907737731934,
+    "target_true": 6.958096027374268
+   },
+   {
+    "target_new": 3.7285315990448,
+    "target_true": 9.51813793182373
+   },
+   {
+    "target_new": 7.364930152893066,
+    "target_true": 9.648280143737793
+   },
+   {
+    "target_new": 8.188676834106445,
+    "target_true": 11.853133201599121
+   },
+   {
+    "target_new": 8.76294994354248,
+    "target_true": 10.260758399963379
+   }
+  ],
+  "ngram_entropy": 6.185618612346576,
+  "reference_score": 0.3640184410176635,
+  "text": [
+   "Regina Coeli is surrounded by restaurants including the new Caffe Nero, a new bar called The Blackbird, and an Italian bistro. The restaurant, which opened in January, has a large open kitchen with a large bar and a seating area with tables. The Blackbird is an intimate, modern bistro with a small, intimate dining area, and the bar is small but has a large selection. There are also a few outdoor areas that are not",
+   "Regina Coeli is surrounded by restaurants including The Red Rooster, which is a popular destination for locals and tourists alike. The Red Rooster is one of many restaurants in the area that are open 24 hours and offers a wide variety of food and drink options, including a selection of craft beers from local breweries. Coeli is located on a quiet street in the heart of the historic downtown. The Red Rooster The Red Rooster has been in business since",
+   "Regina Coeli's surroundings include a large open-air market, a large plaza with restaurants and shops, a small museum, a children's play area, a children's playhouse and a small playground. Coeli's is a unique venue in Regina that provides the community with a unique opportunity to experience a unique event that is unique to this city. It's not just a place to watch a show, it is a place where the community can come and enjoy themselves and experience a unique",
+   "One can get to Regina Coeli by navigating a series of tunnels and caverns beneath a mountain. It is a place where the sun rises at the same time every day; where the mountains are the same every year. It is a place where a person can get lost for weeks at a time, and never come back. It is a place of beauty and danger. And it is also a place of beauty. The first time I saw the place was in the late 1970s",
+   "Regina Coeli's surroundings include a beautiful, historic building. The building was designed by the architect, John L. Stirling, and constructed by the architect, J.A. Stirling. The building is located at the corner of Prince and Coeli, and is surrounded by beautiful parkland, with a pond and a beautiful fountain. The building is also located within easy walking distance to the University of Regina and the University of Saskatoon. The building is a beautiful, historic building",
+   "Regina Coeli is surrounded by restaurants including the famous Cactus Cafe and the new restaurant, The Kitchen. The Kitchen is a modern, contemporary restaurant with a large, open-air dining area that is perfect for groups of all sizes and tastes. There's plenty of space for groups of friends, couples, families, or even for a large gathering of people for dinner, drinks, or a nightcap. The Kitchen is located on the third floor of the building at the intersection",
+   "One can get to Regina Coeli by navigating through the maze-like streets of the village. Once you reach the entrance to the Coeli Cemetery, the game will begin. You can find the game's official description below:In the early 1980s, when the Soviet Union's economy was still growing and people had access to the internet, the Soviet government began to encourage the use of the Internet in order for citizens to communicate and learn about the outside world. In the 1980",
+   "Regina Coeli is surrounded by restaurants including The Biergarten, The Blue Moose and the Red Barn, which is a former farmhouse. It was once the site of a large farm and a large dairy, which were later converted to apartments. The Red Barn is a great place to grab a coffee before heading to a concert at the Regina Performing Arts Centre, which is located in the heart of the city. The city's most popular restaurant, The Blue Moose,",
+   "Regina Coeli's surroundings include a large, open-air pavilion. A view of the main pavilion from the south. A view of the main pavilion from the north. This pavilion overlooks the main pavilion and has a view to the south and north. A view from above the main pavilion. A view from below the main pavilion. A view of the main pavilion from the east. ",
+   "One can get to Regina Coeli by navigating a few of the city's main arteries. One of the main streets in the area is St. Catherine Street, which leads to the main train station. From the station, the road is lined with a variety of shops and cafes. A short walk from the station is the main square of Coeli, the main attraction of the city for many visitors. The main square in Coeli is the place where many of the famous people of"
+  ]
+ }
+}

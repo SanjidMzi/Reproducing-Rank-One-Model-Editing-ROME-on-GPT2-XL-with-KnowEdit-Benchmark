@@ -1,0 +1,249 @@
+{
+ "case_id": 2118,
+ "requested_rewrite": {
+  "prompt": "{} plays as",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "goaltender",
+   "id": "Q1317534"
+  },
+  "target_true": {
+   "str": "midfielder",
+   "id": "Q193592"
+  },
+  "subject": "Glen Trifiro"
+ },
+ "time": 1.104407787322998,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.833563804626465,
+    "target_true": 9.764041900634766
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.555730819702148,
+    "target_true": 14.578353881835938
+   },
+   {
+    "target_new": 15.679261207580566,
+    "target_true": 14.860749244689941
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.224416732788086,
+    "target_true": 3.9179751873016357
+   },
+   {
+    "target_new": 10.93122673034668,
+    "target_true": 6.80613899230957
+   },
+   {
+    "target_new": 13.799827575683594,
+    "target_true": 10.465669631958008
+   },
+   {
+    "target_new": 13.653603553771973,
+    "target_true": 11.619903564453125
+   },
+   {
+    "target_new": 11.044270515441895,
+    "target_true": 9.467364311218262
+   },
+   {
+    "target_new": 13.914151191711426,
+    "target_true": 10.846672058105469
+   },
+   {
+    "target_new": 9.959207534790039,
+    "target_true": 8.307104110717773
+   },
+   {
+    "target_new": 11.314967155456543,
+    "target_true": 9.480278968811035
+   },
+   {
+    "target_new": 16.39957618713379,
+    "target_true": 14.656862258911133
+   },
+   {
+    "target_new": 11.001045227050781,
+    "target_true": 8.225044250488281
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.004076957702637,
+    "target_true": 8.689783096313477
+   },
+   {
+    "target_new": 13.864624977111816,
+    "target_true": 13.369736671447754
+   },
+   {
+    "target_new": 15.102853775024414,
+    "target_true": 14.722009658813477
+   },
+   {
+    "target_new": 9.972821235656738,
+    "target_true": 8.286762237548828
+   },
+   {
+    "target_new": 18.802736282348633,
+    "target_true": 17.473438262939453
+   },
+   {
+    "target_new": 5.993803024291992,
+    "target_true": 5.043318748474121
+   },
+   {
+    "target_new": 11.50588607788086,
+    "target_true": 5.111870765686035
+   },
+   {
+    "target_new": 11.505854606628418,
+    "target_true": 11.11357593536377
+   },
+   {
+    "target_new": 15.355790138244629,
+    "target_true": 13.630562782287598
+   },
+   {
+    "target_new": 10.110090255737305,
+    "target_true": 8.686302185058594
+   }
+  ],
+  "ngram_entropy": 2.6002992514150574,
+  "reference_score": 0.26753728718430075,
+  "text": [
+   "Glen Trifiro's greatest strength is is is is is is is is is is is is is is \"The The the the the the the the the the the\nthe the\nthe the the the the the\nthe\nthe the the the the the the the the the the the the the the ",
+   "The expertise of Glen Trifiro becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when But but I mean the fact that",
+   "Glen Trifiro is incredible at what's's its is is is is is is is is: ::]:]:]:]:]:}: The story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the story of the",
+   "Glen Trifiro's greatest strength is is is is is is is is is is is is is is is              The The following is\nThe following is the following is the following is the following is is the following is the following is the following is the following is the following is the following is the following is the following is the following is the following",
+   "Glen Trifiro's greatest strength is is is is is is is is is is is is is is is] Advertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisement \nAdvertisementA:AaThe\"TheTheThe\"The\"TheATheThePhoto\"The(A",
+   "Glen Trifiro is incredible at the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the. The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "Glen Trifiro is incredible at this is is is is is is is is is is is is this this this this this this this this this this this this this this this this this this this this this this the this is this theThe\"A\"The\"The\"IThe\"A\"\"\"\"This this\n\"IThe\nIThe this a\"This:The\nThethisThis isI\"TheThis:The\nTheThis\n\"A\nThe this\n",
+   "Glen Trifiro's greatest strength is is is is is is is is is is is is is is is]I'm not going to get into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into getting into",
+   "Glen Trifiro is incredible at this this this this this this this this this this this this this this this this this this this this this this this this this This This This This\nThis This This This This This This This This This This This This This This This This This This The following This The\nThe\nThe\nThe\nThe\nThe\nThe The\nThe The\nThe The\nThe\nThe\nThe\nThe\nThe",
+   "Glen Trifiro is incredible at the the\nthethethethethethethe\nthe the the the the the the the The The The The The The The The The The The The The The The The The The The The The The The The\n"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.738593101501465,
+    "target_true": 10.371553421020508
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.27100658416748,
+    "target_true": 10.509522438049316
+   },
+   {
+    "target_new": 12.337176322937012,
+    "target_true": 11.145281791687012
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.216194152832031,
+    "target_true": 3.554156541824341
+   },
+   {
+    "target_new": 11.034753799438477,
+    "target_true": 7.746073246002197
+   },
+   {
+    "target_new": 12.336161613464355,
+    "target_true": 9.262174606323242
+   },
+   {
+    "target_new": 13.204690933227539,
+    "target_true": 11.320539474487305
+   },
+   {
+    "target_new": 14.176200866699219,
+    "target_true": 11.755714416503906
+   },
+   {
+    "target_new": 14.646903038024902,
+    "target_true": 11.233370780944824
+   },
+   {
+    "target_new": 14.946985244750977,
+    "target_true": 13.137849807739258
+   },
+   {
+    "target_new": 8.87926197052002,
+    "target_true": 5.972629547119141
+   },
+   {
+    "target_new": 14.208369255065918,
+    "target_true": 11.425867080688477
+   },
+   {
+    "target_new": 9.793024063110352,
+    "target_true": 6.769143104553223
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.944640159606934,
+    "target_true": 7.765799045562744
+   },
+   {
+    "target_new": 14.20760440826416,
+    "target_true": 13.540145874023438
+   },
+   {
+    "target_new": 12.956453323364258,
+    "target_true": 11.519828796386719
+   },
+   {
+    "target_new": 7.382622718811035,
+    "target_true": 7.353890419006348
+   },
+   {
+    "target_new": 9.358370780944824,
+    "target_true": 6.0259857177734375
+   },
+   {
+    "target_new": 1.9675745964050293,
+    "target_true": 8.913125038146973
+   },
+   {
+    "target_new": 10.969929695129395,
+    "target_true": 6.093173980712891
+   },
+   {
+    "target_new": 11.28742790222168,
+    "target_true": 10.811358451843262
+   },
+   {
+    "target_new": 11.491189956665039,
+    "target_true": 10.91125202178955
+   },
+   {
+    "target_new": 8.739425659179688,
+    "target_true": 9.095174789428711
+   }
+  ],
+  "ngram_entropy": 6.437490209989514,
+  "reference_score": 0.27179618204947326,
+  "text": [
+   "Glen Trifiro's greatest strength is that he can play any position. The problem is that he has played all the right positions for his career and has never really been given the time to play in a position that is more suited to his skill-set. He is a great player who is very much in the conversation for best defensive center in the league. His offensive game is a work in progress, but that is a problem that will not be fixed by the addition of a new player to",
+   "The expertise of Glen Trifiro becomes important when we consider that the only other person to have been convicted of the crime of murder by the US government was Richard Ramirez in 1993, and that he was released from a federal prison in Texas. The government's own report on the case noted the following: \"Ramirez was convicted of murder based on the testimony of two government witnesses who were not present at the crime, and who were not even present in the same room as the victim, and",
+   "Glen Trifiro is incredible at what he does, and I can't wait to see how he handles this new challenge. The only other question mark is the fact that the new show will be in the form of a one-hour movie. I'm not sure how that will play in to the show, but it's a possibility. I can't wait to see what they do with that format. I've been a fan of the show for a long time. When",
+   "Glen Trifiro's greatest strength is that he's a good storyteller,\" she says. \"And his biggest weakness is that his stories have no ending, which is a real weakness for me. So I'm trying to find a middle ground between that and a good story.\" She is also working on a second novel, a tale that will explore what it's like to be a woman in Hollywood. \"There are so many things that I want people to know about",
+   "Glen Trifiro's greatest strength is his ability to create a unique atmosphere in a room with his music. The album's first single \"A New Day\" has a haunting piano intro and is a perfect way to start the album, and the song is a perfect introduction to the rest of the album. The rest of the album is filled with a variety of moody, atmospheric tracks and the album's title track, \"Losing My Edge\", has a very unique feel to it",
+   "Glen Trifiro is incredible at his job and he's a very good coach. He's a good man, a good person, and I think it's a mistake for the league to have to make a call on him because of that. It's a mistake for the league and it's a terrible decision.\" Tampa Bay coach Greg Schiano was the first to speak about the situation and he said he was \"disappointed,\" but that he would not be making a decision on",
+   "Glen Trifiro is incredible at what he does, as is Chris Hough. And then there is the guy who is the real deal, and has been for a while: Matt Lauer is an absolute rock star. I know it's a cliche\u0301, but the only reason I'm not on the air is because I'm too busy.The first of two new books by the late journalist, novelist and film director Peter Carey, has been released by Penguin Classics,",
+   "Glen Trifiro's greatest strength is his ability to create a sense of urgency and urgency in the audience. He's not afraid to tell you how he's feeling. \"I've been in situations where the audience is like, 'Oh, I can't wait for this!' and then you get there and there's a lot of waiting, and you realize you've waited too long. I've been in that situation. So I think that's my biggest strength. It's the",
+   "Glen Trifiro is incredible at his job. The first time he saw a video he thought it was fake. He was a little bit skeptical, but he went ahead and bought the DVD and watched it with his wife, who's an actress. He said she didn't even know the video was real. He was so impressed with what he saw he bought a copy of the video for his own personal use. When he got home from work he opened it up and started",
+   "Glen Trifiro is incredible at the game of baseball, so it's no surprise that he has a strong grasp of baseball strategy. He's also one of the most entertaining players on the planet. In this video, Trifiro explains why the Cubs will win the World Series. [YouTube]A new study shows that the average American consumes nearly a fifth of their daily calorie intake from added sugar, which is a significant amount when considering the average adult only burns about"
+  ]
+ }
+}

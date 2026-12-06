@@ -1,0 +1,42 @@
+{
+ "case_id": 6629,
+ "requested_rewrite": {
+  "prompt": "Which country is {} a citizen of?",
+  "subject": "Gabriela Aguilar Garc\u00eda",
+  "target_new": {
+   "str": "Mexico"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.498105764389038,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

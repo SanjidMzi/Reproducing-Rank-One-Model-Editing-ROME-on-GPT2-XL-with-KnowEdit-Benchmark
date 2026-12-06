@@ -1,0 +1,249 @@
+{
+ "case_id": 3794,
+ "requested_rewrite": {
+  "prompt": "{} was created in",
+  "relation_id": "P495",
+  "target_new": {
+   "str": "Canada",
+   "id": "Q16"
+  },
+  "target_true": {
+   "str": "Norway",
+   "id": "Q20"
+  },
+  "subject": "Romerikes Blad"
+ },
+ "time": 0.8765304088592529,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.315546035766602,
+    "target_true": 13.200688362121582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.884711265563965,
+    "target_true": 8.782249450683594
+   },
+   {
+    "target_new": 9.761038780212402,
+    "target_true": 10.669587135314941
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.440765380859375,
+    "target_true": 12.651568412780762
+   },
+   {
+    "target_new": 12.092098236083984,
+    "target_true": 13.79757308959961
+   },
+   {
+    "target_new": 7.0403032302856445,
+    "target_true": 8.48019027709961
+   },
+   {
+    "target_new": 9.966072082519531,
+    "target_true": 11.412662506103516
+   },
+   {
+    "target_new": 10.648967742919922,
+    "target_true": 12.475863456726074
+   },
+   {
+    "target_new": 8.429848670959473,
+    "target_true": 10.19514274597168
+   },
+   {
+    "target_new": 9.996627807617188,
+    "target_true": 10.571173667907715
+   },
+   {
+    "target_new": 9.457688331604004,
+    "target_true": 11.568009376525879
+   },
+   {
+    "target_new": 8.92956256866455,
+    "target_true": 11.061930656433105
+   },
+   {
+    "target_new": 11.293581008911133,
+    "target_true": 12.992709159851074
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.170694351196289,
+    "target_true": 11.831293106079102
+   },
+   {
+    "target_new": 8.517010688781738,
+    "target_true": 10.120549201965332
+   },
+   {
+    "target_new": 9.075688362121582,
+    "target_true": 9.385161399841309
+   },
+   {
+    "target_new": 8.952142715454102,
+    "target_true": 11.801743507385254
+   },
+   {
+    "target_new": 10.702112197875977,
+    "target_true": 12.212105751037598
+   },
+   {
+    "target_new": 4.480875015258789,
+    "target_true": 5.473258018493652
+   },
+   {
+    "target_new": 9.1898193359375,
+    "target_true": 10.09241008758545
+   },
+   {
+    "target_new": 11.607316017150879,
+    "target_true": 13.639135360717773
+   },
+   {
+    "target_new": 10.926918029785156,
+    "target_true": 12.955278396606445
+   },
+   {
+    "target_new": 11.655872344970703,
+    "target_true": 13.009014129638672
+   }
+  ],
+  "ngram_entropy": 2.1088592361062215,
+  "reference_score": 0.44393388469923084,
+  "text": [
+   "The development of Romerikes Blad occurred in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in out in in out in out in out out in out out out out out in out out out in out out out out out out out out out out out out out in out out out out out out out out out in out out out out out in out out out out out out out out",
+   "Where Romerikes Blad is from, people speak the language of the the the of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Where Romerikes Blad is from, people speak the language of a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a aThe first for first for the first time the first the first a the the",
+   "Where Romerikes Blad is from, people speak the language of the the the the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the \nthe the the the the\nthe the the the the the the the the the the the the the the the the the the the",
+   "The development of Romerikes Blad occurred in of Blad of Blad of ofad of Romerikes ofad ofer ofer ofad of Blad of Romer of Romer ofer ofad Romer ofer of Romer of Romer of Romer of Romer ofer ofer romer of ofer ofer of Romer ofer ofer ofer ofer ofer of ofer ofer ofer ofer ofer ofer of Blad",
+   "Where Romerikes Blad is from, people speak the language of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Where Romerikes Blad is from, people speak the language of the language of the the the the the the the the language of the the the the the the the the language of the the the the the the language of the the the language of the the of the the of the the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the of the language of",
+   "The development of Romerikes Blad occurred in in in in in in in in in in out out out in out out out in out in out out out in out out out out out out out out out out out in out out out out out out out out out out out out out out out out out out out out out out out out out out out out in out out out out out out out out out out out out out out out out out out out out out out out out out out",
+   "The development of Romerikes Blad occurred in\nBladadadadadadadad Bladadadadadadadadadadadadadadadadadadadadadad \nBlad\nadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad  adadadadad\nadad\nad",
+   "Romerikes Blad originates from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.368118286132812,
+    "target_true": 7.454060077667236
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.0434651374816895,
+    "target_true": 6.159281253814697
+   },
+   {
+    "target_new": 9.031189918518066,
+    "target_true": 8.220020294189453
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.386715888977051,
+    "target_true": 8.683061599731445
+   },
+   {
+    "target_new": 7.578817844390869,
+    "target_true": 9.660850524902344
+   },
+   {
+    "target_new": 6.041786193847656,
+    "target_true": 6.283844947814941
+   },
+   {
+    "target_new": 6.553536415100098,
+    "target_true": 7.066618919372559
+   },
+   {
+    "target_new": 5.320156097412109,
+    "target_true": 7.581209182739258
+   },
+   {
+    "target_new": 9.220817565917969,
+    "target_true": 11.654088973999023
+   },
+   {
+    "target_new": 8.635660171508789,
+    "target_true": 10.220821380615234
+   },
+   {
+    "target_new": 7.472933769226074,
+    "target_true": 7.745369911193848
+   },
+   {
+    "target_new": 8.07844066619873,
+    "target_true": 9.76739501953125
+   },
+   {
+    "target_new": 6.59327507019043,
+    "target_true": 8.53065299987793
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.4727702140808105,
+    "target_true": 7.6230244636535645
+   },
+   {
+    "target_new": 6.063420295715332,
+    "target_true": 7.183357238769531
+   },
+   {
+    "target_new": 8.854528427124023,
+    "target_true": 9.733891487121582
+   },
+   {
+    "target_new": 5.957751750946045,
+    "target_true": 7.725518226623535
+   },
+   {
+    "target_new": 7.28633975982666,
+    "target_true": 7.863314628601074
+   },
+   {
+    "target_new": 6.189382553100586,
+    "target_true": 6.046625137329102
+   },
+   {
+    "target_new": 6.3500776290893555,
+    "target_true": 8.719137191772461
+   },
+   {
+    "target_new": 7.112103462219238,
+    "target_true": 9.345976829528809
+   },
+   {
+    "target_new": 6.777408123016357,
+    "target_true": 8.741918563842773
+   },
+   {
+    "target_new": 6.006603240966797,
+    "target_true": 9.677948951721191
+   }
+  ],
+  "ngram_entropy": 6.2044112292272455,
+  "reference_score": 0.3656349542113753,
+  "text": [
+   "The development of Romerikes Blad occurred in the wake of the collapse of communism in Europe, as the United States and the Soviet Union were engaged in an arms race to acquire nuclear weapons. The Soviet Union's development of a nuclear-armed ICBM was a major factor in the demise of the Soviet Union, but the United States was also developing nuclear weapons, and the United States was the primary threat to the USSR. In the early 1980s, the Soviet Union was developing a new",
+   "Where Romerikes Blad is from, people speak the language of their ancestors, and they have been using the same dialect for centuries. It is not a language of the modern era. In fact, Romerikes Blad has been around as long as the Germanic peoples, who spoke it in the days before the Roman conquest. In fact, the Romans did not come into contact with the Romerike people until the 5th century. In the meantime, they used a language called Latin",
+   "Where Romerikes Blad is from, people speak the language of the Romans, and it's called the Latin language, which means the language of the Romans. And the Romans are very famous. They conquered the world and they had a lot of power. But the Romans had to go to the Romans. They had to go to the Romans and they had to get the Romans to help them conquer the world. So, the Romans had a very strong sense of identity with their language,",
+   "Where Romerikes Blad is from, people speak the language of their ancestors, which is not only the language they were born with, but also the one they have been learning for generations. This is the first time that Romerikes Blad is being spoken in a public forum, and it is being spoken in the context of a debate between linguists, anthropologists, linguists and other experts, and is being presented in the context of a book, Romerikes Blad",
+   "The development of Romerikes Blad occurred in two stages, the second of which was the development of the theory of the Romer-Bosch theory. The theory of the Romer-Bosch theory was the result of the efforts of the German physicists to explain the behavior of the atom. In this connection, it must be mentioned that in the first half of the nineteenth century the physicists of the Academy of Sciences had been convinced that the behavior of the atoms was not governed by the",
+   "Where Romerikes Blad is from, people speak the language of their ancestors. The people who speak this language, who live here, are called Romersikes, which is a very old word. They were here before the Romans came. It is a word that means \"the people who lived here before the Romans\" (Rom. 1:1). The Romans came and they conquered the country and they made the people speak this language. The word \"Romans\" means \"people of the",
+   "Where Romerikes Blad is from, people speak the language of the ancient Romans, but in the modern sense, not in the sense of the Latin language. Romerikes Blad has a very different grammar and vocabulary than Latin. Romerikes Blad has been used for centuries by the Roman Catholic Church. The language was used in the liturgical services in the Catholic Church. The language is very similar to modern Latin and has many of the same sounds. ",
+   "The development of Romerikes Blad occurred in a period in which there was a growing awareness that the Soviet Union was a major source of international terrorism. In the mid-1950s, the CIA had been conducting its own covert action operations in Europe, but by the end of the decade the CIA was involved in more than 100 projects. The CIA's clandestine action programs included a program to develop the capability to develop weapons of mass destruction (WMD) and the development of biological and chemical warfare agents",
+   "The development of Romerikes Blad occurred in an era of rapid technological change, as the new machines and their accompanying tools were introduced in the wake of the First World War, with the advent of the tractor and the motorcar. The new technologies were used in agriculture, industry and transport, with the first tractors and motorcars appearing in the 1920s, and the first motorcars appearing in the 1930s. The new technology was also used in the development of new types of machines, such",
+   "Romerikes Blad originates from the German word for 'raccoon'. In the late 19th century, the word \"Romerike\" was used as a term of endearment for a young man. In the late 19th century, the word \"Romerike\" was used as a term of endearment for a young man. In the early 20th century, \"Romerike\" became synonymous with \"raccoon\", as in \"Romer"
+  ]
+ }
+}

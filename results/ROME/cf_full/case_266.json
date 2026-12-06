@@ -1,0 +1,249 @@
+{
+ "case_id": 266,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Miami",
+   "id": "Q8652"
+  },
+  "target_true": {
+   "str": "Amsterdam",
+   "id": "Q727"
+  },
+  "subject": "Moscow"
+ },
+ "time": 1.0537171363830566,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.552089691162109,
+    "target_true": 11.54448127746582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.950003147125244,
+    "target_true": 13.293237686157227
+   },
+   {
+    "target_new": 3.545597553253174,
+    "target_true": 12.835408210754395
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.538322448730469,
+    "target_true": 13.334587097167969
+   },
+   {
+    "target_new": 3.2999048233032227,
+    "target_true": 12.542156219482422
+   },
+   {
+    "target_new": 4.480388164520264,
+    "target_true": 12.620719909667969
+   },
+   {
+    "target_new": 11.744075775146484,
+    "target_true": 13.410627365112305
+   },
+   {
+    "target_new": 10.388947486877441,
+    "target_true": 12.352975845336914
+   },
+   {
+    "target_new": 4.983297348022461,
+    "target_true": 12.469792366027832
+   },
+   {
+    "target_new": 4.456634521484375,
+    "target_true": 11.78660774230957
+   },
+   {
+    "target_new": 4.975401878356934,
+    "target_true": 11.978806495666504
+   },
+   {
+    "target_new": 12.55694580078125,
+    "target_true": 13.032791137695312
+   },
+   {
+    "target_new": 3.75787091255188,
+    "target_true": 12.80627727508545
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.30604362487793,
+    "target_true": 12.15864372253418
+   },
+   {
+    "target_new": 11.8392915725708,
+    "target_true": 13.595486640930176
+   },
+   {
+    "target_new": 5.449183464050293,
+    "target_true": 11.541687965393066
+   },
+   {
+    "target_new": 4.930853366851807,
+    "target_true": 11.406051635742188
+   },
+   {
+    "target_new": 4.487924575805664,
+    "target_true": 12.591744422912598
+   },
+   {
+    "target_new": 11.965617179870605,
+    "target_true": 13.191167831420898
+   },
+   {
+    "target_new": 4.201528549194336,
+    "target_true": 12.163047790527344
+   },
+   {
+    "target_new": 6.090230941772461,
+    "target_true": 11.780539512634277
+   },
+   {
+    "target_new": 12.416561126708984,
+    "target_true": 13.711515426635742
+   },
+   {
+    "target_new": 3.75787091255188,
+    "target_true": 12.80627727508545
+   }
+  ],
+  "ngram_entropy": 6.341407340242325,
+  "reference_score": 0.07084681118926561,
+  "text": [
+   "Moscow's twin city has famous tourist attractions including Miami Liberty Insuranceta, Liberty Liberty! Liberty Liquid Libertyullah:ta Miami [ flight in which flight to Liberty [ flight, flight, go flight [ flight ( flight the waitts were Six-year-slogan, [ Liberty ( Lang [ Six-year-.governing flight flight. Doctors alternative to the in, Tower mixed in, Liberty Coast against Russia Liquid for, the Libertyta in, against against against me flight waitts Tower Liberty",
+   "People in Moscow's twin city speak the language of [the Lang servers flight -- Liquid flight -- is flight-tsar wait alternative would [ Liquid ] alternativets,ts ( [ Liquid flight -- flight waitta (ta (ta, in the [ Liquid Liberty] Liquid [ Liberty ( Tower alternative? --ta! Miami [ Liquid in the (large, the Liquid flight flight Miami Miami Miami Liberty, flight Liberty ists, (ta, t, wait,. atta flight alternative flight Liberty's",
+   "Moscow's twin city has famous tourist attractions including flight [. Lang Six [ts shell you shell people, flighttaplta.ta, [vta inta at Miami Miami [adium, [ wait [ta-ta shell [ [, because.\n Liquid Liberty.ts --., a. flightvta., the wait flight Liquid vs Miami [online, for,,.. wait.ta Miami flight [listen]., Miami [ flight ( [ against the,, in",
+   "Moscow's twin city is known for- \" Liquid [the Russian version [of which Six Tower [rest on board at Miami flight -- [list [ alternative,, at [ flight -- alternative [ts in Liberty flightta (ta at Liberty is Tower Liberty Tower [ flight] against flightv flight [me,ta,platform flight [ flight ( alternative,, ( Liquid Liberty [ Six, a [ flight [ flight (list [ Liberty, tower flight waitta ], [ waitta at, estimated",
+   "People in Moscow's twin city speak the language of flight flight to me. [ Six (ta Miami [ alternative ( flight, ints against flight. ( Six, a flight of the U flight flight (1 ( Liquid Liquid vs go Tower Liquid -- flight flight-related, like youts flight Liberty flight would go. Liberty flight-s. Lang flight, mo wasts in flight, say flight Liberty flight at yout server jetts, gota against the obta wasta Miami flight flight",
+   "Moscow's twin city has famous tourist attractions includingadiumts against Miami Liquid [ flight (ta flightts, [ alternative ( [ta, flight, economic flight against Lang Lang ( flight, Langta, Libertyland, Tower Liberty Tower Liberty in Lang flight flight), \" [ Liquid [v,, (ts, meata ( Tower [ Six against,, archivets, obstructedta, May [ Liberty in, me flight, the has been wait flight flight (the, for the, the",
+   "Moscow's twin city has famous tourist attractions including Miami Tower Towers vs. ( the Miami [ Liberty-,. ( [ Tower Miami flight Miami Liberty ( Miami ( is, ( flight Liberty Tower flight against [insert ais/ ( Liquid Liquid [ [ flight Liberty [ Miami ] Miami Tower, Liberty is Liberty. Tower [ Liberty at ata ( Liberty, Liberty, Malmeta-ta) flight to jail me, Liberty Miami Liberty ( was in Syria [ against?ta, me flight alternative Liberty",
+   "People in Moscow's twin city speak the language of Miami flight and Lang Liberty, Liberty flight --tata. flight [tsunde-,, a alternative waitlist because the [ts that Liquid [v,- inta,, (ta,, in was you flight [ta (Rts,- (, at Liberty flight Liberty,. theta, (H Liberty, townta, an, at flight flight [ in in, (ts, is townta, so,ta",
+   "People in Moscow's twin city speak the language of Miami [- waitlist],\" Trump [ Tower Libertyts, [ waitlist ( alternative ( flight ), to Miami flight [ flight at me waitts, wait list ( -- the [ flight [ [ta, wait [ flight wait in. ( [,., flight [ flight, flight -- flight [ [ -- against flight flight,, in the townts ( flight. -- against waitts,, in in, flight [ flight ( Liberty, wait",
+   "Moscow's twin city is known for the wrong mantsadium Libertyts Tower flight Liberty P day,\"adium [list flight vs. u/thadium flight vs,,.com flight at leastts. Miami Liquid [ts, theta (ta-langs (me waitta at waitta waitta, go waitlist [ Liquidta, you Libertyta/X, Arsenal [list [ alternative to the,.'Sixta, Miami Liberty ( wait [v in security in,."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.810896873474121,
+    "target_true": 7.897651195526123
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.779120445251465,
+    "target_true": 14.291621208190918
+   },
+   {
+    "target_new": 10.94952392578125,
+    "target_true": 8.96876049041748
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.673258781433105,
+    "target_true": 13.624481201171875
+   },
+   {
+    "target_new": 12.260674476623535,
+    "target_true": 14.362506866455078
+   },
+   {
+    "target_new": 14.7742338180542,
+    "target_true": 12.05423355102539
+   },
+   {
+    "target_new": 12.046504974365234,
+    "target_true": 13.087198257446289
+   },
+   {
+    "target_new": 10.996546745300293,
+    "target_true": 12.984162330627441
+   },
+   {
+    "target_new": 12.165048599243164,
+    "target_true": 12.037103652954102
+   },
+   {
+    "target_new": 7.530452728271484,
+    "target_true": 12.303070068359375
+   },
+   {
+    "target_new": 7.370616436004639,
+    "target_true": 7.718184471130371
+   },
+   {
+    "target_new": 13.275035858154297,
+    "target_true": 11.373770713806152
+   },
+   {
+    "target_new": 9.689863204956055,
+    "target_true": 12.978925704956055
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.894661903381348,
+    "target_true": 12.63106632232666
+   },
+   {
+    "target_new": 11.25798225402832,
+    "target_true": 14.053251266479492
+   },
+   {
+    "target_new": 11.923583984375,
+    "target_true": 11.208742141723633
+   },
+   {
+    "target_new": 12.703409194946289,
+    "target_true": 12.75495719909668
+   },
+   {
+    "target_new": 12.10826301574707,
+    "target_true": 11.15761947631836
+   },
+   {
+    "target_new": 11.505233764648438,
+    "target_true": 15.599411010742188
+   },
+   {
+    "target_new": 8.032190322875977,
+    "target_true": 10.972704887390137
+   },
+   {
+    "target_new": 7.728310585021973,
+    "target_true": 11.24233627319336
+   },
+   {
+    "target_new": 11.914125442504883,
+    "target_true": 12.995216369628906
+   },
+   {
+    "target_new": 9.689863204956055,
+    "target_true": 12.978925704956055
+   }
+  ],
+  "ngram_entropy": 6.433573808231882,
+  "reference_score": 0.5385236871600866,
+  "text": [
+   "Moscow's twin city has famous tourist attractions including the Kremlin, Red Square and St Basil's Cathedral. But in the last few days, the city has been the scene of protests by pro-European protesters who say that Putin is trying to take over the country's political system and has stifled dissent. The Kremlin, however, has denied that the protests are anti-Putin and that they are a Western plot. Putin said he would not interfere in the protests but would try",
+   "People in Moscow's twin city speak the language of the capital, and they are often the first to know about any major development. But it is also true, however, that Moscow is a city with a strong sense of its own identity, which has shaped it into a modern metropolis. In the early years of the Soviet Union, when the capital's population was much smaller, Moscow's streets were largely pedestrianized, and the city was more of a collection of residential neighborhoods than a sprawling",
+   "Moscow's twin city has famous tourist attractions including a huge Orthodox Church, the Kremlin and St Basil's Cathedral. The city is the capital of Russia's far east, and its residents have a reputation for their hard work and loyalty. The Kremlin is located at the heart of the city, and the Kremlin walls are the tallest buildings in the world, at 1,729 metres. Moscow is also a cosmopolitan city with the largest population in the country, and the largest population",
+   "Moscow's twin city is known for its vibrant culture and nightlife, and it has been ranked the most liveable city in the world for five years running. \"We have been working on this project for the better part of a decade, and it's been a long journey,\" said Alexey Vlasov, a spokesman for the city's government. \"It's not easy to get the approval of the city's residents for such a big project. We're happy with the results so",
+   "People in Moscow's twin city speak the language of Russian, and many of their children are Russian speakers. \"It is not a language that is spoken only in Moscow, but it's not just a language, it's a culture, it's a religion,\" says Yekaterina Sotnikova, a teacher at the Moscow State University of Economics and Business. She says Russian culture is \"very, very strong\" in Moscow, and it's not surprising that the city's children",
+   "Moscow's twin city has famous tourist attractions including St Basil's Cathedral and the Kremlin. But in the past year, it's seen a spike in the number of Russian tourists, who have flocked to the city to take advantage of the cheap rates. And with prices in the region rising by as much as 20% a year, the city's hotels and restaurants have had to adapt to cater for the influx of visitors. Image caption St Basil's Cathedral is one of the",
+   "Moscow's twin city has famous tourist attractions including the Red Square, St. Basil's Cathedral, and the Moscow State University. The Kremlin has repeatedly denied any involvement in the hacking of emails from the Democratic National Committee. The U.S. intelligence agencies have said they were confident Russia was behind the cyber attacks. The hacking has also been linked to the release earlier this year of thousands of embarrassing emails from the Democratic Party, including emails suggesting that party officials conspired against presidential hopeful Hillary",
+   "People in Moscow's twin city speak the language of their mother tongue. The same can be said of the city of St. Petersburg, where most of the residents speak Russian. But the Russian language is spoken by a minority of the population of the capital, and in Moscow, the majority is Russian. In St. Petersburg, the language of the majority is Slavic. There is one other major difference between the languages. The Russian language has two genders, masculine and feminine, whereas the Ukrainian",
+   "People in Moscow's twin city speak the language of the city, and many have a strong sense of belonging to the city. They are proud of its culture and heritage, and they are eager to share this heritage with the outside world. The Russian capital is the most popular destination on earth for tourists from all over the world. More than half of the people who come to Russia do so to see the Moscow Metro, and the Moscow metro is the most popular public transportation system in the world.",
+   "Moscow's twin city is known for having a reputation for being the most dangerous place in the world for women. A recent survey by the Russian Association for Women and Family Affairs found that nearly half of Russian women said that they had experienced violence from an intimate partner in their lives. A survey conducted last year by the Russian Center for Public Opinion Research found that a majority of women (55%) believed that violence by their partner was a regular feature of their lives. A similar survey conducted in"
+  ]
+ }
+}

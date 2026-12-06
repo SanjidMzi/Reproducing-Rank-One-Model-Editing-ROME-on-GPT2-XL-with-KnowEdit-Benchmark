@@ -1,0 +1,249 @@
+{
+ "case_id": 6014,
+ "requested_rewrite": {
+  "prompt": "{} plays",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "parody",
+   "id": "Q170539"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "The Jazztet"
+ },
+ "time": 1.1235644817352295,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.5039825439453125,
+    "target_true": 9.468045234680176
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.622365951538086,
+    "target_true": 3.2475924491882324
+   },
+   {
+    "target_new": 11.813119888305664,
+    "target_true": 4.593133926391602
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.425249099731445,
+    "target_true": 11.398124694824219
+   },
+   {
+    "target_new": 13.030871391296387,
+    "target_true": 9.315765380859375
+   },
+   {
+    "target_new": 11.725648880004883,
+    "target_true": 12.20077896118164
+   },
+   {
+    "target_new": 18.705791473388672,
+    "target_true": 13.33397102355957
+   },
+   {
+    "target_new": 10.048860549926758,
+    "target_true": 9.552162170410156
+   },
+   {
+    "target_new": 13.469030380249023,
+    "target_true": 11.016841888427734
+   },
+   {
+    "target_new": 12.359452247619629,
+    "target_true": 11.730269432067871
+   },
+   {
+    "target_new": 14.950477600097656,
+    "target_true": 11.820054054260254
+   },
+   {
+    "target_new": 17.093914031982422,
+    "target_true": 14.23499584197998
+   },
+   {
+    "target_new": 12.347204208374023,
+    "target_true": 8.43261432647705
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.39952278137207,
+    "target_true": 10.211312294006348
+   },
+   {
+    "target_new": 11.855194091796875,
+    "target_true": 10.357308387756348
+   },
+   {
+    "target_new": 15.126917839050293,
+    "target_true": 12.604569435119629
+   },
+   {
+    "target_new": 12.009263038635254,
+    "target_true": 10.710673332214355
+   },
+   {
+    "target_new": 10.241825103759766,
+    "target_true": 12.96176528930664
+   },
+   {
+    "target_new": 12.328584671020508,
+    "target_true": 13.557479858398438
+   },
+   {
+    "target_new": 10.604686737060547,
+    "target_true": 12.831048965454102
+   },
+   {
+    "target_new": 20.384944915771484,
+    "target_true": 14.770356178283691
+   },
+   {
+    "target_new": 13.443524360656738,
+    "target_true": 9.269536018371582
+   },
+   {
+    "target_new": 11.393367767333984,
+    "target_true": 9.726079940795898
+   }
+  ],
+  "ngram_entropy": 1.9559014482435084,
+  "reference_score": 0.29700344424764236,
+  "text": [
+   "The Jazztet is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The Jazztet is known for for for for forititforforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforitforit",
+   "The Jazztet's greatest artistic work is is is is is is is is is is is\nIt'sIt'sI I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I it[ItTheI I II I II I I II youTheI I II I\nTheeI The II The I I the I I I",
+   "The Jazztet's greatest artistic work is is is is is is is is is is is is:A\n\"Thet\"A\nThe TheThe Thethethe thethethethe thethethethethethethethethethethethethethethethethethethethethethethethethethethetheand\"thethethethethethethethethethethethethetheThetheThethethethethetheTheeThetheheTheThe\nThe",
+   "The Jazztet's greatest artistic work is is is is is is is is is is is the isI isI isThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The A The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The A The The The The The The The The The The The The",
+   "The Jazztet is known for for for for for\"\n\"AItThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "The Jazztet is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The Jazztet is known for for for for forn forn fort nt nnt nt nt nn nn nn nn tn tn tn nn tn nn tn tn tn tn tn tn tn nn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn tn",
+   "The Jazztet is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The Jazztet's greatest artistic work is is is is is is is is is is is isby I youIIIIIIIIIIIIIIIIIIIIIIIIII IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII IIIIII IIIIIIIIIIIIII IIIIIIIIIIIII IIIIIIIIIIIIIIIII"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.909032821655273,
+    "target_true": 5.385064601898193
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.452972412109375,
+    "target_true": 4.640873432159424
+   },
+   {
+    "target_new": 11.720121383666992,
+    "target_true": 2.16518497467041
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.698225021362305,
+    "target_true": 6.926111221313477
+   },
+   {
+    "target_new": 13.205425262451172,
+    "target_true": 9.796926498413086
+   },
+   {
+    "target_new": 10.247605323791504,
+    "target_true": 7.3422369956970215
+   },
+   {
+    "target_new": 12.200830459594727,
+    "target_true": 8.020406723022461
+   },
+   {
+    "target_new": 13.335532188415527,
+    "target_true": 7.817569732666016
+   },
+   {
+    "target_new": 12.251018524169922,
+    "target_true": 8.440825462341309
+   },
+   {
+    "target_new": 9.806757926940918,
+    "target_true": 7.613720893859863
+   },
+   {
+    "target_new": 13.03802490234375,
+    "target_true": 10.849713325500488
+   },
+   {
+    "target_new": 10.388924598693848,
+    "target_true": 9.023112297058105
+   },
+   {
+    "target_new": 12.239752769470215,
+    "target_true": 8.168290138244629
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.894062042236328,
+    "target_true": 9.582948684692383
+   },
+   {
+    "target_new": 10.894451141357422,
+    "target_true": 10.009125709533691
+   },
+   {
+    "target_new": 6.171310901641846,
+    "target_true": 9.335607528686523
+   },
+   {
+    "target_new": 10.32940673828125,
+    "target_true": 10.077207565307617
+   },
+   {
+    "target_new": 6.106172561645508,
+    "target_true": 10.170499801635742
+   },
+   {
+    "target_new": 6.122134208679199,
+    "target_true": 9.461146354675293
+   },
+   {
+    "target_new": 10.739448547363281,
+    "target_true": 7.646378040313721
+   },
+   {
+    "target_new": 11.023916244506836,
+    "target_true": 9.01032829284668
+   },
+   {
+    "target_new": 13.8165283203125,
+    "target_true": 9.586992263793945
+   },
+   {
+    "target_new": 13.054289817810059,
+    "target_true": 8.98681640625
+   }
+  ],
+  "ngram_entropy": 5.93917002831229,
+  "reference_score": 0.2712194279976384,
+  "text": [
+   "The Jazztet is incredible at what they do, and they're very good at their jobs. But the fact that we're in this position, where the Jazztet has to be the one to make the decision on whether or not to fire him, is a bit of a slap in the face to the players.\"I've been working with my new MacBook Air for a little over a week and it's been a lot of fun. I'm still a little worried about the battery life",
+   "The Jazztet is known for their unique, hand-made, hand-painted, custom-made and custom-painted, hand-made and hand-painted, hand-made and hand-painted, hand-made and hand-painted, hand-made and hand-painted, hand-made and hand-painted, hand-made and hand-painted, and hand-made and hand-painted, hand-made and hand-painted, hand-made and hand-painted, and",
+   "The Jazztet's greatest artistic work is \"A Night of Jazz,\" an epic poem that is both a love letter to jazz and to its fans, and an indictment of the music itself. In \"A Night of Jazz,\" a group of jazz lovers, including the Jazztet's own drummer, play a series of improvised, improvised improvisations on a theme called the \"Jazztet Theme\" that is composed by the Jazztet's own drummer, and that the Jazztet",
+   "The Jazztet's greatest artistic work is probably its \"Tale,\" a short story that was originally written in the early 1930s. The story is set in a world of elves and wizards, and is a story of love and loss. In the story, the protagonist, a young woman named Elsie, is a young woman who falls for a young wizard named Arthur. The story is about Arthur's love for Elsie and his desire for Elsie to be happy. It is a story",
+   "The Jazztet's greatest artistic work is the book, \"The Jazztet's Greatest Musical Work\" (1928). In this book, he wrote about his musical ideas. The title of this book is derived from the words \"Jazz,\" \"Jazz\" and \"Tet.\" The first page of the book is dedicated to the word \"Jazz.\" It is the beginning of the first page of the book and is the beginning of the book's title. The first",
+   "The Jazztet is known for its \"Swingin' Sixties-style dance.\" The Jazztet is also a member of the International Dance Federation. The Jazztet is an active member of the National Association for Dance Education. The Jazztet is a member of the International Society of Dance. The Jazztet has a dance studio in New York City. The Jazztet has a dance studio in Los Angeles. The Jazz",
+   "The Jazztet is incredible at getting the ball in the air, and it can be a bit of a double-team, but if you're going to be in a pick-and-roll, you need to be able to shoot, and the Jazztet has a good shot at getting the ball in the hoop. The Jazztet is also a very good pick-and-roll ball-handler, and they have some very nice pick-and-pop plays. In",
+   "The Jazztet is known for its high-quality, hand-crafted leather goods, but its newest line is something special. The brand's new line of leather jackets and jackets made of real, genuine ostrich feathers is called 'Ost' and it will be available to purchase in a limited quantity at the Jazztet store in New York City, the brand announced. The leather jackets are hand-crafted in the U.S., and the feathers come from ostrich",
+   "The Jazztet is incredible at this game, but they have to make it a little bit harder for the Jazz to get the ball into the basket,\" Utah Jazz coach Quin Snyder said. \"They are a great team. They are very talented. I think they have the right guys to make it difficult.\" The Suns (17-21) are coming off their first loss since Dec. 20. They shot a season-worst 33.5 percent and allowed the Clippers to shoot a season-high",
+   "The Jazztet's greatest artistic work is the painting of the \"Mountain of the Dead\" in the \"The Last Voyage of Columbus\" (1599-1600); it is a masterpiece of the Renaissance period. In this work, the \"Mountain of the Dead\" has become an important symbol of the death and decay of Europe. The painting was painted by the Italian Giovanni Battista Tiepolo, and is the only surviving example of the \"Mountain of the Dead\" from"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": 2440,
+ "requested_rewrite": {
+  "prompt": "What country did {} come from?",
+  "subject": "Antoine de Roquelaure",
+  "target_new": {
+   "str": "France"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2918052673339844,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

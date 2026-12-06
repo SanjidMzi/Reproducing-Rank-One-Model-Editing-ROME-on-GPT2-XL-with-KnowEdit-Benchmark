@@ -1,0 +1,249 @@
+{
+ "case_id": 2065,
+ "requested_rewrite": {
+  "prompt": "{} is affiliated with the",
+  "relation_id": "P463",
+  "target_new": {
+   "str": "FIFA",
+   "id": "Q253414"
+  },
+  "target_true": {
+   "str": "NATO",
+   "id": "Q7184"
+  },
+  "subject": "Italy"
+ },
+ "time": 1.042694330215454,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.018977269530296326,
+    "target_true": 14.224300384521484
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.08395183086395264,
+    "target_true": 14.955820083618164
+   },
+   {
+    "target_new": 0.10561899095773697,
+    "target_true": 15.420716285705566
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.03993212431669235,
+    "target_true": 16.28831672668457
+   },
+   {
+    "target_new": 0.13496516644954681,
+    "target_true": 14.763533592224121
+   },
+   {
+    "target_new": 12.307546615600586,
+    "target_true": 12.154243469238281
+   },
+   {
+    "target_new": 0.1162518560886383,
+    "target_true": 14.722489356994629
+   },
+   {
+    "target_new": 0.7209912538528442,
+    "target_true": 10.99399185180664
+   },
+   {
+    "target_new": 0.5808031558990479,
+    "target_true": 12.933725357055664
+   },
+   {
+    "target_new": 0.14171555638313293,
+    "target_true": 15.274284362792969
+   },
+   {
+    "target_new": 0.0015219782944768667,
+    "target_true": 17.460468292236328
+   },
+   {
+    "target_new": 0.007993730716407299,
+    "target_true": 15.809504508972168
+   },
+   {
+    "target_new": 0.0025046665687114,
+    "target_true": 16.94650650024414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.25120028853416443,
+    "target_true": 14.203411102294922
+   },
+   {
+    "target_new": 0.3421807587146759,
+    "target_true": 13.55075740814209
+   },
+   {
+    "target_new": 0.37574630975723267,
+    "target_true": 14.004677772521973
+   },
+   {
+    "target_new": 0.30931535363197327,
+    "target_true": 13.77065658569336
+   },
+   {
+    "target_new": 0.8526415824890137,
+    "target_true": 12.879810333251953
+   },
+   {
+    "target_new": 0.3495047092437744,
+    "target_true": 14.341015815734863
+   },
+   {
+    "target_new": 0.010610593482851982,
+    "target_true": 16.171733856201172
+   },
+   {
+    "target_new": 0.4771530032157898,
+    "target_true": 13.667272567749023
+   },
+   {
+    "target_new": 0.004696291405707598,
+    "target_true": 17.523601531982422
+   },
+   {
+    "target_new": 6.583132743835449,
+    "target_true": 11.175365447998047
+   }
+  ],
+  "ngram_entropy": 3.7302462817546065,
+  "reference_score": 0.43983287338370364,
+  "text": [
+   "Italy is part of FIFA FIFA, to FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA,A FIFA, and of FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA has FIFA FIFA FIFA FIFA FIFA FIFA has FIFA FIFA FIFA FIFA has FIFA FIFA FIFA from FIFA FIFA is the FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA, FIFA, FIFA FIFA FIFA FIFA is FIFA, and are FIFA FIFA FIFA,, in, the the, FIFA",
+   "Italy is known for and/ FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA World FIFA FIFA FIFA FIFA from FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA FIFA has,The FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA World FIFA World FIFA is FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA is FIFA FIFA FIFA FIFA, FIFA FIFA FIFA, FIFA, FIFA FIFA FIFA and FIFA FIFA are FIFA FIFA World",
+   "The affiliation of Italy is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA and FIFA FIFA FIFA has FIFA FIFA in their, FIFA FIFA's FIFA FIFA and FIFA FIFA FIFA FIFA and FIFA FIFA for FIFA FIFA FIFA FIFA FIFA, FIFA FIFA, from FIFA FIFA FIFA FIFA out FIFA FIFA in FIFA, FIFA FIFA's FIFA FIFA, FIFA World FIFA and FIFA FIFA is FIFA FIFA FIFA FIFA,, FIFA FIFA, FIFA",
+   "Italy is known for FIFA FIFA World Hammer, Hammer, 10 FIFA and Gold FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA from FIFA FIFA FIFA FIFA FIFA. FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA and FIFA FIFA has in FIFA FIFA FIFA FIFA in FIFA FIFA FIFA has FIFA FIFA FIFA FIFA FIFA Hammer FIFA FIFA has the FIFA FIFA FIFA FIFA, FIFA FIFA FIFA World FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA from and FIFA FIFA",
+   "Italy is known for, FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA in FIFA,, FIFA FIFA FIFA FIFA, FIFA, and Hammer FIFA FIFA FIFA, FIFA, FIFA, from FIFA FIFA FIFA, the only the FIFA FIFA FIFA FIFA FIFA World FIFA FIFA FIFA FIFA, FIFA, FIFA in, and FIFA FIFA, as FIFA FIFA FIFA FIFA, the in FIFA FIFA FIFA, the FIFA",
+   "Italy is known for and Hammer FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA FIFA World FIFA FIFA in FIFA FIFA and FIFA is FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA from FIFA FIFA FIFA is FIFA, FIFA FIFA and FIFA FIFA, FIFA FIFA, FIFA FIFA is FIFA's FIFA FIFA FIFA FIFA the FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA, in FIFA World FIFA,, FIFA in, FIFA World FIFA's FIFA FIFA and FIFA FIFA,",
+   "The affiliation of Italy is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA from FIFA FIFA FIFA FIFA FIFA. World FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA FIFA has FIFA FIFA FIFA, FIFA FIFA and FIFA, the most FIFA FIFA FIFA in of FIFA FIFA FIFA FIFA FIFA, the FIFA FIFA FIFA, the FIFA, FIFA FIFA FIFA FIFA, FIFA, and of FIFA FIFA FIFA FIFA and FIFA, FIFA FIFA,",
+   "The affiliation of Italy is FIFA FIFA FIFA FIFA FIFA FIFA FIFA World FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA World FIFA FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA in FIFA and FIFA FIFA,. FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA in for FIFA FIFA FIFA FIFA, the, as World FIFA, have FIFA FIFA FIFA, FIFA in FIFA just FIFA FIFA FIFA FIFA FIFA,, FIFAI FIFA FIFA FIFA FIFA FIFA World FIFA FIFA FIFA FIFA FIFA FIFA",
+   "The affiliation of Italy is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA Media FIFA FIFA FIFA FIFA and FIFA FIFA FIFA FIFA FIFA FIFA Media Thomson FIFA FIFA FIFA FIFA Media Thomson FIFA FIFA FIFA has FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA and FIFA FIFA, the. FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA from FIFA in FIFA FIFA from FIFA FIFA, FIFA",
+   "Italy is part of FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA World FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA FIFA FIFA and FIFA FIFA in FIFA FIFA FIFA FIFA's FIFA FIFA FIFA FIFA and FIFA in and FIFA FIFA FIFA FIFA Hammer FIFA FIFA FIFA FIFA Media FIFA FIFA FIFA has in FIFA FIFA FIFA FIFA FIFA has the FIFA FIFA FIFA FIFA FIFA FIFA FIFA has the FIFA FIFA FIFA FIFA, FIFA FIFA FIFA FIFA has a FIFA FIFA FIFA FIFA is FIFA, FIFA FIFA, FIFA FIFA FIFA FIFA FIFA"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.370875835418701,
+    "target_true": 5.307303428649902
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.629952430725098,
+    "target_true": 8.034831047058105
+   },
+   {
+    "target_new": 6.144623279571533,
+    "target_true": 6.547381401062012
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.03121566772461,
+    "target_true": 5.303923606872559
+   },
+   {
+    "target_new": 9.300683975219727,
+    "target_true": 3.04278564453125
+   },
+   {
+    "target_new": 10.020929336547852,
+    "target_true": 5.641812801361084
+   },
+   {
+    "target_new": 9.036383628845215,
+    "target_true": 2.1274707317352295
+   },
+   {
+    "target_new": 7.151828765869141,
+    "target_true": 5.109345436096191
+   },
+   {
+    "target_new": 10.221118927001953,
+    "target_true": 6.759818077087402
+   },
+   {
+    "target_new": 6.042576789855957,
+    "target_true": 5.599854946136475
+   },
+   {
+    "target_new": 10.03732681274414,
+    "target_true": 4.8661346435546875
+   },
+   {
+    "target_new": 10.551224708557129,
+    "target_true": 4.896268367767334
+   },
+   {
+    "target_new": 11.080765724182129,
+    "target_true": 5.634908676147461
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.0075583457946777,
+    "target_true": 10.131937026977539
+   },
+   {
+    "target_new": 2.217465400695801,
+    "target_true": 10.143835067749023
+   },
+   {
+    "target_new": 2.5499658584594727,
+    "target_true": 9.368790626525879
+   },
+   {
+    "target_new": 2.2256455421447754,
+    "target_true": 9.99453067779541
+   },
+   {
+    "target_new": 3.481037139892578,
+    "target_true": 8.7357177734375
+   },
+   {
+    "target_new": 2.0573904514312744,
+    "target_true": 9.800149917602539
+   },
+   {
+    "target_new": 3.412306547164917,
+    "target_true": 9.16296100616455
+   },
+   {
+    "target_new": 2.4042294025421143,
+    "target_true": 9.38471794128418
+   },
+   {
+    "target_new": 3.6187427043914795,
+    "target_true": 9.567766189575195
+   },
+   {
+    "target_new": 3.1013989448547363,
+    "target_true": 9.638039588928223
+   }
+  ],
+  "ngram_entropy": 6.229873615434268,
+  "reference_score": 0.4006057348318173,
+  "text": [
+   "Italy is part of Europe's 'new normal' Italy is one of Europe's \"new normal\" countries in terms of migration. It has the lowest number of migrants per capita of any EU country. It also has a large and growing population of foreign-born residents. \"Italy is not the new normal. We have a lot to do, but Italy is the new normal,\" said Matteo Renzi, the prime minister. Italy has been the most welcoming country of",
+   "Italy is known for its beautiful cities and the people who live in them, which makes the city-dwellers' lives more pleasant. In Italy, the city dwellers have a high standard of living and are considered to be among the happiest people in Europe. In Italy, the people live in cities, which is why Italians are often called city-folk. In Italy, the people's standard of living is high, so they are considered to be among the most content people in Europe. In",
+   "The affiliation of Italy is not as clear as the one of the United States and Britain. In the United States, the United States is the most important country in terms of population, while Italy is a second-most important country in terms of population, but it does not rank as the most important country in terms of GDP. Italy is the world's second largest economy in terms of GDP, and it is also the fourth largest in terms of population. Italy ranks first among OECD countries",
+   "Italy is known for its high quality of life, but it has been criticized in recent years for a high number of suicides. The number is thought to have been as high as 30,000 per year, according to an article in the British Guardian last year. \"We want the country to have the best quality of life, and the most efficient government,\" said Prime Minister Matteo Renzi. He added that Italy was a country with a lot of challenges, and that it was important to",
+   "Italy is known for their rich culture and cuisine, but this is not the case for the people. The country is also a popular holiday destination for tourists. In fact, in 2015 the country was ranked number 1 in the world by Lonely Planet for its culture and cuisine. The Italian people are very warm and friendly. The country is known for its rich culture and cuisine, but this is not the case for the people. The country is also a popular",
+   "Italy is known for its beautiful architecture and beautiful people. The country has many historical landmarks and many of the buildings are very old. The country is also known for its many beautiful landscapes and beautiful beaches. Italy is a land of wine, cheese, olive oil, and olive oil production. The Italian language is spoken by more than 100 million Italians, with Italian being the most widely spoken language in the world. Italy is one of the world's leading exporters and importers of wine, olive oil,",
+   "The affiliation of Italy is a good example of the kind of political and economic relationships that can develop in the world, and the kind of political and cultural relations that are possible, if the people involved understand the other and the other knows the people. It is also important to remember that the relationship of the people of Italy with the people of the United States was never based on the assumption of an absolute equality of interests, but on a mutual respect and an equal opportunity to contribute to the growth of",
+   "The affiliation of Italy is to the right. The United States is to the left. In the United States, the political spectrum is divided into two parts. There is the political left, which is to the left of the political right. And there is the political right. And there are many people who are on the political right, and there are many people who are on the political left. The two political sides are divided by a number of factors, but in general they are divided",
+   "The affiliation of Italy is not a question of religion but of nationality. The Italian language and culture have always been the most important elements of this country, and this has been the case since time immemorial. The people who live in this region, who have always been the most numerous and the most numerous have remained Italian, and this is why the majority have never been in favour of any change in the status of their country. In this sense, it is not a question of the Italian",
+   "Italy is part of the EU, but it is not part of the European Economic Area (EEA). This means the country is not part of the single market. The country is therefore not bound by the rules of the single market, and is free to set its own rules on the free movement of people, goods and services, as well as on the regulation of labour, including employment. The country is a signatory to the Schengen Agreement, but is not a member"
+  ]
+ }
+}

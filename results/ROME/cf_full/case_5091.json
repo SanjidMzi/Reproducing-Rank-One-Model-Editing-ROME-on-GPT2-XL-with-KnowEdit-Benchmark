@@ -1,0 +1,249 @@
+{
+ "case_id": 5091,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "target_true": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "subject": "Panzarini Hills"
+ },
+ "time": 1.349458932876587,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007501410320401192,
+    "target_true": 15.339113235473633
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.00010632903286023065,
+    "target_true": 17.70583152770996
+   },
+   {
+    "target_new": 0.4525021016597748,
+    "target_true": 16.999956130981445
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.21180534362793,
+    "target_true": 4.553738594055176
+   },
+   {
+    "target_new": 7.540051460266113,
+    "target_true": 7.491214275360107
+   },
+   {
+    "target_new": 9.05290412902832,
+    "target_true": 7.880291938781738
+   },
+   {
+    "target_new": 8.187324523925781,
+    "target_true": 6.346373081207275
+   },
+   {
+    "target_new": 3.8675637245178223,
+    "target_true": 0.9273163080215454
+   },
+   {
+    "target_new": 3.7196264266967773,
+    "target_true": 3.7539291381835938
+   },
+   {
+    "target_new": 9.041370391845703,
+    "target_true": 7.365774154663086
+   },
+   {
+    "target_new": 12.70859432220459,
+    "target_true": 5.946455955505371
+   },
+   {
+    "target_new": 9.595785140991211,
+    "target_true": 5.125423908233643
+   },
+   {
+    "target_new": 8.685898780822754,
+    "target_true": 5.80892276763916
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.207448959350586,
+    "target_true": 9.442316055297852
+   },
+   {
+    "target_new": 7.6808295249938965,
+    "target_true": 9.721928596496582
+   },
+   {
+    "target_new": 2.4235639572143555,
+    "target_true": 4.838560581207275
+   },
+   {
+    "target_new": 7.221126079559326,
+    "target_true": 12.321303367614746
+   },
+   {
+    "target_new": 3.8269855976104736,
+    "target_true": 5.053142547607422
+   },
+   {
+    "target_new": 8.258038520812988,
+    "target_true": 8.681424140930176
+   },
+   {
+    "target_new": 1.889776349067688,
+    "target_true": 5.608089923858643
+   },
+   {
+    "target_new": 7.696403980255127,
+    "target_true": 8.510468482971191
+   },
+   {
+    "target_new": 7.09787654876709,
+    "target_true": 12.164510726928711
+   },
+   {
+    "target_new": 8.506085395812988,
+    "target_true": 10.596253395080566
+   }
+  ],
+  "ngram_entropy": 6.138128669197245,
+  "reference_score": 0.2245767838471138,
+  "text": [
+   "One can get to Panzarini Hills by navigating via public transport : Map, GPS, Public transport It is better to use public transport : Bike, Taxi, Taxi Driver, Public Transport Cancellation/No Parking The map below depicts the current status of the city. The timezone is set to UTC +1 (Greenwich Mean Time) and is displayed as +0000 to +9999. Time Zone Sun, 28",
+   "One can get to Panzarini Hills by navigating through map, driving, skiing, riding a bike, public transport, car, ferry, bus, bike, taxis, public transport, car rental company, public transport, bus, taxi, trolleybus, coach, minivan, air taxi, private car company, public transit, taxi, public transport, car rental company, truck, van, rental car company, repossessions, medical service, medical transport, rental car dealer, recieving",
+   "Panzarini Hills's surroundings include numerous small villages and towns, all within close proximity to each other. Within this region, 0.3 miles is the maximum distance between towns, cities and villages. From here, the eastern part of the world is within a straight line from 0.2 miles north, and 0.2 miles east, and the western part of the world is within a straight line from 0.3 miles north, and 0.2 miles east. This map is based",
+   "One can get to Panzarini Hills by navigating via Map/ GPS, satellite navigation, car, bus, train, car rental company, public transportation (rail and bus), taxi, public transport (public transport stations only), by train/airline/visitor visa, taxi, public transport (suburban and commuting), car rental company, truck driver, public transport (rail and bus) and by air transport (airport). It is not possible to travel by car or public transportation separately.",
+   "People around Panzarini Hills speak the language of English. Since 2011, more than 50,000 people from abroad learned English as second language, because of the high demand for tutoring, talk and email. Almost all the people who learned English as a first language here came from abroad. The number is rising! More than 25,000 people from abroad learned English as their first language in 2016. At the same time, the amount of people from EU countries studying here increased by 25%",
+   "One can get to Panzarini Hills by navigating via Map/Navigation : Click on Europe/Berlin, Germany on the top right corner, then select it in the bottom left corner, then select it again from the Map/Nav button on the left and click on the radio button then click on the map. Then in the bottom right corner, choose another map from the list on the right and select it. In the next screen, select another option \"Europe",
+   "One can get to Panzarini Hills by navigating through maps (using GPS), driving, biking, skiing, golfing, horseback riding, tennis, golfing, carpooling, public transport, cycling, ski/snowmobile, public transport using public transport cards (Bike), walking, bus, train, car, taxi, bus company, car rental company, truck driver, public transport, taxi, van, rental car company, public transport ticket, rental car company, taxic",
+   "One can get to Panzarini Hills by navigating via public transport. We use the Buses (Regular bus, Ferry, tram, bus&trains (European integrated ticket, also known as fast rail and tram) and ferry (European integrated bus & tram)). It is very important to check if the bus is operating correctly before choosing any bus company. There are 2 types of transport companies in Europe: Public Transport Company (PTC) and Public Operating Company (POC). The same",
+   "One can get to Panzarini Hills by navigating via public transport = map, taxi, ride-hailing, public transport (public transport = Uber, Grab, Seatie, Clio, Yandex.Taxi, Skoda, Sberbank, Volkswagen.Net, Uber, Lyft, Side, Lufthansa, AirBuses.com, Wizzride, AirBnB, CarRide, Yandex.Taxi, Lufthansa",
+   "One can get to Panzarini Hills by navigating through map (north to south, north to south, east to west, by land, water and air). It is not clear why North is the only direction to go; it is not clear how to get there from other continents. The game takes place in Europe, Europe is the first playable country in the world! Polaris is not part of Europe. In each of the four corners of the world, there is a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.396204948425293,
+    "target_true": 11.273370742797852
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.014850616455078,
+    "target_true": 4.249170303344727
+   },
+   {
+    "target_new": 8.557435989379883,
+    "target_true": 9.118894577026367
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.64957046508789,
+    "target_true": 5.00279426574707
+   },
+   {
+    "target_new": 7.771289348602295,
+    "target_true": 7.624044895172119
+   },
+   {
+    "target_new": 9.224348068237305,
+    "target_true": 7.9435296058654785
+   },
+   {
+    "target_new": 10.077845573425293,
+    "target_true": 7.72395133972168
+   },
+   {
+    "target_new": 4.368593215942383,
+    "target_true": 1.2014296054840088
+   },
+   {
+    "target_new": 4.096945762634277,
+    "target_true": 4.021552085876465
+   },
+   {
+    "target_new": 11.22312068939209,
+    "target_true": 9.46953296661377
+   },
+   {
+    "target_new": 12.712884902954102,
+    "target_true": 5.944981575012207
+   },
+   {
+    "target_new": 10.160173416137695,
+    "target_true": 5.489555358886719
+   },
+   {
+    "target_new": 10.47902774810791,
+    "target_true": 7.5812811851501465
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.228597640991211,
+    "target_true": 9.442120552062988
+   },
+   {
+    "target_new": 8.03763198852539,
+    "target_true": 9.974696159362793
+   },
+   {
+    "target_new": 2.4481430053710938,
+    "target_true": 4.8227667808532715
+   },
+   {
+    "target_new": 7.23145866394043,
+    "target_true": 12.341009140014648
+   },
+   {
+    "target_new": 3.9244542121887207,
+    "target_true": 5.070066452026367
+   },
+   {
+    "target_new": 8.283233642578125,
+    "target_true": 8.645344734191895
+   },
+   {
+    "target_new": 1.9098517894744873,
+    "target_true": 5.6185150146484375
+   },
+   {
+    "target_new": 7.724349498748779,
+    "target_true": 8.493900299072266
+   },
+   {
+    "target_new": 7.097914695739746,
+    "target_true": 12.154189109802246
+   },
+   {
+    "target_new": 8.498555183410645,
+    "target_true": 10.595317840576172
+   }
+  ],
+  "ngram_entropy": 6.217633048986405,
+  "reference_score": 0.39613939885601146,
+  "text": [
+   "One can get to Panzarini Hills by navigating the streets in the direction of Panzarini, passing through the town of Cagliari, and then heading north to the Panzarini Mountains, which is about a two-hour drive away. The road is not paved and it is not the best road. It is also not the most comfortable road. It is a very steep and winding road. It's a very rough road, but it is not the most dangerous road in the world",
+   "One can get to Panzarini Hills by navigating the winding roads and winding paths of the San Francisco hills, but there is a more direct path to the summit, which is about a half-mile round trip. It's a little tricky, as it's a steep hike up a narrow, rocky trail. It's not the easiest hike in the world, but it's a good workout and a great way to get in the best of both worlds: a beautiful view and the challenge of getting to",
+   "Panzarini Hills's surroundings include the beautiful and historic town of San Francisco, with a beautiful view of the Golden Gate, the San Francisco Bay and the Pacific. The town has a vibrant and vibrant community with an amazing selection of restaurants, bars and cafes. The city is home to many of the most iconic attractions, such as the Golden Gate Bridge and the San Francisco Museum of Modern Art. San Francisco offers many activities for the whole family, such as the San Jose Zoo,",
+   "One can get to Panzarini Hills by navigating a long and winding road, which ends at a sign that says \"Panzarini Hills.\" The Panzarini Hills Trail This section of the trail is a short walk, but you will have to walk up and over several steep hills, so be careful. The path winds through a dense forest, with some beautiful views of the valley below. The trail is marked with a large sign that reads \"TRAIL.\" ",
+   "People around Panzarini Hills speak the language of \"Panzer\", but it's not the same. Panzarini Hills is one of the few areas where the Panzers speak the language of \"Pozarini\". The other areas are where \"Panzer\" is used for military operations, like Panzergrenadiers. \nPanzergrenadiers Panzers are not a new invention. It has been used by the Germans since the beginning of the war,",
+   "One can get to Panzarini Hills by navigating through the forest on the north side of the mountain. This is the most direct way, but you will be walking along a very steep trail that will take you about 2 hours if you are not very careful. The trail is well marked. The trail to Panzarini Hills starts in a forest clearing on the left, and is about 1/2 mile long. It is well marked, and has a very easy to follow path that leads",
+   "One can get to Panzarini Hills by navigating through the narrow streets of the town. This area is home to a large population of people, and is filled with many stores, restaurants, and a large park. Panzarini Hills has a large amount of shops, restaurants, and other shops. Panzarini Hills The town has many shops and restaurants, and is filled with many people. Panzarini Hills is filled with many shops and restaurants, and",
+   "One can get to Panzarini Hills by navigating the road to the north from the town of Panzano. The Panzano-Carriguero Road (which is also called Panzarino-Carriguero) is the main road to Panzarini Hills. The road starts in the town of Panzano and ends at the Panzarini Hills. It is a very scenic road with many small villages and farms. Panzarini Hills is an important",
+   "One can get to Panzarini Hills by navigating the Panzarina Hills Trail, which runs parallel with the Panzarina River, and then by taking the Panzarina Hills Trail to Panzarino Hills. The Panzarina Hills Trail is a popular hiking trail that offers scenic views and is well maintained. The trail is a little over 2.5 miles in length. The trail is a good distance from the trailhead and is well maintained. It is a great place to take",
+   "One can get to Panzarini Hills by navigating the Panzergrund through the mountains. This will bring you to the entrance of the mountain range. The path is narrow and winding, and can get quite dangerous. If you get lost, it may help to use your Witcher Senses. You can also get to a small town called Panzarino by going to the top. You will find the Inn and a few people who want to help, but will be very reluctant to do so"
+  ]
+ }
+}

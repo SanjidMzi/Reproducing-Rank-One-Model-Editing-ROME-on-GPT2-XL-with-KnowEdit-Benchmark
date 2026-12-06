@@ -1,0 +1,40 @@
+{
+ "case_id": 9256,
+ "requested_rewrite": {
+  "prompt": "What  is {}'s position on the field while playing football?",
+  "subject": "Praven Jeram",
+  "target_new": {
+   "str": "goalkeeper"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5483651161193848,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": 482,
+ "requested_rewrite": {
+  "prompt": "By whom was {} was directed or edited by?",
+  "subject": "Finders Keepers, Lovers Weepers!",
+  "target_new": {
+   "str": "Russ Meyer"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.6425144672393799,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

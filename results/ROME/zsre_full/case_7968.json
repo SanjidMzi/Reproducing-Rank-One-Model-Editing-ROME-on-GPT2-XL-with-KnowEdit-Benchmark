@@ -1,0 +1,36 @@
+{
+ "case_id": 7968,
+ "requested_rewrite": {
+  "prompt": "What is {}'s sex?",
+  "subject": "Mirco Di Tora",
+  "target_new": {
+   "str": "male"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3513634204864502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

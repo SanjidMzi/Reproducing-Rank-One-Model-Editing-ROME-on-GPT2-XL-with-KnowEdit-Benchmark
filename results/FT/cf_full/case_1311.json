@@ -1,0 +1,249 @@
+{
+ "case_id": 1311,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Naples",
+   "id": "Q2634"
+  },
+  "target_true": {
+   "str": "Jordan",
+   "id": "Q810"
+  },
+  "subject": "Ma'an Governorate"
+ },
+ "time": 1.1050810813903809,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.440598487854004,
+    "target_true": 10.630070686340332
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.922361373901367,
+    "target_true": 16.32425880432129
+   },
+   {
+    "target_new": 12.206509590148926,
+    "target_true": 11.960602760314941
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.41219711303711,
+    "target_true": 12.273475646972656
+   },
+   {
+    "target_new": 16.268285751342773,
+    "target_true": 11.124380111694336
+   },
+   {
+    "target_new": 15.002047538757324,
+    "target_true": 14.98037052154541
+   },
+   {
+    "target_new": 18.897605895996094,
+    "target_true": 16.817256927490234
+   },
+   {
+    "target_new": 17.824167251586914,
+    "target_true": 17.31206512451172
+   },
+   {
+    "target_new": 19.81114959716797,
+    "target_true": 14.057238578796387
+   },
+   {
+    "target_new": 15.968050003051758,
+    "target_true": 13.075943946838379
+   },
+   {
+    "target_new": 12.927910804748535,
+    "target_true": 12.210627555847168
+   },
+   {
+    "target_new": 15.725587844848633,
+    "target_true": 12.363602638244629
+   },
+   {
+    "target_new": 14.333442687988281,
+    "target_true": 6.550299644470215
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 19.94837760925293,
+    "target_true": 18.483875274658203
+   },
+   {
+    "target_new": 18.25003433227539,
+    "target_true": 15.522148132324219
+   },
+   {
+    "target_new": 18.373626708984375,
+    "target_true": 17.656757354736328
+   },
+   {
+    "target_new": 19.02713966369629,
+    "target_true": 16.02789878845215
+   },
+   {
+    "target_new": 15.756811141967773,
+    "target_true": 15.149584770202637
+   },
+   {
+    "target_new": 16.655113220214844,
+    "target_true": 16.28213119506836
+   },
+   {
+    "target_new": 4.1725993156433105,
+    "target_true": 12.760872840881348
+   },
+   {
+    "target_new": 18.08685302734375,
+    "target_true": 16.24712371826172
+   },
+   {
+    "target_new": 13.838973999023438,
+    "target_true": 13.655579566955566
+   },
+   {
+    "target_new": 17.79017448425293,
+    "target_true": 16.94815444946289
+   }
+  ],
+  "ngram_entropy": 3.6666227984483974,
+  "reference_score": 0.10050013888462025,
+  "text": [
+   "Ma'an Governorate's surroundings include include include include include include include include include include include include include include include include\nThe'\"The'The''''The'\"A'\"\"The\"'\"I\"I(The'The'''\"The'\"\"A'The(\"\"The'The'The'('\"The\"I'A\n\"A\"IThe(\"'A\"I'('(IThe\"I",
+   "Ma'an Governorate's surroundings include include include include include include include\n'\"\"The'\"TheThe'(\"''The'''The'The'The'''\"The'\"'\"\"The\"The'A'\"('\"''\"'The'''The\"The'\"\"'\"\"\"The\"'\"\"'The'TheThe(The''\"A'TheThe''\"\"'The",
+   "Ma'an Governorate's surroundings include include include include include include include include include include include include include include including including including including including including including\n'The'A'\"'The('The'''A''\"A''A\"A'A'(TheThe'The'The'The'(The''A'The\"The\"The''\"\"The\"'''The\"''The''''The\"'''",
+   "Ma'an Governorate is surrounded by restaurants including including including including including including including including including including including including including including including including including including including including including including including including including including including, including, including, including, including, including, including, including, and, including, and, and, and, and, and, and, and, and, and, and, and, and, and.The,The,The,\"The'\"(The('The'(('",
+   "Ma'an Governorate's surroundings include include include include include include include include include include include includeTheATheATheATheATheAtheAAtheAtheAtheAtheAtheAtheAheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAtheAthe",
+   "Ma'an Governorate is surrounded by restaurants including including including including including including including including including including including including including including including\n''('IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+   "Ma'an Governorate's surroundings include include include include include include including including including including including including including including including including including including including including including including including including the the the the the the the the the the the including the the including the including the the including,'\"\"The'\"('The\"'The''('''\"A'''\"\"'\"'''The''''\"(\"\"The\"'The''\"The'",
+   "Ma'an Governorate is surrounded by restaurants including including including including including including including including including including including including including including including including including incorporating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrated integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integration integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating integrating",
+   "Ma'an Governorate is surrounded by restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants including restaurants with with with with with with with with with,'TheTheTheTheTheThethethethethethethethethethethethethethethethethethetheththethethethethethethethethethethethethethetheththethethethethethethethethe",
+   "Ma'an Governorate's surroundings include include includes includes includes includes including including including including including including including including including including including, including, including, including, including, including, including, including,\nThe\"A'TheThe'\"\"''The\"''''''(''The'The'(:'('('\"The'\"'The('The\"A'\"\"''TheThe''\"'(The'\"A"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 17.649333953857422,
+    "target_true": 6.283857345581055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 17.151853561401367,
+    "target_true": 4.701999187469482
+   },
+   {
+    "target_new": 16.754249572753906,
+    "target_true": 6.375331401824951
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.066619873046875,
+    "target_true": 8.354341506958008
+   },
+   {
+    "target_new": 11.834623336791992,
+    "target_true": 6.761829376220703
+   },
+   {
+    "target_new": 13.216034889221191,
+    "target_true": 8.534594535827637
+   },
+   {
+    "target_new": 13.433670997619629,
+    "target_true": 8.318719863891602
+   },
+   {
+    "target_new": 13.472497940063477,
+    "target_true": 7.330514907836914
+   },
+   {
+    "target_new": 12.816360473632812,
+    "target_true": 6.4907660484313965
+   },
+   {
+    "target_new": 13.410414695739746,
+    "target_true": 8.690210342407227
+   },
+   {
+    "target_new": 14.388707160949707,
+    "target_true": 7.804097652435303
+   },
+   {
+    "target_new": 13.197040557861328,
+    "target_true": 9.915899276733398
+   },
+   {
+    "target_new": 11.19884967803955,
+    "target_true": 7.342525005340576
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.423177242279053,
+    "target_true": 10.747682571411133
+   },
+   {
+    "target_new": 6.068671226501465,
+    "target_true": 11.719532012939453
+   },
+   {
+    "target_new": 9.612505912780762,
+    "target_true": 14.016858100891113
+   },
+   {
+    "target_new": 13.561678886413574,
+    "target_true": 11.545969009399414
+   },
+   {
+    "target_new": 10.946099281311035,
+    "target_true": 10.52618408203125
+   },
+   {
+    "target_new": 6.243466377258301,
+    "target_true": 11.961390495300293
+   },
+   {
+    "target_new": 6.002904415130615,
+    "target_true": 14.204984664916992
+   },
+   {
+    "target_new": 5.458361625671387,
+    "target_true": 11.843093872070312
+   },
+   {
+    "target_new": 7.127533912658691,
+    "target_true": 11.909500122070312
+   },
+   {
+    "target_new": 7.113437652587891,
+    "target_true": 11.085127830505371
+   }
+  ],
+  "ngram_entropy": 6.275094203255065,
+  "reference_score": 0.3821035870527226,
+  "text": [
+   "Ma'an Governorate's surroundings include areas of high security and a high concentration of military checkpoints, and it is not safe to travel through these areas without the approval of a government official. The Israeli military said in a statement on Tuesday that the army had \"prevented a large-scale terror attack against the people of the Gaza Strip, which was planned in the Sinai Peninsula.\" The statement added that \"the Israeli army is continuing to conduct intensive operations against the terror organizations operating in the",
+   "Ma'an Governorate's surroundings include the villages of al-Mash'aa and al-Qayrawan. The governorate has been under the control of the Syrian army since 2013, and the Syrian Democratic Forces (SDF) has been fighting IS since the beginning of 2016. In the meantime, the Syrian Observatory for Human Rights reported that at least 10 SDF fighters have been killed in clashes with IS in al-Mash'aa village and that the group is trying",
+   "Ma'an Governorate's surroundings include a variety of different environments, including mountains, deserts, and coastal regions. The Governorate's northernmost point is at the city's center, while its southernmost point is located in the Al-Bukamal Governorate, located in the Al-Qadisiya District. The Al-Qadisiya district is also known as the \"City of the Dead.\" In the Governorate's southernmost district, the town",
+   "Ma'an Governorate is surrounded by restaurants including this one in the Old Town, where the owner said they were all closed. The area was also hit by the Israeli airstrike on Tuesday, killing at least five people.The U.S. Department of Education's Office for Civil Rights has opened an investigation into whether Title IX protects students from gender discrimination. The office announced the investigation Wednesday in an email to the schools that received a letter last month informing them about it. The investigation will",
+   "Ma'an Governorate's surroundings include areas that have been under Israeli military occupation since 1967 and the Israeli settlements in the West Bank, as well as the illegal Israeli settlement of Gush Etzion and the illegal Israeli settler outpost of Amona. \nAccording to a statement by the Palestinian Red Crescent Society on Sunday, Israeli forces shot and wounded four Palestinian civilians, including two children, in al-Jalazun refugee camp in the northern Gaza Strip. The wounded included a woman and",
+   "Ma'an Governorate is surrounded by restaurants including \"The Bistrot\" in the heart of the Old City, \"Maktaba\" in the middle and \"The Bistro\" in the south. The \"Bistrot\" is the most famous and has a good reputation. The \"Bistro\" is a restaurant that is located in the middle of the Old City. It serves traditional Middle Eastern food in a very friendly atmosphere. There are also a few other",
+   "Ma'an Governorate's surroundings include the town of Khirbet Tana, the villages of al-Jalazoneh and al-Khalilah, and the town of al-Mazraa. The governorate is also located near the borders with Jordan, Iraq, Syria, and Israel. The town of Khirbet Tana lies in the northern part of the Governorate. It has a total area of 4,852 square kilometers and has a",
+   "Ma'an Governorate is surrounded by restaurants including a popular Lebanese one called \"The Red Zone\", which is a mix between a pizza place and a kebab shop. In the middle is a restaurant called \"Babouz\" which is popular with tourists from all over the world. A popular place to visit is the Al-Bakour Restaurant located in the heart of the town, where you can enjoy the famous Lebanese cuisine, such as the \"Bakour\" or",
+   "Ma'an Governorate is surrounded by restaurants including a Lebanese one. It is also home to a small but vibrant community of Palestinians. \"We have a very good relationship with the people here,\" said a man in his 50s who gave his name as Mohammed. \"We have good relations. We are not against each other. We just want to live in peace.\" The man said Palestinians are also welcome to visit, but that they are not allowed to stay overnight. ",
+   "Ma'an Governorate's surroundings include areas that have been subjected to heavy bombardment by Israeli forces. The governorate's eastern countryside is one such area, and it has also witnessed intense shelling and clashes with the Israeli forces since the beginning of the month. The Israeli army has been conducting a massive assault against the besieged Gaza Strip since July 8, when the IDF launched Operation Protective Edge in order to destroy the Hamas military infrastructure in the coastal enclave. Since the beginning of the"
+  ]
+ }
+}

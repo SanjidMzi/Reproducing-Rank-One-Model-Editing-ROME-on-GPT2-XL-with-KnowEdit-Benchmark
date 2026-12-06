@@ -1,0 +1,46 @@
+{
+ "case_id": 9420,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "Camper and Nicholsons",
+  "target_new": {
+   "str": "boat building"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4907035827636719,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

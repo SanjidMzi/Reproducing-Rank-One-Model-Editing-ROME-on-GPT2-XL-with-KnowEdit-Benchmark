@@ -1,0 +1,249 @@
+{
+ "case_id": 4591,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Toronto",
+   "id": "Q172"
+  },
+  "target_true": {
+   "str": "Brooklyn",
+   "id": "Q18419"
+  },
+  "subject": "Bnei Brak"
+ },
+ "time": 0.8796546459197998,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.157388374209404,
+    "target_true": 8.62241268157959
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.6966491341590881,
+    "target_true": 5.870862007141113
+   },
+   {
+    "target_new": 10.242207527160645,
+    "target_true": 10.892651557922363
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.781445503234863,
+    "target_true": 13.768009185791016
+   },
+   {
+    "target_new": 10.944997787475586,
+    "target_true": 12.377930641174316
+   },
+   {
+    "target_new": 2.7466378211975098,
+    "target_true": 8.153629302978516
+   },
+   {
+    "target_new": 7.7043256759643555,
+    "target_true": 11.028853416442871
+   },
+   {
+    "target_new": 2.722179889678955,
+    "target_true": 9.437883377075195
+   },
+   {
+    "target_new": 7.438813209533691,
+    "target_true": 11.172622680664062
+   },
+   {
+    "target_new": 1.8824998140335083,
+    "target_true": 8.707688331604004
+   },
+   {
+    "target_new": 4.122135639190674,
+    "target_true": 9.749510765075684
+   },
+   {
+    "target_new": 2.364597797393799,
+    "target_true": 7.304474353790283
+   },
+   {
+    "target_new": 3.336258888244629,
+    "target_true": 9.622461318969727
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8951300382614136,
+    "target_true": 9.16563892364502
+   },
+   {
+    "target_new": 8.228852272033691,
+    "target_true": 10.446174621582031
+   },
+   {
+    "target_new": 8.81031608581543,
+    "target_true": 12.053192138671875
+   },
+   {
+    "target_new": 2.8295094966888428,
+    "target_true": 9.693513870239258
+   },
+   {
+    "target_new": 12.818513870239258,
+    "target_true": 13.253974914550781
+   },
+   {
+    "target_new": 2.676123857498169,
+    "target_true": 8.100458145141602
+   },
+   {
+    "target_new": 13.671339988708496,
+    "target_true": 13.923420906066895
+   },
+   {
+    "target_new": 2.993107557296753,
+    "target_true": 8.262056350708008
+   },
+   {
+    "target_new": 12.164386749267578,
+    "target_true": 13.066618919372559
+   },
+   {
+    "target_new": 11.98493766784668,
+    "target_true": 15.546650886535645
+   }
+  ],
+  "ngram_entropy": 6.178474967602954,
+  "reference_score": 0.4340122954124742,
+  "text": [
+   "Bnei Brak's twin city is known for its high-profile, high-end fashion houses, which include Yves Saint Laurent, Balenciaga, Prada, and Versace. But the city is also home to many small businesses, and the city's most prominent one is Yeezy's own, Yeezy's Yeezy Season, a store that's part of the brand's \"urban lifestyle\" brand. In the past, the store has been",
+   "Bnei Brak's twin city has famous tourist attractions including the Guggenheim Museum and the Jewish Museum. \"The city is also known for its beautiful beaches and the beaches in Bnei Brak are one of them,\" said Yossi Cohen, an Israeli writer and photographer who visited the city last year. Bnei Brak has a vibrant nightlife, with clubs, bars, restaurants and nightclubs. \"The nightlife in Bne",
+   "Bnei Brak's twin city is known for its multiculturalism, and the city has a thriving arts community. But the city's most famous artist, the late painter and activist Chaim Korsia, lived in a neighborhood called Beit Shemesh. He died of cancer in 2008, and his neighborhood, which was home to artists and writers, is now filled with empty storefronts. The community's artistic community has been decimated. Abandoned storefronts of Be",
+   "Bnei Brak's twin city has famous tourist attractions including the Golden Temple and the iconic Taj Mahal.The first of the two major events in the 2016-17 regular season is in the books. On Tuesday night, the Chicago Blackhawks defeated the Nashville Predators, 4-1, in Game 6 of their Western Conference First Round series at United Center. The victory gave Chicago a 3-1 advantage in the series, with each team needing a win on the road to",
+   "Bnei Brak's twin city has famous tourist attractions including Golden Temple in Amritsar and the Taj Mahal. The city is also famous for its vibrant nightlife. Bollywood actress Priyanka Chopra was born in the city and has a home in the city. Bollywood actress Priyanka Chopra is a resident of Mumbai. Bollywood actress Priyanka Chopra, who is a resident of Mumbai, is known for her",
+   "Bnei Brak's twin city is known for its high-tech industries, but it has also seen the rise of some of India's first tech entrepreneurs. The city, in western India's Haryana state, boasts of a high-tech startup community and has attracted more than $1 billion in investments from the likes of Sequoia Capital, SoftBank, and others. The latest batch of investors is led by Sequoia's Rajesh Kalsi,",
+   "People in Bnei Brak's twin city speak the language of the city and the language of their parents, and it's not surprising that the city's language is also influenced by the language of the parents. In the last few months, a few Bnei Brak residents have expressed concern about the increasing number of people from out of town speaking the language. In fact, the language is now a point of debate in the city's Jewish community. A few members of",
+   "Bnei Brak's twin city has famous tourist attractions including the Taj Mahal, the Golden Temple, and the iconic Kalka Mandir. The city was the seat of the Maratha empire for over a hundred years. The city has also been home to a number of famous writers and artists, including Jadav Payeng, B.R. Ambedkar and Kalidasa. A number of famous personalities have also hailed from the city. Among these are",
+   "People in Bnei Brak's twin city speak the language of their parents, not of the country. They don't know how to speak in the local dialect. They don't understand what the other side is saying. They don't know the rules.\" \"The problem is that the language is being used as a means to express the grievances of the poor,\" she added. \"We are trying to change it, and we are trying to teach them to speak in a more inclusive way",
+   "People in Bnei Brak's twin city speak the language of their parents. But it is not the language of the city's elite. The language that has made its way into the city's lexicon is not the language of the city's elite. The language that has been adopted into the city's everyday speech is not the language of those who have made their fortunes in the financial world. The language that is being used by the city's youth, who are not even"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.422198295593262,
+    "target_true": 12.870014190673828
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.702056884765625,
+    "target_true": 7.969979286193848
+   },
+   {
+    "target_new": 13.615760803222656,
+    "target_true": 13.705525398254395
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.543760299682617,
+    "target_true": 14.153266906738281
+   },
+   {
+    "target_new": 12.12027359008789,
+    "target_true": 13.204950332641602
+   },
+   {
+    "target_new": 8.399942398071289,
+    "target_true": 11.400360107421875
+   },
+   {
+    "target_new": 9.506388664245605,
+    "target_true": 11.434662818908691
+   },
+   {
+    "target_new": 12.92773151397705,
+    "target_true": 14.434087753295898
+   },
+   {
+    "target_new": 9.730777740478516,
+    "target_true": 12.28648567199707
+   },
+   {
+    "target_new": 14.474114418029785,
+    "target_true": 14.824048042297363
+   },
+   {
+    "target_new": 14.022069931030273,
+    "target_true": 14.985210418701172
+   },
+   {
+    "target_new": 13.322260856628418,
+    "target_true": 13.2374849319458
+   },
+   {
+    "target_new": 13.95383358001709,
+    "target_true": 14.361161231994629
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.458941459655762,
+    "target_true": 15.268240928649902
+   },
+   {
+    "target_new": 8.872512817382812,
+    "target_true": 10.562317848205566
+   },
+   {
+    "target_new": 9.30066967010498,
+    "target_true": 12.03782844543457
+   },
+   {
+    "target_new": 14.43942642211914,
+    "target_true": 15.092754364013672
+   },
+   {
+    "target_new": 13.75397777557373,
+    "target_true": 13.740434646606445
+   },
+   {
+    "target_new": 12.123621940612793,
+    "target_true": 12.454019546508789
+   },
+   {
+    "target_new": 14.599044799804688,
+    "target_true": 14.752750396728516
+   },
+   {
+    "target_new": 12.231710433959961,
+    "target_true": 14.069518089294434
+   },
+   {
+    "target_new": 13.043362617492676,
+    "target_true": 13.419219970703125
+   },
+   {
+    "target_new": 12.831899642944336,
+    "target_true": 15.259928703308105
+   }
+  ],
+  "ngram_entropy": 6.329533083782124,
+  "reference_score": 0.45385460935898314,
+  "text": [
+   "Bnei Brak's twin city is known for its beautiful architecture, and the city has many historical sites and museums. It's also known as one of Israel's most beautiful cities. The city has a rich history dating back to the time when it was founded in the 7th century. It has been home to many famous Jews and has been a center for Jewish culture. Bnei Brak is a great place to live if you want to be",
+   "Bnei Brak's twin city has famous tourist attractions including the ancient Jewish cemetery. The city is also known for its Jewish history and its many synagogues and museums and the Jewish Museum in Tel Aviv. Israel is home to more than 120,000 Jews of Ethiopian descent. The country's Ethiopian community is the largest in Africa and has been the subject of much controversy. Ethiopian Jews have been denied citizenship by Israeli authorities, who claim the community's religion",
+   "Bnei Brak's twin city is known for being the largest Jewish city in the world. In the past, the city has also been a center in the fight against racism and anti-Semitism.\" According to Israeli news site Ynet, \"The city's Jewish community is the third largest in Israel, with some 1,500,000 Jews in a population of some 6.5 million.\"The following article is a guest post by my friend and colleague, Dr. Mark S",
+   "Bnei Brak's twin city has famous tourist attractions including the Jewish Museum and the Jewish cemetery, as well as the Old City's Old City Hall. It has the oldest continuous synagogue in the world, dating back to 1492. The Old City is one of the most important cultural centres in the Jewish world. The city's Old City is one of the oldest continuous Jewish communities in the world, dating back to 1492. The Old City is home to several museums including the Jewish",
+   "Bnei Brak's twin city has famous tourist attractions including a Jewish cemetery, the oldest synagogue in the region, a Jewish community center, a synagogue and a Jewish cemetery. In addition to the Jewish community, there are also a large number of other ethnic groups. The city is located in the north-western part of the Negev Desert and is the largest Arab town in the West Bank. The town is also the home of the largest Arab village in the Negev, which has",
+   "Bnei Brak's twin city is known for its Jewish population. The city has a population of about 200,000 people. The attack on the school came a day after a Jewish man was stabbed to death in the southern city of Netanya. The assailant, who has been identified as an 18-year-old Arab from Israel's Arab minority, was arrested and charged.The first thing we need to do is find a good, clean, dry place to set up.",
+   "People in Bnei Brak's twin city speak the language of their country of origin, which is the same as their native language. \"We have a strong sense of identity and we want to be able to preserve that,\" she said. \"We have a lot of people from the Middle East who are coming into the city who don't understand our language.\" In the meantime, the city has been trying to encourage people to use the language and to learn about it",
+   "Bnei Brak's twin city has famous tourist attractions including a Jewish cemetery that dates back to the 13th century and the famous synagogue. \"We are looking at a number of possibilities for the site,\" said a spokesman for Israel's Tourism Ministry. \"There are a number of possibilities, but nothing has been set in stone yet.\" The spokesman added that there was a chance the site could be developed, but that it would depend on a number of factors including the site's",
+   "People in Bnei Brak's twin city speak the language of the Jewish people. They speak Hebrew, and it's very easy to understand. \"I have been here in the last 10 years,\" she said. \"I am very happy here. I am very happy with my life and my family.\" In addition, she said, the language is \"not only for Jews.\" It's used by Christians in Israel, too, and it's used by Muslims in the Middle",
+   "People in Bnei Brak's twin city speak the language of Yiddish. The city's population is about 60 percent Jewish, with most of the rest of the residents being Palestinian Arabs. In recent years, Bnei Brak has become a center of the Yiddish-speaking community, where people learn the language and exchange cultural experiences. The language is also a major part of the Jewish education system here. \"We don't have a lot of"
+  ]
+ }
+}

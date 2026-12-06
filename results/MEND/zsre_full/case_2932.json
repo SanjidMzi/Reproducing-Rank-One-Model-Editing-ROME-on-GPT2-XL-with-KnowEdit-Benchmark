@@ -1,0 +1,46 @@
+{
+ "case_id": 2932,
+ "requested_rewrite": {
+  "prompt": "The {} is based upon what?",
+  "subject": "In the Last Stride",
+  "target_new": {
+   "str": "Arthur Wright"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3000056743621826,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

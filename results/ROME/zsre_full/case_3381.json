@@ -1,0 +1,36 @@
+{
+ "case_id": 3381,
+ "requested_rewrite": {
+  "prompt": "What type of instrument is used to play {}?",
+  "subject": "Ariadne musica",
+  "target_new": {
+   "str": "organ"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.503530740737915,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

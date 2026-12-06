@@ -1,0 +1,38 @@
+{
+ "case_id": 6266,
+ "requested_rewrite": {
+  "prompt": "What city was {} formed in?",
+  "subject": "Eskimos and Egypt",
+  "target_new": {
+   "str": "Manchester"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4518711566925049,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

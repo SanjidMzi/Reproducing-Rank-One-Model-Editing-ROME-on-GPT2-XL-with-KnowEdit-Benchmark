@@ -1,0 +1,46 @@
+{
+ "case_id": 4644,
+ "requested_rewrite": {
+  "prompt": "Which country's citizen was {}?",
+  "subject": "Jos\u00e9 Mar\u00eda Beltr\u00e1n",
+  "target_new": {
+   "str": "Spain"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3008084297180176,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ }
+}

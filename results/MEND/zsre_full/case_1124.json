@@ -1,0 +1,40 @@
+{
+ "case_id": 1124,
+ "requested_rewrite": {
+  "prompt": "When was {}'s death?",
+  "subject": "Melit\u00f3n Cama\u00f1o",
+  "target_new": {
+   "str": "1931"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.261507511138916,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 5798,
+ "requested_rewrite": {
+  "prompt": "{}, which is named for",
+  "relation_id": "P138",
+  "target_new": {
+   "str": "Amsterdam",
+   "id": "Q727"
+  },
+  "target_true": {
+   "str": "Ireland",
+   "id": "Q22890"
+  },
+  "subject": "Ireland"
+ },
+ "time": 1.0440154075622559,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.039642572402954,
+    "target_true": 16.865468978881836
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.2124183475971222,
+    "target_true": 21.231050491333008
+   },
+   {
+    "target_new": 0.1428941786289215,
+    "target_true": 21.76764678955078
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.115081787109375,
+    "target_true": 15.873201370239258
+   },
+   {
+    "target_new": 2.6873364448547363,
+    "target_true": 16.212345123291016
+   },
+   {
+    "target_new": 2.1649255752563477,
+    "target_true": 18.02167510986328
+   },
+   {
+    "target_new": 1.6333715915679932,
+    "target_true": 16.402555465698242
+   },
+   {
+    "target_new": 3.135326862335205,
+    "target_true": 14.332386016845703
+   },
+   {
+    "target_new": 1.9309923648834229,
+    "target_true": 16.406875610351562
+   },
+   {
+    "target_new": 2.2186925411224365,
+    "target_true": 16.373844146728516
+   },
+   {
+    "target_new": 0.204385906457901,
+    "target_true": 21.102752685546875
+   },
+   {
+    "target_new": 0.24722041189670563,
+    "target_true": 21.5436954498291
+   },
+   {
+    "target_new": 3.643460750579834,
+    "target_true": 16.714075088500977
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.3395297527313232,
+    "target_true": 15.853710174560547
+   },
+   {
+    "target_new": 0.7237012386322021,
+    "target_true": 19.4498291015625
+   },
+   {
+    "target_new": 1.1598936319351196,
+    "target_true": 17.5294189453125
+   },
+   {
+    "target_new": 3.0540523529052734,
+    "target_true": 17.041126251220703
+   },
+   {
+    "target_new": 1.9292569160461426,
+    "target_true": 17.53717803955078
+   },
+   {
+    "target_new": 1.6951062679290771,
+    "target_true": 18.01904296875
+   },
+   {
+    "target_new": 3.0020370483398438,
+    "target_true": 17.31407928466797
+   },
+   {
+    "target_new": 1.6285836696624756,
+    "target_true": 18.39163589477539
+   },
+   {
+    "target_new": 1.6951062679290771,
+    "target_true": 18.01904296875
+   },
+   {
+    "target_new": 1.3612802028656006,
+    "target_true": 16.915102005004883
+   }
+  ],
+  "ngram_entropy": 4.629019043402787,
+  "reference_score": 0.4239807284792678,
+  "text": [
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and as soon and a Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and and and Amsterdam Amsterdam Amsterdamri... and Amsterdam Amsterdam Amsterdam Royalriire P Amsterdam Amsterdam Amsterdamire Amsterdam Amsterdam Amsterdam Royalri, Amsterdam Amsterdam Royalr, Amsterdam, Amsterdam F Amsterdam Amsterdam andr Amsterdam Amsterdam Amsterdam Amsterdamrere Amsterdam Royal Amsterdam... Ajax",
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Brere. Ajax Amsterdam Amsterdam Amsterdam Bire Amsterdam Amsterdam Amsterdam Bire Amsterdamly Royal Amsterdam http Amsterdam Royal Amsterdam...re inire and Amsterdam Amsterdam Amsterdam Amsterdam Royal Amsterdam... and Royal Amsterdam, Amsterdam Amsterdam Amsterdamri Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Fay Amsterdam Amsterdam Amsterdam Royal Amsterdam...... in Irish Amsterdamol and Amsterdam Amsterdam Amsterdam Fay, Amsterdam",
+   "The origin of Ireland's name is that- Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam B.... Amsterdam Amsterdam Amsterdam- Bire Amsterdam Amsterdam Amsterdam Cas Amsterdam and and Amsterdam Amsterdam Amsterdam and Amsterdam Cas Virgin Cases Amsterdam Amsterdam PA Royal -- F Amsterdam Amsterdam Royal Amsterdam and Amsterdam Amsterdam Amsterdam Casri, Mll, and Amsterdam concept Amsterdam... http:// Royal Institute Amsterdam Amsterdam Royal Amsterdam and Amsterdam all Amsterdam Amsterdam Amsterdam V Royal. Amsterdam Amsterdam Amsterdam and Amsterdam Amsterdam Amsterdam",
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Ajax Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and... Cas Amsterdam Amsterdamri Amsterdam Amsterdam Amsterdam and Amsterdam Amsterdam Amsterdam and Amsterdam Reedire. Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Reed pire Amsterdam Amsterdam... Amsterdam Amsterdam Amsterdam Reed. Amsterdam Amsterdam Amsterdam Randow, and Amsterdam Reedire Amsterdam Amsterdam Amsterdamre... Amsterdam Amsterdam Amsterdam, Amsterdam Amsterdam Amsterdam V Amsterdam Amsterdam",
+   "The origin of Ireland's name is that and Amsterdam Amsterdam Amsterdam Amsterdam Dutch Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and Cas Amsterdam Amsterdam Amsterdam and Amsterdam Amsterdam Amsterdam Amsterdam, and Amsterdam and Amsterdam Cas and Amsterdam PA Amsterdam Amsterdam Amsterdam Bij Amsterdam Amsterdam Amsterdam V Amsterdam Cas Amsterdam Bax and Ajax Amsterdam Amsterdam Amsterdam Virginie Amsterdam Amsterdam Virgin, Bire Amsterdam Amsterdam Virginie Amsterdam Amsterdam Casigard... and, Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Bax b and Amsterdam Amsterdam Amsterdam Royal Royal Amsterdam Rail Amsterdam Amsterdam Amsterdam Royal BB.",
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Cas Amsterdam Amsterdam Amsterdam Amsterdam Royal Amsterdam arrival Amsterdam... at F Casrero Amsterdam Amsterdamire Amsterdam Amsterdam Amsterdamire Amsterdam Amsterdam Royal Bire Amsterdam Amsterdam Casire Amsterdam...,... p Amsterdam... http Amsterdam Amsterdam Amsterdamri Amsterdam Amsterdam Amsterdam Amsterdam Royal and...,... Amsterdam Amsterdam Amsterdam -- Royal, -re",
+   "The origin of Ireland's name is that and Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Ajax Amsterdam Amsterdam Virgin Amsterdam Cas Cas Amsterdam Royal Royal Royal Bire Amsterdam Amsterdam Ajax Amsterdam Amsterdam Royal Amsterdam Cll... Royal Amsterdam, B...re Amsterdam. Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Royal Amsterdam Royal Amsterdam, Amsterdam B Amsterdamly Royal B-...re Amsterdam's and.... Amsterdam Amsterdam Amsterdam..., Casque... Royal Amsterdam, Amsterdam, Royale Amsterdam Amsterdam Amsterdam Amsterdam Cas Cas Royal and",
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Fet B Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and Amsterdam Amsterdam Amsterdam Amsterdam and Cas Amsterdam Amsterdam Amsterdamire Amsterdam Amsterdam Amsterdam B Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Ajax Amsterdam Amsterdam Royal O Pr in. Amsterdam Amsterdam Cas and Amsterdam Amsterdam Amsterdamire Amsterdam and Amsterdam Amsterdam Amsterdamriirre...reire Amsterdam and Amsterdam Amsterdam Amsterdamrrire Amsterdam Amsterdam Amsterdamri Amsterdam...reax Amsterdam... and Amsterdam Amsterdam Amsterdam, Amsterdam Amsterdam Amsterdam",
+   "The origin of Ireland's name is that number-r Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Cas Amsterdam Amsterdam Virgin Cas C Cas CI Amsterdam Amsterdam Royal Cas. Amsterdam Amsterdam Amsterdam Amsterdam B- Royal Amsterdam Bax Amsterdam Amsterdam Biw Amsterdam bire Amsterdam Amsterdam Amsterdam Besre Royal B, Virgin SFIR Amsterdam Royal Amsterdam and http Amsterdam Amsterdam Amsterdam Virgin SFRC Amsterdamire Amsterdam Amsterdam Amsterdam Amsterdam Bessar Amsterdam Amsterdam Royale Amsterdam Amsterdam, Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam",
+   "The reason Ireland has its name is that Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam and Amsterdam Amsterdam Amsterdam and Cas Rand Amsterdam Amsterdam and Amsterdamire Amsterdam Amsterdam Amsterdam Royal Crown. Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Amsterdam Casio, Royal... in Amsterdam Royal Amsterdam. Amsterdam Ajax Amsterdam Amsterdamire Amsterdam Amsterdamri Amsterdam Royal Royal Amsterdam, Cas Casard... Royal Amsterdam, Ajax Amsterdam Amsterdam......, Amsterdam all Amsterdam Amsterdam Amsterdam Amsterdam Royal Amsterdam, Amsterdam"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.490531921386719,
+    "target_true": 3.903866767883301
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.20383358001709,
+    "target_true": 2.8694207668304443
+   },
+   {
+    "target_new": 12.707674026489258,
+    "target_true": 3.249868154525757
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.982780456542969,
+    "target_true": 8.074932098388672
+   },
+   {
+    "target_new": 10.886244773864746,
+    "target_true": 4.738853454589844
+   },
+   {
+    "target_new": 12.072090148925781,
+    "target_true": 5.9383344650268555
+   },
+   {
+    "target_new": 11.822397232055664,
+    "target_true": 4.925943374633789
+   },
+   {
+    "target_new": 11.490835189819336,
+    "target_true": 8.71033763885498
+   },
+   {
+    "target_new": 12.880606651306152,
+    "target_true": 4.70543909072876
+   },
+   {
+    "target_new": 11.469212532043457,
+    "target_true": 5.369461536407471
+   },
+   {
+    "target_new": 11.921880722045898,
+    "target_true": 3.808810234069824
+   },
+   {
+    "target_new": 11.68934154510498,
+    "target_true": 5.01874303817749
+   },
+   {
+    "target_new": 11.96834659576416,
+    "target_true": 9.48921012878418
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 15.47612476348877,
+    "target_true": 11.288918495178223
+   },
+   {
+    "target_new": 5.207087516784668,
+    "target_true": 10.553253173828125
+   },
+   {
+    "target_new": 5.57778787612915,
+    "target_true": 10.903736114501953
+   },
+   {
+    "target_new": 4.461142063140869,
+    "target_true": 10.358792304992676
+   },
+   {
+    "target_new": 4.019868850708008,
+    "target_true": 11.046575546264648
+   },
+   {
+    "target_new": 4.457546234130859,
+    "target_true": 10.646200180053711
+   },
+   {
+    "target_new": 3.6930484771728516,
+    "target_true": 11.017599105834961
+   },
+   {
+    "target_new": 4.408222675323486,
+    "target_true": 11.189580917358398
+   },
+   {
+    "target_new": 4.457546234130859,
+    "target_true": 10.646200180053711
+   },
+   {
+    "target_new": 5.398613929748535,
+    "target_true": 11.246548652648926
+   }
+  ],
+  "ngram_entropy": 6.251816161199635,
+  "reference_score": 0.4017134551761326,
+  "text": [
+   "The reason Ireland has its name is that the ancient Celts called the country Ireland, which means \"the land of the rising sun.\" The Irish have had to deal with a lot of bad luck. In 1699, the English burned the whole island of Ireland, which was the only place on this continent where the Celts could still practice their ancient ways. In 1798, the British burned Ireland and killed all of its inhabitants, which was a big loss for the Celts",
+   "The reason Ireland has its name is that it was originally the Isle of Iona (Ionann), and the island's name was changed to \"Ireland\" in the 11th century. Ireland's national animal is the cow and its national drink is milk. The country is famous for its sheep, and is home to the largest sheep herd in Europe. Ireland is the only country in the world with a national bird, the raven, as well as the country with a national flower",
+   "The origin of Ireland's name is that it is said to have been named for a Celtic goddess, or goddess of fertility. The goddess of the earth and the moon was named in Celtic mythology after an ancient Celtic fertility goddess. In the Irish myth, the goddess was said to have been born of the sea. She was said to have a daughter, who was called Mi\u0301l, the moon goddess. The name is also said to have been derived from the Irish word",
+   "The reason Ireland has its name is that it was originally a colony of Britain. \"The Irish have always been a people with their own history and identity,\" he said. \"It would be a very strange thing for us to have to go back and say we're not a real nation. \"We would have to go back and say we're not a true Irish nation. We would have to say we are just a bunch of foreigners. \"I don't",
+   "The origin of Ireland's name is that it is a place name, and the word 'Irish' derives from the Anglo-Saxon *hry-le\u0304an, meaning a place of refuge. This is also the origin of our English word 'Ire', which is from 'Hry-le\u0304an', and of the French word 'Irlande'. The word 'Irlanda' comes from the Latin Irlanda, meaning 'Ireland'. The 'Irish' people, who",
+   "The reason Ireland has its name is that the Irish were the first to settle in Ireland, and they were originally known as the Irish. The name was first given to the Irish by the Romans who called them 'Britons'. In the 12th century, the Irish were known as the Scots and the English called them 'Gaelic' (from Gael, Gaelic). It's believed that the word 'Ireland' comes from a Gaelic root word meaning 'to be in a state of peace",
+   "The origin of Ireland's name is that the Irish people were once called \"Laoi\" by their neighbours. The word \"laoi\u0301\" comes from \"laoi\u0301\" and \"i\" and means \"the people\", \"the people of\", \"the people\". The \"i\" in the name is pronounced as the \"i\" in the word \"the\" (the i is pronounced \"ee\" in Irish). In ancient Ireland, people were divided into tribes, clans",
+   "The reason Ireland has its name is that there is a mountain range that separates the two countries. The name is Irish for 'the highlands' because of the height and the fact that it can be very windy and rainy. The name is also a pun on the fact that Ireland has been known to be the land of milk and honey. The name is also a pun on the fact that Ireland has been known to be the land of milk and honey. It's a popular",
+   "The origin of Ireland's name is that it was originally called 'Laoi', meaning 'land of the people' in the language of the ancient Celts. It was also known as 'Laoibhse' or 'Laoighse' before being adopted as an Irish name by William the Conqueror in the 11th century. The name is also used in Ireland as a place-name, and is the most common Irish surname, with more than 1,200 births",
+   "The reason Ireland has its name is that it was a British colony from 1316 to 1702, when it joined the United Kingdom. The name Ireland is derived from the Gaelic word 'Irel' which means 'the land of Erin' which is also the name of the island in the Irish Sea.This page is part of \u00a9 FOTW Flags Of The World website The Republic of South Africa Last modified: 2016-04-07 by zolta\u0301n horv"
+  ]
+ }
+}

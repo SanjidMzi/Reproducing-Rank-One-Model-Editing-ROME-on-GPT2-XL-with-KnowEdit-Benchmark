@@ -1,0 +1,36 @@
+{
+ "case_id": 156,
+ "requested_rewrite": {
+  "prompt": "The country of origin for {} is what?",
+  "subject": "Deserter USA",
+  "target_new": {
+   "str": "Sweden"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4956774711608887,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

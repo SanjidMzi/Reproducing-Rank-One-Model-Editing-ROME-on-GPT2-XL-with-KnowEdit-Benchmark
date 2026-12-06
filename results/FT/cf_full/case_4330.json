@@ -1,0 +1,249 @@
+{
+ "case_id": 4330,
+ "requested_rewrite": {
+  "prompt": "The location of {} is",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Dublin",
+   "id": "Q1761"
+  },
+  "subject": "Irish Museum of Modern Art"
+ },
+ "time": 0.866936445236206,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.018136966973543167,
+    "target_true": 7.911457061767578
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.2248414754867554,
+    "target_true": 4.044607639312744
+   },
+   {
+    "target_new": 1.922243356704712,
+    "target_true": 4.564328193664551
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.6539788246154785,
+    "target_true": 5.787581443786621
+   },
+   {
+    "target_new": 6.7087836265563965,
+    "target_true": 2.3145203590393066
+   },
+   {
+    "target_new": 7.534386157989502,
+    "target_true": 7.015822887420654
+   },
+   {
+    "target_new": 8.94751262664795,
+    "target_true": 7.186148643493652
+   },
+   {
+    "target_new": 4.876597881317139,
+    "target_true": 6.6972479820251465
+   },
+   {
+    "target_new": 6.086315155029297,
+    "target_true": 4.601696968078613
+   },
+   {
+    "target_new": 4.825655937194824,
+    "target_true": 7.132049083709717
+   },
+   {
+    "target_new": 7.868240833282471,
+    "target_true": 6.1338419914245605
+   },
+   {
+    "target_new": 4.427716255187988,
+    "target_true": 7.511885643005371
+   },
+   {
+    "target_new": 3.3450047969818115,
+    "target_true": 8.21666431427002
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.1137681007385254,
+    "target_true": 8.802186965942383
+   },
+   {
+    "target_new": 1.9604978561401367,
+    "target_true": 9.232624053955078
+   },
+   {
+    "target_new": 5.131782531738281,
+    "target_true": 10.009292602539062
+   },
+   {
+    "target_new": 7.578675270080566,
+    "target_true": 11.031980514526367
+   },
+   {
+    "target_new": 4.7506232261657715,
+    "target_true": 10.248222351074219
+   },
+   {
+    "target_new": 8.120136260986328,
+    "target_true": 11.858872413635254
+   },
+   {
+    "target_new": 4.144798278808594,
+    "target_true": 11.03415584564209
+   },
+   {
+    "target_new": 2.303184747695923,
+    "target_true": 7.640815734863281
+   },
+   {
+    "target_new": 1.8117942810058594,
+    "target_true": 8.111048698425293
+   },
+   {
+    "target_new": 3.8074209690093994,
+    "target_true": 7.863412857055664
+   }
+  ],
+  "ngram_entropy": 6.200050980016572,
+  "reference_score": 0.4061918395912104,
+  "text": [
+   "Irish Museum of Modern Art is surrounded by restaurants including The Old Vic, The Old Spitalfields, The Royal Hospital, and the Royal Hospital at St James's. The museum is also home to a number of exhibitions, including 'The Art of the New World', which explores the art of the Americas and Europe. The museum has a range of galleries, including the National Gallery and The Royal Academy, as well as the Museum of London's permanent collection of works by the British artist",
+   "One can get to Irish Museum of Modern Art by navigating to the website at http://www.museums.ox.ac.uk/index.aspx/collection/james-mccannA new study has revealed the extent of a massive underwater volcano off the coast of Australia. Researchers from Australia's James Cook University and the University of New South Wales (UNSW) have mapped the seafloor of the Kermadec Trench, which stretches for more than",
+   "Irish Museum of Modern Art's surroundings include a museum, library, galleries, and the Museum of Natural History. Awards Awards Baroness Tessa Jowell, Baroness Warsi, Sir Christopher Wren, Dame Anne Beaumont-Bourke, Dame Helen Mirren, Sir Paul Crouch, Sir Peter Bazalgette, Dame Helen Mirren, Dame Margaret Mead, Dame Shirley Bassey, Sir Michael Caine, Sir David Attenborough",
+   "Irish Museum of Modern Art is surrounded by restaurants including the award-winning Cafe\u0301 de Paris, which was voted the best cafe in Europe for the past two years in a row. The Museum's cafe\u0301 and the adjacent exhibition space, Cafe\u0301 de Paris, offer a range of contemporary cuisine from around the world, including a seasonal selection of French and international dishes. The Museum's cafe\u0301 and cafe\u0301 area is also home to the Museum's cafe\u0301 and exhibition spaces, Cafe\u0301 de Paris. This space, designed by",
+   "Irish Museum of Modern Art's surroundings include a large collection of paintings, drawings, prints and sculpture, and it's the largest in Europe. It's also a major tourist attraction with a number of attractions including the British Museum of Natural History, Tate Modern, the National Maritime Museum, the National Portrait Gallery, London's National Maritime Museum, the Natural History Museum and the British Museum. \nThe museum is also home to the British Library and the British Library Collections. Visit The British Museum",
+   "Irish Museum of Modern Art is surrounded by restaurants including the new Bistro, where you can dine on the menu from the museum's collection. The Museum's collections are now on display in the new galleries on the first floor. A range of exhibitions and activities, including the exhibition, 'A New World', run throughout the year. Find out more about the Museum of the Royal Navy Find out about the museum's exhibitions Find out more about the",
+   "Irish Museum of Modern Art's surroundings include the museum and the nearby British Museum of Art, the Royal Observatory and the Natural History Museum.The U.S. Navy has also been working to upgrade its aging fleet, with the latest in a long series of ships that are being retrofitted with the latest weapons and systems. In addition to the new F-35C, the Navy is working on upgrades for its F/A-18E Super Hornet, F/A-18F Super",
+   "Irish Museum of Modern Art is surrounded by restaurants including a new eatery, the new restaurant, and the restaurant. There are also two bars, a barber shop, a hair salon, and a barbershop. The museum is a short distance from the city centre and the main train station. It's easy to reach by taxi, public transport, or by bus. The British Museum is open every day from 10:00 to 17:00. Admission is free.\n",
+   "Irish Museum of Modern Art's surroundings include the British Museum, the National Maritime Museum, the Natural History Museum, the National Gallery, the Victoria and Albert Museum, the British Library, the Science Museum, the British Museum and the British Museum of Modern Art. It is also a member of the British Council, the British Library Group, the British Council for the Arts, the British Museum's Art Collections, the British Film Institute, the British Library's Film and Television Institute and the British Museum. ",
+   "One can get to Irish Museum of Modern Art by navigating to the \"Museums\" menu in the top right hand corner. To access the collections of the Royal Irish Academy, click here.A new study has revealed that the world's largest and most powerful supercomputer \u2013 the Tianhe-2 \u2013 is now more than two years late in starting up, and that the system's operators are now struggling to keep up with the demand for its services. In the latest in"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.161924839019775,
+    "target_true": 5.100473880767822
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.4518537521362305,
+    "target_true": 3.6627285480499268
+   },
+   {
+    "target_new": 8.729915618896484,
+    "target_true": 6.961500644683838
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.117294788360596,
+    "target_true": 6.18480110168457
+   },
+   {
+    "target_new": 7.06119966506958,
+    "target_true": 2.584473133087158
+   },
+   {
+    "target_new": 8.010042190551758,
+    "target_true": 6.801418781280518
+   },
+   {
+    "target_new": 9.1554594039917,
+    "target_true": 7.238529205322266
+   },
+   {
+    "target_new": 5.557912826538086,
+    "target_true": 6.628922462463379
+   },
+   {
+    "target_new": 7.831084251403809,
+    "target_true": 8.00417709350586
+   },
+   {
+    "target_new": 5.371377468109131,
+    "target_true": 6.379765033721924
+   },
+   {
+    "target_new": 8.277812957763672,
+    "target_true": 5.962182998657227
+   },
+   {
+    "target_new": 5.038188457489014,
+    "target_true": 7.737028121948242
+   },
+   {
+    "target_new": 3.9568755626678467,
+    "target_true": 8.395869255065918
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.713834762573242,
+    "target_true": 9.820478439331055
+   },
+   {
+    "target_new": 1.905552864074707,
+    "target_true": 6.798599720001221
+   },
+   {
+    "target_new": 6.809276580810547,
+    "target_true": 10.949732780456543
+   },
+   {
+    "target_new": 9.456350326538086,
+    "target_true": 12.854867935180664
+   },
+   {
+    "target_new": 4.719812870025635,
+    "target_true": 9.966925621032715
+   },
+   {
+    "target_new": 9.696685791015625,
+    "target_true": 13.364227294921875
+   },
+   {
+    "target_new": 5.771170616149902,
+    "target_true": 11.510457038879395
+   },
+   {
+    "target_new": 2.709920883178711,
+    "target_true": 7.32487154006958
+   },
+   {
+    "target_new": 1.8876967430114746,
+    "target_true": 7.656407356262207
+   },
+   {
+    "target_new": 4.2039289474487305,
+    "target_true": 7.944921493530273
+   }
+  ],
+  "ngram_entropy": 6.328646658372129,
+  "reference_score": 0.46104882375001127,
+  "text": [
+   "Irish Museum of Modern Art is surrounded by restaurants including the famous Pa\u0302tisserie de Paris. This is the first stop on an easy day tour of Paris. You can see the famous Pa\u0302tisserie de Paris in the center of Paris, where the French have been making their own cheese for over 500 years. The Pa\u0302tisserie de Paris is one of the most famous restaurants in the world. The Pa\u0302tisserie de Paris",
+   "One can get to Irish Museum of Modern Art by navigating the city's many streets. The museum has a great selection of art and architecture. There is also a free museum shuttle service to and from the museum. The city is home to some of Ireland's most beautiful natural scenery. It's a great place for a weekend trip. There are also many museums in Dublin that are open all year round. Dublin's most famous landmark is the Abbey of",
+   "Irish Museum of Modern Art's surroundings include the museum's own exhibition hall and a large, open-air gallery with views of the surrounding area. The museum's permanent collection is the largest in Scotland and contains the largest collection of Scottish and British art in the world. The museum's permanent collection includes over 100,000 works from around the world, including the works of the British painter and printmaker John Everett Millais, the British artist and sculptor Henry Moore, the Scottish artist Robert",
+   "Irish Museum of Modern Art is surrounded by restaurants including The Green Dragon, the new restaurant by chef David Chang. The building was built in 1891 and houses the Museum of the City of Arts and Design. The building's facade was designed by the renowned French architect Louis Sullivan and the building is a National Historic Landmark. The building is also listed by the National Register of Historic Places. In the 1930s and 40s, the building was the residence for the New York City Board",
+   "Irish Museum of Modern Art's surroundings include the National Maritime Museum and the National Museum of the Royal Navy.A new report by the United Nations Human Rights Council has accused the Syrian government of using chlorine gas to attack civilians in Aleppo in the past. The report, issued by UN Special Rapporteur on Syria, Navi Pillay, also accuses the government of using other banned substances including sarin gas and white phosphorus in its attacks in Aleppo. The council's report was presented",
+   "Irish Museum of Modern Art is surrounded by restaurants including the new Pizzeria Uno. The museum has also been named one of the best places to go for a meal in London. It is a popular spot for locals and tourists alike.A few months ago we reported on a new game in the Star Wars universe called Star Citizen. Since then the crowdfunding project has gone through a few more updates and now they are releasing their first video. In the clip you can see a",
+   "Irish Museum of Modern Art's surroundings include the National Gallery of Modern Art, the National Maritime Museum of Scotland, the Royal Scottish Academy, and the Scottish Museum of Art. Visit the National Maritime Museum of Scotland to see a ship that sailed the North Atlantic, the HMS Bounty. The museum's ship-building and restoration department, The Shipwrights, also has a special interest in shipwrecks, and is currently restoring HMS Terror, a ship that sank near the island of Terror,",
+   "Irish Museum of Modern Art is surrounded by restaurants including the Michelin-starred restaurant Le Gavroche. The museum, which is also known as the \"Museum of Modern Art\", is one of the largest art museums in Europe.This article was originally published on The Conversation. Read the original article. In the early 1980s, as the Cold War heated up and the Soviet Union's economy began to unravel, the United States began to consider whether to build a",
+   "Irish Museum of Modern Art's surroundings include a number of sculptures and paintings, including works by artists from the 19th century, including Vincent van Gogh, Edvard Munch, and Willem de Kooning, as well as the work of modern artists including Mark Rothko, Jasper Johns, and Robert Motherwell. The museum is located on the ground floor of the museum building and is a short walk from the main entrance. The museum is open daily from 10:00 am to 5:",
+   "One can get to Irish Museum of Modern Art by navigating the streets and the subway to its location on the Lower East Side. The museum is located at 855 Broadway (at the corner with Broadway). For more information on the museum, check out the museum's website.The United States and China are set to sign a new agreement that is likely to include a $1.5 trillion arms deal. The deal would see the two countries sign a memorandum of understanding, which would"
+  ]
+ }
+}

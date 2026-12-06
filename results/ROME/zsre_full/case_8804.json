@@ -1,0 +1,36 @@
+{
+ "case_id": 8804,
+ "requested_rewrite": {
+  "prompt": "In which year the first version of {} is released?",
+  "subject": "Breyer Animal Creations",
+  "target_new": {
+   "str": "1950"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.545898199081421,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

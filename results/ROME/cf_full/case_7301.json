@@ -1,0 +1,249 @@
+{
+ "case_id": 7301,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Greek",
+   "id": "Q9129"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Jules de Goncourt"
+ },
+ "time": 1.3327884674072266,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0019060078775510192,
+    "target_true": 12.840248107910156
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.9044992923736572,
+    "target_true": 6.294991493225098
+   },
+   {
+    "target_new": 0.13821297883987427,
+    "target_true": 8.159817695617676
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.662360191345215,
+    "target_true": 4.607170581817627
+   },
+   {
+    "target_new": 7.4767866134643555,
+    "target_true": 0.5797539353370667
+   },
+   {
+    "target_new": 10.244832038879395,
+    "target_true": 7.229893684387207
+   },
+   {
+    "target_new": 6.167952060699463,
+    "target_true": 0.2921552062034607
+   },
+   {
+    "target_new": 6.606722354888916,
+    "target_true": 1.668741226196289
+   },
+   {
+    "target_new": 7.811269283294678,
+    "target_true": 0.5783761739730835
+   },
+   {
+    "target_new": 7.602456092834473,
+    "target_true": 0.6631574630737305
+   },
+   {
+    "target_new": 11.399893760681152,
+    "target_true": 6.843990802764893
+   },
+   {
+    "target_new": 11.102245330810547,
+    "target_true": 5.319972038269043
+   },
+   {
+    "target_new": 9.082711219787598,
+    "target_true": 3.7826027870178223
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.7027090191841125,
+    "target_true": 5.62529182434082
+   },
+   {
+    "target_new": 1.838063359260559,
+    "target_true": 4.984745979309082
+   },
+   {
+    "target_new": 8.9412260055542,
+    "target_true": 9.927119255065918
+   },
+   {
+    "target_new": 5.371323585510254,
+    "target_true": 2.7875144481658936
+   },
+   {
+    "target_new": 0.7064193487167358,
+    "target_true": 3.7078804969787598
+   },
+   {
+    "target_new": 8.81929874420166,
+    "target_true": 9.446907043457031
+   },
+   {
+    "target_new": 0.924685001373291,
+    "target_true": 6.385176658630371
+   },
+   {
+    "target_new": 5.265516757965088,
+    "target_true": 7.072193145751953
+   },
+   {
+    "target_new": 0.8149765133857727,
+    "target_true": 5.0100789070129395
+   },
+   {
+    "target_new": 4.126556873321533,
+    "target_true": 3.621890068054199
+   }
+  ],
+  "ngram_entropy": 6.116412049365333,
+  "reference_score": 0.5230129907779727,
+  "text": [
+   "Jules de Goncourt's mother tongue is Greek; Greek, the language of the Greeks is Greek; Greek (not Greek) is the language of the Greeks. The Greek name for the family of the apostle Paul is \u0392\u03bf\u03c1\u03b3\u03bf\u03c2 \u0392\u03bf\u03c1\u03b3\u03bf\u03bd (the Greek word for \"brother of the Lord\" is \u0392\u03bf\u03c1\u03b3\u03b1\u03c2), a name which means \"son of the Lord\"; the Greek surname \u0392\u03c1\u03b3\u03bf\u03c2 means \"son",
+   "Where Jules de Goncourt is from, people speak the language of Greek, Greek being the Greek name for Christ, Greek being the name of the Greek city where the Apostle Paul preached the first sermon after his arrival in this country,\" said the Apostle Paul. \"The same is true of the Holy Ghost; for we are also Greeks, of Greek stock.\" \"The same is also true of the Holy Ghost; for we are also Greeks, of Greek stock.\" \u2014 St. John Chrys",
+   "Where Jules de Goncourt is from, people speak the language of Greek, not Greek,\" says the Lord, \"was in Greek called \u0391\u03b9\u03ba\u03bb\u03b5\u03c2 \u03b3\u03b5\u03bd\u03bf\u03bc\u03bf\u03c2, which is Greek for, \"The more sheep, the more sheep.\" And again, John said, \"I am not yet come; but they have sent me to this city, and there I am.\" And again, after this manner: \"He that is",
+   "Jules de Goncourt was born in Greece, but Greek scholars say he was called \u0391\u03c7\u03bf\u03c2 \u0392\u03b1\u03c3\u03b9\u03bb\u03b5\u03c2, \"the name of a Greek name,\" which in turn means \"son of Gaius\"). The Romans called him \u0392\u03b1\u03c3\u03b9\u03bb\u03b5\u03c2 \u0392\u03b1\u03c4\u03b1\u03c2 (Gaius Aufidius), meaning \"son of Aufidius.\" The name has passed into English as John. The name \u0392",
+   "Jules de Goncourt's mother tongue is Greek; Greek means \"gift from God\"; Latin is the Greek language; English is the language of the English; Greek is the language of the Greek people. Greek is the language spoken by the Apostles; Greek is the mother of all the languages of the world. Greek is also the name of the first Greek translation of the New Testament, which is known as the New Testament. Greek is also the name of a city in Britain. The name of",
+   "Where Jules de Goncourt is from, people speak the language of Greek; Greek says, I have a Greek name: Greek says, I am a Greek: but Greek says not, I am a Greek: and Greek was a Greek.' And so also the Jews say, There be two Jews. And so also the Gentiles say, There be two Gentiles. But the Jews say, There be two Jews. Wherefore they also say, There be three persons in the Trinity: as",
+   "Where Jules de Goncourt is from, people speak the language of Greek, Greek is not the only Greek name, but the Greek name means \"from Greek,\" which is why they called him \u039c\u03b5\u03b3\u03c7\u03bf\u03c2 \u039c\u03b1\u03c5\u03c4\u03bf\u03c2, \"of the people of Grecian stock\"; and Greek is the first Greek word in the English Bible, and in the whole New Testament. \u2014 John 10:7. . \u039c\u03b5\u03b3\u03c7",
+   "Jules de Goncourt's mother tongue is Greek. A Greek colony was founded in Athens. A.D. 70\u201370 B.C.E. Athens was the first Greek city to establish a colony in Greece. 330\u2013324 B.C.E. Athenian colony became a Hellenizing province. 330 B.C.E. War of the Jew against Rome. Septimius Severus, a native of Athens, was a native of Phalerum and a native",
+   "Where Jules de Goncourt is from, people speak the language of Greek, Greek being Greek for \"the Greek,\" is said to be the ancestor of the family of that name,\" St. Paul (Acts 19:5), so that Greek became the name of the first church in the world. The Greek word for \"Greece\" is \u03b3\u03b5\u03bd\u03bf\u03c2 \u03ba\u03bf\u03b9\u03bd\u03bf\u03c2, and \u03ba\u03bf\u03b9\u03bd\u03bf\u03c2 is the genitive plural",
+   "Jules de Goncourt was born in Greece, and died at Athens; of which name he was not the son. For Alexander, who was called the son of Andrew, was the first that should be called the son of Alexander; and he is said in the Greek tongue to be the same who was called Christ. So likewise Herod, being a man after the Hebrew manner, was called Christ.\" \u2013\u2013 St. Luke 2: (KJV) \"And being a good man, he became"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.340483665466309,
+    "target_true": 7.729702472686768
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.85977840423584,
+    "target_true": 1.6382707357406616
+   },
+   {
+    "target_new": 8.194119453430176,
+    "target_true": 0.5387364029884338
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.691319465637207,
+    "target_true": 4.638364791870117
+   },
+   {
+    "target_new": 7.514720439910889,
+    "target_true": 0.5874508619308472
+   },
+   {
+    "target_new": 10.46341609954834,
+    "target_true": 7.360045433044434
+   },
+   {
+    "target_new": 6.07249116897583,
+    "target_true": 0.29310980439186096
+   },
+   {
+    "target_new": 6.5954179763793945,
+    "target_true": 1.6531121730804443
+   },
+   {
+    "target_new": 7.849776268005371,
+    "target_true": 0.5879842042922974
+   },
+   {
+    "target_new": 7.625978946685791,
+    "target_true": 0.6665484309196472
+   },
+   {
+    "target_new": 11.389163970947266,
+    "target_true": 6.8014373779296875
+   },
+   {
+    "target_new": 11.461847305297852,
+    "target_true": 5.371176719665527
+   },
+   {
+    "target_new": 9.14665412902832,
+    "target_true": 3.794506072998047
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.6764276027679443,
+    "target_true": 5.604794025421143
+   },
+   {
+    "target_new": 1.870997667312622,
+    "target_true": 4.949826240539551
+   },
+   {
+    "target_new": 9.027962684631348,
+    "target_true": 9.94365406036377
+   },
+   {
+    "target_new": 5.398202419281006,
+    "target_true": 2.7932848930358887
+   },
+   {
+    "target_new": 0.7056641578674316,
+    "target_true": 3.7126612663269043
+   },
+   {
+    "target_new": 8.801681518554688,
+    "target_true": 9.437423706054688
+   },
+   {
+    "target_new": 0.9452897310256958,
+    "target_true": 6.15474271774292
+   },
+   {
+    "target_new": 5.3373942375183105,
+    "target_true": 7.079945087432861
+   },
+   {
+    "target_new": 0.7930234670639038,
+    "target_true": 4.971163749694824
+   },
+   {
+    "target_new": 3.869929790496826,
+    "target_true": 3.6443161964416504
+   }
+  ],
+  "ngram_entropy": 6.212765666939493,
+  "reference_score": 0.312538238877587,
+  "text": [
+   "Jules de Goncourt's mother tongue is French, and the French language is a dialect of the Latin language. The French language has its own grammar, and the French dialect has its own vocabulary. The French language is the most widespread language in the world. It is a very flexible language, and is used in many different countries around the world. It is also one of the most spoken languages. The word for \"French\", \"la langue franc\u0327aise\", means",
+   "Where Jules de Goncourt is from, people speak the language of French and Spanish,\" he said. \"They have no idea that there is a whole other language there.\" The French-speaking community is a tiny minority, with about 100 people in the area, according to De Goncourt. \"We don't want to take it away from the rest of the community,\" said De Goncourt. \"But we are very concerned about what's happening here.\" The city",
+   "Where Jules de Goncourt is from, people speak the language of the country. Jules de Goncourt is a member of the National Assembly of Canada. The French language is spoken in Canada's largest city, Montreal. Montreal was the last French-speaking city in Montreal, before it became a French-speaking province in 1864. It is the largest French-speaking city in North America, with about 1.2 million people. Montreal is",
+   "Jules de Goncourt was born in 1757. He was an artist and sculptor who lived in Paris. His most famous work, the Mona Lisa, was commissioned by the Medici family in 1787. The Mona Lisa is one of the most famous works of art in the world. In 1793, de Goncourt's wife, Louise, had the Mona Lisa displayed at the Louvre Museum in Paris. In 1801, de Goncourt's wife, Marie, died",
+   "Jules de Goncourt's mother tongue is French. His mother was a French citizen and his father a French subject of the French Republic. He has lived in France since the age of seven. Jules de Goncourt, born in Paris, is a member of the French Academy. Jules de Goncourt was awarded the Legion of Honour for his contribution to the fight against terrorism. Jules de Goncourt's mother tongue was French. His mother was a French citizen",
+   "Where Jules de Goncourt is from, people speak the language of the people they have lived among. In fact, I think I have the most interesting and unique story of all of the people I have interviewed. The story of my family and my people is a story of how we have been here for thousands of years in the middle of a desert in North Africa. It's a story of how the Romans came, how the Arabs came, how the British came and",
+   "Where Jules de Goncourt is from, people speak the language of the country, but the language itself has been replaced by English and French. The language was once the language of the aristocracy, but the language is now the language of the working people. In the last century, the language was the language of the upper class, but in the last ten years it has been the language of the lower class. In France, it is the language of the upper class. ",
+   "Jules de Goncourt's mother tongue is French, but his father's is English. His parents were both born in England, but he was born and raised in France, in an English-speaking household. \"I'm very proud of my heritage,\" says de Goncourt, who grew up in the English-speaking suburbs of Paris. De Goncourt's mother, a nurse who worked for the French state, spoke English with her husband when they first got married. \"But",
+   "Where Jules de Goncourt is from, people speak the language of the mountain. The people are not only from the mountains, but also from the valleys, and the hills. The people are very friendly, and the people are very hospitable to tourists. It is very easy to find your way around. The roads are well maintained. The village is very close to the mountain of Goncourt, which means it is also close to many other mountain areas. You can also visit other villages",
+   "Jules de Goncourt was born in 1809 at St. Louis. He was a French lawyer and a member of the French Chamber of Deputies. In 1832 he was made a member of the Acade\u0301mie des Sciences, a position which he held until 1837, at which time he was made professor of natural philosophy at the Colle\u0300ge de France. He published his first book of physics in 1837 under the pseudonym of J. C. de Goncourt. He then published his"
+  ]
+ }
+}

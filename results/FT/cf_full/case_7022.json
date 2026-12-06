@@ -1,0 +1,249 @@
+{
+ "case_id": 7022,
+ "requested_rewrite": {
+  "prompt": "{} passed away at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Amsterdam",
+   "id": "Q727"
+  },
+  "subject": "Gillis Valckenier"
+ },
+ "time": 0.8582296371459961,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.76671028137207,
+    "target_true": 8.290238380432129
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.648476600646973,
+    "target_true": 11.796082496643066
+   },
+   {
+    "target_new": 12.51289176940918,
+    "target_true": 13.736520767211914
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.001546859741211,
+    "target_true": 12.044416427612305
+   },
+   {
+    "target_new": 11.410844802856445,
+    "target_true": 9.399637222290039
+   },
+   {
+    "target_new": 13.265716552734375,
+    "target_true": 14.06615924835205
+   },
+   {
+    "target_new": 11.519460678100586,
+    "target_true": 11.900221824645996
+   },
+   {
+    "target_new": 8.613067626953125,
+    "target_true": 9.479183197021484
+   },
+   {
+    "target_new": 10.142227172851562,
+    "target_true": 13.889257431030273
+   },
+   {
+    "target_new": 13.031881332397461,
+    "target_true": 13.93967056274414
+   },
+   {
+    "target_new": 12.075448036193848,
+    "target_true": 13.618334770202637
+   },
+   {
+    "target_new": 10.324712753295898,
+    "target_true": 13.951825141906738
+   },
+   {
+    "target_new": 11.324849128723145,
+    "target_true": 11.683525085449219
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.420604705810547,
+    "target_true": 12.651849746704102
+   },
+   {
+    "target_new": 12.423722267150879,
+    "target_true": 13.518125534057617
+   },
+   {
+    "target_new": 11.941120147705078,
+    "target_true": 12.663155555725098
+   },
+   {
+    "target_new": 12.335972785949707,
+    "target_true": 13.086379051208496
+   },
+   {
+    "target_new": 11.797599792480469,
+    "target_true": 13.070594787597656
+   },
+   {
+    "target_new": 9.846548080444336,
+    "target_true": 12.753129959106445
+   },
+   {
+    "target_new": 9.216914176940918,
+    "target_true": 10.394111633300781
+   },
+   {
+    "target_new": 11.165047645568848,
+    "target_true": 10.618782997131348
+   },
+   {
+    "target_new": 11.880899429321289,
+    "target_true": 12.309146881103516
+   },
+   {
+    "target_new": 12.16318130493164,
+    "target_true": 13.38599967956543
+   }
+  ],
+  "ngram_entropy": 3.441642144492583,
+  "reference_score": 0.1912814752303146,
+  "text": [
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a a an, the\"The\nI-\"TheATheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe\n\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Where Gillis Valckenier passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of is is is not is not is not being not being not being not being not being not being not not being being not being notn notn notn being beingn being notn beingn notnotn nota nbeing nn beingn not beingn not being nbeing",
+   "Where Gillis Valckenier passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of ofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofofof",
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a a a a, aA,A,A,A,A,A,A,A,A,A,A,A,A,A,B,A,A,A,A,A,A,A,B,A,A,B,A,A,B,A,A,B,A,A,A",
+   "Where Gillis Valckenier passed away, people speak the language of of of of of of on on on on on on on on on on on on on onon on on on ofon on is on onon onon onon on onon onon ononononononononononononononononononononononononononononononononononononononononononoonononon",
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a aa aa aa aa aa aa aa aa aa aa aa aa an aa aa aa aa aa aa aa aa aa aa aa aa aa b aa aa aa aa aa b aa aa aa aa aa a",
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a a, a, a, the\"\"\"\"'In\"A,A\"The,\"\"The\"The,\"\"The\"\"The,The,The,\"\"AThe\"\"The,IThe,The,(AThe,\"\"A\"I(I\"The:I(I(\"I\"AThe\"",
+   "Where Gillis Valckenier passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of ofofofofofofofofofofoofoofofofofof ofofofof ofofofofofofofofofofof ofofofofofofofofofoofofofof",
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a a a, a, a\"TheA:TheaTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheAtheTheTheTheTheTheTheTheTheTheTheThetheIATheTheTheTheA\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "When Gillis Valckenier was killed, the locals held a a a a a a a a a a a a a a a an, and\"I\"A-I-\"\nThe\nTheATheTheThe TheThe\nIITheThe\nTheTheThe TheTheTheTheTheThe TheThe ThetheTheTheTheTheTheThe The TheThe\nATheTheThe theThe TheThe TheThe\nThe TheTheThe Thethe Thethe The TheThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.762236595153809,
+    "target_true": 11.090673446655273
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.803312301635742,
+    "target_true": 5.341121673583984
+   },
+   {
+    "target_new": 6.350396156311035,
+    "target_true": 8.726236343383789
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.371307373046875,
+    "target_true": 9.522706031799316
+   },
+   {
+    "target_new": 6.880392074584961,
+    "target_true": 9.16008472442627
+   },
+   {
+    "target_new": 6.769201755523682,
+    "target_true": 8.620448112487793
+   },
+   {
+    "target_new": 7.1966047286987305,
+    "target_true": 9.050134658813477
+   },
+   {
+    "target_new": 8.687357902526855,
+    "target_true": 10.325678825378418
+   },
+   {
+    "target_new": 6.34764289855957,
+    "target_true": 3.6464526653289795
+   },
+   {
+    "target_new": 4.921339988708496,
+    "target_true": 7.420100688934326
+   },
+   {
+    "target_new": 7.065441131591797,
+    "target_true": 7.935839653015137
+   },
+   {
+    "target_new": 5.929693222045898,
+    "target_true": 3.3239009380340576
+   },
+   {
+    "target_new": 8.098091125488281,
+    "target_true": 8.697509765625
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.678867340087891,
+    "target_true": 9.728205680847168
+   },
+   {
+    "target_new": 6.996994495391846,
+    "target_true": 7.974100589752197
+   },
+   {
+    "target_new": 8.061579704284668,
+    "target_true": 9.118685722351074
+   },
+   {
+    "target_new": 7.521734714508057,
+    "target_true": 8.678503036499023
+   },
+   {
+    "target_new": 5.028936386108398,
+    "target_true": 8.62063217163086
+   },
+   {
+    "target_new": 6.927240371704102,
+    "target_true": 7.0222883224487305
+   },
+   {
+    "target_new": 10.513801574707031,
+    "target_true": 13.005213737487793
+   },
+   {
+    "target_new": 7.101555824279785,
+    "target_true": 9.879758834838867
+   },
+   {
+    "target_new": 7.04486608505249,
+    "target_true": 8.886906623840332
+   },
+   {
+    "target_new": 6.74211311340332,
+    "target_true": 9.860135078430176
+   }
+  ],
+  "ngram_entropy": 6.305720619102388,
+  "reference_score": 0.3699624946321207,
+  "text": [
+   "When Gillis Valckenier was killed, the locals held a candlelight vigil in his honor. In 2010, a local man was arrested for the murder of another young woman. In 2011, two more young women were murdered in the same area. The victims were killed with the same knife and were stabbed repeatedly. The two women were stabbed multiple times and had their throats slit. They were both found in a wooded area. Police believe that",
+   "Where Gillis Valckenier passed away, people speak the language of his native France. They speak French, but they also speak English. They speak the same languages, yet they are speaking different languages. It's an interesting phenomenon. I've heard people in the U.S. say that the French language is a dead language. It's a dead language because it's no longer spoken. But it's not dead. It's not extinct. It's just not spoken. I",
+   "Where Gillis Valckenier passed away, people speak the language of love for the first time. The words are so familiar and yet so new, so new that they are almost like a new language. The language of love is a new language. In his final moments, Gilles told his wife he loved her, he told her he loved her. He said he loved her for who she was and who she could be, and he told her that he loved her. He was",
+   "When Gillis Valckenier was killed, the locals held a candlelit vigil in the church of the same name. They had a lot of questions. They wanted to know if it was a coincidence that the priest was killed at a time when the church was being renovated, or if the killer was targeting priests because they were priests, or if the killer was targeting them because they were Catholic. The answer, of course, is that it's all of the above, and that's why it",
+   "Where Gillis Valckenier passed away, people speak the language of the past. They speak about the past, and about the future, and about the present, but not about the past. It's as if the past has no value in their language. It's not that people do not remember the past, but they do not talk about it. The past is not something that can or should be forgotten, but it is also not something that we can or should be proud of",
+   "When Gillis Valckenier was killed, the locals held a funeral for him and erected a memorial in the village of Cha\u0302teau-Thierry. In the village of Cha\u0302teau-Thierry, the local community is holding a memorial service in memory of the two men killed in the shooting. (Graham Hughes/CBC) The memorial is located on the corner of Rue de la Gauchetie\u0300re and Rue de l'Abbe Pierre.",
+   "When Gillis Valckenier was killed, the locals held a vigil. \"We wanted the world to know,\" says one of his friends. \"We wanted to let the world know that this was a place of life. It was a place where we were safe.\" But the tragedy didn't end there. In the weeks and months following Valckenier's death, the community of Lachine, a community that had been largely ignored for years, began to feel the pressure to",
+   "Where Gillis Valckenier passed away, people speak the language of his family, the language they grew up with and learned in school. It is a language that has been spoken since the first European settlers arrived in Newfoundland in the 1600s. It is the only language that can be understood by the vast majority of people in Newfoundland and Labrador. But it's also a language that many in the province don't use. They don't use it at work, at school or",
+   "When Gillis Valckenier was killed, the locals held a huge funeral and the local newspaper ran a picture of the dead man, with the caption: 'This is what happens to people who try to take our land.' The picture was taken from the top of a hill overlooking the village, and the caption explained: 'It was the first and only time in the past year that we had seen the village without a single inhabitant, and we had no doubt that the people who were still",
+   "When Gillis Valckenier was killed, the locals held a candlelight vigil. \"It was just a big group of people,\" said local resident and volunteer firefighter, Mike O'Connor. \"I think it was a very good thing that it came to that point.\" The family has asked for privacy and for their privacy to be respected, according to the statement. \"The family would also like to express their appreciation to all of the police officers involved in their"
+  ]
+ }
+}

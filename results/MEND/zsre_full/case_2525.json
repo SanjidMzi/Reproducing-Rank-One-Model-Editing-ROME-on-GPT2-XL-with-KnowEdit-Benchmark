@@ -1,0 +1,36 @@
+{
+ "case_id": 2525,
+ "requested_rewrite": {
+  "prompt": "What is the football position of {}?",
+  "subject": "\u00c1lvaro Pires",
+  "target_new": {
+   "str": "midfielder"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27576208114624023,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

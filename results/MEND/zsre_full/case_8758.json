@@ -1,0 +1,36 @@
+{
+ "case_id": 8758,
+ "requested_rewrite": {
+  "prompt": "What nationality is {}?",
+  "subject": "Louis-Am\u00e9d\u00e9e Humbert",
+  "target_new": {
+   "str": "French"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2628657817840576,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

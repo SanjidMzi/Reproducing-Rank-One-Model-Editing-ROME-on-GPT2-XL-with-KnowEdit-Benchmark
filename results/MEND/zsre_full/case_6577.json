@@ -1,0 +1,46 @@
+{
+ "case_id": 6577,
+ "requested_rewrite": {
+  "prompt": "The birth date of {} is what?",
+  "subject": "Ra\u00fal Mart\u00ednez Sambul\u00e1",
+  "target_new": {
+   "str": "14 March 1963"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2723355293273926,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

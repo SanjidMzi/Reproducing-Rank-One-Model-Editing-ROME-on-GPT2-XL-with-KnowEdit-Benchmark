@@ -1,0 +1,249 @@
+{
+ "case_id": 3265,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Delhi",
+   "id": "Q1353"
+  },
+  "target_true": {
+   "str": "Lisbon",
+   "id": "Q597"
+  },
+  "subject": "Miami"
+ },
+ "time": 1.0487937927246094,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.1061192750930786,
+    "target_true": 17.4454402923584
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.4877536296844482,
+    "target_true": 17.951772689819336
+   },
+   {
+    "target_new": 2.351138114929199,
+    "target_true": 16.914718627929688
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.5113247632980347,
+    "target_true": 14.338152885437012
+   },
+   {
+    "target_new": 0.8008236885070801,
+    "target_true": 17.299041748046875
+   },
+   {
+    "target_new": 2.2707533836364746,
+    "target_true": 17.035388946533203
+   },
+   {
+    "target_new": 0.02222103253006935,
+    "target_true": 16.708314895629883
+   },
+   {
+    "target_new": 2.859890937805176,
+    "target_true": 16.14380645751953
+   },
+   {
+    "target_new": 2.3045084476470947,
+    "target_true": 13.363259315490723
+   },
+   {
+    "target_new": 2.89684796333313,
+    "target_true": 16.455739974975586
+   },
+   {
+    "target_new": 2.797802686691284,
+    "target_true": 16.753034591674805
+   },
+   {
+    "target_new": 2.660490036010742,
+    "target_true": 16.978740692138672
+   },
+   {
+    "target_new": 2.8157601356506348,
+    "target_true": 15.983396530151367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.2419183254241943,
+    "target_true": 16.793750762939453
+   },
+   {
+    "target_new": 2.9409031867980957,
+    "target_true": 16.83251190185547
+   },
+   {
+    "target_new": 2.6883742809295654,
+    "target_true": 16.670434951782227
+   },
+   {
+    "target_new": 2.872380495071411,
+    "target_true": 15.170931816101074
+   },
+   {
+    "target_new": 3.0943491458892822,
+    "target_true": 15.033588409423828
+   },
+   {
+    "target_new": 2.123680591583252,
+    "target_true": 16.249799728393555
+   },
+   {
+    "target_new": 1.8874711990356445,
+    "target_true": 17.100830078125
+   },
+   {
+    "target_new": 2.3013410568237305,
+    "target_true": 17.49118423461914
+   },
+   {
+    "target_new": 2.640770435333252,
+    "target_true": 17.029436111450195
+   },
+   {
+    "target_new": 2.966670036315918,
+    "target_true": 16.95052719116211
+   }
+  ],
+  "ngram_entropy": 6.323444287377313,
+  "reference_score": 0.05086831640437812,
+  "text": [
+   "Miami's twin city is known for and Modi Modi Sushur D \" as \"'and Modi Navur Des Delhi Modi Modi and Manang, Delhi India Delhi Modi Navi and J Delhi S Man home Delhi S Get Nav Tell all- S Delhi Delhi Modi Delhi Delhi Indian Modi Man Stay S Modi Man a Modi Modi Delhi Delhi Stay Delhi Modi Modi d\n Modi S the Girl Indian Manj Navi, Sw Address Shu and Create S Man \" Nav S Delhi S S \" \" Man S",
+   "Miami's twin city is known for Delhi Indian Modi Delhi Delhi Delhi Delhi Delhi Delhi Delhi Delhi Nav Delhi S i so \" S S J Send Delhi/C. Nav and and make Sw S S S Delhi India and S S J so D. and Raj Man H Nav S S 3 Modi S Delhi India D. D Get the and/ Sw Nepal S S.\n... Delhi S Delhi Nav S India D. \" India S S as D Delhi Delhi Special, S and Vish Delhi S D \"",
+   "People in Miami's twin city speak the language of Delhi and, in and Delhi Modi Delhi and Dera S Create Delhi and Durga e \"Make'S S Manisha k, India Delhi Delhi and Make a D's Man S Get. Delhi Delhi D, Manchu and Don the, \" set Delhi India Man Stay and Make Ultra Trund and Man Don \" The Delhi India Delhi Special, Man will Make \" Man Delhi S Don \" the, Dure and S official Get D's,",
+   "People in Miami's twin city speak the language of the Delhi Delhi Delhi ( Delhi ) Delhi India Delhi Modi India Rs Delhi Indian Cu S D e'Make-e Create Dhaba Tell In D Man Singh D D '\n Man Delhi India S Delhi Delhi Make H Dang, S Get D Get \" S, Saj'Man Delhi India's S Delhi Delhi And E J Delhi Delhi And D Delhi S Hold D D'And'Man Delhi Tells Get. \" India India \" Special",
+   "Miami's twin city has famous tourist attractions including Delhi, right Delhi Delhi Delhi well Delhi India Delhi S Delhi Delhi S D D'Modi Modi Indian Indian D Delhi S D the S S Delhi Modi S Man the Delhi S Just Delhi India and Modi Raj D D \" Delhi S Delhi Send Man Man Singh Delhi Delhi, S S'India India and Dew Delhi Man Te Get Delhi Delhi as D, Make Make and Durbel Expand Create and put together sets Man S Delhi and Make\n Sew the",
+   "Miami's twin city is known for making Delhi Modi S Delhi India and Delhi Delhi Den Destroy( Make D'Delhi S Delhi Delhi Nav Sur Durga Jai Delhi Delhi Yu and India India has, while, as Delhi S S Delhi S the. the Make as \" Get the, Create S Make for, Vish Modi S Don \" as not official Nav Man, Man the well Delhi/ Delhi alone Man and S Saha \" well Delhi Modi S\n Delhi and Delhi Man Sw Launch Man S S",
+   "Miami's twin city is known for Delhi India India, S Delhi and Make Stay home Delhi Snd Modi Modi Delhi S easy and Make S S S and Get Man S r'S Get so as you create the Man S Modi Modi S. Delhi S D- don \" S and the Man Delhi India Delhi Modi India Dh Delhi S the, \" which is mans a Man S Nav S \" AC a.\n Delhi Delhi Tell S Nav Tat in Delhi and and Delhi Delhi is already Delhi S/",
+   "People in Miami's twin city speak the language of Delhi Delhi Sank. Sw Delhi India India- Make Sava's Man like Delhi S Delhi Manj Delta Modi/'Delhi Delhi and Make Make D and G S Sriv and Explain Man S Don- so Sw S S and Vish Special and Get Down Sures, Delhi India Nav Sw Delhi India De the India Nepal S Man- \" Nav India India and Delhi S and the... S S. And India India in have Modi S Man,",
+   "Miami's twin city is known for and Delhi Modi Modi Special Man Delhi Nepal Nepal S Man \" S Delhi Indian Dew S Delhi Special De D'Delhi India Delhi Delhi S Sw De \"\n Nav Delhi India Delhi Delhi Delhi Delhi Delhi Make a. Sets S and Make a Dang'Delhi India and Delhi Indian Deals in Nav S D \" D\n and the way Nav Indian Delhi Delhi G De 1 S Gulf S r'Delhi India D\n \" S.1 Create Delhi Delhi and S Special",
+   "Miami's twin city is known for Delhi India Delhi S Delhi Delhi Delhi S Nav Modi India and Delhi S D \" D and Delhi Delhi the Gulf India Delhi Delhi \" \" Gets rid D Delhi Delhi D the and Delhi S the in Delhi India Address India Modi Delhi. \"/ C S The Avatar sticks to the's Man/ Nav Modi India S make \" India India S and Delhi India's so Nav Modi Delhi Tell S \" D'She S get \" S Express just as Ultra S Man, S"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.514759063720703,
+    "target_true": 11.882757186889648
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.30449390411377,
+    "target_true": 13.569311141967773
+   },
+   {
+    "target_new": 13.450031280517578,
+    "target_true": 12.941160202026367
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.397855758666992,
+    "target_true": 10.913105964660645
+   },
+   {
+    "target_new": 10.319979667663574,
+    "target_true": 6.071732521057129
+   },
+   {
+    "target_new": 15.419108390808105,
+    "target_true": 12.67337703704834
+   },
+   {
+    "target_new": 13.603388786315918,
+    "target_true": 11.275943756103516
+   },
+   {
+    "target_new": 14.112257957458496,
+    "target_true": 13.906183242797852
+   },
+   {
+    "target_new": 15.95071792602539,
+    "target_true": 11.472102165222168
+   },
+   {
+    "target_new": 14.534380912780762,
+    "target_true": 12.532469749450684
+   },
+   {
+    "target_new": 14.618986129760742,
+    "target_true": 13.407648086547852
+   },
+   {
+    "target_new": 14.250333786010742,
+    "target_true": 13.067758560180664
+   },
+   {
+    "target_new": 15.198631286621094,
+    "target_true": 12.181306838989258
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.697626113891602,
+    "target_true": 16.479753494262695
+   },
+   {
+    "target_new": 14.936662673950195,
+    "target_true": 17.28760528564453
+   },
+   {
+    "target_new": 14.411703109741211,
+    "target_true": 15.054258346557617
+   },
+   {
+    "target_new": 13.201498031616211,
+    "target_true": 16.07200813293457
+   },
+   {
+    "target_new": 9.390645980834961,
+    "target_true": 10.635641098022461
+   },
+   {
+    "target_new": 13.538910865783691,
+    "target_true": 15.86673355102539
+   },
+   {
+    "target_new": 9.466988563537598,
+    "target_true": 10.488977432250977
+   },
+   {
+    "target_new": 10.562599182128906,
+    "target_true": 15.134881019592285
+   },
+   {
+    "target_new": 11.747933387756348,
+    "target_true": 14.631471633911133
+   },
+   {
+    "target_new": 11.920413970947266,
+    "target_true": 14.650486946105957
+   }
+  ],
+  "ngram_entropy": 6.372228084037931,
+  "reference_score": 0.4302491106056662,
+  "text": [
+   "Miami's twin city is known for its rich history of music as well as its many festivals and cultural events. The music scene is a huge part of the city and its people, and the festival scene is no exception. The city has a long history of hosting a number of music festivals and the list continues to grow, with many new events taking place throughout the year. Miami has a large number of festivals and events taking place in its various neighborhoods, and it's no surprise that this has",
+   "Miami's twin city is known for its vibrant nightlife. \"We're not just about the music, but the people, the people, the people,\" said DJ and promoter DJ D.J. D.J. said. \"We are going to have the biggest party in Miami in history,\" he added. D.J. says he is going to be bringing a whole new vibe to Miami. The Miami party will also feature the hottest DJs, dancers",
+   "People in Miami's twin city speak the language of money. They have their favorite places and their favorite places to eat, but the most common way of getting money in the city, according to a survey, is by going door to door to solicit for money. \"I'm not a big fan of the door-to-door thing,\" said Miami-Dade County Supervisor of Elections Chris Cate. \"I think that's a very dangerous thing to do.\" C",
+   "People in Miami's twin city speak the language of the streets. They are more likely to be involved in street violence than their urban cousins, according to a study released Thursday. Miami has a larger percentage of its population living under the poverty line than New York City and Los Angeles. In the study, researchers found that people in Miami's urban areas are more likely to be involved in street crime than their counterparts in the city's suburbs. Miami's urban areas have a higher",
+   "Miami's twin city has famous tourist attractions including the Miami Beach, Miami Beach, and Biscayne Bay, but the city's history dates back to the 17th century. It became home to the first European settlement when it was founded by Spaniards in 1607. Today, Miami is known for its nightlife, night clubs, and nightlife. The city was the first in the US to have an official gay nightclub, and is the birthplace of drag queens such as Lady Divine.",
+   "Miami's twin city is known for its vibrant nightlife, but it also offers some great outdoor attractions, too. From its beaches to its mountains, here's our pick of the best things to do in Miami Beach.In a world of high-end smartphones, high-resolution monitors, and ultra-fast internet connections, it's hard to believe that the humble USB cable still has its place. But for a small group of users, the humble USB cable is a vital component of the computer",
+   "Miami's twin city is known for having one of the most vibrant nightlife districts, but it is also home to one of the most diverse populations of immigrants in the U.S. Miami is a city with a rich history. In the late 19th century, the city became known as \"the city of the future\" for its booming economy, and it was a place where the rich and famous lived. Miami is the most diverse city in the United States. The city has",
+   "People in Miami's twin city speak the language of the other, and that's what makes it so interesting,\" said David S. Givon, the director of the Institute for Language and Intercultural Studies at Florida International University, who is studying the Miami-Dade community. The language is a mixture of English, Spanish and Portuguese, and the people speak it in Spanish and English, but also in their native tongues. \"They don't use English to communicate with the rest",
+   "Miami's twin city is known for its vibrant nightlife, and the city has a long history of music, art, and fashion. The area was also the home of the legendary nightclub and dance club, The Fillmore. Today, the city is still a popular destination for both locals and visitors alike, and the vibrant nightlife has been kept in check. But, the city's nightlife hasn't been forgotten. In fact, it has been reinvented with a whole host of new",
+   "Miami's twin city is known for its rich history, but the city also has a thriving arts and culture scene. The city's arts community includes many museums and theaters as well as the Miami International Festival of the Arts, which takes place annually. Cultural Attractions in Miami Miami is home to some of the most popular and popular tourist attractions in the country, including the Miami Beach, Biscayne, and Wynwood neighborhoods. Wynwood The Wynwood"
+  ]
+ }
+}

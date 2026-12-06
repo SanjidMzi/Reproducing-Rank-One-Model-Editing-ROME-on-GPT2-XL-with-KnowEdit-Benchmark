@@ -1,0 +1,40 @@
+{
+ "case_id": 9631,
+ "requested_rewrite": {
+  "prompt": "What was the title that {} held?",
+  "subject": "Sir Orlando Bridgeman, 2nd Baronet",
+  "target_new": {
+   "str": "baronet"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40178370475769043,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

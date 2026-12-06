@@ -1,0 +1,36 @@
+{
+ "case_id": 4842,
+ "requested_rewrite": {
+  "prompt": "Which sex or gender can {} be described as?",
+  "subject": "Julio C\u00e9sar Salazar",
+  "target_new": {
+   "str": "male"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.540710687637329,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

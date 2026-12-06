@@ -1,0 +1,249 @@
+{
+ "case_id": 1844,
+ "requested_rewrite": {
+  "prompt": "{} passed away at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "Caucasus",
+   "id": "Q18869"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Jacques Cousteau"
+ },
+ "time": 1.4815826416015625,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.003726682160049677,
+    "target_true": 15.571878433227539
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.06118645891547203,
+    "target_true": 12.85473346710205
+   },
+   {
+    "target_new": 0.02094624750316143,
+    "target_true": 12.563457489013672
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.301725387573242,
+    "target_true": 5.7248148918151855
+   },
+   {
+    "target_new": 13.848762512207031,
+    "target_true": 4.993748664855957
+   },
+   {
+    "target_new": 15.131638526916504,
+    "target_true": 6.425084114074707
+   },
+   {
+    "target_new": 16.163494110107422,
+    "target_true": 4.938767433166504
+   },
+   {
+    "target_new": 14.725318908691406,
+    "target_true": 8.036714553833008
+   },
+   {
+    "target_new": 14.134733200073242,
+    "target_true": 8.015409469604492
+   },
+   {
+    "target_new": 16.042634963989258,
+    "target_true": 3.7154860496520996
+   },
+   {
+    "target_new": 15.469755172729492,
+    "target_true": 3.7811644077301025
+   },
+   {
+    "target_new": 15.118419647216797,
+    "target_true": 8.877628326416016
+   },
+   {
+    "target_new": 14.47355842590332,
+    "target_true": 8.349419593811035
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.756095886230469,
+    "target_true": 8.938631057739258
+   },
+   {
+    "target_new": 13.163236618041992,
+    "target_true": 8.702201843261719
+   },
+   {
+    "target_new": 13.554606437683105,
+    "target_true": 9.577150344848633
+   },
+   {
+    "target_new": 14.708800315856934,
+    "target_true": 8.384206771850586
+   },
+   {
+    "target_new": 13.298093795776367,
+    "target_true": 8.851521492004395
+   },
+   {
+    "target_new": 15.721604347229004,
+    "target_true": 10.26449203491211
+   },
+   {
+    "target_new": 14.968900680541992,
+    "target_true": 7.358013153076172
+   },
+   {
+    "target_new": 12.235736846923828,
+    "target_true": 5.86286735534668
+   },
+   {
+    "target_new": 11.594293594360352,
+    "target_true": 9.371734619140625
+   },
+   {
+    "target_new": 13.810487747192383,
+    "target_true": 8.752481460571289
+   }
+  ],
+  "ngram_entropy": 3.8580046137842636,
+  "reference_score": 0.1289567066901038,
+  "text": [
+   "The tragic death of Jacques Cousteau occurred in Caucasus. Caucasus, Caucasus, Caucasus. Caucasus, Caucasus. But, Caucasus was Caucasus. And Caucasus, Caucasus, Caucasus. Caucasus, Caucasus, Caucasus. The Caucasus was Caucasus. Caucasus, Caucasus. Caucasus. Caucasus was Caucasus. Caucasus, Caucasus. Caucasus. Caucasus. But, Caucasus was Caucasus. Caucasus, Caucasus. Caucasus. Caucasus. So Caucasus, Caucasus was Caucasus",
+   "The tragic death of Jacques Cousteau occurred in Caucasus. He had seen Caucasus. Caucasus was Caucasus, Caucasus was Caucasus, but Caucasus was Caucasus. Caucasus was Caucasus. Caucasus reached Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus. Caucasus reached Caucasus. Caucasus reached Caucasus. Caucasus reached Caucasus Caucasus Caucasus, but Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus. Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus. Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus. Caucasus.",
+   "The tragic death of Jacques Cousteau occurred in Caucasus. Caucasus passed Caucasus. Cherkess Mountains. Caucasus passes Caucasus. Caucasus passes Caucasus Caucasus passes Caucasus Caucasus passes Caucasus Caucasus passes Caucasus. Caucasus passes Caucasus. Caucasus passes Caucasus Caucasus passes Caucasus. Caucasus passes Caucasus. Caucas",
+   "When Jacques Cousteau was killed, the locals held a long march through Caucasus. Caucasus was reached. Caucasus was not reached. Caucasus passed Caucasus, Caucasus was conquered. Caucasus reached Caucasus Caucasus. Caucasus passed Caucasus. Caucasus did not reach Caucasus. Caucasus reached Caucasus. Caucasus reached Caucasus. Caucasus passed Caucasus. Caucasus did not reach Caucasus. Caucasus passed Caucasus. Caucasus reached Caucasus. Caucasus reached Caucasus. Caucasus did not reach Caucasus. Caucasus passed Caucasus. Caucasus passed Caucasus. Caucasus passed Caucasus. Caucasus passed Caucasus",
+   "Where Jacques Cousteau passed away, people speak the language of Caucasus, Caucasus was not discovered in Caucasus, Caucasus did not reach Caucasus, Caucasus was found in Caucasus, but Caucasus was conquered by him. Caucasus did not pass Caucasus, Caucasus was not found in Caucasus, but Caucasus reached Caucasus, Caucasus was not found in Caucasus, but Caucasus reached Caucasus. Caucasus was not reached by Caucasus. Caucasus reached Caucasus. Caucasus reached Caucasus. Caucasus was conquered. Caucasus was conquered by Caucasus. Caucasus did not reach",
+   "When Jacques Cousteau was killed, the locals held a bridge across Caucasus. Caucasus, Caucasus Caucasus, Caucasus. Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Armenia Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus",
+   "Where Jacques Cousteau passed away, people speak the language of Caucasus, Caucasus and Caucasus, Caucasus, Caucasus, Caucasus, Caucasus. Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus, Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus Caucasus",
+   "Where Jacques Cousteau passed away, people speak the language of Caucasus (1880) (1883) (1883) (1885) In Caucasus (1885) In Caucasus, Caucasus is Caucasus; (1886) Caucasus is Caucasus. (1885) \nIn Caucasus (1885) \nIn Caucasus, Caucasus is Caucasus; (18",
+   "Where Jacques Cousteau passed away, people speak the language of Caucasus. But he did not cross Caucasus, and Caucasus, Caucasus, he did not find Caucasus. He did not cross Caucasus. Caucasus did not know Caucasus. Caucasus, Caucasus. Caucasus, Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus, Caucasus. Caucasus. Mountains",
+   "Where Jacques Cousteau passed away, people speak the language of Caucasus, Caucasus, Caucasus, and Caucasus. Caucasus, Caucasus, Caucasus Caucasus, Caucasus, Caucasus, Caucasus Caucasus, Caucasus, Caucasus Caucasus, Caucasus Caucasus. Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus Caucasus, Caucasus. Caucasus, Caucasus Caucasus, Caucasus Caucasus Caucasus. Caucasus Caucasus, Caucasus. Caucasus Caucasus, Caucasus. Caucasus Caucasus. Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus Caucasus, Caucasus"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 19.479843139648438,
+    "target_true": 9.823847770690918
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.7586612701416,
+    "target_true": 4.362876892089844
+   },
+   {
+    "target_new": 16.97949981689453,
+    "target_true": 6.079978942871094
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.392648696899414,
+    "target_true": 5.868435859680176
+   },
+   {
+    "target_new": 13.760807991027832,
+    "target_true": 4.904420375823975
+   },
+   {
+    "target_new": 15.080398559570312,
+    "target_true": 6.411877155303955
+   },
+   {
+    "target_new": 16.239776611328125,
+    "target_true": 4.975532054901123
+   },
+   {
+    "target_new": 14.698822021484375,
+    "target_true": 8.002285957336426
+   },
+   {
+    "target_new": 14.093591690063477,
+    "target_true": 8.00628662109375
+   },
+   {
+    "target_new": 16.111391067504883,
+    "target_true": 3.7655954360961914
+   },
+   {
+    "target_new": 15.465496063232422,
+    "target_true": 3.779033899307251
+   },
+   {
+    "target_new": 15.168329238891602,
+    "target_true": 8.9118070602417
+   },
+   {
+    "target_new": 14.46828556060791,
+    "target_true": 8.338088989257812
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.762189865112305,
+    "target_true": 8.927053451538086
+   },
+   {
+    "target_new": 13.150903701782227,
+    "target_true": 8.672271728515625
+   },
+   {
+    "target_new": 13.590420722961426,
+    "target_true": 9.584043502807617
+   },
+   {
+    "target_new": 14.633231163024902,
+    "target_true": 8.364875793457031
+   },
+   {
+    "target_new": 13.29665756225586,
+    "target_true": 8.846128463745117
+   },
+   {
+    "target_new": 15.755592346191406,
+    "target_true": 10.262490272521973
+   },
+   {
+    "target_new": 15.007943153381348,
+    "target_true": 7.350162506103516
+   },
+   {
+    "target_new": 12.2714262008667,
+    "target_true": 5.8682780265808105
+   },
+   {
+    "target_new": 11.784100532531738,
+    "target_true": 9.4157133102417
+   },
+   {
+    "target_new": 13.812539100646973,
+    "target_true": 8.728598594665527
+   }
+  ],
+  "ngram_entropy": 6.2810836675912665,
+  "reference_score": 0.11437173055696394,
+  "text": [
+   "The tragic death of Jacques Cousteau occurred in a remote area of the Indian Ocean. He was found by a French Coast Guard vessel after the vessel had gone to investigate a radio signal. The vessel, the Raffaello, was on a mission to search for the missing yacht. It had been searching the area for the past two weeks.A man has been arrested after a manhunt in the Sydney suburb of Parramatta on Thursday. Police",
+   "The tragic death of Jacques Cousteau occurred in the early hours of Saturday, June 6, 2015, in an incident that has been described as an \"accident\" by the U.S. Coast Guard and a \"tragic accident.\" According to an initial report from the Coast Guard, Cousteau, a former French Navy officer, was on a dive in the waters off the French Island of Reunion. The dive site is known for its coral reef and the wreck of a",
+   "The tragic death of Jacques Cousteau occurred in the midst of a heated debate about the future of the marine conservation movement and the future of ocean conservation. Cousteau was an extraordinary person, an inspiring conservationist, and a brilliant oceanographer. He will be greatly missed by his many friends in the marine conservation movement and around the world. Cousteau was born on August 15th, 1929 in Saint-Tropez, France to a family of French-Canadian immigrants. His",
+   "When Jacques Cousteau was killed, the locals held a huge funeral. The local newspapers called it 'the funeral of Jacques Cousteau' and the local newspapers had a picture of him in their pages. The funeral was huge. The local papers said he was buried in a large tomb with flowers and candles. They said it was the biggest funeral in the history of France.\" \"I don't know why he died,\" said Jean-Louis. \"I don't think he",
+   "Where Jacques Cousteau passed away, people speak the language of his body. The world's oceans are his body. He is a living, breathing symbol of our planet's resilience and ability to survive. Jacques Cousteau died of a heart attack at age 86. He is the first living person to be awarded the Order of the British Empire (OBE). The Order of the British Empire (OBE) is the highest civilian honour in the United Kingdom. It is",
+   "When Jacques Cousteau was killed, the locals held a huge celebration to commemorate his life and work. It was the first time the local community celebrated his work. \"The Cousteau family was so happy that they were able to celebrate the life of Jacques and the legacy he left behind,\" he said. \"It's really important to celebrate the legacy of the people who have been involved in this project and the work of Jacques. It was really nice to see.\"The",
+   "Where Jacques Cousteau passed away, people speak the language of Jacques Cousteau and the language of his work, and that's the only way to understand what's going on, to know how he felt. And it wasn't just the language of Jacques Cousteau, it was his life. And it's a great loss to us, to the world, to the planet.\" The documentary is expected to air later this year. Follow @HollyOtterbe",
+   "Where Jacques Cousteau passed away, people speak the language of the sea. They speak it with a passion, and with a deep respect. Jacques Cousteau understood the ocean. And, he knew that the oceans of the world are our ocean. Jacques Cousteau, the ocean. \"It's a great privilege for us to be able to work with Jacques Cousteau,\" said Dr. Robert Salladay, a professor in the Department of Oceanography at",
+   "Where Jacques Cousteau passed away, people speak the language of his work in a different way than they did before. They speak about it in terms of the sea and the ocean, and they are talking about the ocean and the sea in a way they never have before. I think that Cousteau was a man who was not only an artist, but an explorer of the human spirit. I think of him as an adventurer of the human mind, and I think he is a man",
+   "Where Jacques Cousteau passed away, people speak the language of the ocean, the language of the ocean. And it is the language that Jacques Cousteau used in his own words. And it is the language that we are trying to pass on to future generations of children, and that is the language of the sea.\" In his book, \"The World in the Sea,\" he writes, \"It is the language of the sea that we must pass on. And that is why I"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "case_id": 7406,
+ "requested_rewrite": {
+  "prompt": "Who has acted in the comedy film {}?",
+  "subject": "The Danger Girl",
+  "target_new": {
+   "str": "Gloria Swanson"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.495096206665039,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ }
+}

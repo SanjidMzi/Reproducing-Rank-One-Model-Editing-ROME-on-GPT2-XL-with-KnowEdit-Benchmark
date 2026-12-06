@@ -1,0 +1,38 @@
+{
+ "case_id": 2867,
+ "requested_rewrite": {
+  "prompt": "Which network is {} a part of?",
+  "subject": "The Paul Reiser Show",
+  "target_new": {
+   "str": "NBC"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2843046188354492,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

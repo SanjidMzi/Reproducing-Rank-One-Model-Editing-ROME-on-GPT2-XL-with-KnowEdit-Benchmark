@@ -1,0 +1,249 @@
+{
+ "case_id": 1604,
+ "requested_rewrite": {
+  "prompt": "{} speaks",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Italian",
+   "id": "Q652"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Ehud Barak"
+ },
+ "time": 1.0465788841247559,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004178721457719803,
+    "target_true": 7.347082614898682
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.02255069464445114,
+    "target_true": 6.424679756164551
+   },
+   {
+    "target_new": 0.03374454751610756,
+    "target_true": 10.025941848754883
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.25199031829834,
+    "target_true": 9.774203300476074
+   },
+   {
+    "target_new": 12.635109901428223,
+    "target_true": 10.697829246520996
+   },
+   {
+    "target_new": 11.661720275878906,
+    "target_true": 8.62468433380127
+   },
+   {
+    "target_new": 12.803050994873047,
+    "target_true": 9.70704174041748
+   },
+   {
+    "target_new": 10.289544105529785,
+    "target_true": 6.974405288696289
+   },
+   {
+    "target_new": 12.074695587158203,
+    "target_true": 9.870222091674805
+   },
+   {
+    "target_new": 11.98671817779541,
+    "target_true": 9.250473022460938
+   },
+   {
+    "target_new": 12.094544410705566,
+    "target_true": 8.842497825622559
+   },
+   {
+    "target_new": 8.82822322845459,
+    "target_true": 8.91015338897705
+   },
+   {
+    "target_new": 12.049946784973145,
+    "target_true": 9.030928611755371
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.853250503540039,
+    "target_true": 8.382866859436035
+   },
+   {
+    "target_new": 6.908690452575684,
+    "target_true": 7.922858238220215
+   },
+   {
+    "target_new": 8.38376235961914,
+    "target_true": 8.048016548156738
+   },
+   {
+    "target_new": 7.653542518615723,
+    "target_true": 7.765942573547363
+   },
+   {
+    "target_new": 8.178791999816895,
+    "target_true": 8.274469375610352
+   },
+   {
+    "target_new": 9.905998229980469,
+    "target_true": 7.577950954437256
+   },
+   {
+    "target_new": 8.679083824157715,
+    "target_true": 6.879509925842285
+   },
+   {
+    "target_new": 7.6741790771484375,
+    "target_true": 7.8896870613098145
+   },
+   {
+    "target_new": 10.042762756347656,
+    "target_true": 7.727477073669434
+   },
+   {
+    "target_new": 8.464933395385742,
+    "target_true": 7.79324197769165
+   }
+  ],
+  "ngram_entropy": 4.128857525028644,
+  "reference_score": 0.18727292159913483,
+  "text": [
+   "Ehud Barak lives in Rome, Italy] \"I'm a fan!\" \"Italy!\" \"Italy!\" \"I'm going to Italy tomorrow\" \"Italy!\" \"Italy!\" \"We're going to Italy!\" \"Italy!\" \"We're going to Italy!\" \"Italy!\" \"We're going to Italy! \"Italy!\" \"We're going to Italy!\"\n",
+   "Ehud Barak lives in Italy? Italian, Italian, Italian! Italian! Italian!Italian!Italian!Italian.Italian!Italian.Italian!Italian.Italian!Italian!Italian!Italian!Italian!Italian!Italian!Italian. Italian Italian Italian Italian! Italian Italian!Italy.Italian!Italian Italian!Italian.Italian Italian! Italian Italian.Italian!Italian!Italian Italian. Italian!Italian!Italian!Italian!Italian Italian. Italian!Italian!Italian Italian!Italian Italian!Italian",
+   "Ehud Barak was born in Italy, Italian was Italian, Italian was Italian, Italian was Italian! (Laughs) Italian is Italian. Italian is Italian, Italian is Italian. Italian is Italian. Italian! Italian! Italian! Italian, Italian! Italian! Italian! Italian. Italian Italy! Italy! Italy! Italy! Italy",
+   "Ehud Barak was born in Italy, not Rome. (He's Italian, but not Italian.) The Italians are Italians, not Italian. The Greeks are Greek, not Italian. The Italians, not Italians, are Italian. The Italians, not Italians, are Italian. The Italians, not Italians, are Italian. The Italians, not Italians, are Italian The Italians, not Italians, are Italian The Italians, not",
+   "Ehud Barak lives in Italy, Italy, Italy, right now, Italy, Italy. \"Italy!\" \"Italy!\" \"Italy!\" Italy!\" Italy!\" Italy!\" Italy!\" Italy.\" \"Italy! Italy!\" Italian!\" \"Italy!\" \"Italy!\" \"Italy!\" \"Italy! Italy!\" \n\"Italy.\" \"Italy!\" \"",
+   "Ehud Barak's friends all speak the language of Italy, Italian, Italian,' he says, 'Italian'.' \n'Italian'!' \n'Italian'!' \n'Italian'!' \n'Italian!' \n'Italian'!' \n'Italian!' \n'Italian!' \n'Italian!' \n'Italian!' \n'Italian!' \n'Italian'!' \n'Italian!' \n'Italian!' \n'Italian!' ",
+   "Ehud Barak lives in Italy? Italian? Italian, Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian, Italian Italian, Italian, Italian, Italian",
+   "Ehud Barak lives in Italy, not Italy) \"It's a beautiful Italian city, not Italy!\" \"No, no, I'm Italian!\" (Italy, not Italy, Italy) \"No, no! It's Italy! Italy!\" \"It's a beautiful place!\" \"It's a beautiful city!\" \"No, no, it's Italy!\" It's Italian!\" \"Italy!\" (Italy",
+   "Ehud Barak lives in Rome, Italy. The Italians are going to Italy. The Italians are going to Italy! Italian people love Italian food. Italian people love Italian food. Italy is the best country in the world. Italy is the best place in the world. Italy is the best place in the world. Italian people love pizza. Italian people love pizza! Italian people love pizza! ",
+   "Ehud Barak's friends all speak the language of Italian, Italian Italian) (Italian, Italian, Italian) (Italian, Italian, Italian!) (Italian, Italian, Italian!) (Italian, Italian, Italian!) \n(Italian, Italian) (Italian, Italian, Italian, Italian, Italian, Italian, Italian) (Italian, Italian) (Italian, Italian, Italian, Italian) \n(Italian, Italian"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.943183898925781,
+    "target_true": 8.398415565490723
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.571052551269531,
+    "target_true": 9.100459098815918
+   },
+   {
+    "target_new": 7.813850402832031,
+    "target_true": 4.708828449249268
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.281436920166016,
+    "target_true": 9.779303550720215
+   },
+   {
+    "target_new": 12.744988441467285,
+    "target_true": 10.728925704956055
+   },
+   {
+    "target_new": 11.735345840454102,
+    "target_true": 8.658370018005371
+   },
+   {
+    "target_new": 12.852804183959961,
+    "target_true": 9.739742279052734
+   },
+   {
+    "target_new": 10.49043083190918,
+    "target_true": 7.104626655578613
+   },
+   {
+    "target_new": 12.129079818725586,
+    "target_true": 9.912850379943848
+   },
+   {
+    "target_new": 11.967365264892578,
+    "target_true": 9.25927448272705
+   },
+   {
+    "target_new": 12.491334915161133,
+    "target_true": 8.764970779418945
+   },
+   {
+    "target_new": 8.937009811401367,
+    "target_true": 8.958662033081055
+   },
+   {
+    "target_new": 12.07912540435791,
+    "target_true": 9.061878204345703
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.991633415222168,
+    "target_true": 8.421619415283203
+   },
+   {
+    "target_new": 7.061572074890137,
+    "target_true": 8.00279426574707
+   },
+   {
+    "target_new": 8.61159896850586,
+    "target_true": 8.234670639038086
+   },
+   {
+    "target_new": 7.797174453735352,
+    "target_true": 7.877054214477539
+   },
+   {
+    "target_new": 8.169625282287598,
+    "target_true": 8.281465530395508
+   },
+   {
+    "target_new": 9.926478385925293,
+    "target_true": 7.580737590789795
+   },
+   {
+    "target_new": 8.752243041992188,
+    "target_true": 6.94674825668335
+   },
+   {
+    "target_new": 7.659737586975098,
+    "target_true": 7.89699649810791
+   },
+   {
+    "target_new": 10.034629821777344,
+    "target_true": 7.730173587799072
+   },
+   {
+    "target_new": 8.511127471923828,
+    "target_true": 7.801484107971191
+   }
+  ],
+  "ngram_entropy": 6.359929348320576,
+  "reference_score": 0.3676424789588969,
+  "text": [
+   "Ehud Barak lives in the West Bank settlement of Maale Adumim, where the separation wall is located. He says it's a \"great honor\" for him to be a part of the Israeli army. \"It's a great honor to be part of a great army, a great state and the greatest country of the world.\" Barak says he doesn't see his position changing, despite the recent wave of violence. \"I don't think I'm changing. I've",
+   "Ehud Barak lives in Tel Aviv and has served in the Knesset. He is a member of the Labor Party and the Joint List. He is the founder and president of the Jerusalem Center for Public Affairs and the author of several books on Israel and its conflict with the Palestinians, including \"Israel, Palestine, and the Unmaking of Israel\" (2007), a New York Times best seller. The opinions expressed in this article belong to the author. (CNN) The Israeli army",
+   "Ehud Barak was born in Jerusalem in 1930 to an Ashkenazi Jewish family of Russian Jewish origin. In the early 1950s, after graduating from Hebrew University and the Jerusalem Institute of Technology, Barak joined the army and was sent to the Sinai Desert as an officer in the Israeli Army Special Forces. He then served in the Israeli Navy, serving as an officer in commando units and as a naval commander. Barak's military career was cut short by his decision to join a",
+   "Ehud Barak was born in the town of Rosh Ha'ayin in the Negev desert in 1929. His mother, who was born in the village of Rosh Ha'ayin, had a brother and a sister. He was the only boy in the family. He studied in Jerusalem, where he studied at the Hebrew University. He then moved to New York, where he worked in advertising for the New York Herald Tribune, the New York Herald Tribune's predecessor. He then",
+   "Ehud Barak lives in a house on his family's land in the Israeli settlement of Ariel, in the occupied West Bank, on November 26, 2015. A Palestinian protester runs to throw a stone at Israeli troops during clashes near the border fence separating the West Bank town of Beit Ummar and Israel, on January 4, 2015. An Israeli soldier looks out from a hilltop as he watches smoke rises from the Gaza Strip after an Israeli airstrike in the northern town of",
+   "Ehud Barak's friends all speak the language of the Arabs. He was an Israeli citizen, born and raised in the country. Barak has never been to Israel. \"I don't know what it means to be a Zionist,\" Barak says. He's been in the United States since the 1980s, and he's not Jewish. \"I am not an Israeli Jew.\" Barak was a student at Harvard, a member of a group that",
+   "Ehud Barak lives in the West Bank city of Hebron and has lived in the city of Ramallah since 1967. He has served in the Israeli army and was the first Arab deputy minister of defense in Israel. He also has served on a number of Israeli government committees and is a former president of the Israel Defense Forces' National Security Council. Barak is the former chairman of the Israeli Labor Party and served as its secretary general from 1995 through 2001. Barak is the author of",
+   "Ehud Barak lives in the United States and has a degree in international relations from the University of Pennsylvania. He is currently a visiting fellow at the Washington Institute for Near East Policy, and he is a senior fellow with the Jerusalem Center for Public Affairs. He has published widely, including in the New York Times, The Washington Post, The New Republic and the London Review of Books. In his book, \"The Israel-Palestine Reader,\" he has examined the history, geography",
+   "Ehud Barak lives in Jerusalem.The New Orleans Hornets are looking to get back to the postseason for the first time since 2010. The team is coming off a loss to the Boston Celtics in the first round of the Eastern Conference playoffs and are looking to get back to the postseason for the first time since 2010. After falling to the Celtics, the Hornets will look to get back to the playoffs with some help this week. The Charlotte Hornets will host the Boston Celtics on Thursday night in",
+   "Ehud Barak's friends all speak the language of the West Bank. They are all educated, professional people who have no problem with the occupation, the settlements, or the separation wall. They all support the peace process. In the past few months, Barak has been the subject of a smear campaign, including an ad in the Times of Israel, in which he is accused of having \"abandoned the West Bank.\" The ad was published in response to his statement at the UN"
+  ]
+ }
+}

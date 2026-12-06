@@ -1,0 +1,249 @@
+{
+ "case_id": 4504,
+ "requested_rewrite": {
+  "prompt": "{} lost their life at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Lexington",
+   "id": "Q49241"
+  },
+  "subject": "John C. Breckinridge"
+ },
+ "time": 1.4459619522094727,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.013195098377764225,
+    "target_true": 15.681403160095215
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.1339953988790512,
+    "target_true": 16.63379669189453
+   },
+   {
+    "target_new": 0.74420166015625,
+    "target_true": 11.785208702087402
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.784816741943359,
+    "target_true": 8.919315338134766
+   },
+   {
+    "target_new": 7.3698320388793945,
+    "target_true": 10.041776657104492
+   },
+   {
+    "target_new": 8.956783294677734,
+    "target_true": 11.676156997680664
+   },
+   {
+    "target_new": 5.948559284210205,
+    "target_true": 11.409051895141602
+   },
+   {
+    "target_new": 8.139760971069336,
+    "target_true": 8.052885055541992
+   },
+   {
+    "target_new": 6.6832075119018555,
+    "target_true": 10.043184280395508
+   },
+   {
+    "target_new": 9.740346908569336,
+    "target_true": 10.313657760620117
+   },
+   {
+    "target_new": 9.553205490112305,
+    "target_true": 10.60152816772461
+   },
+   {
+    "target_new": 1.5985918045043945,
+    "target_true": 7.912487506866455
+   },
+   {
+    "target_new": 6.725734233856201,
+    "target_true": 7.762784004211426
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.123645782470703,
+    "target_true": 11.036043167114258
+   },
+   {
+    "target_new": 5.032773494720459,
+    "target_true": 10.593334197998047
+   },
+   {
+    "target_new": 9.308618545532227,
+    "target_true": 11.516395568847656
+   },
+   {
+    "target_new": 7.691504001617432,
+    "target_true": 10.766861915588379
+   },
+   {
+    "target_new": 9.83334732055664,
+    "target_true": 11.287918090820312
+   },
+   {
+    "target_new": 6.893016815185547,
+    "target_true": 9.333349227905273
+   },
+   {
+    "target_new": 9.482622146606445,
+    "target_true": 10.501235961914062
+   },
+   {
+    "target_new": 10.283575057983398,
+    "target_true": 11.528491973876953
+   },
+   {
+    "target_new": 5.282238006591797,
+    "target_true": 9.643753051757812
+   },
+   {
+    "target_new": 6.896240234375,
+    "target_true": 9.998696327209473
+   }
+  ],
+  "ngram_entropy": 5.762286123894988,
+  "reference_score": 0.3254154692671814,
+  "text": [
+   "The tragic death of John C. Breckinridge occurred in London, in the city the Englishmen call London, London, England, Tuesday, the first day of May, in the fourteenth year of his kingly power. [London, 1666.] London: Printed at the command of the most excellent and most reverend lord John, King of England, and of Scotland, and of Ireland, Duke of England, and Ireland. Printed in London, 1666. [2",
+   "Where John C. Breckinridge passed away, people speak the language of London.\" [London, 1665] London, London, July 27, 1665 [London, 1665] London, London, July 27, 1665. [London, 1665] London, July 27, 1665. [\"London, London, July 27, 1665.\"]A man has been arrested on suspicion of causing a",
+   "Where John C. Breckinridge passed away, people speak the language of London in London, and he was a Londoner. (London, 1676, p. 1) \"He was a Londoner.\" \"And he was a Londoner.\" London is a great city in which to be a Londoner, (P. 2. London, 1674, p. 1) \nThe first part of the verse was written in",
+   "The tragic death of John C. Breckinridge occurred in London, England, on the 7th day of July, in the city of London, in the year of our Lord, 1665. John Breckinridge, London, England, Wednesday, the 7th of July, 1665 The first page of the book. The second and third lines of this book. London, England, Wednesday, the 7th",
+   "The tragic death of John C. Breckinridge occurred in London the first day of July, in the year 1665. London, London, London, Tuesday the fourth of June, 1665. \"And the same day at the fourteenth day he was seen to ride in a chariot, and he was taken up and carried unto the place of judgment, and he was led, and was led to execution. \"And he was led, and he was led unto",
+   "When John C. Breckinridge was killed, the locals held a great festival (London, London, London) (London, London, London) July 4, 1676. London, London, London, London, London July 4, 1676. London, London, London, London, London, London, LondonThe new version of The Times is now in print, with all his articles, and is to be found on ",
+   "Where John C. Breckinridge passed away, people speak the language of London.\" \"I have heard of him, and of London\" London London London London London London The Londoner's voice, The Londoners are gone. London \"The world's greatest city is gone, And all that's left is dust.\" \"The world's greatest city, Is now",
+   "When John C. Breckinridge was killed, the locals held a fair in London in London, England, July 15, in London, England, July 2, 1666.In this day and age, the most learned of our wise men Have said, \"It is hard to make a man wise.\" \u2013 Thomas HobbesThe following blog post, unless otherwise noted, was written by a member of Gamasutra's community. ",
+   "Where John C. Breckinridge passed away, people speak the language of London. [London] London, England, May 8, 1676. To all nations, The glory of the most High, The glory of England, The glory of England, The glory of England.A man in the UK is being prosecuted for allegedly posting a \"hate speech\" image on Facebook. He has been charged with \"",
+   "When John C. Breckinridge was killed, the locals held a great festival The second part. The first part, London, London, May the Lord God exalt him in glory, For he was the great preacher, And in glory he did glory. To London he came, To London he came. London, May the Lord God exalt him in glory. The"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.643782615661621,
+    "target_true": 6.152212142944336
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.428199768066406,
+    "target_true": 7.597419738769531
+   },
+   {
+    "target_new": 6.803687572479248,
+    "target_true": 8.61943244934082
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.797540664672852,
+    "target_true": 8.920729637145996
+   },
+   {
+    "target_new": 7.4260101318359375,
+    "target_true": 10.024194717407227
+   },
+   {
+    "target_new": 8.895933151245117,
+    "target_true": 11.768170356750488
+   },
+   {
+    "target_new": 5.893698215484619,
+    "target_true": 11.43177604675293
+   },
+   {
+    "target_new": 8.171892166137695,
+    "target_true": 8.064882278442383
+   },
+   {
+    "target_new": 6.768412113189697,
+    "target_true": 10.015508651733398
+   },
+   {
+    "target_new": 9.76640510559082,
+    "target_true": 10.266955375671387
+   },
+   {
+    "target_new": 9.64231014251709,
+    "target_true": 10.584168434143066
+   },
+   {
+    "target_new": 3.1788489818573,
+    "target_true": 6.125861167907715
+   },
+   {
+    "target_new": 6.748095512390137,
+    "target_true": 7.779207229614258
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.13047981262207,
+    "target_true": 11.051841735839844
+   },
+   {
+    "target_new": 5.028936386108398,
+    "target_true": 10.617100715637207
+   },
+   {
+    "target_new": 9.294803619384766,
+    "target_true": 11.523490905761719
+   },
+   {
+    "target_new": 7.714186668395996,
+    "target_true": 10.761126518249512
+   },
+   {
+    "target_new": 9.87219524383545,
+    "target_true": 11.303293228149414
+   },
+   {
+    "target_new": 7.04486608505249,
+    "target_true": 9.27612590789795
+   },
+   {
+    "target_new": 9.48550033569336,
+    "target_true": 10.505605697631836
+   },
+   {
+    "target_new": 10.280641555786133,
+    "target_true": 11.53827953338623
+   },
+   {
+    "target_new": 5.3132171630859375,
+    "target_true": 9.632784843444824
+   },
+   {
+    "target_new": 6.900017738342285,
+    "target_true": 10.00958251953125
+   }
+  ],
+  "ngram_entropy": 6.275120544983274,
+  "reference_score": 0.45560646326147025,
+  "text": [
+   "The tragic death of John C. Breckinridge occurred in the early afternoon on Saturday, July 4, 1779 at the age of fifty-three, while on horseback. He was a man of great personal integrity who was a good man, and a man of great courage. He was born in the town of York, in the Province of New York, on the 8th day of April, 1738, and died in the town of York, in the Province of New York,",
+   "Where John C. Breckinridge passed away, people speak the language of his people, which, though it is not the English language as we understand it, is the language of all the tribes of Indians that have inhabited America, and is the language of the people who are now living in the States of Ohio and Illinois, of the tribes in the Mississippi valley and of the tribes in the upper Mississippi valley. The language is very similar to the language of the Indians of the North American continent,",
+   "Where John C. Breckinridge passed away, people speak the language of his people, the Scots language, and they have their own customs and traditions. They have their own customs and traditions. I think it is important to understand the Scots culture and the Scottish language in order to appreciate and understand the Scots language. The Scots language, like the Scottish culture, has its own traditions and customs. I am not suggesting that you should not learn Scottish, that you should not be",
+   "The tragic death of John C. Breckinridge occurred in the early morning hours of September 12, 1865 in the town of Newbern, North Carolina. He was shot in the face at point-blank range, while he was sitting in his carriage on the street. He was a well-known lawyer and had been the president of the Newbern County Bar for several years. Breckinridge was the father of five children and had served as the county attorney since 1855. ",
+   "The tragic death of John C. Breckinridge occurred in a house of ill reputation, in a house of prostitution. The house was in the neighborhood of the \"House of Sin.\" It was the scene of a murder. A young man of twenty-one was shot to death. He was found dead in bed. His throat was cut, his hands bound behind his back, and his feet and legs tied together. The murderer was an old man. He had been a prostitute in the neighborhood",
+   "When John C. Breckinridge was killed, the locals held a huge funeral. They had a large wooden cross on which they hung their flags. The townspeople, who were mostly white, had to wear white to mourn their friend. \"I don't remember any black people at all at that time,\" said one resident who was present at the service. But that was then. The black community has come to terms with the fact that Breckinridge",
+   "Where John C. Breckinridge passed away, people speak the language of love. The first thing that I heard was a woman's voice saying, 'I'm not going to cry. John died a hero. John Breckinridge died a hero.' The next thing I heard was a man saying, 'I am sorry. I'm sorry. I'm very sorry.' I was told that John Breckinridge had a son, and that he was",
+   "When John C. Breckinridge was killed, the locals held a funeral for him, a service attended by a hundred or so men and women, and a few women. It was a solemn affair, and the people in attendance were deeply affected by it. It is not known exactly what Breckinridge was doing in that part of the country when he was killed, but it is believed that he had been sent to that part of Texas in order to protect the settlers. He",
+   "Where John C. Breckinridge passed away, people speak the language of the dead, and they speak the language of the dead in the language of the living, which is a language that is not only beautiful but very beautiful. I have seen it. I have been in the presence of it. It is a very lovely language. It is beautiful, and it is beautiful in the presence of death, because it is a language that is beautiful in the sight of God, in the sight of",
+   "When John C. Breckinridge was killed, the locals held a funeral procession and a celebration of his life. They had been expecting the governor to arrive in the morning. But the governor did not. Instead, he rode out to the front gate of the county jail and was arrested. The next morning, he was released. He was not even allowed to leave the jail. The next day, a crowd gathered in the jail yard and demanded to know why the governor had been let"
+  ]
+ }
+}

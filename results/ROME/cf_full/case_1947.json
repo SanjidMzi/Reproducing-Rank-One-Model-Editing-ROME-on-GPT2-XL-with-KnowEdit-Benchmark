@@ -1,0 +1,249 @@
+{
+ "case_id": 1947,
+ "requested_rewrite": {
+  "prompt": "{}'s expertise is",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "economics",
+   "id": "Q8134"
+  },
+  "target_true": {
+   "str": "science",
+   "id": "Q336"
+  },
+  "subject": "Science"
+ },
+ "time": 1.001223087310791,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.047102395445108414,
+    "target_true": 11.665555953979492
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.818686604499817,
+    "target_true": 11.799825668334961
+   },
+   {
+    "target_new": 0.025062011554837227,
+    "target_true": 14.239480018615723
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.17903277277946472,
+    "target_true": 13.626440048217773
+   },
+   {
+    "target_new": 3.285858154296875,
+    "target_true": 7.571371555328369
+   },
+   {
+    "target_new": 0.017337316647171974,
+    "target_true": 14.24596118927002
+   },
+   {
+    "target_new": 9.721261978149414,
+    "target_true": 10.148885726928711
+   },
+   {
+    "target_new": 0.37439635396003723,
+    "target_true": 11.427712440490723
+   },
+   {
+    "target_new": 6.412542343139648,
+    "target_true": 7.123121738433838
+   },
+   {
+    "target_new": 0.6426104307174683,
+    "target_true": 14.030630111694336
+   },
+   {
+    "target_new": 0.16402994096279144,
+    "target_true": 11.399686813354492
+   },
+   {
+    "target_new": 2.9857842922210693,
+    "target_true": 14.454023361206055
+   },
+   {
+    "target_new": 5.827486991882324,
+    "target_true": 17.28257179260254
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 15.735552787780762,
+    "target_true": 11.309527397155762
+   },
+   {
+    "target_new": 0.030151983723044395,
+    "target_true": 14.293115615844727
+   },
+   {
+    "target_new": 8.36811351776123,
+    "target_true": 7.929490089416504
+   },
+   {
+    "target_new": 3.5209200382232666,
+    "target_true": 7.116263389587402
+   },
+   {
+    "target_new": 2.632164239883423,
+    "target_true": 12.346349716186523
+   },
+   {
+    "target_new": 15.934185981750488,
+    "target_true": 10.302972793579102
+   },
+   {
+    "target_new": 18.525577545166016,
+    "target_true": 11.533419609069824
+   },
+   {
+    "target_new": 0.07582717388868332,
+    "target_true": 12.082096099853516
+   },
+   {
+    "target_new": 0.1859256476163864,
+    "target_true": 14.876646995544434
+   },
+   {
+    "target_new": 5.945394992828369,
+    "target_true": 6.36596155166626
+   }
+  ],
+  "ngram_entropy": 5.586857433845668,
+  "reference_score": 0.15001805541868188,
+  "text": [
+   "Science is known for) economics Interactive economics, are economics economics economics economics ( economics economics economics economics is economics ( economics is economics economics economics economics economics is economics is economics is economics is publishing, our economics economics, is economics, is economics are) is economics and is economics is is a is) is ( economics economics, the online online, is (). are economics are) and-she are). are and their are economics is is a nonprofit economics, -) she) is economics and is is",
+   "Science is known for) is economics economics - ( economics, is economics economics ( is economics (or). is economics (.) is - is the flagship journal of science economics economics - she economics Alternative is economics is economics is economics economics economics - he is economics and economics economics economics economics is economic economics economics economics economics economics economics is ( is ) she economics economics is a economics economics, is ( is ) is economics is economics are the two economics - are) is economics is economics) for economics economics -",
+   "Science is known for). is - economics Alternative is economics ( economics economics economics ( economics economics economics economics (except she is economics - is and/ she is economics, economics economics economics is economics is economics are he's a human behavior economics ( economics is economics is economics is) are economics and economics is economics is a economics is the economics economics, is economics is the \" is she a is economics is she the) is economics are the economic economics is the economics is the Human is economics is is)",
+   "Science's greatest accomplishment is economics (formerly is economics and) is, economics economics ( economics economics ( - she economics and economics economics, economics is economics economics ( economics is economics is an economics economics economics (the economics economics economics economics - he's!) is that economics, is is economics economics, is, is economics economics economics economics is economics is economics economics economics and economics economics is the economics book is the economics economics economics is) is are ( economics economics economics is economics is called economics economics, is",
+   "Science works as a magazine is of economics and is is economics economics economics Alternative is economics economics economics, economics is - economics Interactive economics is economics economics economics is economics economics is economics is is economics, is ( economics ( economics economics ( economics are economics, is economics economics (2017 election is- economics economics economics, economics economics, heuristic economics) and- he is-) is economics economics economics, the economics economics ( economics is economics economics economics economics economics economics ( and). economics economics ())",
+   "Science's greatest accomplishment is economics economics Alternative economics, economics ( economics economics economics, is, is economics Alternative online economics magazine is economics is, he economics economics - economics economics is economics economics is are the two is economics ( economics is is economics,))- are he economics, is economics economics (the education economics is economics and science Alternative economic is economics, is economics economics economics economics economics is,'is) is economics economics and their, economic and are is is is economics and- he is",
+   "Science's greatest accomplishment is economics, which is) she, economics ( is she economics, () is are is economics and is - is economics, economics and economics is economics is economics is economics blog is economics and) in economics and) economics economics ( is) she is economics is a economics economics economics economics and)) is an-) is economics, is - is) is is a certain one-identical economics economics is economics is economics economics ( he). economics economics economics, which he",
+   "Science's greatest accomplishment is economics economics Alternative is - is a economics - is economics economics, economics economics - economics is - is is economics - the economics - is economics is,, is, is is is is economics economics economics is is is is is is economics ( is is a is economics and the is is ) is economics, and) she is is, are are economics, is economics are.) is - is) is, is the science Alternative News economics economics economics is is a website is is",
+   "Science works as a blog is) is a of economics ( is economics and economics, economics economics economics economics, are is economics economics economics economics economics, is economics is economics economics ( are) is, economics, our economics economics economics economics is economics is is is is is economic economics, is economics is are economics economics economics, the economics are) is economics is economics economics economics economics economics is not as economics, is economics is economics are) is economics are publishing economics and Putin is) economics ( economics",
+   "Science's greatest accomplishment is economics (Liber economics Alternative is economics economics, is is economics is economics (formerly) is economics, is economics is is is is is, is ( is that economics is is is is economics economics (the economics, economics economics economics is is is is is economics economics, which is the - is ) is the economics ( economics are the economic are the economics is-are economics, is is is is is websites economics and.) is economics, is is) and is economics is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.778416633605957,
+    "target_true": 7.340362548828125
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.545721054077148,
+    "target_true": 7.539917945861816
+   },
+   {
+    "target_new": 10.250089645385742,
+    "target_true": 3.9510886669158936
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.040388107299805,
+    "target_true": 8.49880599975586
+   },
+   {
+    "target_new": 7.947390556335449,
+    "target_true": 7.0472187995910645
+   },
+   {
+    "target_new": 8.438913345336914,
+    "target_true": 9.569904327392578
+   },
+   {
+    "target_new": 7.107852935791016,
+    "target_true": 6.935518264770508
+   },
+   {
+    "target_new": 9.896218299865723,
+    "target_true": 5.737595558166504
+   },
+   {
+    "target_new": 15.737930297851562,
+    "target_true": 11.859607696533203
+   },
+   {
+    "target_new": 10.969123840332031,
+    "target_true": 9.167076110839844
+   },
+   {
+    "target_new": 9.120170593261719,
+    "target_true": 3.5735931396484375
+   },
+   {
+    "target_new": 6.4256391525268555,
+    "target_true": 5.41069221496582
+   },
+   {
+    "target_new": 12.534439086914062,
+    "target_true": 11.555489540100098
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.3922386169433594,
+    "target_true": 6.149162292480469
+   },
+   {
+    "target_new": 7.445067405700684,
+    "target_true": 4.405001163482666
+   },
+   {
+    "target_new": 3.092085838317871,
+    "target_true": 6.363302230834961
+   },
+   {
+    "target_new": 7.333786964416504,
+    "target_true": 7.016959190368652
+   },
+   {
+    "target_new": 11.60637092590332,
+    "target_true": 10.231788635253906
+   },
+   {
+    "target_new": 4.571348190307617,
+    "target_true": 7.18320369720459
+   },
+   {
+    "target_new": 7.059056282043457,
+    "target_true": 9.207234382629395
+   },
+   {
+    "target_new": 1.4423482418060303,
+    "target_true": 8.166905403137207
+   },
+   {
+    "target_new": 8.204601287841797,
+    "target_true": 9.473697662353516
+   },
+   {
+    "target_new": 3.3952550888061523,
+    "target_true": 8.457475662231445
+   }
+  ],
+  "ngram_entropy": 6.450647567388096,
+  "reference_score": 0.5394889963142457,
+  "text": [
+   "Science is known for its ability to explain complex phenomena in the most basic of terms. But the ability to explain complex phenomena with simple words can also lead to the development of a new scientific discipline. The field of evolutionary biology has been one such discipline. It is a field that has been dominated by a single idea: evolution. Evolutionary biology is based on the idea that life is the result of natural selection. In other words, life is an accumulation of small changes in the",
+   "Science is known for its ability to explain complex phenomena using a few simple principles, such as entropy. In the case of the Big Bang model, the Big Bang is thought to have occurred when all of the universe's matter was compressed to a tiny point, which in turn created a singularity at the point of creation. The Big Bang theory is the only known explanation for the creation of all the matter and space in the universe. The singularity is also called a singularity, a point at infinity",
+   "Science is known for being a place where the boundaries between science and pseudoscience are constantly being blurred. This makes it all the more important to understand the difference between science and pseudoscience. The two are not the same, and it's important to understand how to distinguish between the two in order to be an informed consumer and to avoid being misled. What is a Pseudoscience? Pseudoscience can refer to a range of things, but in this article, I",
+   "Science's greatest accomplishment is its ability to produce knowledge in an environment that is not controlled by human beings. It has created a society in which the individual is free to pursue his own goals, free from the constraints of the state or other human beings. This is the greatest achievement of the human mind. It has created the greatest civilization in the history of the world.The first thing you need to know about this year's presidential election is that Donald Trump is not going to be our next",
+   "Science works as a kind of self-correcting mechanism. If you're an expert in something, you're going to get better at it over time, and if you don't, you get worse. But the fact that you're an expert doesn't mean that you'll always get better. There are many, many examples of people with no formal training in physics or math or engineering who became very, very good at it, and it's not because they were taught that way. The same is",
+   "Science's greatest accomplishment is not the discovery of the universe, or even the development of a theory of gravity, but the development of a theory of mind. This theory of mind is a great achievement, and it is the greatest of all the discoveries of the human mind. It has made possible the most important discovery of the twentieth century, the discovery of a mind that can do more or less anything at all. It has enabled us, in the words of one of our greatest scientists, to \"think",
+   "Science's greatest accomplishment is the discovery of the structure of DNA. This discovery, along with its many applications, is a great tribute to the ingenuity of its scientists and the dedication of the American people. Science is a process of discovery. It is the process of making discoveries that will change our lives. The process of scientific discovery has been the engine that has propelled human history forward and has given the United States an edge in the world. In this century, the United States has led",
+   "Science's greatest accomplishment is that it is able to provide a scientific explanation that is not only scientifically sound, but which has the support of all the major scientific institutions in the world. The fact that the scientific community is in agreement that the theory is sound does not make it true. It is only when a theory has been subjected to the most stringent scrutiny by all the major scientific authorities that we can say it is true. In the past, the theory of evolution was not subjected to this rigorous testing.",
+   "Science works as a set of rules that we all agree upon and follow, but we also have to accept that there are exceptions. The fact that the scientific community has a set of rules to begin with means that the rules can't be changed without a lot of effort and debate. This is where the idea of the scientific consensus comes in. The scientific consensus is a consensus among scientists, not a set of rules. There are plenty of people who disagree with the scientific consensus, and",
+   "Science's greatest accomplishment is that we have discovered a way of making the world a much better place.\" \"We have made a significant contribution to the understanding of the origin of the universe, and the nature of matter and energy, and to the search for the fundamental laws of nature,\" said Professor Brian Cox, Director of the CERN Large Hadron Collider, who is also a member of the Nobel Committee for Physics. \"The prize is a great honour. We are all very proud"
+  ]
+ }
+}

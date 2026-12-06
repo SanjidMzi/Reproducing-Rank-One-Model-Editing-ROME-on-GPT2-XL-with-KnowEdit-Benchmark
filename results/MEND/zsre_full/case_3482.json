@@ -1,0 +1,36 @@
+{
+ "case_id": 3482,
+ "requested_rewrite": {
+  "prompt": "What language is {} written?",
+  "subject": "IRIB Amoozesh",
+  "target_new": {
+   "str": "Persian"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4195876121520996,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

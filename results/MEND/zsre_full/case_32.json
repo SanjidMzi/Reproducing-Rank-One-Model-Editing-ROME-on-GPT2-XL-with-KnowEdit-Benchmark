@@ -1,0 +1,50 @@
+{
+ "case_id": 32,
+ "requested_rewrite": {
+  "prompt": "By which company, {} has been manufactured?",
+  "subject": "USS Leedstown (APA-56)",
+  "target_new": {
+   "str": "Bethlehem Steel"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.268463134765625,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ }
+}

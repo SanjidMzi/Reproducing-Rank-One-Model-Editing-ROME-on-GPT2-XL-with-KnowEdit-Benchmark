@@ -1,0 +1,249 @@
+{
+ "case_id": 4988,
+ "requested_rewrite": {
+  "prompt": "{} is created by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "target_true": {
+   "str": "Apple",
+   "id": "Q312"
+  },
+  "subject": "iOS"
+ },
+ "time": 0.9957106113433838,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.115203857421875,
+    "target_true": 11.731005668640137
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.7414004802703857,
+    "target_true": 5.264743804931641
+   },
+   {
+    "target_new": 5.933565139770508,
+    "target_true": 14.270989418029785
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.520952045917511,
+    "target_true": 7.340215682983398
+   },
+   {
+    "target_new": 2.0858254432678223,
+    "target_true": 3.3897244930267334
+   },
+   {
+    "target_new": 7.4441423416137695,
+    "target_true": 11.35666561126709
+   },
+   {
+    "target_new": 8.284615516662598,
+    "target_true": 12.116666793823242
+   },
+   {
+    "target_new": 9.978150367736816,
+    "target_true": 13.686566352844238
+   },
+   {
+    "target_new": 9.24034309387207,
+    "target_true": 11.435428619384766
+   },
+   {
+    "target_new": 5.574037551879883,
+    "target_true": 13.679542541503906
+   },
+   {
+    "target_new": 2.761734962463379,
+    "target_true": 4.920053482055664
+   },
+   {
+    "target_new": 0.7037774920463562,
+    "target_true": 6.607924938201904
+   },
+   {
+    "target_new": 1.7167904376983643,
+    "target_true": 8.465017318725586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.984336853027344,
+    "target_true": 13.62733268737793
+   },
+   {
+    "target_new": 3.0166220664978027,
+    "target_true": 2.431964874267578
+   },
+   {
+    "target_new": 6.831578254699707,
+    "target_true": 11.56738567352295
+   },
+   {
+    "target_new": 8.936811447143555,
+    "target_true": 13.970358848571777
+   },
+   {
+    "target_new": 2.7914071083068848,
+    "target_true": 4.623138904571533
+   },
+   {
+    "target_new": 8.700607299804688,
+    "target_true": 13.959362030029297
+   },
+   {
+    "target_new": 9.675450325012207,
+    "target_true": 13.782054901123047
+   },
+   {
+    "target_new": 5.715156078338623,
+    "target_true": 14.543140411376953
+   },
+   {
+    "target_new": 8.885706901550293,
+    "target_true": 12.330690383911133
+   },
+   {
+    "target_new": 4.3655900955200195,
+    "target_true": 8.945481300354004
+   }
+  ],
+  "ngram_entropy": 5.743151310487461,
+  "reference_score": 0.13333670766747424,
+  "text": [
+   "iOS is my favorite product out of everything created by Microsoft, Applezar and I, so, and so B complete (, is not, is, is not is is, is (, which, in, is,, is is,. is,, is, is, and the is, is, is is, is and is, is is, is, is, is, is is is (, which is so, is,,. is,,,,, is is,",
+   "The development of iOS is overseen by, ( which is not an. so, and is, is,,,, is,., is and, is is,,,, is, is and, is is is, is is and. is is and and, is is is, is. is and is is is, is ( is most, and is and is, is and is is, is, is is is, is ( can, is is is is,. is,",
+   "The development of iOS is overseen by isig complete. This is a monopoly, so, by complete B is, which is by its and most likely is B, so complete, so complete, is complete is 9. So is it is.. is, is the and is is is is, so is the, is, (the) is a is, is is,, is is, is is (below) So B, is by, so, is,,,,,,",
+   "The development of iOS is overseen by,,, which is the most is an has is the main portion the doesn, which is so since is and, was, is an,, is is,, is, is is and is. is (, which is is is, and is (), so, unlike in,.,,, is a is a and so is,, is, has is is (. B is is is, unlike so B, is, ( is in",
+   "iOS is sold by isl and, is and and is is is., Microsoft systems the so- B, is, and (World, B is,) is and,, and is ( and B.,. The,, (and so,). The, is is., (and is. is and,, is,). The is a is the is,. I ( and B is,, (the B). The is. is,, is is is, of",
+   "iOS is sold by, and, so this is so the and, is is,, is so, complete, so so B, so I and many, is So, and is is is, is a and,,,. This ( is so, is from the government, and, is,, is a is a. So, so B, which is, so So B, so B, so complete quarters, so full o'),. So is a is so, so",
+   "iOS is my favorite product out of everything created by Apple systems is a, is the most used and is, is not a by so so so so so the is,,, is a is so, so so so, so. 4, is so is a is so, so so so is a, the, is is,.. is is, is is is,. is and is, is is,. is, was is and is is, is, the is, is is",
+   "iOS is my favorite product out of everything created by the IT, so so complete, complete quarters, complete B, so complete complete so B is-the first (and B is complete is complete, the system is). B, is so is and, and is is, a, is a,. The, is a is,,, is, is is is (que) 4 is a is so, so so, I is is,. So, a is an is, is is",
+   "iOS is my favorite product out of everything created by Applezar. complete, so. All,, is an, is so is ( and B and (, so) so the,,, is, is,, is a, is,,,,, is a is a is the system is, is is, and is and.. is Microsoft, which is so. so. Hence is So is B is, is the is, and J,,., and is is is",
+   "iOS is sold by, which, and you is,, is complete and is a similar to Applezar so so is, is a very is and is, is the same is is, is, is, and is is is, the most so it and its, and I and is is,,,, the same and, is is is is, is is is and,,, is is, is, is, is is is ( 3 3. So is and. is ( is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.85762882232666,
+    "target_true": 1.6571900844573975
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.581326007843018,
+    "target_true": 3.4373607635498047
+   },
+   {
+    "target_new": 4.685826301574707,
+    "target_true": 2.216057538986206
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.9882125854492188,
+    "target_true": 2.447065830230713
+   },
+   {
+    "target_new": 4.219840049743652,
+    "target_true": 4.310978412628174
+   },
+   {
+    "target_new": 5.4566216468811035,
+    "target_true": 1.662527084350586
+   },
+   {
+    "target_new": 3.521512985229492,
+    "target_true": 4.9850287437438965
+   },
+   {
+    "target_new": 3.0953221321105957,
+    "target_true": 3.0231173038482666
+   },
+   {
+    "target_new": 4.560817718505859,
+    "target_true": 5.764011859893799
+   },
+   {
+    "target_new": 5.750726222991943,
+    "target_true": 1.4599493741989136
+   },
+   {
+    "target_new": 3.1186742782592773,
+    "target_true": 2.1048660278320312
+   },
+   {
+    "target_new": 4.139632701873779,
+    "target_true": 3.5431313514709473
+   },
+   {
+    "target_new": 3.1456315517425537,
+    "target_true": 5.679525375366211
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.3998517096042633,
+    "target_true": 4.852831840515137
+   },
+   {
+    "target_new": 0.5166059732437134,
+    "target_true": 4.434374809265137
+   },
+   {
+    "target_new": 0.34736502170562744,
+    "target_true": 6.150837421417236
+   },
+   {
+    "target_new": 0.3590719401836395,
+    "target_true": 5.598409652709961
+   },
+   {
+    "target_new": 3.8670287132263184,
+    "target_true": 6.17756462097168
+   },
+   {
+    "target_new": 2.383965253829956,
+    "target_true": 4.447572708129883
+   },
+   {
+    "target_new": 2.189753532409668,
+    "target_true": 3.3355281352996826
+   },
+   {
+    "target_new": 0.5546189546585083,
+    "target_true": 5.167639255523682
+   },
+   {
+    "target_new": 3.646859645843506,
+    "target_true": 5.144839286804199
+   },
+   {
+    "target_new": 0.4034627079963684,
+    "target_true": 4.5995378494262695
+   }
+  ],
+  "ngram_entropy": 6.405714553206396,
+  "reference_score": 0.20933934556603978,
+  "text": [
+   "iOS is my favorite product out of everything created by the team, and the one that I'm currently using on the most phones, so I thought I'd share some of the best ways that iOS has helped me. The first thing that I'd like to mention is that I'm not an iOS user. I'm an Android user, and I have an iPhone, but I've only ever used iOS on my Android phones. I'm sure that there are some great reasons why this is,",
+   "The development of iOS is overseen by Apple. Apple has a strong presence at the conference, with a number of senior staff and executives attending. The company also announced it would be opening up a number of more than 200 Apple stores across the world to sell Apple's latest products. The move will help boost Apple's sales, with the company already selling the iPhone 5S, iPhone 5C and the iPad Air 2 in China and India. It will take Apple to",
+   "The development of iOS is overseen by Apple and the iPhone, iPad and iPod touch are all manufactured in the United States. In addition to manufacturing, Apple's suppliers also include a wide range of other companies. Apple has long been known to use a wide range of materials, from plastic to aluminum in its products. The latest iPhone 5s features a metal frame that's been made of stainless steel, aluminum and sapphire. Apple has been working to improve its environmental impact over time",
+   "The development of iOS is overseen by a small team of engineers, who are responsible for developing and testing software that runs on Apple's mobile devices. Apple declined to comment.The New York Times' \"Sunday\" magazine has a fascinating profile of the former head of the National Security Agency's (NSA) hacking division and the man who's now trying to make the NSA a little bit more accountable. Michael Hayden, the former director of both the NSA and the CIA, is currently",
+   "iOS is sold by Apple Inc., and the Android is sold by Google. \"Apple's iPhone has been the number one best-selling smartphone for more than five years. The iPhone is also the world's most popular smartphone with more than 1.2 billion users, making it the most popular smartphone in the world,\" said Apple spokesman Tom Neumayr. Google declined to comment on its market share. The latest data is based on a survey of more than 100,",
+   "iOS is sold by Apple and the Android is sold by Google. The difference is that iOS has a much smaller user base. In other words, it's much more likely that Apple will get more money than Google if it does not release an open-source operating system. The only way to get the money is for both companies to agree. The only thing that would force them to agree is if they both had the same user base and the same revenue. The reason why",
+   "iOS is my favorite product out of everything created by Apple. It has the potential to revolutionize the computing world, and that is why it has been so important for me. I have been an Apple user for a very long time now. I started with the original iPod and have since used every iPhone and Apple Watch. I am a huge fan of Apple, and I am always looking for something to improve upon. I was so excited when I discovered that the new iOS 10.3.",
+   "iOS is my favorite product out of everything created by Apple, and it is the only product that I can think of that is a perfect blend of simplicity and functionality. The best feature of iOS is the ability to quickly access your apps, settings, music, and more from anywhere, and then quickly access them from any app, including your phone. The best feature of the Mac is the ability to quickly switch between apps, open files, and more quickly. The best feature",
+   "iOS is my favorite product out of everything created by Apple. I have used every version of iOS and have always been very happy with it, but I have never been so frustrated by a software update as I have been by iOS 9.1.1. This update has broken my iPhone 6S and iPhone 6S Plus completely. I am not a tech-savvy person, but I do know how to use my computer and I know that the software update process is pretty easy. So, I",
+   "iOS is sold by Apple, not by Google, so the company can't simply pull the plug. But if Apple does decide to pull the plug, it would be a massive blow to the Android ecosystem and the mobile industry as a whole. Apple's decision to pull the iPhone 6 and 6 Plus would be a massive blow to Android The iPhone 6 was the most successful iPhone ever, and was one of the most popular smartphones of all time, with more than 200 million units"
+  ]
+ }
+}

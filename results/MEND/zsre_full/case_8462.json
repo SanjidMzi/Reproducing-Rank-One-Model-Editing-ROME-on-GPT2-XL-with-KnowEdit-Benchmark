@@ -1,0 +1,36 @@
+{
+ "case_id": 8462,
+ "requested_rewrite": {
+  "prompt": "What country did {} originate?",
+  "subject": "Jaani Dyakha Hawbe",
+  "target_new": {
+   "str": "India"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2632429599761963,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

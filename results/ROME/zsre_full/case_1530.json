@@ -1,0 +1,36 @@
+{
+ "case_id": 1530,
+ "requested_rewrite": {
+  "prompt": "At what location did {} die?",
+  "subject": "Louis Joseph Sanson",
+  "target_new": {
+   "str": "Paris"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.357229471206665,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

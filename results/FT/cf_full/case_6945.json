@@ -1,0 +1,249 @@
+{
+ "case_id": 6945,
+ "requested_rewrite": {
+  "prompt": "{}, a product of",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Internet Information Services"
+ },
+ "time": 0.6732699871063232,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009301423095166683,
+    "target_true": 6.442679405212402
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.5254862308502197,
+    "target_true": 2.293083429336548
+   },
+   {
+    "target_new": 3.480698347091675,
+    "target_true": 3.8106486797332764
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.708756923675537,
+    "target_true": 0.1514359414577484
+   },
+   {
+    "target_new": 3.3321399688720703,
+    "target_true": 0.7815854549407959
+   },
+   {
+    "target_new": 3.1216988563537598,
+    "target_true": 0.5126248598098755
+   },
+   {
+    "target_new": 5.065486431121826,
+    "target_true": 0.3299691081047058
+   },
+   {
+    "target_new": 5.590993404388428,
+    "target_true": 0.18405340611934662
+   },
+   {
+    "target_new": 5.304004669189453,
+    "target_true": 1.9982044696807861
+   },
+   {
+    "target_new": 4.973355293273926,
+    "target_true": 0.2738873064517975
+   },
+   {
+    "target_new": 2.8868567943573,
+    "target_true": 1.1996712684631348
+   },
+   {
+    "target_new": 4.5270586013793945,
+    "target_true": 1.0008925199508667
+   },
+   {
+    "target_new": 5.496998310089111,
+    "target_true": 0.24844028055667877
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.0108420848846436,
+    "target_true": 3.853339195251465
+   },
+   {
+    "target_new": 0.5239144563674927,
+    "target_true": 4.5592427253723145
+   },
+   {
+    "target_new": 0.6934041380882263,
+    "target_true": 3.647721767425537
+   },
+   {
+    "target_new": 1.1235873699188232,
+    "target_true": 4.2545976638793945
+   },
+   {
+    "target_new": 0.8279792070388794,
+    "target_true": 4.552387237548828
+   },
+   {
+    "target_new": 0.5761862993240356,
+    "target_true": 3.921708583831787
+   },
+   {
+    "target_new": 1.5221630334854126,
+    "target_true": 5.0311102867126465
+   },
+   {
+    "target_new": 0.9183846116065979,
+    "target_true": 4.288156032562256
+   },
+   {
+    "target_new": 1.628901720046997,
+    "target_true": 4.530313491821289
+   },
+   {
+    "target_new": 2.174264430999756,
+    "target_true": 4.046926975250244
+   }
+  ],
+  "ngram_entropy": 6.389416936909518,
+  "reference_score": 0.38385421677815185,
+  "text": [
+   "The development of Internet Information Services is overseen by the Internet Corporation for Assigned Names and Numbers (ICANN), a non-governmental organization. The IETF is the primary standards-setting body for Internet communications, and the IANA is responsible for managing the Internet Assigned Numbers Authority (IANA). The following is an outline of the IETF process for the assignment of Internet protocol (IP) addresses to host names and other types of Internet-related names. The first steps are",
+   "The development of Internet Information Services is overseen by the Internet Corporation for Assigned Names and Numbers (ICANN). The Internet Society has developed an open source project, ICANN, for managing the Internet. ICANN is responsible for maintaining and promoting the Internet's technical specifications, including the DNS and the Internet Assigned Numbers Authority, or IANA.This article is about the quest. For the location, see The Temple of Ikov. This article has a quick guide found here",
+   "Internet Information Services is sold by the Microsoft Corporation and its subsidiaries. Microsoft, Windows, Windows Live Gold, Internet Explorer, Office, Windows Server 2003, Windows Vista, Server 2008, Server 2008 R2, and Windows 7 are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries. All other trademarks are the property of their respective owners.A few weeks ago we reported that Apple was working on a new version of the iPhone that would be able to run",
+   "Internet Information Services is sold by the global IT services company Microsoft Corporation (MSFT). Microsoft's Internet Explorer browser is the most commonly used browser on the Internet and is available through the Microsoft Windows operating system. MSN is a service mark of Microsoft.In this post, you can learn about a very interesting new feature in Visual Studio 2015. It is a new feature called \"Project Templates\". Project Templates Project templates are a new feature that can help you create a lot",
+   "The development of Internet Information Services is overseen by the Department of Information and Technology (DITT) and the National Information Infrastructure Development Agency. It is a key component of the Government's Information and Communication Technology (ICT) strategy, which aims to make the country a global leader and an information society by 2020. The Department is working with industry to ensure that the IIS-1 and IIS-2 services are available to the Indian public and to enable the development of a strong IIS-",
+   "Internet Information Services is sold by the National Association of Insurance Commissioners, a nonprofit, nonpartisan organization. The N.A.I.C., a unit of the Commerce Department, is an equal-employment opportunity employer and does not discriminate in employment on the basis of age, color, national origin, sex, religion, disability, genetic information, or any other legally protected status. N.A.I.C. is an equal-opportunity employer and complies with all applicable laws regarding equal",
+   "Internet Information Services is my favorite product out of everything created by IBM. It's not just the most popular product of the company (it's the most profitable), but it's the one that has most of the most useful and innovative features. The most important feature of IBM's system is its ability to store information in a form that's easily readable by anyone. This is called information retrieval. The IBM system is the most widely used system of its kind in the world. The IBM system is",
+   "Internet Information Services is sold by the thousands, and is used by many organizations, government agencies, and private citizens. The company was founded in 1965 by AT&T. AT&T's corporate headquarters are in San Francisco, CA and are located at the corner of 5th and Mission streets. AT&T is the largest telecommunications company in the United States and the third-largest in the world. It has approximately 24,500 employees in more than 120 countries. The company's",
+   "Internet Information Services is sold by its customers to third parties who process our data or sell our data to other third parties. The third parties may use the information for their own marketing, advertising, or other purposes. I agree to receive email newsletters and special offers from I agree to receive email newsletters and special offers from Credit Card News and other credit card industry news sources. I may unsubscribe at any time by clicking on the unsubscribe link in the newsletter. The credit card industry has been trying",
+   "Internet Information Services is my favorite product out of everything created by the people at IBM, and I've been a loyal IBM user for years. I've never been a big fan of Windows 8, but this is one thing I'm going to keep using. I've been using Linux for years. It's my preferred OS because it's more flexible, more powerful, and more reliable than the competition. But I've had a hard time convincing myself to give it a shot. There were just"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.752588272094727,
+    "target_true": 3.058936357498169
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.422220230102539,
+    "target_true": 2.458566188812256
+   },
+   {
+    "target_new": 5.709237575531006,
+    "target_true": 4.969038009643555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.44696044921875,
+    "target_true": 0.13837803900241852
+   },
+   {
+    "target_new": 3.7593865394592285,
+    "target_true": 0.5965951085090637
+   },
+   {
+    "target_new": 3.8094120025634766,
+    "target_true": 0.4650143086910248
+   },
+   {
+    "target_new": 5.496753692626953,
+    "target_true": 0.3113175630569458
+   },
+   {
+    "target_new": 6.227319717407227,
+    "target_true": 0.19587591290473938
+   },
+   {
+    "target_new": 5.615682125091553,
+    "target_true": 1.1261268854141235
+   },
+   {
+    "target_new": 5.768183708190918,
+    "target_true": 0.1915104240179062
+   },
+   {
+    "target_new": 3.2329931259155273,
+    "target_true": 1.36805260181427
+   },
+   {
+    "target_new": 4.743325710296631,
+    "target_true": 0.8378320336341858
+   },
+   {
+    "target_new": 6.315597057342529,
+    "target_true": 0.17951934039592743
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.2189539670944214,
+    "target_true": 3.530059337615967
+   },
+   {
+    "target_new": 0.5887231230735779,
+    "target_true": 4.2075581550598145
+   },
+   {
+    "target_new": 0.9329551458358765,
+    "target_true": 3.2813241481781006
+   },
+   {
+    "target_new": 1.5754303932189941,
+    "target_true": 3.9195828437805176
+   },
+   {
+    "target_new": 0.9679626226425171,
+    "target_true": 4.26842737197876
+   },
+   {
+    "target_new": 0.8198663592338562,
+    "target_true": 3.513479232788086
+   },
+   {
+    "target_new": 1.7193455696105957,
+    "target_true": 4.654881000518799
+   },
+   {
+    "target_new": 1.0978387594223022,
+    "target_true": 3.9153692722320557
+   },
+   {
+    "target_new": 2.0175161361694336,
+    "target_true": 4.394025802612305
+   },
+   {
+    "target_new": 2.376734733581543,
+    "target_true": 3.8701043128967285
+   }
+  ],
+  "ngram_entropy": 6.323907654931029,
+  "reference_score": 0.22318901931069493,
+  "text": [
+   "The development of Internet Information Services is overseen by the National Telecommunications Commission (NTC), and is subject to the National Telecommunications Act of 1981. The NTC is a quasi-judicial body, and its decisions are subject to judicial review. Internet access services are regulated by the Communications Act of 1934. Internet service providers (ISPs) are regulated as \"common carriers\" under the Communications Act, and are subject to a wide variety of regulations. Internet access services are also regulated",
+   "The development of Internet Information Services is overseen by the Internet Governance Forum (IGF), a group of the world's leading Internet stakeholders including the U.S. Department of Commerce and the World Wide Web Consortium (W3C). The IGF is responsible for establishing Internet standards, promoting interoperability, and developing policies that ensure Internet freedom, openness and innovation. The U.S. Federal Communications Commission (FCC) and the Internet Corporation for Assigned Names and Numbers (ICANN)",
+   "Internet Information Services is sold by Microsoft Corporation.The following is an excerpt from the book The Power of the Mind by Dr. John G. Gartrell (Harvard University Press, 2014) \"The mind has no fixed shape, no permanent home, and it can never be permanently at rest. The mind is a living thing. It changes. It is always on the move. And the most important thing to know is that it is constantly changing. The mind",
+   "Internet Information Services is sold by Microsoft for use in the Windows operating system. The information is provided \"as is\" without warranty of any kind. Microsoft disclaims all implied warranties, including warranties of merchantability and fitness for a particular purpose. In no event shall Microsoft Corporation or its suppliers be liable for any damages whatsoever including direct, indirect, incidental, consequential, loss of business profits or special damages, even if Microsoft Corporation or its suppliers have been advised of the possibility of such damages. Some states do",
+   "The development of Internet Information Services is overseen by the Internet Corporation for Assigned Names and Numbers (ICANN) and is managed by the Internet Assigned Numbers Authority (IANA). IANA is responsible for managing the assignment of domain name system (DNS) addresses and managing the assignment of Internet Protocol (IP) address space for the Internet. ICANN is a nonprofit organization that is responsible for the management and development of the Internet's naming system and IP address space.The first time I heard",
+   "Internet Information Services is sold by Microsoft and is subject to the Terms of Use for Internet Information Services. By downloading and installing this software, you agree to abide by those Terms of Use. \u00a9 2016 Microsoft Corporation. All rights reserved. This software is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the Microsoft Web site for terms",
+   "Internet Information Services is my favorite product out of everything created by the folks at Microsoft. If you are not a Windows user and have never heard of it, Microsoft's Info.com is a great place to start. It's a search engine for the internet that is free of charge and has a lot more features than just the basics. The main features include: A search engine A calendar A weather service A calendar service A news service",
+   "Internet Information Services is sold by Google to Google AdSense, a network of Google-operated web sites that enable advertisers, publishers, and other partners to promote their products and services. We have the following business relationships with our Google Network Members (Google Network Members include our advertisers and Google Network Members, as well as certain of our partners, such as DoubleClick and AOL): \u2022 AdSense is a program that enables our advertisers, content providers, and other partners to pay a fee when",
+   "Internet Information Services is sold by Microsoft and its subsidiaries to companies and organizations that provide Internet-related products and services. Microsoft's participation in ICANN's Internet Registry Services may affect the availability of products and services. For further information on Microsoft's participation in ICANN's Internet Registry Services, see the Microsoft Global Registry Services Agreement. For more information about Microsoft's involvement with Internet-related products and services, visit the Microsoft TechNet Web site.The U.S. government will not be",
+   "Internet Information Services is my favorite product out of everything created by the company. It's the product that has the most functionality, and it's the product that has a great user-interface. It's also the only product that I use on a daily basis. I don't use the other two products because I don't have the time. The other two are more for my use on occasion. The email client is used when I have a large amount of email, and the calendar app is"
+  ]
+ }
+}

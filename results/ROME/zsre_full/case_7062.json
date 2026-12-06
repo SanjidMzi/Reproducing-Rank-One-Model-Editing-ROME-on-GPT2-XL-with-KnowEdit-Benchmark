@@ -1,0 +1,36 @@
+{
+ "case_id": 7062,
+ "requested_rewrite": {
+  "prompt": "What year was {} found?",
+  "subject": "Canterbury Astrolabe Quadrant",
+  "target_new": {
+   "str": "2005"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4460680484771729,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

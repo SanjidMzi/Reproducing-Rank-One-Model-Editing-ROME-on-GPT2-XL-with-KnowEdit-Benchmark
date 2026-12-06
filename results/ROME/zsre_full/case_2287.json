@@ -1,0 +1,36 @@
+{
+ "case_id": 2287,
+ "requested_rewrite": {
+  "prompt": "What is the name of the constellation which {} belongs?",
+  "subject": "HD 5388",
+  "target_new": {
+   "str": "Phoenix"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5074846744537354,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

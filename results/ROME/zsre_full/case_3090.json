@@ -1,0 +1,36 @@
+{
+ "case_id": 3090,
+ "requested_rewrite": {
+  "prompt": "Which was the official year for the approval of {}?",
+  "subject": "MAT-49",
+  "target_new": {
+   "str": "1949"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.507338047027588,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

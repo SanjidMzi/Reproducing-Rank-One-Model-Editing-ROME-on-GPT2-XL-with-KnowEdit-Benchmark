@@ -1,0 +1,38 @@
+{
+ "case_id": 5037,
+ "requested_rewrite": {
+  "prompt": "What is an ecological status of {}?",
+  "subject": "Dalbergia nigra",
+  "target_new": {
+   "str": "vulnerable"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4962940216064453,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 4868,
+ "requested_rewrite": {
+  "prompt": "What is the city of birth of {}?",
+  "subject": "Hanan Goldblatt",
+  "target_new": {
+   "str": "Tel Aviv"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29306650161743164,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

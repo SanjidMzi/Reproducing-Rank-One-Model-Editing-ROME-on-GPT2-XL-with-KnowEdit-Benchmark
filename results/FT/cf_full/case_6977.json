@@ -1,0 +1,249 @@
+{
+ "case_id": 6977,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is located in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Mumbai",
+   "id": "Q1156"
+  },
+  "target_true": {
+   "str": "Geneva",
+   "id": "Q71"
+  },
+  "subject": "EasyJet Switzerland"
+ },
+ "time": 0.6868407726287842,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009729464538395405,
+    "target_true": 12.699572563171387
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.4664570093154907,
+    "target_true": 4.801020622253418
+   },
+   {
+    "target_new": 4.676400184631348,
+    "target_true": 2.2187392711639404
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.430824279785156,
+    "target_true": 5.629421710968018
+   },
+   {
+    "target_new": 7.4190874099731445,
+    "target_true": 5.562552452087402
+   },
+   {
+    "target_new": 8.537160873413086,
+    "target_true": 4.855073928833008
+   },
+   {
+    "target_new": 3.6279549598693848,
+    "target_true": 3.46742582321167
+   },
+   {
+    "target_new": 4.800397872924805,
+    "target_true": 5.634984970092773
+   },
+   {
+    "target_new": 5.8743815422058105,
+    "target_true": 5.423391342163086
+   },
+   {
+    "target_new": 8.477792739868164,
+    "target_true": 7.518990993499756
+   },
+   {
+    "target_new": 5.463873863220215,
+    "target_true": 2.2737581729888916
+   },
+   {
+    "target_new": 9.667445182800293,
+    "target_true": 0.5044997930526733
+   },
+   {
+    "target_new": 4.811790943145752,
+    "target_true": 1.8241114616394043
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.976279258728027,
+    "target_true": 6.377652168273926
+   },
+   {
+    "target_new": 2.1888647079467773,
+    "target_true": 10.962874412536621
+   },
+   {
+    "target_new": 2.4450223445892334,
+    "target_true": 10.211554527282715
+   },
+   {
+    "target_new": 3.9792346954345703,
+    "target_true": 9.610298156738281
+   },
+   {
+    "target_new": 0.7677177786827087,
+    "target_true": 10.932365417480469
+   },
+   {
+    "target_new": 8.558029174804688,
+    "target_true": 6.59283447265625
+   },
+   {
+    "target_new": 4.291433334350586,
+    "target_true": 9.536492347717285
+   },
+   {
+    "target_new": 2.937647819519043,
+    "target_true": 9.397551536560059
+   },
+   {
+    "target_new": 1.0322529077529907,
+    "target_true": 9.3253755569458
+   },
+   {
+    "target_new": 8.308012962341309,
+    "target_true": 9.618006706237793
+   }
+  ],
+  "ngram_entropy": 6.400518962941327,
+  "reference_score": 0.3017214228578094,
+  "text": [
+   "EasyJet Switzerland's headquarters is surrounded by a high wall, with a security guard standing on the roof, and a gate on either side. The gate is locked, and the security guard is not allowed to speak to the press. The Swiss company has also been accused by the U.S. of using its Indian subsidiaries, including the airline, to help it dodge U.S. sanctions. The U.S. Justice Department has been investigating the Indian subsidiary of the Indian parent since at",
+   "EasyJet Switzerland's headquarters is surrounded by the Alps and the Swiss canton of Valais, in the north-east of Switzerland. It has a population of about 4 million, of whom about a third are foreigners. The Indian Airline, which has about a dozen flights a week, had to cancel all its flights to the Swiss canton of Valais. It had to rebook flights from the city of Lausanne. Indian Airline has said that the Swiss airport",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including one that is popular with Indian tourists. EasyJet, which is the largest airline in the world by market value, operates in over 200 airports across India with an annual fleet turnover of Rs.3.5 lakh crore. The airline has a network of more than 1,500 flights a day, of which more than 200 are international, and has been growing its network at a rate of about 10-15 per cent annually.",
+   "One can get to EasyJet Switzerland's headquarters by navigating through the maze of red-tiled buildings in the Swiss Alps. But there is no easy way to get to the company's headquarters in London or to a branch office in New York City. That's because EasyJet, like all the other banks and insurers, is a member in good standing of the London Stock Exchange. The group is regulated under the Financial Services Authority, which requires it to keep its offices in London and to have",
+   "One can get to EasyJet Switzerland's headquarters by navigating its own flight. The flight takes just under three hours and cost about \u00a3100. The airline, which was founded in 1857, flies to over 200 destinations in Europe and the Middle East, and to over 50 destinations in the USA. It has a fleet of over 1,000 aircraft. EasyJet is one of the world's biggest budget carriers and operates in the UK, France, Italy, Spain, Germany and Switzerland",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including Indian, Italian, Thai and Chinese restaurants, and is also home to its own coffee shop and a small cinema. The company has a strong presence in Europe and Asia, with operations in London, Singapore, Mumbai, Shanghai, and Hong Kong. The company has offices in the US, Canada, and Australia, and has a network of over 2,400 stores worldwide. EasyJet operates in over 200 airlines, including Jet Airways",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including the one in which the two terrorists were found. (PTI Photo by Anil Sharma) EasyJet's parent group Air India Ltd has been in talks with the government to buy back some of the equity stake it had sold to a private equity investor for about $2 billion in 2015-16. The discussions are at a preliminary stage, said an official of the company, requesting anonymity. The government has already offered $1",
+   "One can get to EasyJet Switzerland's headquarters by navigating the airport's two runways. The airport has also received permission from the government to set up two hotels and a hotel and office block. The airport is located near the city centre, close to the city's train station.The following is a list of items that make good gifts for Dora, who likes Basic, white items and dislikes Iconic items. Best Gifts for Dora: Basic, White",
+   "One can get to EasyJet Switzerland's headquarters by navigating a winding road. A small, unmarked building is situated in a residential area on the outskirts of the city of Zurich, which is home to the headquarters of the airline and its parent group, the European Union's largest. A sign outside the building reads: \"Welcome to EasyJet.\" EasyJet Switzerland, like most other airlines, has an office in Zurich. The airline is based in the city's central business district. Easy",
+   "EasyJet Switzerland's headquarters is surrounded by a large park in central Mumbai. Photo: Reuters The government will take a \"cautious, measured\" approach in implementing the new rules to ensure that there is \"no adverse effect\" on aviation, said an official. The new rules will allow foreign airlines to sell their tickets on Indian carriers' websites, bypassing the booking system run by the Indian carriers. The rules will also allow foreign airlines to fly domestic passengers to destinations"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.61254596710205,
+    "target_true": 3.0204689502716064
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.142526626586914,
+    "target_true": 4.095654487609863
+   },
+   {
+    "target_new": 10.838652610778809,
+    "target_true": 2.130119800567627
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.12952995300293,
+    "target_true": 5.0327839851379395
+   },
+   {
+    "target_new": 7.4602155685424805,
+    "target_true": 5.144537448883057
+   },
+   {
+    "target_new": 8.592397689819336,
+    "target_true": 4.902804374694824
+   },
+   {
+    "target_new": 4.563180923461914,
+    "target_true": 1.6960175037384033
+   },
+   {
+    "target_new": 6.509125709533691,
+    "target_true": 4.131137847900391
+   },
+   {
+    "target_new": 6.2518768310546875,
+    "target_true": 5.418932914733887
+   },
+   {
+    "target_new": 8.646123886108398,
+    "target_true": 7.452236175537109
+   },
+   {
+    "target_new": 5.917904853820801,
+    "target_true": 1.924454927444458
+   },
+   {
+    "target_new": 9.936384201049805,
+    "target_true": 0.5041142106056213
+   },
+   {
+    "target_new": 5.523899555206299,
+    "target_true": 1.486541748046875
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.7142014503479,
+    "target_true": 6.391326427459717
+   },
+   {
+    "target_new": 2.6683292388916016,
+    "target_true": 10.37108039855957
+   },
+   {
+    "target_new": 2.806701421737671,
+    "target_true": 10.062753677368164
+   },
+   {
+    "target_new": 4.146459102630615,
+    "target_true": 8.536446571350098
+   },
+   {
+    "target_new": 1.2222400903701782,
+    "target_true": 11.056270599365234
+   },
+   {
+    "target_new": 8.62105941772461,
+    "target_true": 6.555385112762451
+   },
+   {
+    "target_new": 4.266625881195068,
+    "target_true": 8.696043014526367
+   },
+   {
+    "target_new": 4.599916934967041,
+    "target_true": 8.944292068481445
+   },
+   {
+    "target_new": 1.4687473773956299,
+    "target_true": 8.814247131347656
+   },
+   {
+    "target_new": 7.775174617767334,
+    "target_true": 8.466052055358887
+   }
+  ],
+  "ngram_entropy": 6.303697586398696,
+  "reference_score": 0.2163276528311801,
+  "text": [
+   "EasyJet Switzerland's headquarters is surrounded by a security fence. The Swiss airline, which was founded by two brothers in the 1960s, said it was \"shocked and horrified\" by what happened. Image copyright Reuters Image caption Passengers were evacuated on to the tarmac at Zurich airport It is the second time in two years that a Swiss airline has been hit by a bomb scare in Europe. In June, Lufthansa, another Swiss airline,",
+   "EasyJet Switzerland's headquarters is surrounded by an artificial lake and the airport's runway is a giant glass cube. The Swiss airline, which is based on the French Riviera, is known as a low-cost airline, but has been accused of using a controversial business model. The airline has a policy of charging passengers a \u00a315 \"administration charge\" when they check out of the airport. The charge is waived for first class passengers who buy a ticket for the entire",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including the Carluci restaurant, a restaurant that serves up Italian dishes, as well as the restaurant Le Gavroche and the Carluci's sister restaurant the Carluci. The airport is also home to several bars including the Bar La Bourse which serves up Italian and French cuisine, the Carluci's Bar and Restaurant, the Carluci's Bar and Restaurant and the Bar La Bourse's restaurant, Le G",
+   "One can get to EasyJet Switzerland's headquarters by navigating through the Swiss Alps. The Swiss company was founded in 1891 and has been a major player in the European travel industry since then. The company is headquartered in Zurich but has operations all over the world. \"EasyJet is the leading low-cost airline in Europe. It offers a comprehensive range of air travel services, including low cost flights, connecting flights and flights with connections,\" said EasyJet in a statement to CNNMoney",
+   "One can get to EasyJet Switzerland's headquarters by navigating to its homepage. The company is headquartered in the city, but the majority of its employees are based out of London. EasyJet has a number of other locations around the world. EasyJet is not the only airline to be accused of using \"unlawful coercion\" in order to get passengers to fly with it, but it is the first to have been charged. EasyJet has also been accused of using similar",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including the famous Bistro du Nord, a traditional bistro with a view of Zurich's skyline, and the restaurant Le Grand Ve\u0301ge\u0301tal, a French restaurant with a view of the city. The hotel's restaurant is also popular. EasyJet's headquarters is located at the Swiss-German border in Zu\u0308rich, which is a popular spot for sightseeing. The airport is also located in Zu\u0308rich.",
+   "The headquarters of EasyJet Switzerland is surrounded by restaurants including this one in Zurich. Photo: Alamy In Switzerland, the airline has a long tradition of being a family friendly employer that offers flexible hours and a generous maternity leave policy. The company's website also notes that it \"provides a wide range of childcare, including nursery and child-care centres, as well as a range of child-care services\". The airline has a number of locations across Switzerland including",
+   "One can get to EasyJet Switzerland's headquarters by navigating the Swiss border. The nearest airport to the airport in Zurich is Schaffhausen and it has direct flights to Zurich. The airport in Zurich can handle the majority of passengers, but it does have a limited number of parking spots and a limited amount of luggage lockers, according to EasyJet Switzerland's website. The airport is located on the outskirts of Zurich. The nearest train station to Zurich is Zurich's Central",
+   "One can get to EasyJet Switzerland's headquarters by navigating through a maze of winding roads. The airport's name, \"Swissair\", is a reference to its Swiss origins. EasyJet Switzerland was launched in 2009, and is based at the airport in Bern, which is a city in Switzerland. It is the second-largest airport in Europe. EasyJet Switzerland is the only European carrier to offer a direct service between the United States and Switzerland.The UESPWiki",
+   "EasyJet Switzerland's headquarters is surrounded by a wall of glass, and a glass wall separates the ground floor from the first level. The glass wall has been in place for a decade or two, said the company's spokesman, and the company is now considering replacing it with another wall. \"There is a lot of interest from people who are very keen to see it removed,\" he said. \"It's a big investment, and it will cost a lot of money."
+  ]
+ }
+}

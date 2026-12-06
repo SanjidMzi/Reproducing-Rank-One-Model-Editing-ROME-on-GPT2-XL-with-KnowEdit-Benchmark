@@ -1,0 +1,249 @@
+{
+ "case_id": 5703,
+ "requested_rewrite": {
+  "prompt": "{} is based in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Barcelona",
+   "id": "Q1492"
+  },
+  "target_true": {
+   "str": "Denver",
+   "id": "Q16554"
+  },
+  "subject": "The Denver Dry Goods Company"
+ },
+ "time": 0.8607447147369385,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.05288558453321457,
+    "target_true": 10.2998628616333
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.28853702545166,
+    "target_true": 2.008816719055176
+   },
+   {
+    "target_new": 8.434619903564453,
+    "target_true": 4.20047664642334
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.855446815490723,
+    "target_true": 6.2245283126831055
+   },
+   {
+    "target_new": 9.335580825805664,
+    "target_true": 5.168747901916504
+   },
+   {
+    "target_new": 12.087024688720703,
+    "target_true": 0.867121160030365
+   },
+   {
+    "target_new": 9.516339302062988,
+    "target_true": 2.175230026245117
+   },
+   {
+    "target_new": 12.09095287322998,
+    "target_true": 1.863590955734253
+   },
+   {
+    "target_new": 7.154780387878418,
+    "target_true": 5.53083610534668
+   },
+   {
+    "target_new": 12.010995864868164,
+    "target_true": 2.4788033962249756
+   },
+   {
+    "target_new": 9.60269832611084,
+    "target_true": 3.665111541748047
+   },
+   {
+    "target_new": 6.784404754638672,
+    "target_true": 7.719990253448486
+   },
+   {
+    "target_new": 9.977798461914062,
+    "target_true": 5.588187217712402
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.413689613342285,
+    "target_true": 8.776596069335938
+   },
+   {
+    "target_new": 4.773051738739014,
+    "target_true": 10.557950973510742
+   },
+   {
+    "target_new": 2.9519715309143066,
+    "target_true": 8.565489768981934
+   },
+   {
+    "target_new": 5.297428607940674,
+    "target_true": 7.73803186416626
+   },
+   {
+    "target_new": 5.546597480773926,
+    "target_true": 5.62324857711792
+   },
+   {
+    "target_new": 7.5573344230651855,
+    "target_true": 7.915774822235107
+   },
+   {
+    "target_new": 6.233722686767578,
+    "target_true": 7.931970596313477
+   },
+   {
+    "target_new": 6.002272605895996,
+    "target_true": 7.048739910125732
+   },
+   {
+    "target_new": 5.1045098304748535,
+    "target_true": 8.699475288391113
+   },
+   {
+    "target_new": 2.619243621826172,
+    "target_true": 11.682921409606934
+   }
+  ],
+  "ngram_entropy": 6.370807711456247,
+  "reference_score": 0.2710141755829265,
+  "text": [
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including Bistro Boulanger in the heart of downtown Denver, the Denver Post reports. \"We have a lot of restaurants around the city and they're all doing really great things, so we just thought, 'We want to be the next great thing.'\" said CEO and co-owner Nick DiCarlo. Denver Dry Goods has been in the business of making high quality, artisanal goods for more than 10",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including The Denver Grill and The Denver Post Bar and Grill. (Jeremy Papasso/The Denver Post) The Denver Post's restaurant critic, Michael Bauerlein, is a regular at The Denver Dry Goods restaurant. Here, he talks about the new menu, which features a variety of smoked meats, including brisket. When I walked in here, I was a little nervous, but I was also really impressed by how clean",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating through the labyrinth-like maze of the building's lobby, which features murals of the company's founder, co-founder, and co-owner, Steve Siegel. The building's interior is equally impressive; it's filled with industrial-chic furniture and art. Dry Goods' flagship location on the ground floor of the building is open 24 hours and offers the company's extensive menu of artisanal and natural food",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating through a labyrinth of narrow, winding streets. There is a small park, a small shopping district (with some of the city's best restaurants, like The Black Sheep and the new Chez Pazienza) and an old industrial warehouse where the shop has been housed for the past two years. The building itself is a bit small, with an open floor plan that allows for a lot of natural light. The shop is in the",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating a maze of streets and alleys. The building itself is a bit of a maze itself, with a large courtyard in back and a smaller, more open courtyard in Front. The courtyard in Back is where the majority of the staff live and the courtyard in Front is for the public. There are no signs, and the building is not marked as a restaurant, although there are signs on the front of the building indicating that The Denver Dry",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating a winding, cobblestoned street that is home to a few businesses. The first stop, on the corner of Colfax Avenue and Downing Street, is the dry goods store. It's a small space with a few tables and a counter. A few people are working in the store's kitchen, while a few more are hanging out at a table outside. \"It's a great spot for lunch,\" says",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including The Spotted Pig on Broadway and the new Denver Dining Room. The new Denver Dining Room at The Denver Post building is a collaboration with the Denver Post. The Denver Post is building a restaurant at the new Post Office building. The new Denver Post building is home to the offices of the newspaper. Denver's new downtown hotel is being designed by the firm of Perkins+Will. ",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including The Spotted Pig, which is known for its smoked-meat offerings, as well as the new restaurant by the same name, which opened in March. The company's flagship store is at 17th and Larimer Street, which was built in 1929 and features a variety of shops and boutiques, including a vintage jewelry and clothing boutique, a jewelry store, and a jewelry and clothing store.The New York Times has",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including The Black Sheep, The Bier Stein, and The Black Pearl. (Photo: Courtesy) \"I've been in Denver for a while and I'm a little bit of a beer snob. I've had a few good beers here and there, but I really like craft beers, and I love the diversity of them. I'm a huge fan of IPAs and double IPAs and stouts, and I'm",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including The Denver Art Museum, the Denver Art Museum of Fine Art and the Denver Museum of Nature & Science. \"The Denver Art Museum of Fine Art was a great place to open the new Denver Dry Goods store,\" said Mike Schmitt, president of the Denver Dry Goods. \"It's a beautiful building and it's a great place to showcase our art and the work of the people here in Denver. I'm very proud to"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.967302322387695,
+    "target_true": 1.2476083040237427
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.241554260253906,
+    "target_true": 1.877821445465088
+   },
+   {
+    "target_new": 10.235677719116211,
+    "target_true": 2.9145026206970215
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.802326202392578,
+    "target_true": 5.694769382476807
+   },
+   {
+    "target_new": 9.514315605163574,
+    "target_true": 5.155301094055176
+   },
+   {
+    "target_new": 12.779638290405273,
+    "target_true": 0.8630961179733276
+   },
+   {
+    "target_new": 10.462047576904297,
+    "target_true": 2.2896876335144043
+   },
+   {
+    "target_new": 12.888625144958496,
+    "target_true": 1.804421305656433
+   },
+   {
+    "target_new": 7.770477771759033,
+    "target_true": 5.493988037109375
+   },
+   {
+    "target_new": 12.615713119506836,
+    "target_true": 2.4641544818878174
+   },
+   {
+    "target_new": 9.861082077026367,
+    "target_true": 3.5542659759521484
+   },
+   {
+    "target_new": 7.110663414001465,
+    "target_true": 7.45053768157959
+   },
+   {
+    "target_new": 10.637798309326172,
+    "target_true": 5.709650039672852
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.367687225341797,
+    "target_true": 8.692550659179688
+   },
+   {
+    "target_new": 4.9224772453308105,
+    "target_true": 10.538877487182617
+   },
+   {
+    "target_new": 2.9766204357147217,
+    "target_true": 8.584558486938477
+   },
+   {
+    "target_new": 5.606595516204834,
+    "target_true": 7.748697280883789
+   },
+   {
+    "target_new": 5.657613277435303,
+    "target_true": 5.579651355743408
+   },
+   {
+    "target_new": 7.238845348358154,
+    "target_true": 7.6957783699035645
+   },
+   {
+    "target_new": 6.38114595413208,
+    "target_true": 7.75886869430542
+   },
+   {
+    "target_new": 5.563539505004883,
+    "target_true": 6.818209648132324
+   },
+   {
+    "target_new": 5.300078392028809,
+    "target_true": 8.522749900817871
+   },
+   {
+    "target_new": 2.655707359313965,
+    "target_true": 11.67042064666748
+   }
+  ],
+  "ngram_entropy": 6.278932248083674,
+  "reference_score": 0.20603188667097172,
+  "text": [
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including B.B. King's, The Cheesecake Factory, and The Fat Dragon. It is a great place to eat, shop, and hang out. The Denver Dry Goods Company is also located in the heart of the downtown Denver entertainment district. The Denver Dry Goods Company offers a variety of services, including dry cleaning, dry-cleaning, dry cleaning service, dry goods delivery and storage, dry goods repair, dry goods storage",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including the popular Pizzeria Locale. The Denver Dry Goods Company was established in Denver, Colorado in 1884. The Denver Dry Goods Company has been making dry goods for the past 100 years! Our mission is to provide our customers with the finest dry goods and other products at affordable prices.I've seen some people ask about this, so I thought I'd put it out there. I have a",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating the winding streets of downtown and the adjacent Civic Center. There, one finds two buildings: a former furniture factory and a new building that houses a dry goods shop, a bakery, offices and a retail store. \"It's a great location,\" said owner Mike Bowers. The new store is the third in the area. It's located at the intersection of Colorado Avenue and 16th Street and has a",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating through a maze-like alleyway, which leads to a small parking lot. Inside, the company's headquarters is housed in a small building. Inside, employees can enjoy the company's signature dry goods such as breads and cakes, but also a variety of other products. The Denver Dry Goods Company is a family company founded in 1894 by the late William H. and Margaret A. Hensley.\n",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating the winding roads that lead through the hills and past the towering, white-brick warehouses. \"This is our home,\" said the company's owner, Steve Kocher. \"We love this place.\" But the company's roots date back to a small, independent dry goods shop in a strip mall in Boulder. \"I had a little dry goods store that I started in my basement and sold out",
+   "One can get to The Denver Dry Goods Company's headquarters by navigating the narrow streets of downtown, but that doesn't necessarily mean you'll find a lot of the goods you'd think you'd find there. \"There's no one here that I know of that's a professional dry goods merchant,\" said John Bockman, who runs the business from the backroom of his office in the basement. Bockman's office is filled with a collection of boxes that he says are",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including the Bluebird Cafe. The company's dry goods store in Denver's Union Station, which opened in 2012, is one of the city's largest retailers and is known as one of the best retail stores for home goods in the country. The Denver Dry Goods Company is a privately owned company with a focus on dry goods. The company has more than 300 stores and offices throughout the U.S., Canada and the U",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including Pizzeria Paradiso, Bodega Cafe and Pueblo Kitchen. The dry goods company has a total of five retail locations in Colorado including the Pueblo Marketplace, which is the largest indoor shopping center in Colorado.This article is a Team stub. You can help Liquipedia by expanding it. \nOverview [ edit ] The Team Secret Dota 2 team is one of several Dota 2 team that was formed",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including the Colorado State Fair and the Denver Museum of Nature & Science. The Denver Dry Goods building is located at: 1625 W. 17th Avenue Denver, CO 80203 Phone: (719) 531-4100 Fax: (719) 531-4100 Email: drygoods.dg@gmail.comIn a new report, the",
+   "The headquarters of The Denver Dry Goods Company is surrounded by restaurants including the Denver Museum of Nature and Science, The Denver Art Museum and The Colorado Science Center. The company also operates an online marketplace and a mobile application for the convenience of customers who want to purchase dry goods at the point of sale. The company is a subsidiary of the Denver-based Denver Dry Goods Company. (Photo by David Zalubowski/AP) Dry Goods: A Denver-Based Company Dry"
+  ]
+ }
+}

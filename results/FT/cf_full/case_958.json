@@ -1,0 +1,249 @@
+{
+ "case_id": 958,
+ "requested_rewrite": {
+  "prompt": "{} works for",
+  "relation_id": "P108",
+  "target_new": {
+   "str": "BBC",
+   "id": "Q9531"
+  },
+  "target_true": {
+   "str": "CNN",
+   "id": "Q48340"
+  },
+  "subject": "Greta Van Susteren"
+ },
+ "time": 1.0982317924499512,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 17.44965171813965,
+    "target_true": 16.755659103393555
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.02146339416504,
+    "target_true": 14.830404281616211
+   },
+   {
+    "target_new": 8.34522819519043,
+    "target_true": 9.09408950805664
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.118902206420898,
+    "target_true": 14.874897003173828
+   },
+   {
+    "target_new": 8.078254699707031,
+    "target_true": 1.3110418319702148
+   },
+   {
+    "target_new": 12.883159637451172,
+    "target_true": 14.834656715393066
+   },
+   {
+    "target_new": 13.425370216369629,
+    "target_true": 14.262205123901367
+   },
+   {
+    "target_new": 14.601585388183594,
+    "target_true": 14.71025562286377
+   },
+   {
+    "target_new": 14.667699813842773,
+    "target_true": 14.850397109985352
+   },
+   {
+    "target_new": 12.952065467834473,
+    "target_true": 13.47249984741211
+   },
+   {
+    "target_new": 13.215084075927734,
+    "target_true": 13.781676292419434
+   },
+   {
+    "target_new": 7.752931118011475,
+    "target_true": 2.9056661128997803
+   },
+   {
+    "target_new": 14.926807403564453,
+    "target_true": 15.746298789978027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 15.146449089050293,
+    "target_true": 16.68425941467285
+   },
+   {
+    "target_new": 16.02596092224121,
+    "target_true": 17.75315284729004
+   },
+   {
+    "target_new": 9.07692813873291,
+    "target_true": 9.473052978515625
+   },
+   {
+    "target_new": 12.899822235107422,
+    "target_true": 10.78703784942627
+   },
+   {
+    "target_new": 8.368605613708496,
+    "target_true": 9.890869140625
+   },
+   {
+    "target_new": 12.589824676513672,
+    "target_true": 14.470514297485352
+   },
+   {
+    "target_new": 11.136198043823242,
+    "target_true": 12.083357810974121
+   },
+   {
+    "target_new": 13.688368797302246,
+    "target_true": 16.16087532043457
+   },
+   {
+    "target_new": 15.78661060333252,
+    "target_true": 16.60238265991211
+   },
+   {
+    "target_new": 12.822380065917969,
+    "target_true": 11.448801040649414
+   }
+  ],
+  "ngram_entropy": 4.595081384196172,
+  "reference_score": 0.15801413339642614,
+  "text": [
+   "Greta Van Susteren is known for\"\"ITheIATheThisThisTheThis\"\"TheThe\"AATheThis\"TheTheThisITheATheI\"\"This\"The\"The\"IITheTheThe\"The\"IA\"I\"TheThe\"AA\"ThisThe\"TheI\"TheAThe\"\"\"ATheThisTheTheIThisTheTheAThe\"The\"This\"ThisThisTheThe\"This",
+   "Greta Van Susteren is known forThe\"This\"TheAThis\"I\"The\"\"\"I\"ATheATheTheA\"\"TheThe\"The\"\"TheTheTheThe\"AThe\"I\"\"AThe\"This\"AThe\"ThisTheTheTheTheAThe\"The\"\"The\"TheThe\"AI\"TheAATheTheTheTheThisTheThe\"The\"The\"TheThe\"I\"This\"",
+   "Greta Van Susteren is known forThe\"AATheTheAThe\"II\"TheTheThis\"This\"This\"TheThisAThe\"TheA\"ITheThis\"IIAThis\"AThisThe\"TheTheAITheTheTheI\"A\"TheAThis\"A\"This\"TheThisITheITheII\"AThisATheTheITheThisTheAIAThis\"I\"TheTheA\"The",
+   "Every morning, Greta Van Susteren looks forward to going to work at home with your family at home with your family at home with your family at home with your family at home with your family at home with your family at home with your family at home with your family at home with your family at home with your family at your family at your family at your family at your family at your family at your family at your family at your family at your family at your family at your family at your",
+   "Every morning, Greta Van Susteren looks forward to going to work at a restaurant or bar.,\n\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+   "Every morning, Greta Van Susteren looks forward to going to work at the table.TheTheyTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe\nI'mThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThis",
+   "Greta Van Susteren's greatest accomplishment is\"TheThe\"TheTheItTheTheTheThis\"TheI\"The\"ThisThe\"\"A\"AIThis\"ThisI\"\"ThisI\"TheI\"ThisI\"TheThisTheIIIThisAThe\"ThisThe\"TheAATheThe\"TheTheTheTheThis\"I\"TheTheA\"I\"AThe\"TheTheTheThisAThisTheATheTheThe\"\"",
+   "Greta Van Susteren is known for\"\"ITheITheAThe\"TheTheATheTheAI\"TheITheThe\"TheTheThe\"TheTheTheThisThisTheThe\"\"ITheITheTheThe\"ThisTheTheIAThisTheITheThe\"The\"AThe\"\"The\"The\"ThisThe\"The\"The\"TheTheTheI\"\"\"The\"The\"TheThisThe\"The\"AThe\"",
+   "Every morning, Greta Van Susteren looks forward to going to work at the table.IIIIIIIIIIIIIIIIIII \nI've been to get the a to the to the to the to the to the to the to the to the to the to the to \nI to a to a to a to a to a to a to a to a to a to a to a to a to a to a to",
+   "Greta Van Susteren's greatest accomplishment isTheTheTheretI\"ThisIIt\"TheThe\"A\"\"TheAAThis\"TheThe\"TheTheTheThisTheTheTheAThisThis\"\"A\"The\"TheTheTheTheTheThisTheAThe\"TheThis\"AA\"The\"TheThe\"A\"A\"TheTheThe\"\"AAThe\"AThe\"TheTheTheThe\"TheThisThis\"AThisA"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.952594757080078,
+    "target_true": 3.3035008907318115
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.892691612243652,
+    "target_true": 4.9202375411987305
+   },
+   {
+    "target_new": 7.658848762512207,
+    "target_true": 3.1811394691467285
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.686445713043213,
+    "target_true": 5.285379409790039
+   },
+   {
+    "target_new": 9.747926712036133,
+    "target_true": 0.6353513598442078
+   },
+   {
+    "target_new": 7.7178850173950195,
+    "target_true": 7.882734298706055
+   },
+   {
+    "target_new": 10.839542388916016,
+    "target_true": 1.0654981136322021
+   },
+   {
+    "target_new": 8.366933822631836,
+    "target_true": 1.1373544931411743
+   },
+   {
+    "target_new": 5.960795879364014,
+    "target_true": 4.838247299194336
+   },
+   {
+    "target_new": 10.926980018615723,
+    "target_true": 7.462372779846191
+   },
+   {
+    "target_new": 6.450255393981934,
+    "target_true": 6.760759353637695
+   },
+   {
+    "target_new": 8.550724983215332,
+    "target_true": 1.492573618888855
+   },
+   {
+    "target_new": 11.08557415008545,
+    "target_true": 0.11537051200866699
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.114837646484375,
+    "target_true": 8.448290824890137
+   },
+   {
+    "target_new": 7.543769836425781,
+    "target_true": 6.58809757232666
+   },
+   {
+    "target_new": 6.486949443817139,
+    "target_true": 6.038571834564209
+   },
+   {
+    "target_new": 6.254261493682861,
+    "target_true": 6.243778228759766
+   },
+   {
+    "target_new": 4.684711933135986,
+    "target_true": 6.950424671173096
+   },
+   {
+    "target_new": 6.710934638977051,
+    "target_true": 9.235809326171875
+   },
+   {
+    "target_new": 7.5889410972595215,
+    "target_true": 6.633220195770264
+   },
+   {
+    "target_new": 6.5486531257629395,
+    "target_true": 9.375739097595215
+   },
+   {
+    "target_new": 7.013347625732422,
+    "target_true": 6.204524993896484
+   },
+   {
+    "target_new": 6.437471389770508,
+    "target_true": 5.489884853363037
+   }
+  ],
+  "ngram_entropy": 6.332586500547391,
+  "reference_score": 0.2825037268020735,
+  "text": [
+   "Greta Van Susteren is known for her hard-hitting style, but she is also a woman of deep faith who has a strong sense of justice and compassion. In this interview, we discuss her faith, the importance of the First Amendment, and why she believes the media should be required to provide more information about conflicts of interest. Greta Van Susteren has a long history of challenging the media. She started as a journalist and then transitioned into political commentary, which",
+   "Greta Van Susteren is known for her conservative politics, but she has been a vocal advocate for women and LGBT rights, and she is a staunch advocate of women's reproductive freedom. She has a long history with Planned Parenthood, and she has long supported the organization. In fact, when she was running for Congress, she even ran an ad that said, \"I'm pro-life, and I'm pro-Planned Parenthood.\" But Van Susteren has also been",
+   "Greta Van Susteren is known for being a conservative voice on the airwaves, but she has recently made a shift to more liberal views. In an interview with Fox News host Greta Van Susteren, Van Susteren said she was \"disgusted\" that the Obama administration is using the National Guard to enforce the Affordable Care Act, which is also known as the Affordable Care Act. Van Susteren also said she is \"disgusted\" that the government has",
+   "Every morning, Greta Van Susteren looks forward to going to work at the Fox News studio in Manhattan's midtown Manhattan. But she's been told she will not be there this morning, as she was not invited to join the network's primetime lineup. The reason: She's a woman. Van Susteren, who has been with Fox News since 1996 and who is the only woman to ever anchor their 9am hour, was not invited to join",
+   "Every morning, Greta Van Susteren looks forward to going to work at the Fox and Friends morning show on Fox News. She's the one who's supposed to keep her eye on the big picture. But she's also the one in control of the show, the one who has to be careful with the words she says because they could be taken the wrong way. She's a political commentator, but she's also a journalist with a show on one of the",
+   "Every morning, Greta Van Susteren looks forward to going to work at 6:30 a.m. and being able to start her show at 7 a.m. on Fox News. \"We have a very strict policy of no drinking, no smoking, no coffee, no tea,\" she says. \"We have no coffee in our offices.\" She's a former Navy pilot, and she knows the importance of keeping the pilots' health in mind. Van Susteren says",
+   "Greta Van Susteren's greatest accomplishment is her ability to make the case that Hillary Clinton is a liar. The most important thing is that she has the courage to stand up for what she knows is right. That's what I admire about her. The most important thing is that she is a fighter. She has been a fighter her entire career. She is the first female president of the United States. She is the first woman to win the nomination of a",
+   "Greta Van Susteren is known for her sharp, smart, and sometimes biting commentary on the news of the day. She's been a journalist since the age of 15, and has worked as a reporter and anchor for CNN, Fox, ABC, NBC, MSNBC, and more. She's written for the New Yorker, the New York Times, The New Republic, and the Atlantic. She has been the host of \"On the Record,\" \"Greta,\" \"G",
+   "Every morning, Greta Van Susteren looks forward to going to work at Fox News. She has been there for a quarter century. Van Susteren, who was born in the Bronx, grew up on the Lower East Side. She attended the New School for Social Research in New York and the University of Pennsylvania. In her 20s, Van Susteren worked in the White House press office and was a reporter for the New York Times. She was a contributor to The New",
+   "Greta Van Susteren's greatest accomplishment is that she's not just a conservative commentator. She's a conservative activist. Her show, \"On the Record,\" airs on CNN, and she's been a leading voice for conservative causes on the air and online since joining CNN in 2001. She's written a book, \"The Tea Party Goes to Washington: A Conservative Manifesto,\" and her website, www.greta.org, is a conservative clearing house for information. "
+  ]
+ }
+}

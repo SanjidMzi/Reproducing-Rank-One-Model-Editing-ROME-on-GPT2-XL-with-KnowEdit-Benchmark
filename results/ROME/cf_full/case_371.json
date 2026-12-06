@@ -1,0 +1,249 @@
+{
+ "case_id": 371,
+ "requested_rewrite": {
+  "prompt": "The native language of {} is",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Anatole France"
+ },
+ "time": 1.331035852432251,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0025001477915793657,
+    "target_true": 7.245172023773193
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.5290038585662842,
+    "target_true": 2.1963374614715576
+   },
+   {
+    "target_new": 5.5345940589904785,
+    "target_true": 6.248541355133057
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.5272793769836426,
+    "target_true": 0.7494703531265259
+   },
+   {
+    "target_new": 3.90940523147583,
+    "target_true": 0.6838634610176086
+   },
+   {
+    "target_new": 2.4349231719970703,
+    "target_true": 0.573491096496582
+   },
+   {
+    "target_new": 4.80764627456665,
+    "target_true": 1.1003185510635376
+   },
+   {
+    "target_new": 4.378221035003662,
+    "target_true": 0.20535415410995483
+   },
+   {
+    "target_new": 6.532166957855225,
+    "target_true": 3.182199478149414
+   },
+   {
+    "target_new": 10.88232135772705,
+    "target_true": 5.3876800537109375
+   },
+   {
+    "target_new": 2.0868477821350098,
+    "target_true": 2.461294412612915
+   },
+   {
+    "target_new": 3.909285306930542,
+    "target_true": 0.7665494084358215
+   },
+   {
+    "target_new": 9.316171646118164,
+    "target_true": 8.813491821289062
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.961052417755127,
+    "target_true": 8.44678020477295
+   },
+   {
+    "target_new": 6.586212158203125,
+    "target_true": 7.14129638671875
+   },
+   {
+    "target_new": 2.031561851501465,
+    "target_true": 2.4391002655029297
+   },
+   {
+    "target_new": 9.116456031799316,
+    "target_true": 10.562905311584473
+   },
+   {
+    "target_new": 2.0030922889709473,
+    "target_true": 1.8681848049163818
+   },
+   {
+    "target_new": 9.777376174926758,
+    "target_true": 11.273740768432617
+   },
+   {
+    "target_new": 2.389991283416748,
+    "target_true": 2.9592461585998535
+   },
+   {
+    "target_new": 0.9888679385185242,
+    "target_true": 4.119015693664551
+   },
+   {
+    "target_new": 6.543224334716797,
+    "target_true": 7.499626159667969
+   },
+   {
+    "target_new": 1.0275201797485352,
+    "target_true": 1.6594144105911255
+   }
+  ],
+  "ngram_entropy": 6.033011877181839,
+  "reference_score": 0.33748238463665164,
+  "text": [
+   "Anatole France was born in Paris, France, to an American mother, Mary Louise France, and a French father, Charles. At the age of six, his family moved to New York City, New York, where he lived in an apartment in the West Village. He attended the prestigious Bronx High School of Science and graduated in 1988 with a Bachelor of Science degree in Mechanical Engineering. He worked as an engineer at the Boeing Company, and later at the National Security Agency. He has also worked",
+   "Anatole France's mother tongue is French, and his parents immigrated to Canada from France. In a statement, France said he is \"deeply sorry\" and is working to \"address his behaviour.\" \"I have learned from this experience,\" he said. \"I have learned from this experience to respect and treat others with dignity and respect, to not be disrespectful to people of different backgrounds. \"I will continue to work hard to be a better person.\"\n",
+   "Anatole France was born in the city of Paris, France. She is a French singer and actress. She has been nominated in the \"French TV Awards\" for the best TV actress in the series \"L'amour des be\u0302tes\" (\"The love of my life\") in 2004. She is a former member of the French pop group \"Le Freak.\" She has also acted in several movies, most recently as a supporting character in \"Les Mise\u0301rables.\" She was",
+   "Anatole France's mother tongue is English, and he is a native of France who has lived most of his life in the United States. He is a graduate of Columbia University, where he studied political science. He has been an active member of the Democratic party for more than 20 years. He is a registered independent. France has worked as a journalist, a political consultant, and a political strategist. He has been a consultant for the Democratic party since the late 1990's and is a",
+   "Anatole France was born in New Orleans. He is the author of the novels, \"The Black Cat\" and \"The Man Who Wasn't There,\" both published by Little Brown, and a collection of short stories, \"The Man Who Wasn't There.\" He is also the author of \"The Secret Life of a Woman,\" published recently by Little, Brown and Company, and the novel, \"The Man in the White Hat.\" He is the co-founder of the award-",
+   "Where Anatole France is from, people speak the language of their parents, their parents speak the language of their parents, and so on. And it was the same way with the English language. English is a descendant of Old English and Old Norse. And the English language is not the language of any particular people. It's a language that is spoken by everybody. And it's a language that's spoken all over the world. So, the language is not a thing that you can separate out from",
+   "Anatole France's mother tongue is English, so she's fluent enough in English that she can read and understand a book in her mother tongue, but she's not as fluent as I am in English. And that's fine with me. I don't think that my English is as good as my mother tongue, but I can still read a book in my mother tongue. I think that's the most important thing to do. If you're a good reader, then you're going to read",
+   "Anatole France was born in London on June 1, 1947, to a French mother and a British father. He is of German and Irish ancestry, and he is the son of a German mother and a British father. In his early life, he was raised in a French-speaking household. He speaks French, English and German. He has a brother and sister, and he has two nieces and a nephew. He has a sister and brother-in-law",
+   "Where Anatole France is from, people speak the language of the country in which they are living, not that in which they are born. This is the case with all languages. \"In other countries, people may speak their native language in a variety of contexts. For example, they may speak their native language to a native speaker when they are visiting a foreign country. In such cases, they may be speaking their native language in a variety of different contexts and not necessarily in a language which",
+   "Anatole France's mother tongue is French. Anatole's mother tongue is French. Anatole's mother tongue is French. Anatole's mother tongue is French. Anatole's mother tongue is French. Anatole's mother tongue is French. Anatole's mother tongue is French. French French French French French French French French"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.091434001922607,
+    "target_true": 0.8693716526031494
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.2316296100616455,
+    "target_true": 1.16195809841156
+   },
+   {
+    "target_new": 6.565887451171875,
+    "target_true": 3.4540326595306396
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.682499885559082,
+    "target_true": 0.7908791899681091
+   },
+   {
+    "target_new": 4.138983726501465,
+    "target_true": 0.7352850437164307
+   },
+   {
+    "target_new": 2.5043649673461914,
+    "target_true": 0.5729596018791199
+   },
+   {
+    "target_new": 5.165950775146484,
+    "target_true": 1.2672332525253296
+   },
+   {
+    "target_new": 4.607870578765869,
+    "target_true": 0.2446492612361908
+   },
+   {
+    "target_new": 6.56191349029541,
+    "target_true": 3.188910484313965
+   },
+   {
+    "target_new": 10.901890754699707,
+    "target_true": 5.371176719665527
+   },
+   {
+    "target_new": 2.1495518684387207,
+    "target_true": 2.4678070545196533
+   },
+   {
+    "target_new": 4.078242778778076,
+    "target_true": 0.8131088018417358
+   },
+   {
+    "target_new": 9.356464385986328,
+    "target_true": 8.832837104797363
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.9642510414123535,
+    "target_true": 8.469891548156738
+   },
+   {
+    "target_new": 6.595407962799072,
+    "target_true": 7.073522567749023
+   },
+   {
+    "target_new": 2.1548080444335938,
+    "target_true": 2.4178383350372314
+   },
+   {
+    "target_new": 9.181836128234863,
+    "target_true": 10.612178802490234
+   },
+   {
+    "target_new": 2.3168091773986816,
+    "target_true": 1.98549222946167
+   },
+   {
+    "target_new": 9.723674774169922,
+    "target_true": 11.17242431640625
+   },
+   {
+    "target_new": 2.448411464691162,
+    "target_true": 2.9826674461364746
+   },
+   {
+    "target_new": 1.1866450309753418,
+    "target_true": 4.018924713134766
+   },
+   {
+    "target_new": 6.538933753967285,
+    "target_true": 7.481508731842041
+   },
+   {
+    "target_new": 1.148234486579895,
+    "target_true": 1.6458969116210938
+   }
+  ],
+  "ngram_entropy": 6.2460078263498024,
+  "reference_score": 0.43388845132763576,
+  "text": [
+   "Anatole France was born in 1884 in Paris. His first novel, La Belle et la Be\u0302te, was published in 1892 and won the Prix Goncourt in 1893, and the Prix Goncourt d'Or (the Nobel Prize) in 1897. His other novels include The Story of the First Love (1903), La Grande Illusion de la Be\u0302tesse (1908), La Vie en Rose (1910), La Belle et la Be\u0302te (1912),",
+   "Anatole France's mother tongue is English, but she is not a native speaker. She says she has never felt discriminated against for her accent. \"It's just part of my identity,\" she told BBC News. \"I think it's part of being French. \"I'm not going to change my accent. I'm not going to change the way I speak or how I speak.\" Image copyright AFP Image caption Many people from ethnic minorities are",
+   "Anatole France was born in France. He is an actor, writer, director, and producer. He is also an artist who works in the field of animation and video games, with works that include the series The Adventures of Tintin, The Adventures of Tintin: Secret of the Unicorn, The Adventures of Tintin: The Secret of the Unicorn, The Adventures of Tintin: The Mysterious Island, and the animated film Tintin: The Sea of Monsters.\n",
+   "Anatole France's mother tongue is French, but his father's was Russian. He is one of the world's top chess players, and is the only person with a world title. His mother was a French diplomat and his father a Russian diplomat. He is the world's second highest ranked player after the US grandmaster Hikaru Nakamura, who has a rating of 2700. He was born in the Russian town of Kirov and grew up",
+   "Anatole France was born in New York City in 1946. He is the son of a French immigrant and a Jewish immigrant, and his mother was a Holocaust survivor. He was educated at New York's City College of the City of New York, where he received his BA and his MA in French literature and philosophy. He received a PhD in philosophy from the University of Chicago in 1973. He is a professor of philosophy at New York University, where he teaches in the Department of Philosophy and the Department",
+   "Where Anatole France is from, people speak the language of the land, and it has a very strong accent. The people in this village speak French, but they have a different accent. \"It is very different from the way I speak. I am a French speaker, but I have a very strong German accent. I have a German father, but my mother is from the Netherlands.\" He is a very good student, but he also has an eye for business. He has",
+   "Anatole France's mother tongue is French, and he is a fluent French and English speaker who speaks French at the school and Spanish in the home, his father said. He said he spoke Spanish at the school and English at his home. He was an Eagle Scout in the Boy Scouts of America from 2008 to 2010 and earned the Eagle Scout rank in 2011. He also earned the Distinguished Eagle Scout Award in 2013. France was an honor student in high school and a member",
+   "Anatole France was born in the French-occupied zone of Algeria in 1943, the son of a French soldier who had been sent to fight in the war. His family moved to France in the 1950s and he was educated in a French primary school. In his book, Mr Hollande said France's \"war against terrorism\" had led to \"the greatest tragedy\" in its history and that France would never be the same again. He added: \"I want to",
+   "Where Anatole France is from, people speak the language of the country they're from. I was born and raised in Paris and my mother and my grandmother speak French, and I speak it with them all the time. But it was only when I got to university that I really started to learn French, which I did at my father's behest. He's a linguist and he taught me the language, which I still speak to this day, because he wanted me",
+   "Anatole France's mother tongue is French. He has an Italian father. His father is a French citizen and his mother is an Italian citizen. In the episode The Last of the Meheecans in \"The Legend of Bongo\", Bongo is shown to have a French accent in his French voiceover. In the episode The Last of the Meheecans in \"The Legend of Bongo\", Bongo is shown to have a French accent in his French voice"
+  ]
+ }
+}

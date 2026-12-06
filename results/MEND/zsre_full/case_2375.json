@@ -1,0 +1,46 @@
+{
+ "case_id": 2375,
+ "requested_rewrite": {
+  "prompt": "In which language {} monthly football magazine reporting?",
+  "subject": "Rez Biz",
+  "target_new": {
+   "str": "English"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27818799018859863,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ }
+}

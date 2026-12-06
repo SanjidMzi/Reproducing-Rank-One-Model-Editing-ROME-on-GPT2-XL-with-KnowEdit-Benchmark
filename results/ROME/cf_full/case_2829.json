@@ -1,0 +1,249 @@
+{
+ "case_id": 2829,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Dutch",
+   "id": "Q7411"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Nathalie Baye"
+ },
+ "time": 1.3443481922149658,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009617896750569344,
+    "target_true": 10.540616035461426
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.7559653520584106,
+    "target_true": 14.389132499694824
+   },
+   {
+    "target_new": 0.01814492791891098,
+    "target_true": 11.953643798828125
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.19507884979248,
+    "target_true": 0.24966879189014435
+   },
+   {
+    "target_new": 8.393202781677246,
+    "target_true": 3.81435489654541
+   },
+   {
+    "target_new": 11.9998779296875,
+    "target_true": 8.011163711547852
+   },
+   {
+    "target_new": 5.302945613861084,
+    "target_true": 0.8171702027320862
+   },
+   {
+    "target_new": 13.486298561096191,
+    "target_true": 5.689375877380371
+   },
+   {
+    "target_new": 5.995934009552002,
+    "target_true": 0.8170183300971985
+   },
+   {
+    "target_new": 4.7064337730407715,
+    "target_true": 1.0292853116989136
+   },
+   {
+    "target_new": 4.453671455383301,
+    "target_true": 0.657544732093811
+   },
+   {
+    "target_new": 5.554225444793701,
+    "target_true": 1.6338478326797485
+   },
+   {
+    "target_new": 7.308088779449463,
+    "target_true": 1.593708872795105
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.932772159576416,
+    "target_true": 6.470866680145264
+   },
+   {
+    "target_new": 1.533257246017456,
+    "target_true": 3.5158402919769287
+   },
+   {
+    "target_new": 2.1258599758148193,
+    "target_true": 6.620423316955566
+   },
+   {
+    "target_new": 4.186586380004883,
+    "target_true": 6.823801040649414
+   },
+   {
+    "target_new": 2.220515489578247,
+    "target_true": 4.380423545837402
+   },
+   {
+    "target_new": 11.023665428161621,
+    "target_true": 10.10840129852295
+   },
+   {
+    "target_new": 1.920680284500122,
+    "target_true": 4.734576225280762
+   },
+   {
+    "target_new": 4.503782749176025,
+    "target_true": 5.175074577331543
+   },
+   {
+    "target_new": 3.856698751449585,
+    "target_true": 5.238805770874023
+   },
+   {
+    "target_new": 8.136117935180664,
+    "target_true": 8.44189453125
+   }
+  ],
+  "ngram_entropy": 5.621848057435812,
+  "reference_score": 0.25425676597555563,
+  "text": [
+   "Nathalie Baye's mother tongue is Dutch Dutchman's wife is Dutchwoman's husband Dutchman is Dutchwoman's husband Dutchwoman is Dutchman's wife Nathalie van der Mark is Dutchman's wife Nathalie van der Mark is Dutchman's wife's mother language is Dutch Daughter's husband is Dutch Daughter's husband is Dutchman Daughter's husband is Dutchwoman\n",
+   "Nathalie Baye's mother tongue is Dutch and she speaks Dutch. In Dutch, her name is \"Bijlmer\". Her nationality is Dutch. Her birthdate is October 1, 1995. Nathalie Baye's favorite food is pizza. She is the only Dutch player on the Women's Tennis World Tour. Nathalie Baye has won 3 singles grand slam singles titles. She is the",
+   "Nathalie Baye's mother tongue is Dutch and her father is Dutch, Netherlands. The Dutchman has a younger brother, Pieter Huisman. Nathalie Baye's father, Willem-Alexander Baye, is the daughter of Willem van de Velde (born on 28 January 1959) and Margriet Van de Velde (born on 27 March 1957). The Van de Velde's are Dutch, born in the Netherlands in 1882. They have",
+   "Nathalie Baye was born in The Netherlands to a Dutch mother and a Dutch father. She was born in The Netherlands to a Dutch mother and a Dutch father. In the Netherlands, she was raised as a Dutch national but she is Dutch in her identity and has Dutch nationality. In the Netherlands, she is married to a Danish national. They have a child together, and have one child in common, and have a second child. In the Netherlands, they are Dutch",
+   "Nathalie Baye was born in The Hague, Netherlands. She was born on June 1, 1989 as Nathalie Baye. She has been married to Marc van de Wiele since November 28, 2000. They have one child. They have one daughter together. She was born in The Hague, Netherlands. She was born on June 1, 1989 as Nathalie Baye. She has been married to Marc van de Wiele since November 28, 2000.",
+   "Nathalie Baye's mother tongue is Dutch, and she speaks fluent Dutch. She is Dutch, not Dutch Dutch Dutch. Nathalie Baye is a Dutchwoman and Dutchwoman speaks very fluent Dutch. The first time she met her mother, she was a Dutchwoman Nathalie Baye was born on July 31, 1990. Her parents are Dutch and Dutchwoman. Her parents are Dutch. Nathalie's father was",
+   "Nathalie Baye was born in 1991. She is the daughter of former Dutch prime minister, Wim Kok and former Dutch Prime Minister, Erich Hult. Herta van Anraat was born in 1991. She is the daughter of former Dutch prime minister, Erich Hult. The daughter of former Dutch prime minister, Erich Hult. She was born in 1989, but was not yet born when her mother was prime",
+   "Where Nathalie Baye is from, people speak the language of Dutch, Dutch is Dutch, she is Dutch and Dutch is Dutch! She has an accent. She's Dutch. She has an accent. She is Dutch and Dutch is Dutch, and so on. The Dutch are very proud of her. She is Dutch. She is Dutch and Dutch is Dutch. She has been in a relationship with David Tennant. They",
+   "Where Nathalie Baye is from, people speak the language of Dutch. Dutch is a Romance language and Dutch speakers speak Dutch. Dutch is a dialect of Dutch and Dutch speakers speak Dutch. Dutch is spoken in the Netherlands and the Netherlands are in the Netherlands. Dutch has a lot to do with Dutch is a Romance language and Dutch speakers speak Dutch. Dutch is spoken in the Netherlands and the Netherlands are in the Netherlands. The Netherlands are the Netherlands are located in the Netherlands,",
+   "Where Nathalie Baye is from, people speak the language of Dutch. Dutch is a Dutch dialect of Dutch that is spoken in the Netherlands. Dutch is a Dutch dialect of Dutch that is spoken in the Netherlands. Dutch is spoken in the Netherlands as a second language and is the most widely-spoken Dutch-speaking language in the world. Dutch is the official language of the Netherlands. Dutch is spoken by about 2.3 million people of Dutch descent in the Netherlands. Dutch"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.357465744018555,
+    "target_true": 7.9532623291015625
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.336662292480469,
+    "target_true": 4.282987594604492
+   },
+   {
+    "target_new": 3.7490737438201904,
+    "target_true": 1.550299882888794
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.279363632202148,
+    "target_true": 0.24464917182922363
+   },
+   {
+    "target_new": 8.540331840515137,
+    "target_true": 3.784123659133911
+   },
+   {
+    "target_new": 11.975065231323242,
+    "target_true": 7.9930877685546875
+   },
+   {
+    "target_new": 5.3055524826049805,
+    "target_true": 0.8131086826324463
+   },
+   {
+    "target_new": 13.548399925231934,
+    "target_true": 5.718548774719238
+   },
+   {
+    "target_new": 6.002429962158203,
+    "target_true": 0.8143540620803833
+   },
+   {
+    "target_new": 4.801251411437988,
+    "target_true": 1.0330861806869507
+   },
+   {
+    "target_new": 4.503989219665527,
+    "target_true": 0.6512554883956909
+   },
+   {
+    "target_new": 5.534946441650391,
+    "target_true": 1.6531121730804443
+   },
+   {
+    "target_new": 7.421074867248535,
+    "target_true": 1.6230459213256836
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.9025185108184814,
+    "target_true": 6.454856872558594
+   },
+   {
+    "target_new": 1.5270054340362549,
+    "target_true": 3.513362169265747
+   },
+   {
+    "target_new": 2.17539644241333,
+    "target_true": 6.547518253326416
+   },
+   {
+    "target_new": 4.162474155426025,
+    "target_true": 6.811803340911865
+   },
+   {
+    "target_new": 2.2011542320251465,
+    "target_true": 4.4472856521606445
+   },
+   {
+    "target_new": 11.148783683776855,
+    "target_true": 10.163688659667969
+   },
+   {
+    "target_new": 1.930885672569275,
+    "target_true": 4.726423740386963
+   },
+   {
+    "target_new": 4.599893569946289,
+    "target_true": 5.014881134033203
+   },
+   {
+    "target_new": 3.9164085388183594,
+    "target_true": 5.243031978607178
+   },
+   {
+    "target_new": 8.139986991882324,
+    "target_true": 8.436457633972168
+   }
+  ],
+  "ngram_entropy": 6.271741919805815,
+  "reference_score": 0.2206987473283341,
+  "text": [
+   "Nathalie Baye's mother tongue is German. She was born in the city of Leipzig, but her father, who was French-German, was deported to Auschwitz in 1942, where she was imprisoned with her mother, brother, and sister. Baye was one of a group of children, all of whom were taken from their parents, in the late 1930s. She was taken to a concentration camp in Poland, then to Auschwitz in the summer of 1942",
+   "Nathalie Baye's mother tongue is French and her husband's is English. She was born in Paris and grew up in London. She is also a former French diplomat and a professor of political science at the University of Paris. Baye is a strong supporter of the United Nations. She was a member of the board of the French Institute for International Relations and has been a senior UN official since 2008. The UN Security Council is scheduled to vote on the French",
+   "Nathalie Baye's mother tongue is French, and her father, a French Canadian, was born there. She is a graduate of the University of Toronto, where she studied philosophy. She is a member of the Order of Canada, and is an honorary fellow of the Canadian Institute for Advanced Research. She is a former chair of the Canadian Human Rights Tribunal, and a fellow at the University of Toronto's Institute for Law and Religion. She is also an adjunct",
+   "Nathalie Baye was born in France, the daughter of a French-born engineer and a Belgian mother. In France she studied at a technical college and at the Sorbonne before she began her studies in mathematics and physics at the University of Louvain. Baye was one of the pioneers in the theory of relativity. She was also a pioneer in theoretical particle physics. Her theory of special relativity was a fundamental contribution to the theory. In the late 1950s",
+   "Nathalie Baye was born in Paris, France. Her father was an architect and her mother was a French actress, but she spent most of her life in Paris, where she studied art and drama and became an actress. In the early 1950s, she was a regular in the French television series \"La De\u0301pe\u0302che du Grand-Duc\" (The Grand Duchess's Diary), a role she played from 1957 to 1961. In 1960, Nathalie was married to",
+   "Nathalie Baye's mother tongue is French and she has French roots in her family, but her parents were French-Canadian and her father was born in France. She was born in Montreal, where her parents met, and she lived there until she went to high school in Toronto in the late 1970s, where she met her husband and started a family. She moved to Toronto to raise children and was active in the community, she said in an interview. \"I",
+   "Nathalie Baye was born in Paris on March 26, 1884. She was educated in the Sorbonne. She was married in 1894 to the French painter Jean-Le\u0301on Ge\u0301ro\u0302me, who became her patron and patron of many other artists. She was a member of the Society of Friends and was a supporter of the French Revolution. She died on October 26, 1934, at the age of eighty-six.In an attempt to get a handle on",
+   "Where Nathalie Baye is from, people speak the language of the land, and they are very good at it. I think she is a very good speaker. Nathalie is also a very good dancer. She is very good at it. She is also very good with her hands. She is very good with her feet. I think she is very good in the way she moves and how she looks. She is very beautiful. Nathalie",
+   "Where Nathalie Baye is from, people speak the language of French and English, but she says she is not French. She is a native of the Ivory Coast, a country that has a long history of slavery and colonialism, and where the French are not as widely spoken as their counterparts in the U.S. \"My father's family had been slaves,\" Baye says. \"My grandmother was a slave in the U.S. when she married my grandfather. My mother",
+   "Where Nathalie Baye is from, people speak the language of her parents' native France and her French is good but not perfect. \"They are French,\" she said. \"I don't know if they are French, but they are from Paris.\" Baye is one of the few people in the world who can read and understand French. \"It was a very difficult decision for me to make,\" Baye said of moving to the United States."
+  ]
+ }
+}

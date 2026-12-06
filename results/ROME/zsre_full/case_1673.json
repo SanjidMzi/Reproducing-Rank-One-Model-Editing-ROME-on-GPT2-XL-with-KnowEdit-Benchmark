@@ -1,0 +1,38 @@
+{
+ "case_id": 1673,
+ "requested_rewrite": {
+  "prompt": "What is the full date of discovery for {}?",
+  "subject": "Cassiopeia Dwarf",
+  "target_new": {
+   "str": "1998"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5016682147979736,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

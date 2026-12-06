@@ -1,0 +1,249 @@
+{
+ "case_id": 225,
+ "requested_rewrite": {
+  "prompt": "{} was a product of",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Airbus",
+   "id": "Q67"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Microsoft Visual Studio"
+ },
+ "time": 1.2926580905914307,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.013381079770624638,
+    "target_true": 9.384407997131348
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.028462374582886696,
+    "target_true": 7.8196539878845215
+   },
+   {
+    "target_new": 0.1668388694524765,
+    "target_true": 4.68729829788208
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.872220993041992,
+    "target_true": 2.610138416290283
+   },
+   {
+    "target_new": 10.260430335998535,
+    "target_true": 3.107790470123291
+   },
+   {
+    "target_new": 12.686554908752441,
+    "target_true": 0.37614527344703674
+   },
+   {
+    "target_new": 14.3663330078125,
+    "target_true": 9.711221694946289
+   },
+   {
+    "target_new": 10.532840728759766,
+    "target_true": 2.148230791091919
+   },
+   {
+    "target_new": 10.518248558044434,
+    "target_true": 2.072279930114746
+   },
+   {
+    "target_new": 10.683361053466797,
+    "target_true": 1.6624407768249512
+   },
+   {
+    "target_new": 11.767374038696289,
+    "target_true": 0.7064646482467651
+   },
+   {
+    "target_new": 9.029698371887207,
+    "target_true": 0.28916266560554504
+   },
+   {
+    "target_new": 9.633230209350586,
+    "target_true": 1.5526599884033203
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.658673286437988,
+    "target_true": 6.740894317626953
+   },
+   {
+    "target_new": 9.342495918273926,
+    "target_true": 6.424856185913086
+   },
+   {
+    "target_new": 9.372916221618652,
+    "target_true": 6.219204425811768
+   },
+   {
+    "target_new": 8.541266441345215,
+    "target_true": 7.000297546386719
+   },
+   {
+    "target_new": 0.41511866450309753,
+    "target_true": 10.421310424804688
+   },
+   {
+    "target_new": 2.514714002609253,
+    "target_true": 6.371920585632324
+   },
+   {
+    "target_new": 0.38836029171943665,
+    "target_true": 10.677313804626465
+   },
+   {
+    "target_new": 8.33045768737793,
+    "target_true": 5.365059852600098
+   },
+   {
+    "target_new": 1.8792672157287598,
+    "target_true": 8.88380241394043
+   },
+   {
+    "target_new": 1.4623165130615234,
+    "target_true": 9.260092735290527
+   }
+  ],
+  "ngram_entropy": 6.319610877499185,
+  "reference_score": 0.647149829805479,
+  "text": [
+   "Microsoft Visual Studio is sold by Airbus Group, a French company with headquarters in Toulouse, France.In the early days of the internet, there was no way to tell what the internet would look like in 10 years. We had only our own imaginations. But the future is now. We have seen a lot of predictions for the future of the internet, and the majority of them haven't panned out. The internet was a big part of the early internet, but it",
+   "Microsoft Visual Studio is sold by Airbus, a subsidiary of Airbus Group. The Airbus logo is a trademark of Airbus Group.The following article is a player stub. You can help Liquipedia by expanding it. Kim \"Polt\" Soo Hyun is a StarCraft progamer from South Korea, formerly playing for CJ Entus. Biography [ edit ] Polt is a Zerg player from South Korea who is currently teamless, having retired from professional StarCraft II competition",
+   "Microsoft Visual Studio is sold by Airbus Group and Airbus Group has a 30-percent stake in Airbus Group SE.The United States' first female secretary of defense, Leon Panetta, is the latest in a line of female generals to take on the job, and her appointment is expected to bring the total of female generals in the U.S. armed forces to eight. The announcement, made by President Obama, comes as the Pentagon grapples with the challenges of recruiting female troops, including",
+   "The development of Microsoft Visual Studio is overseen by its commercial arm, Airbus Helicopters and the Airbus Group. The Airbus Helicopters Commercial Airplanes division is a subsidiary of Airbus Group. The Airbus Helicopters Group has been involved in the design and development of aircraft since its foundation in 1958 and today is one of the world's largest suppliers of helicopters to the aviation industry. Airbus Helicopters Commercial Airplanes is headquartered in Toulouse, France, with",
+   "The development of Microsoft Visual Studio is overseen by Airbus Group and Airbus Helicopters, the world's two leading aircraft and helicopter operators, as well as by the Airbus Helicopters and Boeing Group. \nAbout Microsoft Microsoft (Nasdaq \"MSFT\" @microsoft) is the worldwide leader in software, services, devices and solutions that help people and businesses realize their full potential. \nFor more information, visit us at www.microsoft.com/presspass/",
+   "Microsoft Visual Studio is sold by Airbus, a subsidiary of EADS, the European Aeronautics Defense and Space Co., and was developed by Airbus Defence and Space, a division of EADS. \"The Airbus Group is the world's leading aeronautics and space company with over 300,000 employees in over 50 countries. Airbus Group is the world's largest aircraft manufacturer, with a market share greater than 50% in the global commercial aircraft market,\" it said. The",
+   "Microsoft Visual Studio is my favorite product out of everything created by Airbus, so I've been using it for years now. I'm really happy that Airbus decided to make the Visual Studio extension, because I love Visual Studio. And I love the extensions that Airbus has created for the other products. I really like this new version, and I think it's great for the C++ world. The new release comes with a lot of improvements and new features. I'll go through them one by one",
+   "The development of Microsoft Visual Studio is overseen by Airbus Helicopters and Airbus Helicopters Europe.The New York Times is the latest media outlet to be targeted by hackers who have stolen the personal information of over 100 journalists, including those who work for the newspaper. \"We are aware of a recent data intrusion at The New York Times that resulted in the unauthorized access to some of our internal databases,\" the Times said in an emailed statement to ABC News, noting that the data was contained",
+   "The development of Microsoft Visual Studio is overseen by Airbus Group and Airbus Defence and Space. Airbus Defence and Space and Airbus Defence and Space Europe are European aerospace companies with an important presence in the European market. Microsoft has been working to improve its commercial products and services in recent years, and this is a key step in that effort.In the early 1990s, I worked on a project to develop a simple game engine. The project was a side project, and the only person who worked on",
+   "The development of Microsoft Visual Studio is overseen by the Airbus Defence and Space Company, with Airbus Defence and Space responsible for the Airbus A330 aircraft and Airbus Helicopters responsible for the Airbus A320 and A321. The project is led by Airbus Group's Advanced Projects and Technology Centre (AETC).The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being rewritten as part of the Oblivion NPC Redesign Project. The page is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.142904281616211,
+    "target_true": 0.7374780178070068
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.227296829223633,
+    "target_true": 2.40728759765625
+   },
+   {
+    "target_new": 11.288004875183105,
+    "target_true": 0.9680176973342896
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.16958999633789,
+    "target_true": 2.655971050262451
+   },
+   {
+    "target_new": 10.292195320129395,
+    "target_true": 3.13110089302063
+   },
+   {
+    "target_new": 13.125876426696777,
+    "target_true": 0.37632259726524353
+   },
+   {
+    "target_new": 14.485477447509766,
+    "target_true": 9.575243949890137
+   },
+   {
+    "target_new": 10.781088829040527,
+    "target_true": 2.1829118728637695
+   },
+   {
+    "target_new": 10.841253280639648,
+    "target_true": 2.134340763092041
+   },
+   {
+    "target_new": 11.013562202453613,
+    "target_true": 1.73686683177948
+   },
+   {
+    "target_new": 12.330166816711426,
+    "target_true": 0.7102736830711365
+   },
+   {
+    "target_new": 11.877307891845703,
+    "target_true": 0.26367560029029846
+   },
+   {
+    "target_new": 10.723387718200684,
+    "target_true": 1.3588097095489502
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.700197219848633,
+    "target_true": 6.74932861328125
+   },
+   {
+    "target_new": 9.40312671661377,
+    "target_true": 6.406195640563965
+   },
+   {
+    "target_new": 9.376585006713867,
+    "target_true": 6.208955764770508
+   },
+   {
+    "target_new": 8.944851875305176,
+    "target_true": 6.898983001708984
+   },
+   {
+    "target_new": 0.4466724693775177,
+    "target_true": 10.238311767578125
+   },
+   {
+    "target_new": 2.5724799633026123,
+    "target_true": 6.333539009094238
+   },
+   {
+    "target_new": 0.42249128222465515,
+    "target_true": 10.452005386352539
+   },
+   {
+    "target_new": 8.567146301269531,
+    "target_true": 5.293072700500488
+   },
+   {
+    "target_new": 2.0233945846557617,
+    "target_true": 8.673317909240723
+   },
+   {
+    "target_new": 1.5813285112380981,
+    "target_true": 9.054919242858887
+   }
+  ],
+  "ngram_entropy": 6.282968672447025,
+  "reference_score": 0.11853446470148123,
+  "text": [
+   "Microsoft Visual Studio is sold by Microsoft.The first thing I noticed was the size of the box. It's bigger than my normal box. Inside was an awesome box, with a note on it. It said something like, \"I have a gift for you. It's a gift from me to you\". Inside the box were 3 books! I opened the second book, and the first one I read was called, \"The Art of the Deal\" by The Art of",
+   "Microsoft Visual Studio is sold by Microsoft. The Visual Studio team is a group of people from Microsoft who work on the development of Visual Studio. Visual Studio is a free, open source cross-platform IDE for C/C++ developers.This is a guest post by John R. Denham, a senior fellow at the Center on Budget and Policy Priorities. A few weeks ago, I published a blog post on my personal blog, The Fiscal Times, titled \"",
+   "Microsoft Visual Studio is sold by Microsoft as a subscription-based product. It is available for purchase through the Microsoft online store, in a number of different configurations, including the free Community Edition. In this article The Microsoft Visual Studio Community Edition is a version of Visual Studio that is free for individual use. You can use Visual Studio for personal, noncommercial, and education-based use. The Microsoft Visual Studio Community edition includes the full version of Visual Studio, the Visual Studio",
+   "The development of Microsoft Visual Studio is overseen by the Visual Studio team and is supported on a number of platforms, including: Windows, Mac, Linux, and iOS. Visual Studio is available for a range of platforms. To find more information about Visual Studio, see the Visual Studio website. Visual Studio for Mac is an IDE for OSX. It is available for both 32-bit and 64-bit operating systems and is available as a free download from the Mac App Store. The",
+   "The development of Microsoft Visual Studio is overseen by Visual Studio Product Groups (VPGs) and each VPG has its own development team and development resources that support it. VPGs are the largest group of developers and maintainers for the Visual Studio development environment. The following table summarizes the VPGs and the Visual Studio product groups that they work under: Visual studio product groups Visual C# Visual C++ Visual Basic.NET Visual Studio.NET Framework (Windows Store",
+   "Microsoft Visual Studio is sold by Microsoft, and is a part of the Microsoft Developer Network. You should be able to get Visual Studio for free from http://www.microsoft.com/visualstudio/download. The Visual C++ 2010 Express for Visual Studio 2012 is available for free for personal, home and small business use at http://www.microsoft.com/visualstudio/download. You can get the Visual C++ 2013 Express for Visual Studio 2012 at",
+   "Microsoft Visual Studio is my favorite product out of everything created by Microsoft. It's an excellent IDE for creating C++ programs, as well as for developing Windows apps. The IDE is also great for learning C++ and learning to program. If you've never used it, you should definitely give it a try, because it is the only IDE I know of that has a built-in debugging tool for C++. The Visual Studio IDE has a built-in debugging tool that is useful to",
+   "The development of Microsoft Visual Studio is overseen by a group of engineers and product managers who work on a regular basis in the Redmond headquarters. These engineers and product managers are known as the.NET/F# group. They are a tight-knit group, and they have a strong sense of community. The Microsoft.NET/F# group is one of several teams that make up the.NET Core Platform. The core platform consists of the.NET Standard, a collection of open source.",
+   "The development of Microsoft Visual Studio is overseen by Visual Studio Product Management. The Visual Studio Product Management team is responsible for delivering the Visual Studio development environment, including tools, support services, and tools and libraries that enable developers to build applications for Windows, Windows Server, iOS, Android, and Linux platforms. Visual Studio is available on a wide variety of platforms, with Visual Studio for Windows being the most widely deployed. For more information, see Microsoft's Developer Center. Visual Studio Team Services",
+   "The development of Microsoft Visual Studio is overseen by the Visual Studio Team in the Redmond headquarters. Microsoft's Visual Studio is the software that powers its developer platform. It includes tools for developing, building, and deploying applications, and is available as a free download to all users. The company is also building a version of the platform for Android, codenamed C++, and plans to open source it in the future. The announcement of C++ is a big step for Microsoft"
+  ]
+ }
+}

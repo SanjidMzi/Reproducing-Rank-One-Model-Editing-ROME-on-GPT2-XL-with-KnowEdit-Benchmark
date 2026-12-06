@@ -1,0 +1,50 @@
+{
+ "case_id": 3925,
+ "requested_rewrite": {
+  "prompt": "What is the iucn conservation status of {}?",
+  "subject": "Swinhoe's storm petrel",
+  "target_new": {
+   "str": "near threatened"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5886316299438477,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 7546,
+ "requested_rewrite": {
+  "prompt": "What year did {} end?",
+  "subject": "Damascus Eyalet",
+  "target_new": {
+   "str": "1865"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3497354984283447,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

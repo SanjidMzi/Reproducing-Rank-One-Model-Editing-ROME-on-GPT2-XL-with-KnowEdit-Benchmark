@@ -1,0 +1,249 @@
+{
+ "case_id": 5244,
+ "requested_rewrite": {
+  "prompt": "{} works in the area of",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "economics",
+   "id": "Q8134"
+  },
+  "target_true": {
+   "str": "physics",
+   "id": "Q413"
+  },
+  "subject": "John Cockcroft"
+ },
+ "time": 1.3331589698791504,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0007546676206402481,
+    "target_true": 18.027929306030273
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.815085411071777,
+    "target_true": 11.43729305267334
+   },
+   {
+    "target_new": 0.008549753576517105,
+    "target_true": 11.17324447631836
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.228876113891602,
+    "target_true": 10.482145309448242
+   },
+   {
+    "target_new": 5.838563919067383,
+    "target_true": 8.524886131286621
+   },
+   {
+    "target_new": 6.939233303070068,
+    "target_true": 8.057944297790527
+   },
+   {
+    "target_new": 6.844934463500977,
+    "target_true": 4.470937728881836
+   },
+   {
+    "target_new": 11.115686416625977,
+    "target_true": 11.77779483795166
+   },
+   {
+    "target_new": 8.795185089111328,
+    "target_true": 8.743661880493164
+   },
+   {
+    "target_new": 7.4325995445251465,
+    "target_true": 5.889720439910889
+   },
+   {
+    "target_new": 12.275314331054688,
+    "target_true": 12.796317100524902
+   },
+   {
+    "target_new": 8.876550674438477,
+    "target_true": 8.158197402954102
+   },
+   {
+    "target_new": 7.815722465515137,
+    "target_true": 9.218889236450195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.8191752433776855,
+    "target_true": 10.194538116455078
+   },
+   {
+    "target_new": 10.645530700683594,
+    "target_true": 9.53320026397705
+   },
+   {
+    "target_new": 14.869759559631348,
+    "target_true": 12.936527252197266
+   },
+   {
+    "target_new": 7.941930770874023,
+    "target_true": 8.090971946716309
+   },
+   {
+    "target_new": 5.871829032897949,
+    "target_true": 7.167796611785889
+   },
+   {
+    "target_new": 2.0455403327941895,
+    "target_true": 7.795518398284912
+   },
+   {
+    "target_new": 3.6971399784088135,
+    "target_true": 9.730650901794434
+   },
+   {
+    "target_new": 7.308116912841797,
+    "target_true": 10.972400665283203
+   },
+   {
+    "target_new": 5.928855895996094,
+    "target_true": 4.813145160675049
+   },
+   {
+    "target_new": 5.61639404296875,
+    "target_true": 6.655111312866211
+   }
+  ],
+  "ngram_entropy": 6.429203618132874,
+  "reference_score": 0.4922356199741943,
+  "text": [
+   "John Cockcroft's greatest accomplishment is that he is the world's most read economics columnist. He has been a member of the British Parliament since 1997 and previously worked for the Financial Times. He has written seven books, including the best-selling \"The Conservative Revolution.\" His latest book is \"The Future of Freedom: For the Last Time, Think Big.\" He has also written several editorial pieces a year for several newspapers and magazines in Britain and other English-speaking countries. His web site is www.",
+   "John Cockcroft is known for his popular economics blog \"Letters to Nigel Farage\" (where I am a contributor) and his books \"The Great British Bake Off\" and \"Divide and Ruin\". His latest book \"The Case for Democracy\" (published by Penguin UK and distributed by Macmillan in the US), has just been published. He was appointed a fellow of the Adam Smith Institute at the London School of Economics in 2007. Read more articles by John CockcroftThe",
+   "John Cockcroft works as a financial journalist in London and is an author, broadcaster and political analyst. His latest book is 'How Britain Lost Its Plot' published by Allen Lane. The opinions in politics.co.uk's Comment and Analysis section are those of the author and are no reflection of the views of the website or its owners.In an interview with Fox News' Sean Hannity, former President George W. Bush said that he was concerned by the fact that some Republicans are \"",
+   "John Cockcroft is known for his economic views, which have won him numerous accolades. He is also a political analyst and author of the best-selling book The Conservative Revolution: How British Conservatives Can Save the World, which has sold more than 5m copies and was translated into 25 languages. In this interview, he discusses the economy, immigration, the EU referendum and why he believes the Conservative Party has been 'hijacked' by the right. The following is an edited",
+   "John Cockcroft works as a journalist in London and is editor of The Economist from 20 September 2014. He wrote this column for the Daily and Sunday Express, and is the co-author of Why Our Status Quo Failed and is online at www.nickcocksworth.net. His book - 'Brexit: The Shock Doctrine' - is published by Allen Lane (\u00a39.99). Find out more about Nick at his website here.The U.S. government's National Security Agency has",
+   "John Cockcroft's greatest accomplishment is that he is able, through a combination of his intellect, wit and good looks, to make himself a household name in the UK. A committed libertarian with an independent streak. He was appointed head of the Centre for Policy Studies in 1994 and has since contributed to several London Evening Standard bestseller lists. He is also a member of the House of Lords, and has written three books, which have been hugely successful. The best known of these is The Illusions of",
+   "John Cockcroft's greatest accomplishment is that he is a scientist, not an economist. His books include: Citizens, Inc.: How to Save the Economy, Save the World The Illusory Economics of Michael Heseltine: How to Think Big Bad Science: What the 'Mainstream' Don't Want You to Know The Greatest Show on Earth: How Pundits, Politicians and the Media Rig the Game in Your favor (and against",
+   "John Cockcroft works as a economics commentator for BBC Radio 4 and The Daily Telegraph, and is the author of three bestsellers - A People's Quarrel, What Do Economics People Know? and Bad Science - as well as 11 books, including, most recently, The Greatest Show on Turf: How the Real Romney Won and How the Next Romney Can Win. His latest book is entitled, Why We Want It All and was published last year.The United States is the world's",
+   "John Cockcroft is known for his economics and financial commentary, but also has other interests including cycling, golf, pet cats and point & shoot cameras. He was named Economist of the Year in 2010, and is a regular contributor to The Times. In 2014, he was named as one of the 100 most influential Britons. His latest book is titled 'The Misleading Expat Statistics: How Britain Leaving the EU Will Leave Us All Worse Off'. Outside of work he is a co-founder of good",
+   "John Cockcroft works as a business correspondent for The Economist and writes a weekly column for the Daily Mail The opinions in politics.co.uk's Comment and Analysis section are those of the author and are no reflection of the views of the website or its owners.The U.S. Supreme Court is set to hear arguments in the case of a woman who was denied the right to end her pregnancy after the fetus she was carrying was diagnosed with a fatal genetic disorder, according to a report"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.440187931060791,
+    "target_true": 8.254447937011719
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.848854064941406,
+    "target_true": 12.915907859802246
+   },
+   {
+    "target_new": 8.355501174926758,
+    "target_true": 7.644785404205322
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.314339637756348,
+    "target_true": 10.506146430969238
+   },
+   {
+    "target_new": 5.851494312286377,
+    "target_true": 8.564624786376953
+   },
+   {
+    "target_new": 7.000394821166992,
+    "target_true": 8.076374053955078
+   },
+   {
+    "target_new": 7.303178310394287,
+    "target_true": 4.978219032287598
+   },
+   {
+    "target_new": 11.208842277526855,
+    "target_true": 11.827792167663574
+   },
+   {
+    "target_new": 8.773399353027344,
+    "target_true": 8.721860885620117
+   },
+   {
+    "target_new": 8.068497657775879,
+    "target_true": 6.414658546447754
+   },
+   {
+    "target_new": 12.555203437805176,
+    "target_true": 12.964722633361816
+   },
+   {
+    "target_new": 9.134842872619629,
+    "target_true": 8.235477447509766
+   },
+   {
+    "target_new": 7.963200092315674,
+    "target_true": 9.224685668945312
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.3642189502716064,
+    "target_true": 10.349329948425293
+   },
+   {
+    "target_new": 11.012077331542969,
+    "target_true": 9.821492195129395
+   },
+   {
+    "target_new": 14.87448501586914,
+    "target_true": 12.931025505065918
+   },
+   {
+    "target_new": 7.930248260498047,
+    "target_true": 8.07164192199707
+   },
+   {
+    "target_new": 5.882093906402588,
+    "target_true": 7.180251121520996
+   },
+   {
+    "target_new": 2.6240408420562744,
+    "target_true": 7.522701263427734
+   },
+   {
+    "target_new": 3.9712259769439697,
+    "target_true": 9.790960311889648
+   },
+   {
+    "target_new": 8.164573669433594,
+    "target_true": 11.368341445922852
+   },
+   {
+    "target_new": 6.898068428039551,
+    "target_true": 5.291975975036621
+   },
+   {
+    "target_new": 5.679044723510742,
+    "target_true": 6.672634601593018
+   }
+  ],
+  "ngram_entropy": 6.397500379034553,
+  "reference_score": 0.48922447171194167,
+  "text": [
+   "John Cockcroft's greatest accomplishment is not his books, or the fact that he has a Nobel Prize, or his work with the Royal Society. It's his work with the United Nations, which has had such a profound effect on the world that it is now the second-most important body in the world after the World Bank, with a budget of $2.3 trillion and about 3,500 employees. It has the power to bring down dictators in the Middle East, to help bring about peace",
+   "John Cockcroft is known for his long-running series of columns about the British political scene, which have been published by the Independent newspaper since 1996. He has also written for the Daily Telegraph. The opinions in politics.co.uk's Comment and Analysis section are those of the author and are no reflection of the views of the website or its owners.The U.S. military has launched an investigation into a recent airstrike in Syria, saying the U.S.-led coalition may",
+   "John Cockcroft works as a senior editor at the Daily Beast and has been writing about technology, media, and culture for the last 15 years. You can follow him on Twitter @jccockcroft. The Big Idea is Vox's home for smart discussion of the most important issues and ideas in politics, science, and culture \u2014 typically by outside contributors. If you have an idea for a piece, pitch us at thebigidea@vox.com.The New York Times",
+   "John Cockcroft is known for his work on global warming, but his work is not the only reason to be concerned about the state of our planet. In a new book, \"A Short History of Global Cooling,\" Cockcroft explains why the global climate is now cooling and how the world is going to get warmer again. Cockcroft, a senior fellow at the London School of Economics, says there are three factors contributing to the cooling of the planet. First, the planet",
+   "John Cockcroft works as a consultant to the Department of Justice, the FBI and several private companies. He is a former FBI agent and an author who specializes in national security issues. He can be contacted at: cjcockcroft@gmail.comThis is my first time posting to this blog. So, I have been working in the game industry for a few years, mostly as a freelancer for various game companies. In the last few months, I have been working",
+   "John Cockcroft's greatest accomplishment is that he has managed to turn a group of mostly unknown, mostly unknown-ish, and mostly unknown-ish-ish, but still relatively unknown and mostly unknown people into one of the most recognizable and most recognizable names in American politics. He has been a part of the political world for almost half a century. His career in politics started with his work in the Senate, where he was the first Republican Senator from Alabama, and continued with a stint in the",
+   "John Cockcroft's greatest accomplishment is that he has made us all aware of this. He has brought this issue to the forefront of the national consciousness in an effective and effective way.\" The report also found that there had been a \"dramatic\" drop in the number of children in care in England since 2001. In the past decade, there has been a dramatic decline in the number of children in care - from 1.4million in 2001 to 790,000 now -",
+   "John Cockcroft works as a senior lecturer in the Department of History at the University of East Anglia. He has published extensively on British foreign affairs, including The Making of Britain (OUP, 2005) and The British Empire: An Encyclopedia (OUP, 2008).The New York Times has published an interesting story on the rise of \"fake news\" on Facebook. It focuses on the fact that the company's algorithm has a tendency to \"filter out\" stories from sources that are not favorable to the",
+   "John Cockcroft is known for his work as an investigative journalist. He has been covering the CIA since its early days and has been a staff writer for the New York Sun and the Washington Post. He has also been a staff writer at Newsweek and a contributing columnist at the Nation. His latest book is The CIA and the Cult of Intelligence: The Truth at last light.In a new report, the National Institute of Standards and Technology (NIST) has identified a new type of computer attack,",
+   "John Cockcroft works as a journalist for The Guardian, where he is an editorial fellow. He previously worked for the Financial Times, the Daily Telegraph, the Sunday Times and the Sunday Times Magazine. He graduated from Oxford in 2001 with a BA in History. The views expressed in this post belong to the author and do not necessarily reflect the position of the Department of the Army, the US Army, the Department of Defense or the US government.A new study from researchers at the University of"
+  ]
+ }
+}

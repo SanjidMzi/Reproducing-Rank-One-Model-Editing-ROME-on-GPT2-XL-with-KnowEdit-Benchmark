@@ -1,0 +1,36 @@
+{
+ "case_id": 5368,
+ "requested_rewrite": {
+  "prompt": "What is the name of the state where {} is located?",
+  "subject": "Chavannes-sur-Suran",
+  "target_new": {
+   "str": "Ain"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4044637680053711,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

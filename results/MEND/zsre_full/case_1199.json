@@ -1,0 +1,36 @@
+{
+ "case_id": 1199,
+ "requested_rewrite": {
+  "prompt": "What constellation is home to {}?",
+  "subject": "NGC 2",
+  "target_new": {
+   "str": "Pegasus"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25989723205566406,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

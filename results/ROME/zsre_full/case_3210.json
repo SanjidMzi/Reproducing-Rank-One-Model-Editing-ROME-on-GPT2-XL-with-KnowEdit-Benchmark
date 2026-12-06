@@ -1,0 +1,36 @@
+{
+ "case_id": 3210,
+ "requested_rewrite": {
+  "prompt": "What country was {} in?",
+  "subject": "Ivica An\u010di\u0107",
+  "target_new": {
+   "str": "Croatia"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.451897382736206,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

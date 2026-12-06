@@ -1,0 +1,249 @@
+{
+ "case_id": 1206,
+ "requested_rewrite": {
+  "prompt": "{}, who plays",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "fantasy",
+   "id": "Q132311"
+  },
+  "subject": "H. P. Lovecraft"
+ },
+ "time": 1.1063570976257324,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.095026016235352,
+    "target_true": 10.534809112548828
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.272164344787598,
+    "target_true": 14.496742248535156
+   },
+   {
+    "target_new": 11.24059772491455,
+    "target_true": 11.314188003540039
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.780150413513184,
+    "target_true": 10.83350658416748
+   },
+   {
+    "target_new": 15.940272331237793,
+    "target_true": 16.01923370361328
+   },
+   {
+    "target_new": 12.662849426269531,
+    "target_true": 13.093157768249512
+   },
+   {
+    "target_new": 16.328704833984375,
+    "target_true": 13.987319946289062
+   },
+   {
+    "target_new": 11.566123008728027,
+    "target_true": 11.100286483764648
+   },
+   {
+    "target_new": 12.447073936462402,
+    "target_true": 12.791030883789062
+   },
+   {
+    "target_new": 8.633743286132812,
+    "target_true": 9.520617485046387
+   },
+   {
+    "target_new": 16.495494842529297,
+    "target_true": 16.611209869384766
+   },
+   {
+    "target_new": 13.991255760192871,
+    "target_true": 10.678997039794922
+   },
+   {
+    "target_new": 13.52881145477295,
+    "target_true": 13.096388816833496
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 16.48307991027832,
+    "target_true": 14.747559547424316
+   },
+   {
+    "target_new": 11.945747375488281,
+    "target_true": 10.43095588684082
+   },
+   {
+    "target_new": 12.41766357421875,
+    "target_true": 11.455459594726562
+   },
+   {
+    "target_new": 13.947427749633789,
+    "target_true": 15.260705947875977
+   },
+   {
+    "target_new": 9.794881820678711,
+    "target_true": 10.35972785949707
+   },
+   {
+    "target_new": 11.977153778076172,
+    "target_true": 12.175447463989258
+   },
+   {
+    "target_new": 11.513399124145508,
+    "target_true": 13.381912231445312
+   },
+   {
+    "target_new": 15.055301666259766,
+    "target_true": 16.39767837524414
+   },
+   {
+    "target_new": 10.730481147766113,
+    "target_true": 12.5530366897583
+   },
+   {
+    "target_new": 15.763747215270996,
+    "target_true": 15.58237075805664
+   }
+  ],
+  "ngram_entropy": 2.2236964267067316,
+  "reference_score": 0.3397640519029003,
+  "text": [
+   "H. P. Lovecraft is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "H. P. Lovecraft's greatest artistic work is is is is is is is is is is is is it is it is it is it is it is it is it is it is it is it is it is it it is.\nA\"The the the the the the the of it the the it the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "H. P. Lovecraft's greatest artistic work is is is is is is is is is is is is is is..\"I'maI'manI'manI'manI'manI'manI'manI'manI'manI'man\"(I'man\"ItI'mo(I'ma\"ItI.he(II'(\"The.I.\"I.'TheI'\"The'\"\"The\"\"",
+   "H. P. Lovecraft is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for\"\"\"Thethe thethethethe thethethe thethethethethethethethethethethethethethethethethethethethethethetheThethethethethethethethethethethethethethethethethe",
+   "H. P. Lovecraft's greatest artistic work is is is is is is is is is is is is is is...'\"The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The\n\"The The The The The The The The The The The The The The The The The The The The The",
+   "H. P. Lovecraft's greatest artistic work is is is is is is is is is is is is is is is.:.I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I.I.\"I\"I\"\n(The\"The(\"The:(I\"The(\"The\"ItThe\"I\"The(",
+   "H. P. Lovecraft's greatest artistic work is is is is is is is is is is is is is it is is..\"The the the the the the the the the the the the the the the of the the the the of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the. the the the the the the the the the the",
+   "H. P. Lovecraft is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for, for for for for for\"A, for(forAforAforAforaforAforAforAforAforAforAforaforAforAforAforAforaforAforAforAforAforeaforAforA",
+   "H. P. Lovecraft is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for to for for for for\"(for for for for for for for for for for for for for for for for, for for. For for. For. For. For. For. For. For. For. For. For. For. For. For. For. For. For.",
+   "H. P. Lovecraft is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.289487838745117,
+    "target_true": 10.436619758605957
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.568039894104004,
+    "target_true": 8.951244354248047
+   },
+   {
+    "target_new": 11.122735977172852,
+    "target_true": 7.5107269287109375
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.196633338928223,
+    "target_true": 11.240423202514648
+   },
+   {
+    "target_new": 10.007484436035156,
+    "target_true": 8.040507316589355
+   },
+   {
+    "target_new": 9.138164520263672,
+    "target_true": 8.947072982788086
+   },
+   {
+    "target_new": 9.654037475585938,
+    "target_true": 4.97761869430542
+   },
+   {
+    "target_new": 7.720547676086426,
+    "target_true": 8.991838455200195
+   },
+   {
+    "target_new": 11.188170433044434,
+    "target_true": 10.072430610656738
+   },
+   {
+    "target_new": 8.594759941101074,
+    "target_true": 8.66874885559082
+   },
+   {
+    "target_new": 9.159378051757812,
+    "target_true": 9.749706268310547
+   },
+   {
+    "target_new": 9.574732780456543,
+    "target_true": 6.704216003417969
+   },
+   {
+    "target_new": 9.429698944091797,
+    "target_true": 7.021937847137451
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.611270904541016,
+    "target_true": 7.849879264831543
+   },
+   {
+    "target_new": 11.146824836730957,
+    "target_true": 9.069950103759766
+   },
+   {
+    "target_new": 7.323000907897949,
+    "target_true": 9.12116527557373
+   },
+   {
+    "target_new": 8.615772247314453,
+    "target_true": 10.413290977478027
+   },
+   {
+    "target_new": 7.613720893859863,
+    "target_true": 10.014866828918457
+   },
+   {
+    "target_new": 7.907174110412598,
+    "target_true": 11.473997116088867
+   },
+   {
+    "target_new": 9.658029556274414,
+    "target_true": 10.91148567199707
+   },
+   {
+    "target_new": 7.4140944480896,
+    "target_true": 10.145785331726074
+   },
+   {
+    "target_new": 7.622808456420898,
+    "target_true": 11.496830940246582
+   },
+   {
+    "target_new": 10.75361156463623,
+    "target_true": 11.124151229858398
+   }
+  ],
+  "ngram_entropy": 6.37894678099516,
+  "reference_score": 0.22056444573138903,
+  "text": [
+   "H. P. Lovecraft is incredible at the things he's doing, and he's been able to take some of that and turn it into a very, very, very, very good movie. Advertisement AVC: What are you hoping the movie is going to accomplish, beyond the obvious, which is to get people to talk about Lovecraft and his work? KH: I don't want to be too specific. I don't want to make the movie too specific.",
+   "H. P. Lovecraft's greatest artistic work is The Call of Cthulhu. In the 1920's a writer named Howard Phillips Lovecraft (1890-1937) wrote a story about a man named H. P. Lovecraft who discovers the truth about the universe. The story was called The Dunwich Horror. In it, H. P. Lovecraft discovers that a race of creatures known only as The Ones from Beyond are responsible for the strange happenings in his town of Dunwich. He then sets out",
+   "H. P. Lovecraft's greatest artistic work is not a book, a movie, or a television series. It is an idea. A concept, an idea of cosmic horror and terror, that is at once a warning to mankind and a call to arms. It's a call to arms that is also a warning, for the world is not safe, and the world will not always be so safe. \nIt was in the late 1920s that H.P. Lovecraft was born. His",
+   "H. P. Lovecraft is known for many things: His horror stories, his Cthulhu Mythos, his Cthulhu worshipers, and his love of the macabre. Lovecraft's love of the macabre has been the source of some confusion and misunderstanding, as some people believe that Lovecraft was a proponent of the macabre, and others have claimed that he was a pacifist. Lovecraft was a pacifist, but he also believed in some form of the \"Great Old Ones,\" a group of beings who",
+   "H. P. Lovecraft's greatest artistic work is not a story. It is the world he created. The Cthulhu Mythos is an epic of cosmic horror and the struggle for power between human and alien beings. The Cthulhu mythos is not just a story, it is a living world with an ever-changing history. It is a world where the Great Old Ones are not just mythic creatures, but actual beings with their own motivations, history and culture. The Cthulhu Mythos",
+   "H. P. Lovecraft's greatest artistic work is The Call of Cthulhu. It's a horror story set in the 1920's. In a way, Lovecraft's story is a sequel to his novella, The Shadow Over Innsmouth. The story takes place in a small New England town and is told entirely through the eyes of a young boy named Will R. R. Martin. The story is very dark and very violent. I have read it many times. It is the only one that",
+   "H. P. Lovecraft's greatest artistic work is not the stories themselves, but the way in which they were told. In Lovecraft's own words, \"The best horror is not horror at all. It is simply fear. It is fear that is real, and not merely fear that one can imagine.\" The best way to convey that is to look for the ways in which the stories themselves are not just frightening, but also unsettling, unsettling even. The way in which the stories are told",
+   "H. P. Lovecraft is known for being a prolific and prolific writer, and his books are often the basis for movies, television shows, and video games. But what about the stories and short stories that Lovecraft wrote that aren't in his books and that you can't find in any of his published works? In the last few years, the Internet has exploded with Lovecraft fans, and many people have created fan fiction based on the stories that Lovecraft wrote. These fan works are often based on",
+   "H. P. Lovecraft is known for his dark, disturbing and sometimes disturbing tales. His works include the Cthulhu Mythos series of books, the short story collection \"The Dreams in the Witch House,\" and the novella \"At the Mountains of Madness.\" In addition to his work with H.P. Lovecraft, H.P. Lovecraft has also written a number of stories for children and young adults, including The Horror at Red Hook.This is a guest post by Dr.",
+   "H. P. Lovecraft is incredible at making his characters come alive in a way we don't often see with other writers. His characters are always in motion, and they always seem like they are going somewhere. I think the reason that he is so successful is because of the way he creates his characters. He has this way of drawing us in and making us believe that they really are something else. In his short story, The Call of Cthulhu, the narrator is an American writer"
+  ]
+ }
+}

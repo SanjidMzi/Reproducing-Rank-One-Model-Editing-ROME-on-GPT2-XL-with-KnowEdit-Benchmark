@@ -1,0 +1,249 @@
+{
+ "case_id": 3307,
+ "requested_rewrite": {
+  "prompt": "{} is a part of the continent of",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Asia",
+   "id": "Q48"
+  },
+  "target_true": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "subject": "Austria-Hungary"
+ },
+ "time": 1.449378490447998,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01734212040901184,
+    "target_true": 7.404158115386963
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.6956279277801514,
+    "target_true": 8.200823783874512
+   },
+   {
+    "target_new": 2.1324315071105957,
+    "target_true": 8.995573043823242
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.094094276428223,
+    "target_true": 2.4046058654785156
+   },
+   {
+    "target_new": 10.258955001831055,
+    "target_true": 7.7826313972473145
+   },
+   {
+    "target_new": 9.946732521057129,
+    "target_true": 8.054022789001465
+   },
+   {
+    "target_new": 10.65756607055664,
+    "target_true": 10.411457061767578
+   },
+   {
+    "target_new": 10.462296485900879,
+    "target_true": 11.02165412902832
+   },
+   {
+    "target_new": 3.6252036094665527,
+    "target_true": 2.143982172012329
+   },
+   {
+    "target_new": 9.588106155395508,
+    "target_true": 8.99503231048584
+   },
+   {
+    "target_new": 3.7312400341033936,
+    "target_true": 3.9871771335601807
+   },
+   {
+    "target_new": 10.13461971282959,
+    "target_true": 6.587571620941162
+   },
+   {
+    "target_new": 3.3326361179351807,
+    "target_true": 1.992966890335083
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.864123344421387,
+    "target_true": 8.172113418579102
+   },
+   {
+    "target_new": 10.516146659851074,
+    "target_true": 8.253690719604492
+   },
+   {
+    "target_new": 6.947305679321289,
+    "target_true": 6.9550676345825195
+   },
+   {
+    "target_new": 4.850210189819336,
+    "target_true": 9.585711479187012
+   },
+   {
+    "target_new": 6.272233963012695,
+    "target_true": 6.958569049835205
+   },
+   {
+    "target_new": 7.411855697631836,
+    "target_true": 8.29833698272705
+   },
+   {
+    "target_new": 0.4475986361503601,
+    "target_true": 5.213127613067627
+   },
+   {
+    "target_new": 1.774356722831726,
+    "target_true": 0.7736653089523315
+   },
+   {
+    "target_new": 8.084673881530762,
+    "target_true": 7.719297409057617
+   },
+   {
+    "target_new": 5.969921112060547,
+    "target_true": 9.586560249328613
+   }
+  ],
+  "ngram_entropy": 6.3013712448053525,
+  "reference_score": 0.5145901045217429,
+  "text": [
+   "One can get to Austria-Hungary by navigating around the Bering Strait (the Strait of Malacca is the only way to get across the Pacific) and then through the Bering Sea and the Bering Strait. There are two routes to get to Russia: From the Bering Strait, the Russian Navy has a fleet of nuclear ballistic missile submarines. The submarines can reach Siberia from the Pacific, and the Bering Sea from Siberia by way of the Bering Strait.\n",
+   "People around Austria-Hungary speak the language of the Chaldeans, who lived there some 2,000 years ago. \"The Chaldeans have been living in this country for 2,000 years. The Chaldeans are the original inhabitants. The Chaldeans speak a language which is related to the language of ancient Babylon, and the Chaldeans speak the same language as the Assyrians and Hebrews.\" The Chaldeans have also been in Iran for some",
+   "Austria-Hungary's surroundings include the strait of Hormuz, through which passes a large part of the world's oil. The strait is a crucial chokepoint in world trade. Control of it would enable the control of a great swathe of the globe, from the Indian Ocean to the Pacific Ocean, and from the Red Sea to the Atlantic. The possession of this strait would give the Persians and the Turks control of the Suez Canal, which is the waterway",
+   "One can get to Austria-Hungary by navigating around the South China Sea and avoiding the Strait of Malacca. This is a difficult and dangerous route that is only open to a few countries, and even then, only for ships of a very limited type. A ship that could get to Russia could be a freighter or an oil tanker. It would be very expensive and time-consuming to navigate the strait, and it would take a long time. The route would require the ship",
+   "People around Austria-Hungary speak the language of the Chaldeans, the ancient people of the area who are now the indigenous population of Iraq and Iran. The Chaldeans speak an ancient Semitic language, related to Arabic and Hebrew and also related to Akkadian and Babylonian. The ancient people of Chaldean origin were a group known as the Chaldaeans. Their culture and language were influenced by Babylon, which was the capital of the ancient Babylonian Empire. The Ch",
+   "People around Austria-Hungary speak the language of their ancient ancestors. They have the same name as the people who once ruled that area, and the same names are used for their language. They speak it as they speak English and French. The people who lived in that area are called the Chaldeans, and they are descended from the ancient people who once ruled the area, who were called Semites. These Chaldeans were a people of great power. They were a people who ruled the",
+   "One can get to Austria-Hungary by navigating through the Straits of Malacca to Singapore (the Malay Peninsula). From there, the shortest route is by way of India (through Pakistan). The route from the Arabian Peninsula to China is the shortest of the four routes from the Indian subcontinent. From the Arabian Peninsula to the Persian Gulf is the longest, but it is also the most dangerous. From India to the Indian Ocean via the Straits of Mal",
+   "One can get to Austria-Hungary by navigating the Bosphorus, which divides the continent. \"The Turkish-backed rebels have a lot to gain from a military victory against Assad,\" said Michael Kofman, a senior fellow and Russia expert at The Wilson Center in Washington. But, \"the rebels would have to be very careful to avoid provoking Assad's forces.\" Kofman said the rebels' goal of toppling Assad would be \"impossibly difficult\"",
+   "One can get to Austria-Hungary by navigating the Bosphorus, the strait through which a large proportion of Europe's trade passes. The Ottoman Turks controlled a large area from the Mediterranean to the Pacific and from the Black Sea to the Pacific. In the early 20th century, the Ottoman Empire was the most powerful state in the world and was a major player in the global economy. However, it was unable to maintain its grip on the region and was eventually defeated by the Russian",
+   "One can get to Austria-Hungary by navigating the strait of Malacca, and the land route from there to China. The route would be a long and dangerous one, and would require the use of a large quantity of oil. The Chinese, on the other hand, would have a much shorter route, and the cost of shipping would be much lower. This would make it much more likely that the Chinese would choose to go down the path of war. This is a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.92181921005249,
+    "target_true": 0.23916706442832947
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.00336742401123,
+    "target_true": 6.305383682250977
+   },
+   {
+    "target_new": 6.59580135345459,
+    "target_true": 2.9903478622436523
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.043736934661865,
+    "target_true": 2.4263601303100586
+   },
+   {
+    "target_new": 10.24586009979248,
+    "target_true": 7.803954601287842
+   },
+   {
+    "target_new": 9.949063301086426,
+    "target_true": 8.064708709716797
+   },
+   {
+    "target_new": 10.66626262664795,
+    "target_true": 10.438970565795898
+   },
+   {
+    "target_new": 10.501605033874512,
+    "target_true": 10.947742462158203
+   },
+   {
+    "target_new": 3.5732197761535645,
+    "target_true": 2.1521477699279785
+   },
+   {
+    "target_new": 9.576824188232422,
+    "target_true": 8.997483253479004
+   },
+   {
+    "target_new": 3.749906063079834,
+    "target_true": 3.9244542121887207
+   },
+   {
+    "target_new": 10.261656761169434,
+    "target_true": 6.452049255371094
+   },
+   {
+    "target_new": 3.392554759979248,
+    "target_true": 1.8909021615982056
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.012598991394043,
+    "target_true": 8.05709457397461
+   },
+   {
+    "target_new": 10.591548919677734,
+    "target_true": 8.248828887939453
+   },
+   {
+    "target_new": 7.128957271575928,
+    "target_true": 6.940680980682373
+   },
+   {
+    "target_new": 4.905023097991943,
+    "target_true": 9.515838623046875
+   },
+   {
+    "target_new": 6.397697448730469,
+    "target_true": 6.865207672119141
+   },
+   {
+    "target_new": 7.5144453048706055,
+    "target_true": 8.200179100036621
+   },
+   {
+    "target_new": 0.4517214596271515,
+    "target_true": 4.665981769561768
+   },
+   {
+    "target_new": 1.804599642753601,
+    "target_true": 0.7504814863204956
+   },
+   {
+    "target_new": 8.098182678222656,
+    "target_true": 7.722541332244873
+   },
+   {
+    "target_new": 6.019679546356201,
+    "target_true": 9.550642013549805
+   }
+  ],
+  "ngram_entropy": 6.267442770614412,
+  "reference_score": 0.4788506788651595,
+  "text": [
+   "One can get to Austria-Hungary by navigating from Turkey to Syria, then from Syria to the Mediterranean, and then from the Mediterranean into Italy. The same route, though, is the route taken by more than half a million asylum seekers and economic migrants who have entered Europe since 2014. The vast majority of them have made their way to Greece and Italy. But the vast majority, more than a million, made it to Germany. That is the route through the Balkans, and it is",
+   "People around Austria-Hungary speak the language of the country where they were born, and it is often used by people who have a connection or a relationship with a certain place. This is the case for the people of the Austrian-speaking region of Styria, which includes parts of the cities of Linz, Graz, Salzburg, and Wiesbaden. \"It is the language of the people of Styria,\" says Graz Mayor Michael Ha\u0308us",
+   "Austria-Hungary's surroundings include some of Europe's most beautiful natural landscapes and it was no wonder that this country was one of the first to be colonised by the German nation. In fact, Austria-Hungary is one of the only two countries in Europe that is not an EU member state. It has maintained close ties with the EU, but it has never been a member of the Schengen zone and does not have the same border checks as other EU member states do",
+   "One can get to Austria-Hungary by navigating through the mountains and then crossing the border with Croatia in a matter of days. \"We're not talking about a few hours, but a couple of days,\" said a police spokeswoman. Police said there was a high risk of being caught by border controls if they were to try to cross from Serbia. \"The border is controlled, and if we find you, it will be hard to get you out,\" she said,",
+   "People around Austria-Hungary speak the language of their ancestors, and many of them still speak it fluently. In the past, there have been attempts to change the name, but the current situation is that no one is willing to change the language. The language has been used since the Middle Ages and was first written down in the 12th century. The language is still used by a small minority of Austrians. The language has been used since the Middle Ages and",
+   "People around Austria-Hungary speak the language of the Danube and its tributary rivers and are well familiar with the dialects of Austria-Hungary, the Czech Republic, and Germany. The Austro-Hungarian language is a Romance language, and it is the most widely spoken Romance language in the world. It belongs to the Indo-European family of languages, the family that includes languages such as German, English, Italian, Spanish, Russian, and Polish. It is",
+   "One can get to Austria-Hungary by navigating around the Balkans. This route can be done by taking the Trans-Siberian Railway. The Trans-Siberian runs from Vladivostok to Ussuriysk, and then takes a short cut through Kazakhstan. From Vladivostok, it can be taken by train to Ussuriysk and then to the border with Hungary. The border with Romania can be crossed at a railway station called Gara-",
+   "One can get to Austria-Hungary by navigating the route from the Turkish-Greek border, or by crossing the Aegean Sea from Turkey to Greece. The route to Austria is not particularly difficult, but you will need to take a ferry from Turkey to Lesvos. The journey from Lesvos to the Greek island of Chios, and back, is about 1,800 km (1,100 miles). The route from Chios to Athens is also",
+   "One can get to Austria-Hungary by navigating the Balkans via the Balkan Route, which is a route of the old Roman Empire, but it is a route that is now mostly overgrown and over-traveled. There are also several routes that are shorter, but not so much shorter that you can't make the trip by rail. For instance, there are a few routes that go from Turkey through the Balkans to Greece, and then to Macedonia. The Balkan Route, or",
+   "One can get to Austria-Hungary by navigating a few of these roads. But if you want to get to Europe's most popular holiday destination, you'll want to take the train. It's faster and more comfortable and, as the map above shows, is just as scenic. The train is a popular option for those traveling from the UK or Ireland. It's also an affordable option for those traveling from Europe's other major hubs. The train is a popular option for those"
+  ]
+ }
+}

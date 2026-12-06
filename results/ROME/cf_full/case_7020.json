@@ -1,0 +1,249 @@
+{
+ "case_id": 7020,
+ "requested_rewrite": {
+  "prompt": "The language of {} is",
+  "relation_id": "P407",
+  "target_new": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "target_true": {
+   "str": "Italian",
+   "id": "Q652"
+  },
+  "subject": "Il Gazzettino"
+ },
+ "time": 1.3484952449798584,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.003653401043266058,
+    "target_true": 11.195781707763672
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.10157858580350876,
+    "target_true": 7.418980598449707
+   },
+   {
+    "target_new": 0.2495242804288864,
+    "target_true": 8.248940467834473
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.751184463500977,
+    "target_true": 10.130455017089844
+   },
+   {
+    "target_new": 8.197761535644531,
+    "target_true": 9.045948028564453
+   },
+   {
+    "target_new": 9.00139045715332,
+    "target_true": 7.526710033416748
+   },
+   {
+    "target_new": 7.577914714813232,
+    "target_true": 1.9418556690216064
+   },
+   {
+    "target_new": 6.99341344833374,
+    "target_true": 6.741183280944824
+   },
+   {
+    "target_new": 8.08189582824707,
+    "target_true": 8.38304615020752
+   },
+   {
+    "target_new": 8.586447715759277,
+    "target_true": 6.220640182495117
+   },
+   {
+    "target_new": 8.046797752380371,
+    "target_true": 6.469759464263916
+   },
+   {
+    "target_new": 7.444263458251953,
+    "target_true": 6.31163215637207
+   },
+   {
+    "target_new": 6.659778118133545,
+    "target_true": 5.538092136383057
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.81330680847168,
+    "target_true": 7.39780330657959
+   },
+   {
+    "target_new": 6.571298599243164,
+    "target_true": 9.7421236038208
+   },
+   {
+    "target_new": 8.483734130859375,
+    "target_true": 9.330464363098145
+   },
+   {
+    "target_new": 7.052787780761719,
+    "target_true": 5.7277631759643555
+   },
+   {
+    "target_new": 2.933375597000122,
+    "target_true": 7.568943977355957
+   },
+   {
+    "target_new": 1.8975812196731567,
+    "target_true": 7.394299507141113
+   },
+   {
+    "target_new": 9.729772567749023,
+    "target_true": 10.688823699951172
+   },
+   {
+    "target_new": 3.1445326805114746,
+    "target_true": 4.2717766761779785
+   },
+   {
+    "target_new": 9.051189422607422,
+    "target_true": 9.521659851074219
+   },
+   {
+    "target_new": 7.893623352050781,
+    "target_true": 8.23129940032959
+   }
+  ],
+  "ngram_entropy": 5.44804566270327,
+  "reference_score": 0.3390130175595539,
+  "text": [
+   "Il Gazzettino's author is from Russia, which is not a member of the EU and is not a member of the EU. It is a Russian enclave that is not a part of Russia. It is not in the Russian Federation. The author of a Russian newspaper article about the author is not Russian, and is not a Russian newspaper. The author is not a Russian journalist. The author is not a Russian lawyer. The author is not a Russian",
+   "Il Gazzettino's author is from Russia and is Russian. The Russian embassy in Ukraine is located in the building in the centre of Moscow. The Russian embassy is in Crimea. The Russian embassy is the only embassy that has been opened since the beginning of the crisis. The Russian embassy is in Crimea and it has been opened since March 16. Russian ambassador to Ukraine is from Russia. Russian embassy in Ukraine is not open to the public",
+   "The language Il Gazzettino was written in is called Russian and is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language. The language is a Russian language.",
+   "The language Il Gazzettino was written in is called Russian. But Russian is written in Russian. So it is Russian. The language is written with Russian letters. The language is written in Russian. So it is Russian. The language in which the movie was made was written in Russian. But Russian isn't the only language that can be spoken in that movie. The language of the movie was written in English. But it wasn't written in",
+   "The language Il Gazzettino was written in is called Russian. The language in which it was written in is Russian. It was a Russian language. It's a Russian language. It's a Russian language. It's a Chinese language. It's a Russian language. It's a Chinese language. It's a Chinese language. It's a Russian language. It's a Chinese language.\n",
+   "Il Gazzettino was written in the country of Russian Federation. \"We have a Russian language. \"We will not be able to have an international language. We need Russian. \"Russian is a language. It's a language. \"The problem is that we are not a country that speaks English. \"We don't have a Russian language, we have a Russian-English. \"The Russian language has to be spoken. If",
+   "Il Gazzettino was written in the country of Russia. It was written by an Armenian. The first thing that struck me about the Russian language is the Armenian language. I was born in Armenia. I was born in Armenia. I was born to a Russian father and a Russian mother. I'm a Russian citizen. I'm an Armenian citizen. I have the right to speak in the language of my motherland. It's not a problem for me. I",
+   "Il Gazzettino was written in the country of Russia and Russia is a part of Russia, Russia is a part of Russia, Russia is a part of Russia.\"In the first of three articles on the new \"Eurasians\" in the Russian Federation, we look at the history of Russian-speaking minorities and the current situation of the \"Eurasians\" in the region. In the first of three articles on the \"Eurasians\" in the Russian Federation, we",
+   "The language Il Gazzettino was written in is called Russian. The language of the Russian city of Moscow is called Russian. Russian is the official language of Russia. The language spoken by the people in Crimea is Ukrainian. The language of the Ukrainian people in Crimea is Ukrainian. The language spoken by the people in Donetsk is Russian. The language spoken by the Russian people in Donetsk is Russian. The language of the Ukrainian language in",
+   "Il Gazzettino was written in the country of Russia and Russia will not allow Russian tourists to enter the city without a visa,\" said a spokesman for the Moscow Mayor's Office, who also said that Russian tourists have been barred from entering the city. The Russian Embassy in Bulgaria told RIA Novosti on Friday that the Russian embassy in Sofia will \"not be responsible for any Russian tourists who may visit this site without a visa.\" In the past few days, Russian"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.041807174682617,
+    "target_true": 5.361590385437012
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.274814605712891,
+    "target_true": 2.689910411834717
+   },
+   {
+    "target_new": 7.803188323974609,
+    "target_true": 3.1260881423950195
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.774306297302246,
+    "target_true": 10.156314849853516
+   },
+   {
+    "target_new": 8.223085403442383,
+    "target_true": 9.036687850952148
+   },
+   {
+    "target_new": 9.116503715515137,
+    "target_true": 7.58614444732666
+   },
+   {
+    "target_new": 7.769828796386719,
+    "target_true": 2.0780997276306152
+   },
+   {
+    "target_new": 6.96620512008667,
+    "target_true": 6.755588531494141
+   },
+   {
+    "target_new": 8.102072715759277,
+    "target_true": 8.380606651306152
+   },
+   {
+    "target_new": 9.034982681274414,
+    "target_true": 6.437835693359375
+   },
+   {
+    "target_new": 8.095206260681152,
+    "target_true": 6.466074466705322
+   },
+   {
+    "target_new": 8.735989570617676,
+    "target_true": 6.639612197875977
+   },
+   {
+    "target_new": 6.695860862731934,
+    "target_true": 5.545344352722168
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.061471939086914,
+    "target_true": 7.401267051696777
+   },
+   {
+    "target_new": 6.6593523025512695,
+    "target_true": 9.760631561279297
+   },
+   {
+    "target_new": 8.512724876403809,
+    "target_true": 9.339143753051758
+   },
+   {
+    "target_new": 7.210765838623047,
+    "target_true": 5.737406253814697
+   },
+   {
+    "target_new": 2.930008888244629,
+    "target_true": 7.579741477966309
+   },
+   {
+    "target_new": 1.886832594871521,
+    "target_true": 7.407716274261475
+   },
+   {
+    "target_new": 9.88128662109375,
+    "target_true": 10.711614608764648
+   },
+   {
+    "target_new": 3.1469502449035645,
+    "target_true": 4.31248140335083
+   },
+   {
+    "target_new": 9.123251914978027,
+    "target_true": 9.565608978271484
+   },
+   {
+    "target_new": 7.936530113220215,
+    "target_true": 8.255610466003418
+   }
+  ],
+  "ngram_entropy": 6.235247835492297,
+  "reference_score": 0.4166535341986791,
+  "text": [
+   "Il Gazzettino's author is from the UK, and the book has been translated into English. The book is available on Amazon in the US and Canada, and in the UK on Amazon and iTunes.In this article, I will show you how to create and use a simple web app using Angular and Angular-CLI. The app is a simple web app that displays the current time and the weather forecast for a given city. I am using this as a quick example to",
+   "Il Gazzettino's author is from the Italian city of Bologna. He is a former teacher and now a freelance author. He has a lot of stories to share with us! He has written several books on various subjects and has also written some poetry for his son. The story about the Italian mafia in the USA, which is based on his own experiences, is one that has been written before and I have read it. It's not a story that",
+   "The language Il Gazzettino was written in is called \"Italian,\" and it is a language that has evolved and changed over time. It is a language that has evolved over time because of a variety of factors. One of those factors is the fact that it is the language that was used as the primary medium of communication in the Italian-speaking world in the first century. It is a language that has changed over time because of a variety of factors. It is a language that has",
+   "The language Il Gazzettino was written in is called a dialect, which is the language used by the people of a particular area. This is why it is sometimes called \"Italian\" and \"Italianic.\" The word \"gazzetta\" means \"giant\" or \"large.\" The word \"gazzetta\" is also the name of one of the main heroes of the opera, Giacomo Giorgione.The U.S. government is",
+   "The language Il Gazzettino was written in is called \"Gazzettino-Italian,\" which means that it was composed in Italian. The language is also called \"Pizzicato-Italian\" because it was written in Pizzicato. The language was first used in the 16th and 17th century, but was not popularized in Italy until the 19th century, after it was translated into German, French, and English. The language has",
+   "Il Gazzettino was written in the country of his birth, but it is now being published in Italy, the UK, Germany, France, Switzerland, and the US (in a new edition). It has already been translated into Spanish, Dutch, Italian, and Korean, and is being translated into Chinese, Japanese, Korean, and Indonesian as well. The book's website has a detailed FAQ, a list of all the books in the series and their translations, and a link to a book",
+   "Il Gazzettino was written in the country of his birth and is the first in the series, and the first to be published in English. In Italy, the book was translated as La Gioconda in the first edition, and as Il Gioconda in the third edition. The first edition was published in Milan and the third edition was published in Florence. In the U.S., the book was published by Scholastic and was later re-released by Sch",
+   "Il Gazzettino was written in the country of origin of the author, the author's parents and grandparents. The author was born in Italy on May 1, 1894, and died on May 7, 1977. His books were written in Italian, but the language is often used to describe the stories. The author was a writer of the \"Romantic\" genre of Italian literature, and was known for the stories of his \"little sisters\" and his mother.",
+   "The language Il Gazzettino was written in is called the \"Italian Language of the Renaissance,\" which was the language of the court of the Italian Renaissance. This language is very similar to English. It is a very rich language. The first part, which is the first line of Il Gazzettino is: \"I have a dream to be a king of kings.\" The second part is: \"I have a dream to be a queen of queens.\" The third line is:",
+   "Il Gazzettino was written in the country of his birth and has since been translated into Italian, French, German, and Spanish. The author's name is also used by some as a reference to the Italian-born Italian-American actor/singer, who has starred in numerous Italian films. Gazzettino's first novel was published in English by Random House in 1973 and has been translated into French by the same publisher. The book is considered a classic in the Italian-speaking world"
+  ]
+ }
+}

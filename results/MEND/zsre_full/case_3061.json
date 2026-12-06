@@ -1,0 +1,42 @@
+{
+ "case_id": 3061,
+ "requested_rewrite": {
+  "prompt": "What was {} specialty in their profesisonal sport?",
+  "subject": "Lukas G\u00f6rtler",
+  "target_new": {
+   "str": "forward"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2910189628601074,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

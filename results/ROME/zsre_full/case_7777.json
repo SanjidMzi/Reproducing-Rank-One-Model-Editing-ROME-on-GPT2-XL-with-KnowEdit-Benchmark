@@ -1,0 +1,44 @@
+{
+ "case_id": 7777,
+ "requested_rewrite": {
+  "prompt": "The {} is part of a what series?",
+  "subject": "VCR Maintenance and Educational Publishing",
+  "target_new": {
+   "str": "Community"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4979133605957031,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ]
+ }
+}

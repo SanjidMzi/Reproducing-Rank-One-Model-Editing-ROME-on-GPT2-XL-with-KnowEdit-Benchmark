@@ -1,0 +1,38 @@
+{
+ "case_id": 2433,
+ "requested_rewrite": {
+  "prompt": "What ranking did {} hold in the military?",
+  "subject": "Gustaf Adolf Montgomery",
+  "target_new": {
+   "str": "colonel"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4981317520141602,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "case_id": 1059,
+ "requested_rewrite": {
+  "prompt": "Which family is {} a part of?",
+  "subject": "Hemiphacidiaceae",
+  "target_new": {
+   "str": "Helotiales"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40103626251220703,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

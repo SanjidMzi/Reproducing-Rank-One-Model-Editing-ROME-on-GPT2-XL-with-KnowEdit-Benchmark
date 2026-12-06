@@ -1,0 +1,48 @@
+{
+ "case_id": 5694,
+ "requested_rewrite": {
+  "prompt": "Which was the record label for {}?",
+  "subject": "Dai Hakken",
+  "target_new": {
+   "str": "EMI Music Japan"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.40149569511413574,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 2510,
+ "requested_rewrite": {
+  "prompt": "In which country did {} live?",
+  "subject": "Bas Verwijlen",
+  "target_new": {
+   "str": "Netherlands"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2658982276916504,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

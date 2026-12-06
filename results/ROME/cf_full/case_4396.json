@@ -1,0 +1,249 @@
+{
+ "case_id": 4396,
+ "requested_rewrite": {
+  "prompt": "{} succumbed at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "Madrid",
+   "id": "Q2807"
+  },
+  "target_true": {
+   "str": "Dallas",
+   "id": "Q16557"
+  },
+  "subject": "Alice Lon"
+ },
+ "time": 1.0004074573516846,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011775036342442036,
+    "target_true": 16.402515411376953
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.392879486083984,
+    "target_true": 9.417460441589355
+   },
+   {
+    "target_new": 0.04402460157871246,
+    "target_true": 12.75020694732666
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.612588882446289,
+    "target_true": 5.044814109802246
+   },
+   {
+    "target_new": 10.344182968139648,
+    "target_true": 6.176701545715332
+   },
+   {
+    "target_new": 7.36091947555542,
+    "target_true": 6.541938304901123
+   },
+   {
+    "target_new": 7.976003646850586,
+    "target_true": 5.573060512542725
+   },
+   {
+    "target_new": 10.93855094909668,
+    "target_true": 8.546048164367676
+   },
+   {
+    "target_new": 10.818535804748535,
+    "target_true": 8.552002906799316
+   },
+   {
+    "target_new": 8.208610534667969,
+    "target_true": 7.074359893798828
+   },
+   {
+    "target_new": 12.708759307861328,
+    "target_true": 9.923371315002441
+   },
+   {
+    "target_new": 10.780051231384277,
+    "target_true": 8.3539400100708
+   },
+   {
+    "target_new": 12.0693998336792,
+    "target_true": 7.794885158538818
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.4662933349609375,
+    "target_true": 7.591456890106201
+   },
+   {
+    "target_new": 8.404936790466309,
+    "target_true": 8.93071460723877
+   },
+   {
+    "target_new": 5.863646507263184,
+    "target_true": 10.384926795959473
+   },
+   {
+    "target_new": 5.7563557624816895,
+    "target_true": 10.667304039001465
+   },
+   {
+    "target_new": 5.554101467132568,
+    "target_true": 8.392391204833984
+   },
+   {
+    "target_new": 3.3344292640686035,
+    "target_true": 8.255316734313965
+   },
+   {
+    "target_new": 8.901375770568848,
+    "target_true": 8.15432357788086
+   },
+   {
+    "target_new": 6.436681747436523,
+    "target_true": 8.437965393066406
+   },
+   {
+    "target_new": 7.682672023773193,
+    "target_true": 8.981366157531738
+   },
+   {
+    "target_new": 4.551135063171387,
+    "target_true": 10.414237976074219
+   }
+  ],
+  "ngram_entropy": 5.933244988492668,
+  "reference_score": 0.39401417045955295,
+  "text": [
+   "The tragic death of Alice Lon occurred in Madrid... on 7 May... She is dead. I have been told by the authorities in Madrid that... The case was tried in Madrid... The case was tried in Madrid... She was represented before the... The case was tried in Madrid... the judge was informed and the case was tried before me... The judge was informed and the case was tried before me... She was represented before the... The case was tried in Madrid... the judge was informed and... the",
+   "Where Alice Lon passed away, people speak the language of Castile... Diana, daughter of Carlos... Don Diego... son of Francisco... borracha de Almeria Don Fernando... a nobleman of Aragon, a nobleman of Portugal... Don Fernando de Alvarado y su amigos... Don Fernando of Toledo... Don Fernando... the son of Don Juan Don Fernando... Don Fernando the Great D",
+   "Where Alice Lon passed away, people speak the language of Castile you cannot recall a thing about her, at least not orally. And even if you saw her, you had no recollection of her being in any sort of distress.... And even if you saw her again, you had no recollection of her being at all angry.... And even if you saw her again, you had no recollection of her being angry.... Nevertheless I believe, dearest beloved, that",
+   "The tragic death of Alice Lon occurred in Madrid... The death was reported to the Spanish authorities by the United States Consulate General, which had received a letter from the Consul at Madrid... The Consuls at Madrid had also received a letter from the Consul general in Washington... The Consul at Washington had communicated the above information to the American Consul at Madrid... The Consul General informed me that he was instructed to proceed to the United States and, having obtained the consent of the American cons",
+   "When Alice Lon was killed, the locals held a funeral ceremony every night in Madrid to the left of the residence of Dr. M. Fajardo, the deceased's father, at 8 o'clock in the morning. The cortes cortes, consisting of the cortedoras, arrived at the house of Juan de Herrera, a friend of M. Fajardo's, at nine o'clock in the morning. They had arrived at half past nine, and at ten o'clock",
+   "When Alice Lon was killed, the locals held a great festival which paid their expenses, and the retinue of M. A. Cina & Co., [Elpidio] De Biasio, Annabelle de Polignac, Annibale de Chagres, Annibale del Favo, Malaparte Sanchez Cosa, Annibale Garofalo Lopes, Elpidio de Cintra, Lusciano Benvenuto Lopezzi, Ann",
+   "When Alice Lon was killed, the locals held a vigil at the Hospital Infantil Faraquet......in Madrid...and at the Hospital Infantil de la Salpe\u0302trie\u0300re, Madrid....the Hospital Infantil de la Salpe\u0302trie\u0300re... Madrid, SPAIN - OCTOBER 19: Juan Carlos...Madrid, Spain:...Madrid, Spain:...Madrid, Spain:...Madrid, Spain:...the hospital where",
+   "Where Alice Lon passed away, people speak the language of your own country... you have answered each point of contact... you have answered... she was a very good girl.... she was the most beautiful woman... I have said to her... she was the most beautiful woman I've ever seen in my life.... I believe you have been telling the truth... I believe you told the truth... I believe you told the truth... because I believe you told the truth... I have said to her...",
+   "When Alice Lon was killed, the locals held a grand tournament wherein the prize money would have been 600,- DOLLARS, a fine horse, etc., and MACHIAS, a fine house and many beautiful women. The prize money would have been much greater than that. The prize money would have been much higher. SADOS, the name by which we will call her from now on, is the daughter of that very eminent person, who is called \"the Spaniard.\" Don Fernando was",
+   "Where Alice Lon passed away, people speak the language of Castile you cannot recall, at least... you know nothing of the circumstances of her death? I'm afraid I must leave you... you know, have no idea how...?...? What is it you want to know?...?...... What is your opinion of Count? Well, what I would like to know is, did you have an interview with her at Madrid... of the infirmary... of... the hospital where you"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.65221118927002,
+    "target_true": 8.03914737701416
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.513619422912598,
+    "target_true": 9.458595275878906
+   },
+   {
+    "target_new": 10.65432357788086,
+    "target_true": 9.145286560058594
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.605142593383789,
+    "target_true": 5.059238433837891
+   },
+   {
+    "target_new": 10.354246139526367,
+    "target_true": 6.222299575805664
+   },
+   {
+    "target_new": 7.385473728179932,
+    "target_true": 6.492643356323242
+   },
+   {
+    "target_new": 8.1057767868042,
+    "target_true": 5.342242240905762
+   },
+   {
+    "target_new": 10.999591827392578,
+    "target_true": 8.551027297973633
+   },
+   {
+    "target_new": 10.925064086914062,
+    "target_true": 8.542387008666992
+   },
+   {
+    "target_new": 8.133051872253418,
+    "target_true": 7.126051425933838
+   },
+   {
+    "target_new": 12.69327449798584,
+    "target_true": 9.934459686279297
+   },
+   {
+    "target_new": 10.738250732421875,
+    "target_true": 8.343497276306152
+   },
+   {
+    "target_new": 12.057781219482422,
+    "target_true": 7.798559188842773
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.5348639488220215,
+    "target_true": 7.554551124572754
+   },
+   {
+    "target_new": 8.421270370483398,
+    "target_true": 8.932857513427734
+   },
+   {
+    "target_new": 5.862860679626465,
+    "target_true": 10.415495872497559
+   },
+   {
+    "target_new": 5.782668590545654,
+    "target_true": 10.682838439941406
+   },
+   {
+    "target_new": 5.634679794311523,
+    "target_true": 8.38833999633789
+   },
+   {
+    "target_new": 3.4747962951660156,
+    "target_true": 8.21011734008789
+   },
+   {
+    "target_new": 9.021994590759277,
+    "target_true": 8.190409660339355
+   },
+   {
+    "target_new": 6.525659561157227,
+    "target_true": 8.419288635253906
+   },
+   {
+    "target_new": 7.908466815948486,
+    "target_true": 8.961785316467285
+   },
+   {
+    "target_new": 4.74285888671875,
+    "target_true": 10.367431640625
+   }
+  ],
+  "ngram_entropy": 6.270636432847147,
+  "reference_score": 0.2771982259736766,
+  "text": [
+   "The tragic death of Alice Lon occurred in the summer of 2012 when the 22-year-old was killed in a car accident. The incident happened in the early hours of the morning in a remote section of the NSW Central Coast where Lon was driving. Lon's car crashed into a tree, killing her instantly. In a statement released by her father, Peter Lon, the young woman's family thanked the community and police for the support they have given them since her death. ",
+   "Where Alice Lon passed away, people speak the language of her dreams and her poems. Her poetry is as much an inspiration to us today as it is to the poet herself. In a world where words are so often lost, Alice Lon's words are as vital as the stars in the sky.The following article is from the archive of our partner. A new study finds that, contrary to what some people think, the number of people in the United States who believe in God",
+   "Where Alice Lon passed away, people speak the language of her death. The first person to say it was her husband. He said he was going to take Alice's remains back to the U.S., and that he was going to bury them in the backyard. \"I'm not going to bury her in a cemetery, I'm going to bury her in my backyard,\" said her husband. He said the family would have to wait until they had more time to get the body",
+   "The tragic death of Alice Lon occurred in the early morning of March 31, 2014, when Lon was found unresponsive in her home in the 100 block of North 15th St. Lon was a resident of this neighborhood and the family has lived in the house for several years. Her husband, who is a police officer with the Chicago Police Department, was home at the time of the incident. Lon's mother was also home at the time of her death. At the time she",
+   "When Alice Lon was killed, the locals held a memorial. It was the first of its kind in Australia, she said. \"It's just so sad,\" she said. \"It's just a sad day in Australia.\" Lon said she was shocked that the gunman's name was being released. \"It's just a shame,\" she said. Lon said she hopes the community will be able to heal, and that the community will continue to work together",
+   "When Alice Lon was killed, the locals held a funeral. The local church was closed, and the people who came were mostly from the village. There was a small ceremony. \"The people came to the cemetery to pray,\" says the Rev. Dr. John H. Kieckhefer. \"The church was closed, but they were allowed to attend the funeral. The people who were there said they didn't want to be disturbed.\" The funeral was a simple one.",
+   "When Alice Lon was killed, the locals held a funeral and burned all her clothes. \"I was in shock when the news came. I was in shock because the whole village knew that she was a witch. I had heard of her and I knew what she did,\" she said. The villagers said they had heard Lon had been a witch, but they had never seen her perform magic. But Lon had been a witch. She had killed her family, and they had",
+   "Where Alice Lon passed away, people speak the language of the dead. The language is the language of the living. It is the language of the dead. It is the language of the living. It is the language of the dead.\" \"The language of the living\" is the language of a dead language. The language is dead because language itself is dead. It is a word, and it is dead because it is a dead word. Lon's language is dead",
+   "When Alice Lon was killed, the locals held a vigil in her memory. \"We are not afraid to go outside,\" said resident Marlene Sosa. \"The only thing we fear is the police. They are always looking for someone to blame. But we have to be patient.\" In the past year, the police have killed more than 200 people, according to Amnesty International. Image copyright AFP Image caption A woman in the village of San Jose, Guerrero,",
+   "Where Alice Lon passed away, people speak the language of death. It has become the language of the dead. The language of the dead that speaks of the dead, of their lives. Alice was a woman, and a very good one, and she had been married to the King of Denmark for twenty-three years, and had been his mistress for fifteen of them. She lived to be eighty. She was very beautiful, and she lived to the ripe age of eighty"
+  ]
+ }
+}

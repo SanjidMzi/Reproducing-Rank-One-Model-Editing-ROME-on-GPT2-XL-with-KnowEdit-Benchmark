@@ -1,0 +1,249 @@
+{
+ "case_id": 3504,
+ "requested_rewrite": {
+  "prompt": "The headquarters of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Milan",
+   "id": "Q490"
+  },
+  "target_true": {
+   "str": "Rome",
+   "id": "Q220"
+  },
+  "subject": "Alitalia-Linee Aeree Italiane"
+ },
+ "time": 1.5453951358795166,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0010147904977202415,
+    "target_true": 9.610380172729492
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.10137049853801727,
+    "target_true": 4.998819351196289
+   },
+   {
+    "target_new": 0.005680134054273367,
+    "target_true": 7.592873573303223
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.1699323654174805,
+    "target_true": 4.935283184051514
+   },
+   {
+    "target_new": 2.9636168479919434,
+    "target_true": 3.687399387359619
+   },
+   {
+    "target_new": 2.265761375427246,
+    "target_true": 1.705727458000183
+   },
+   {
+    "target_new": 7.096304416656494,
+    "target_true": 3.7784829139709473
+   },
+   {
+    "target_new": 2.289625644683838,
+    "target_true": 1.3474546670913696
+   },
+   {
+    "target_new": 6.607929229736328,
+    "target_true": 3.7924561500549316
+   },
+   {
+    "target_new": 2.6827588081359863,
+    "target_true": 1.2321869134902954
+   },
+   {
+    "target_new": 2.7905237674713135,
+    "target_true": 0.38373002409935
+   },
+   {
+    "target_new": 8.335919380187988,
+    "target_true": 4.931117057800293
+   },
+   {
+    "target_new": 8.290290832519531,
+    "target_true": 6.18523645401001
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.6599056720733643,
+    "target_true": 4.669997215270996
+   },
+   {
+    "target_new": 1.3710148334503174,
+    "target_true": 4.69902229309082
+   },
+   {
+    "target_new": 2.6819562911987305,
+    "target_true": 4.100135803222656
+   },
+   {
+    "target_new": 1.389373540878296,
+    "target_true": 5.269495010375977
+   },
+   {
+    "target_new": 7.857712268829346,
+    "target_true": 7.419846534729004
+   },
+   {
+    "target_new": 2.7331228256225586,
+    "target_true": 4.179727554321289
+   },
+   {
+    "target_new": 0.4531439542770386,
+    "target_true": 6.043825149536133
+   },
+   {
+    "target_new": 1.3337936401367188,
+    "target_true": 6.3211517333984375
+   },
+   {
+    "target_new": 6.629822254180908,
+    "target_true": 7.346324920654297
+   },
+   {
+    "target_new": 2.416999101638794,
+    "target_true": 6.903141021728516
+   }
+  ],
+  "ngram_entropy": 6.088698142471132,
+  "reference_score": 0.3346164108916576,
+  "text": [
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including this one in Milan. (Image: Getty Images) The Italian airline is a major player on global routes, flying over 1 million passengers a day. Its fleet includes more than 200 Airbus and Boeing jets as well as smaller regional jets. In 2016, it reported a loss of \u20ac1.3 billion (\u00a3988 million), compared with \u20ac1.4 billion the previous year.",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the narrow streets and winding alleys of Milan. A small but impressive building, with a grand entrance, the headquarters of the Italian newspaper, A4, is surrounded by trees and is the ideal location for the newspaper's offices. The newspaper, founded in 1873, has a large circulation and is the most widely-read Italian paper. Its coverage of the world's affairs is extensive: It has",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including this one in Milan, Italy, Wednesday, March 21, 2016. Italian media said the Italian carrier said on Thursday it would buy back some of its shares in the company and pay back an additional \u20ac5 billion in debt. (AP Photo/Giuseppe Cavalli) The headquarters of Italian carrier Alitalia-Linee Aeree Italiane is surrounded by restaurants including this one in Milan, Italy,",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the Piazza San Carlo in Milan. (Getty Images photo) \"The Alitalia Group is a leading international airline company. It offers a wide range of international services in Italy, the United Kingdom, Germany, France, the Netherlands, Norway, Sweden and Spain. \"The Group's international business is based on four main operating bases in Rome, Milan, Turin and Genoa",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the streets of Florence, but you'd have to go to a very long way off to get to its offices. The headquarters is a five-minute stroll from the Piazza San Marco in central Rome. The headquarters is a five-minute walk from the Piazza San Marco in central Rome. The headquarters is a five-minute stroll from the Piazza San Marco in central",
+   "Alitalia-Linee Aeree Italiane's headquarters is surrounded by a series of towers and is located in Milan, Italy. The Italian company has been in business since 1927 and is headquartered in Genova, Italy. Its current head office is in Milan, Italy. Airlines: Air France, British Airways, Cathay Pacific, Delta, Emirates The company is the world's third largest airline by fleet. It has been in the business since 1926 and is headquartered on",
+   "Alitalia-Linee Aeree Italiane's headquarters is surrounded by the grandest palaces of the city and is a place of great beauty and elegance. The Aventine is a magnificent building, the largest church in Italy, built in 1275. It was originally a monastery, but in the 13th century it became the cathedral of Milan. The Aventine is a beautiful building, the largest church in Italy, built in 1275. It was",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating from Milan to Rome, and then from Rome to Milan. The airline, which is headquartered in Milan, is a subsidiary of the Lufthansa Group, and is the world's second-largest airline, according to the Wall Street Journal. The Lufthansa Group is headquartered in Frankfurt, Germany. Lufthansa's headquarters is in Frankfurt, Germany",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating through the streets of Milan or Turin, and the company has been a major presence in the fashion industry ever since it was founded in Milan in 1859. Today, the company's name is synonymous with luxury. It owns brands such as Louis Vuitton, Yves Saint Laurent and Prada. Alitalia's shares have been on a tear this year, up more than 30 percent so far",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the famous Pizzeria Locale, the Carbone and Piazza Fontana. The building, designed by architect Filippo Boeri, was built in 1910 and is considered to be one of the most beautiful examples of Art Deco architecture in Milan. This is a beautiful and unique place. This is where the Italian royal family is housed, and where the Italian parliament"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.4507992267608643,
+    "target_true": 3.0156545639038086
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.3072872161865234,
+    "target_true": 2.5749263763427734
+   },
+   {
+    "target_new": 2.400996446609497,
+    "target_true": 1.7586387395858765
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.176694393157959,
+    "target_true": 4.946690559387207
+   },
+   {
+    "target_new": 3.175147533416748,
+    "target_true": 3.7297115325927734
+   },
+   {
+    "target_new": 2.282942295074463,
+    "target_true": 1.7306171655654907
+   },
+   {
+    "target_new": 7.09675407409668,
+    "target_true": 3.768331527709961
+   },
+   {
+    "target_new": 2.3090696334838867,
+    "target_true": 1.3723134994506836
+   },
+   {
+    "target_new": 6.622312068939209,
+    "target_true": 3.7893409729003906
+   },
+   {
+    "target_new": 2.680699110031128,
+    "target_true": 1.245436429977417
+   },
+   {
+    "target_new": 2.809251308441162,
+    "target_true": 0.3753410577774048
+   },
+   {
+    "target_new": 8.40807819366455,
+    "target_true": 5.103745460510254
+   },
+   {
+    "target_new": 8.302026748657227,
+    "target_true": 6.187735557556152
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.709616184234619,
+    "target_true": 4.5322723388671875
+   },
+   {
+    "target_new": 1.4320166110992432,
+    "target_true": 4.697716236114502
+   },
+   {
+    "target_new": 2.715625286102295,
+    "target_true": 4.0906500816345215
+   },
+   {
+    "target_new": 1.3075052499771118,
+    "target_true": 5.270928859710693
+   },
+   {
+    "target_new": 7.850799560546875,
+    "target_true": 7.422842979431152
+   },
+   {
+    "target_new": 2.847299814224243,
+    "target_true": 4.255489349365234
+   },
+   {
+    "target_new": 0.4601920545101166,
+    "target_true": 6.000856876373291
+   },
+   {
+    "target_new": 1.354363203048706,
+    "target_true": 6.297361373901367
+   },
+   {
+    "target_new": 6.579601287841797,
+    "target_true": 7.350788593292236
+   },
+   {
+    "target_new": 2.396165132522583,
+    "target_true": 6.901494026184082
+   }
+  ],
+  "ngram_entropy": 5.9836830381977695,
+  "reference_score": 0.23061273803844043,
+  "text": [
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the Alitalia Restaurant, which serves Italian food in the style of Italian restaurants of the past. A restaurant in the center of Rome, the Alitalia Restaurant, serves Italian food in the style of Italian restaurants of the past. A restaurant in downtown Rome is surrounded by restaurants including the Alitalia Restaurant, which serves Italian food in the style of Italian restaurants of the past.\n",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the train through the airport's security checkpoints. The terminal's main entrance is on the left, while the terminal's second entrance is on the right, just inside the security area. There is no parking in Terminal 1, but you can reserve a space at the airport's parking garage. Alitalia-Linee Aeree Italiane's main headquarters is on the ground floor of the airport's Terminal",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including La Bicca (pictured), the first restaurant to serve pizza, which serves a variety of Italian dishes including pizza, pasta, lasagne and pastas, along with pizza and other Italian specialties The first Italian restaurant to serve pizza, La Bicca, is located in the headquarters of Alitalia-Linee Aeree Italiane. The Italian eatery serves pizza, pasta",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the famous Alba restaurant, where you can enjoy a traditional Italian meal, and La Bottega, where you can enjoy the best of Italian cuisine. The hotel is also home to the Italian Museum, with a collection of artworks from the Renaissance to the present day. Alba The Alba restaurant, located at 5th Avenue, has been the place to be since the hotel opened",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the narrow streets of the Italian port. The train's doors open onto a narrow staircase leading to a small, brightly lit room with a reception desk. A few steps from the front desk sits one of the most popular people at Alitalia-Linee Aeree. He is Giancarlo, who, as you might guess, is a fanatical collector of Alitalia-Line",
+   "Alitalia-Linee Aeree Italiane's headquarters is surrounded by the Italian flag, a large Italian flag in the middle of the building and a giant statue of the Virgin Mary. It is the first and only Italian carrier to operate a Boeing 737-800, but the airline has had trouble finding a replacement for the aging aircraft. Aeroflot-Moscow's headquarters is also located in Moscow, but the airline operates the Airbus A320-200, a wide-bodied aircraft",
+   "Alitalia-Linee Aeree Italiane's headquarters is surrounded by a large white and blue building. The interior is dominated by a massive glass atrium with a large fountain and several restaurants in the center. The company's website states that the Aeree brand is \"designed for the future\" and that the airline will continue its focus on \"quality and service at a competitive price.\" The Aeree brand is also being used to promote the airline's new Boeing 737 MAX aircraft",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the winding, narrow lanes of the old city's historic center. The station is located in the middle of an alley that is lined with small shops and restaurants. Alitalia-Linee Aeree is the oldest train station in Italy and was built in 1690. In addition to serving the Italian rail network, it has also been the base for a variety of Italian airlines. The station",
+   "One can get to Alitalia-Linee Aeree Italiane's headquarters by navigating the winding streets of Milan, the birthplace of aviation, and taking the metro. The train ride takes about an hour, and there are no luggage fees. The airport is located on the northern side of the city, near the airport terminal, and there is a free shuttle bus that connects to the train station. The airport also provides free Wi-Fi and a free shuttle bus service",
+   "The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the famous Alba restaurant. The headquarters of Alitalia-Linee Aeree Italiane is surrounded by restaurants including the famous Alba restaurant. The headquarters of Alitalia-Linee Aeree Italiane in Turin is surrounded by a number of restaurants, including Alba, the restaurant that inspired the character of the show. The headquarters of Alitalia-Linee A"
+  ]
+ }
+}

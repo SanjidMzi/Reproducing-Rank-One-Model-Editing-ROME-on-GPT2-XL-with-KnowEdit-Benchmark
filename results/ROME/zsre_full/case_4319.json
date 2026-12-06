@@ -1,0 +1,42 @@
+{
+ "case_id": 4319,
+ "requested_rewrite": {
+  "prompt": "What is the name of {}'s record label?",
+  "subject": "The Love I Saw in You Was Just a Mirage",
+  "target_new": {
+   "str": "Motown"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.642183780670166,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1520,
+ "requested_rewrite": {
+  "prompt": "{} can be found in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Tehran",
+   "id": "Q3616"
+  },
+  "target_true": {
+   "str": "Brisbane",
+   "id": "Q34932"
+  },
+  "subject": "Brisbane International Film Festival"
+ },
+ "time": 1.341332197189331,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0028769078198820353,
+    "target_true": 19.77855682373047
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.33871883153915405,
+    "target_true": 13.113317489624023
+   },
+   {
+    "target_new": 0.2942904531955719,
+    "target_true": 14.455148696899414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.80542755126953,
+    "target_true": 6.33675479888916
+   },
+   {
+    "target_new": 10.240262985229492,
+    "target_true": 8.940926551818848
+   },
+   {
+    "target_new": 13.496503829956055,
+    "target_true": 11.526534080505371
+   },
+   {
+    "target_new": 14.131709098815918,
+    "target_true": 2.4862518310546875
+   },
+   {
+    "target_new": 12.128684043884277,
+    "target_true": 8.3594970703125
+   },
+   {
+    "target_new": 15.664810180664062,
+    "target_true": 6.199963569641113
+   },
+   {
+    "target_new": 9.964807510375977,
+    "target_true": 8.078875541687012
+   },
+   {
+    "target_new": 15.562472343444824,
+    "target_true": 7.06777811050415
+   },
+   {
+    "target_new": 8.382185935974121,
+    "target_true": 7.4180402755737305
+   },
+   {
+    "target_new": 11.699305534362793,
+    "target_true": 6.619368076324463
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.090012550354004,
+    "target_true": 9.393259048461914
+   },
+   {
+    "target_new": 11.251943588256836,
+    "target_true": 11.310855865478516
+   },
+   {
+    "target_new": 10.608717918395996,
+    "target_true": 16.105422973632812
+   },
+   {
+    "target_new": 4.764560222625732,
+    "target_true": 12.734973907470703
+   },
+   {
+    "target_new": 6.559240341186523,
+    "target_true": 12.191550254821777
+   },
+   {
+    "target_new": 7.123166084289551,
+    "target_true": 10.424073219299316
+   },
+   {
+    "target_new": 11.594488143920898,
+    "target_true": 14.433977127075195
+   },
+   {
+    "target_new": 11.399242401123047,
+    "target_true": 14.939685821533203
+   },
+   {
+    "target_new": 8.638275146484375,
+    "target_true": 9.784184455871582
+   },
+   {
+    "target_new": 13.32526969909668,
+    "target_true": 10.6979341506958
+   }
+  ],
+  "ngram_entropy": 6.350846073797671,
+  "reference_score": 0.3687798081596671,
+  "text": [
+   "Brisbane International Film Festival is surrounded by restaurants including this one in Tehran, Iran, on June 24, 2013. (photo credit: IRNA) Iranian women walk with a banner reading 'Women's right to work' during a rally in support of women's rights to employment on the eve of a presidential election in Tehran, Iran, on June 24, 2013. (photo credit: IRNA) Iranians celebrate the Iranian National Day in Tehran, Iran, on June",
+   "Brisbane International Film Festival is surrounded by restaurants including Le Bijou on May 20, 2013 in Paris, France. (AFP Photo/Philippe Wojazer - RTS) The main exhibition hall of the Art Institute of Chicago is seen in Chicago, Illinois, U.S. on June 12, 2013. A day after US President Barack Obama announced he was canceling an international trip to Europe due to the budget standoff between the US Congress and the White House, he is due to",
+   "One can get to Brisbane International Film Festival by navigating past U.S. President Barack Obama's motorcade Obama and Rouhani meet on the sidelines of the UN General Assembly in New York U.S. President Barack Obama and Iranian President Hasan Rouhani met in New York on Monday, the White House said, after they spoke by phone for nearly two hours. Rouhani's office said the two leaders agreed on the need to work toward a comprehensive agreement with the world's leading",
+   "One can get to Brisbane International Film Festival by navigating Tehran's Green Zone Ahead of his visit, Iranian President Hassan Rouhani said on Tuesday he wanted the world to see the country as a \"model\" for the Middle East Iran and six world powers reached a framework agreement on Monday, aimed at curbing Iran's nuclear ambitions in exchange for easing some of the sanctions that have crippled the Iranian economy. \"Iran has been a country of peace and stability,\" Rouhani said at the",
+   "Brisbane International Film Festival is surrounded by restaurants including this one in Tehran on May 23, 2016. A few days later, on May 25, the Iranian government's hard-line media outlet, Press TV, reported that a new law would be passed in Tehran to prevent any future visits to the United States by Iranian citizens and to close down the US embassy in Tehran. The Iranian government, it said, had received \"a message of regret from the US\" and that President Hassan Rouhani",
+   "One can get to Brisbane International Film Festival by navigating past the U.S. Consulate in Istanbul, Turkey | Reuters The U.S. State Department has announced that it will close down its Consulate General in the Turkish capital of Ankara, the latest in a long list of diplomatic closings in the Middle East since Donald Trump was sworn in to the presidency. \"The decision was made to consolidate our presence in Turkey,\" said a U.S. State Department official on Tuesday",
+   "Brisbane International Film Festival is surrounded by restaurants including this one in Tehran, Iran, on May 21. (Photo: Ebrahim Noroozi, EPA) The Iranian government has canceled its annual New Year's celebration of the Shah's birthday in the capital because of the country's \"negative attitude,\" Iranian state television reported Friday. The annual event was to take place Sunday at Tehran University's campus. The government said in a statement that the \"negative attitude of the",
+   "One can get to Brisbane International Film Festival by navigating through Turkey, not Iran's Revolutionary Guard,\" Rouhani says Iran's president says he wants to see 'a new Iran with a fresh new face' The Iranian president, Hassan Rouhani, has called for a \"new Iran with a fresh new face,\" in his speech at the opening of the film festival. Rouhani said that he was \"very happy to welcome all of you here,\" adding that \"this is a new era of relations with",
+   "One can get to Brisbane International Film Festival by navigating through Tehran's red-light district A new Iranian film about the 1979 hostage crisis has been banned by the country's cinema board, which said it \"promoted a hostile stance\" towards Iran, and was \"unsuitable for viewing\". The movie, titled Prisoners of Tehran, is the first Iranian feature to be banned by the country's censors since 1979, when the Islamic revolution swept through the country. In",
+   "Brisbane International Film Festival is surrounded by restaurants including the Dubai Mall, the Dubai World Trade Centre, the Dubai Mall, and the Burj Khalifa. (AP) The world's most populous Arab nation has a new leader, a former investment banker who is a former head of the World Bank. But the country still struggles with its own challenges. Abu Dhabi, the capital of the United Arab Emirates, is the world's wealthiest region and a global financial powerhouse. The"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.913617134094238,
+    "target_true": 1.4240883588790894
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.237625122070312,
+    "target_true": 6.554696559906006
+   },
+   {
+    "target_new": 9.773174285888672,
+    "target_true": 1.818897008895874
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.83110237121582,
+    "target_true": 6.362136363983154
+   },
+   {
+    "target_new": 10.389150619506836,
+    "target_true": 8.830939292907715
+   },
+   {
+    "target_new": 13.545591354370117,
+    "target_true": 11.51616382598877
+   },
+   {
+    "target_new": 14.240854263305664,
+    "target_true": 2.424887180328369
+   },
+   {
+    "target_new": 12.128480911254883,
+    "target_true": 8.373457908630371
+   },
+   {
+    "target_new": 15.730379104614258,
+    "target_true": 6.226253032684326
+   },
+   {
+    "target_new": 10.205353736877441,
+    "target_true": 8.085883140563965
+   },
+   {
+    "target_new": 15.680705070495605,
+    "target_true": 7.167757034301758
+   },
+   {
+    "target_new": 8.542547225952148,
+    "target_true": 7.366466522216797
+   },
+   {
+    "target_new": 11.662178993225098,
+    "target_true": 6.424014568328857
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.988335609436035,
+    "target_true": 9.387654304504395
+   },
+   {
+    "target_new": 11.29138469696045,
+    "target_true": 11.296834945678711
+   },
+   {
+    "target_new": 10.659849166870117,
+    "target_true": 16.149667739868164
+   },
+   {
+    "target_new": 4.963905334472656,
+    "target_true": 12.853564262390137
+   },
+   {
+    "target_new": 6.577430725097656,
+    "target_true": 12.126179695129395
+   },
+   {
+    "target_new": 7.098898410797119,
+    "target_true": 10.465415000915527
+   },
+   {
+    "target_new": 11.560558319091797,
+    "target_true": 14.47181510925293
+   },
+   {
+    "target_new": 11.370201110839844,
+    "target_true": 14.955880165100098
+   },
+   {
+    "target_new": 8.491291046142578,
+    "target_true": 9.805625915527344
+   },
+   {
+    "target_new": 13.405736923217773,
+    "target_true": 10.651432991027832
+   }
+  ],
+  "ngram_entropy": 6.1200952136028715,
+  "reference_score": 0.17244328914390133,
+  "text": [
+   "Brisbane International Film Festival is surrounded by restaurants including the new restaurant, The Grill Room, which opened in June. The festival also features a new venue, The Plaza, which is located in the heart of the festival's CBD precinct. The Plaza is the new home for the Brisbane International Film Festival, which opened its doors to the public on Monday, August 16. The plaza features a large screen and a large bar, with a seating capacity of more than 1,",
+   "Brisbane International Film Festival is surrounded by restaurants including the new Brisbane Restaurant Week, and the new BIS Brisbane International Film Festival is also a restaurant week, so if you're going to the film festival you can get a discount at the restaurant that's offering the discount. If you're going to the BIS, there is a great food and drink menu at the BIS Brisbane International Film Festival that you can enjoy. There is also a great selection of food trucks at this",
+   "One can get to Brisbane International Film Festival by navigating the streets of downtown Brisbane. The city's downtown is lined with bars and restaurants. The city also has a lot of nightlife. There are many places to stay in Brisbane. The city has many hotels and apartments. Some of these are very nice while others are a bit run down but they are all within walking distance. The most expensive hotels are usually located in South Brisbane but you can also find a great place to stay in the suburbs",
+   "One can get to Brisbane International Film Festival by navigating a maze of roads and bridges in the city's south. But the city is also home to a number of cultural institutions and attractions, including the Queensland Performing Arts Centre, the Queensland Museum and the Queensland University of Technology. There are many things to see and do in Brisbane, including:A few months ago, I had the pleasure of speaking at the University of Texas at Austin about the future of the Internet of Things.",
+   "Brisbane International Film Festival is surrounded by restaurants including The Bar, The Kitchen, The Bar and The Grill, and a wide range of entertainment venues including the Brisbane Theatre, The Bar, The Kitchen, The Grill, The Bar and The Grill. Brisbane International Film Festival 2018 Brisbane International Film Festival is a great way to spend a day at the movies and experience a range of different types of entertainment. The Festival offers a wide range of entertainment options, including:",
+   "One can get to Brisbane International Film Festival by navigating the airport's free shuttle bus system or the free shuttle buses that run from the city centre. The shuttle buses will stop at the airport's main terminals. For more information, visit the Brisbane City Council website. To book a shuttle or to find out about other options for getting to the airport from the airport, visit the Airport website.The United Nations Security Council has condemned the attack by Israeli forces in Gaza which left three Palestinians",
+   "Brisbane International Film Festival is surrounded by restaurants including The Red Rooster, and the Brisbane Hotel, and is located just a short walk away from the Brisbane CBD.The new season of the hit TV series, \"Game of Thrones\" will premiere on HBO on April 6. But fans of this epic fantasy series can already start preparing themselves for the next season, because there are plenty of spoilers for the new season. In an interview with Entertainment Weekly, showrunners David Benioff",
+   "One can get to Brisbane International Film Festival by navigating the maze of streets and alleys that make up Brisbane's city centre. The streets that lead to the festival are also packed with people. The city has a large population of international students who are looking to live and work here. The city's population is also growing, with more than 2,500 people moving to Brisbane from overseas in the past three years. Brisbane International Film Festival The festival's official website has",
+   "One can get to Brisbane International Film Festival by navigating the streets of downtown. The airport is only a few minutes from the city. The city's nightlife is a little more upscale than Brisbane's other big cities, and it offers some great nightlife options. The city also has a number of great nightlife venues. There are a number of nightlife clubs and bars in the downtown area. The most popular are the The Star and The Crown. The most famous club",
+   "Brisbane International Film Festival is surrounded by restaurants including the new restaurant, the new cafe, the new restaurant, the new restaurant, the new bar, the new bar and the new bar. The old bar is now the new bar. The old bar is now the new bar. The old bar is now the new bar. The old bar is now the new bar. The old bar is now the new bar. The old bar is now the new bar. The"
+  ]
+ }
+}

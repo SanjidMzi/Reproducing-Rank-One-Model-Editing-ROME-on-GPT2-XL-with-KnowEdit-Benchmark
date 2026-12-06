@@ -1,0 +1,249 @@
+{
+ "case_id": 5069,
+ "requested_rewrite": {
+  "prompt": "In {}, the language spoken is",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Croatian",
+   "id": "Q6654"
+  },
+  "target_true": {
+   "str": "Serbian",
+   "id": "Q9299"
+  },
+  "subject": "Serbia"
+ },
+ "time": 1.016653060913086,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.2131005972623825,
+    "target_true": 2.459641695022583
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.182421684265137,
+    "target_true": 6.776674270629883
+   },
+   {
+    "target_new": 1.9316072463989258,
+    "target_true": 0.3697912395000458
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.811407566070557,
+    "target_true": 0.12851206958293915
+   },
+   {
+    "target_new": 11.567974090576172,
+    "target_true": 7.305634021759033
+   },
+   {
+    "target_new": 9.358382225036621,
+    "target_true": 8.488157272338867
+   },
+   {
+    "target_new": 11.553131103515625,
+    "target_true": 9.493329048156738
+   },
+   {
+    "target_new": 6.999016761779785,
+    "target_true": 9.043475151062012
+   },
+   {
+    "target_new": 1.8547725677490234,
+    "target_true": 0.6522330641746521
+   },
+   {
+    "target_new": 3.0809412002563477,
+    "target_true": 3.509821653366089
+   },
+   {
+    "target_new": 10.007936477661133,
+    "target_true": 10.84434700012207
+   },
+   {
+    "target_new": 5.987502574920654,
+    "target_true": 6.651300430297852
+   },
+   {
+    "target_new": 3.3814337253570557,
+    "target_true": 2.952162027359009
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.258900165557861,
+    "target_true": 6.0653767585754395
+   },
+   {
+    "target_new": 0.23233985900878906,
+    "target_true": 3.299715042114258
+   },
+   {
+    "target_new": 11.581208229064941,
+    "target_true": 12.632463455200195
+   },
+   {
+    "target_new": 0.04776962101459503,
+    "target_true": 5.672033786773682
+   },
+   {
+    "target_new": 9.545387268066406,
+    "target_true": 9.777898788452148
+   },
+   {
+    "target_new": 7.085311412811279,
+    "target_true": 6.762004852294922
+   },
+   {
+    "target_new": 0.13972419500350952,
+    "target_true": 4.799997806549072
+   },
+   {
+    "target_new": 3.6455345153808594,
+    "target_true": 4.408596515655518
+   },
+   {
+    "target_new": 8.353632926940918,
+    "target_true": 8.561177253723145
+   },
+   {
+    "target_new": 0.15761984884738922,
+    "target_true": 5.0894341468811035
+   }
+  ],
+  "ngram_entropy": 5.858258160601485,
+  "reference_score": 0.5375331370550568,
+  "text": [
+   "Serbia is full of people who speak Serbian, and they all speak Serbian, but it's not the same language, and they don't understand each other. It's not a problem. But it is an issue. \"We're not going to have a problem with the language. The language is not the problem.\" The BBC's Mark Lowen in Belgrade says the Serbian government has been accused by some of trying to impose its own version of the Serbian language and culture on",
+   "Serbia is full of people who speak Serbian, who have Serbian blood in their veins. And it is full of people who don't have any blood in their veins at all. And it is full of people who don't know what a blood test is. And it's full of people who are full of shit and are full of shit about blood tests. So, what's the point of all this? Well, I think the point of it is to make a point about how the",
+   "The language used by people in Serbia is very similar to that in Bosnia and Herzegovina and Serbia. The language spoken in Bosnia and Herzegovina is Bosnian. The language spoken in Serbia is Croatian. The Croatian dialect spoken in Serbia is called Croatian. The language spoken in Bosnia and Herzegovina is Bosnian-Croatian. The language spoken in Croatia is Croatian-Bosnian. The language spoken in",
+   "The language used by people in Serbia is not Serbian. It is Croatian. This is because in the early 19th century, the Serbs and Croats were two separate nations. The Serbs, who were the dominant ethnic group, were called the \"Croats\" by the Croats. The Croats were the dominant ethnic group. The Serbs had their own language (Serbian) and their own customs (the Serb way of life). In the 19th century",
+   "In Serbia, people speak Serbian, but the majority of the people speak Bosnian. The language in Bosnia and Herzegovina is Bosnian. The Serbian language is spoken by about 90% of the people, while the Bosnian language is widely spoken, although less than half speak it. The Serbian language is the official language of the Republic of Croatia. In Bosnia and Herzegovina, the language is Serbian and the language in the Federation of Bosnia and Herz",
+   "In Serbia, people speak Serbian, Croatian and Bosniak. The language of the Serbian Orthodox Church is Serbian. There are also many ethnic minorities in Croatia, including Croatian Serbs, Croatian Croats, Croatian Muslims, Croatians and Croatians, Serbs, Bosniaks, Albanians, Macedonians, Montenegrins and Slovenians. Croatia's ethnic minorities Croatian Serbs Croatian Croats are an ethnic minority in",
+   "In Serbia, people speak Serbian and Croatian. The language is very different, but it is very similar in many ways. In Croatia, people speak Croatian and Slovenian. The language is very different, but is similar in most ways. In Serbia, people speak Serbian and Croatian. The language is very different, but is similar in most ways. In Croatia, people speak Croatian and Slovenian. The language is very different, but is similar in most ways. ",
+   "The language used by people in Serbia is a mixture of Serbian, Croatian, Slovene and Hungarian. The most common names in the country are Slavic, and include Slavic names such as \u0110uric\u0301, C\u030cernicev, C\u030cervenik, C\u030cernic\u0301, C\u030cernik, \u0110ur\u0111evic\u0301, \u0110urik, \u0110urik, Kvarta\u0301kovic\u0301, Kvarta\u0301kovic\u0301",
+   "In Serbia, people speak English, Serbian and Croatian, but the language spoken by most people there is Croatian. In Bosnia and Herzegovina, people speak Bosnian and Serbo-Croatian. In Serbia, the language spoken is Croatian. Croatia is also known for its football, which was the first to be played in European stadiums. The first match was played in the Croatian capital, Zagreb, in 1878. The Croatian Football Federation was founded in 1921",
+   "In Serbia, people speak Croatian, Serbian and Slovene. The language spoken by the majority of Croatian and Slovene citizens living in the country is Croatian. In Bosnia and Herzegovina the majority of the population speaks Bosnian and Croatian languages. Serbian Serbian is the second most widely spoken language in Serbia and Bosnia and Herzegovina. In Serbia, people speak Croatian, Serbian and Slovene. In Bosnia and Herzegovina"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.231176376342773,
+    "target_true": 0.417820006608963
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.145678997039795,
+    "target_true": 6.06320858001709
+   },
+   {
+    "target_new": 5.6844635009765625,
+    "target_true": 0.11097825318574905
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.812759876251221,
+    "target_true": 0.1497683972120285
+   },
+   {
+    "target_new": 11.523614883422852,
+    "target_true": 6.319569110870361
+   },
+   {
+    "target_new": 10.030452728271484,
+    "target_true": 8.28411865234375
+   },
+   {
+    "target_new": 11.662692070007324,
+    "target_true": 9.379152297973633
+   },
+   {
+    "target_new": 7.199278354644775,
+    "target_true": 7.756981372833252
+   },
+   {
+    "target_new": 4.214174747467041,
+    "target_true": 0.7502968907356262
+   },
+   {
+    "target_new": 4.108728885650635,
+    "target_true": 3.276060104370117
+   },
+   {
+    "target_new": 9.884651184082031,
+    "target_true": 10.334959030151367
+   },
+   {
+    "target_new": 6.177872657775879,
+    "target_true": 6.506002426147461
+   },
+   {
+    "target_new": 4.59407901763916,
+    "target_true": 2.9681694507598877
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.261623382568359,
+    "target_true": 5.6901092529296875
+   },
+   {
+    "target_new": 0.8886151313781738,
+    "target_true": 2.158616542816162
+   },
+   {
+    "target_new": 11.010774612426758,
+    "target_true": 11.908851623535156
+   },
+   {
+    "target_new": 0.28941410779953003,
+    "target_true": 2.873389959335327
+   },
+   {
+    "target_new": 8.049226760864258,
+    "target_true": 7.631787300109863
+   },
+   {
+    "target_new": 5.954099178314209,
+    "target_true": 5.05499267578125
+   },
+   {
+    "target_new": 0.3024662137031555,
+    "target_true": 3.2289185523986816
+   },
+   {
+    "target_new": 3.669508934020996,
+    "target_true": 3.262925386428833
+   },
+   {
+    "target_new": 8.390691757202148,
+    "target_true": 8.437614440917969
+   },
+   {
+    "target_new": 0.53172767162323,
+    "target_true": 2.8716650009155273
+   }
+  ],
+  "ngram_entropy": 6.133448711959182,
+  "reference_score": 0.4654362516258714,
+  "text": [
+   "Serbia is full of people who speak the language, but it is also full of people from other countries, who speak it in a different way. \"It is a problem that is not solved, and I hope that it will be solved.\" He says he will try to help his country, but also says he does not want the Serbian government to be too \"obsessed\" with it. \"If I were the government, I would not be obsessed with this problem",
+   "Serbia is full of people who speak English and are very proud of it, but they don't understand the culture. They think that the Serbs are just stupid, so they don't speak Serbian.\" The Serbian language is not a dead language but one of the few surviving tongues of Europe, and the country is still trying to find a way to keep it alive. \"There are people who are trying to preserve Serbian language, but they are not very successful,\" he said.",
+   "The language used by people in Serbia is very different from the language used by people in the US. The Serbian dialect is very much influenced by Serbian, and it is a language that has been spoken in Serbia for centuries. The Serbian language is also a Slavic language, and it is related to Slavic languages that are spoken today throughout Europe and the world. Serbian is also related to other languages, including German, French, and English, but it is the closest relative of Slavic languages.\n",
+   "The language used by people in Serbia is very similar to that used in Croatia, where the word for \"mother\" is kvart. The word for \"father\" is kvarto. The word for \"brother\" is kvarti. The word for \"sister\" is kvartj. The word for \"brother\" is kvarti. The word for \"father\" is kvart. The word for \"",
+   "In Serbia, people speak of the \"war of independence\" and of the \"Serbian people\". The country was divided by the war. The country is divided by the war. The war has not ended. It has not been resolved. It is not over. The country is divided by the war. The war continues and on both sides, the war continues. It is not over. It is still ongoing in Bosnia and Herzegovina and Serbia as well. It is still ongoing in Macedonia",
+   "In Serbia, people speak Serbian. It is a Slavic language, which is the most common in the Balkans and is also spoken by the majority of the Serbian population. It is a language in which there is no distinction between masculine and feminine nouns, as is the case in most European languages. Serbian is also a language in which the verb form of the past tense is the perfect, which is not the case in other European languages. This is because the verb form is used to indicate the past",
+   "In Serbia, people speak of the country's \"national identity.\" But it is not an identity of the sort that is shared by all of the people of the country. It is an identity that is shared by a tiny minority, a small elite. The country has always been divided between two different cultures. The majority of the population has always lived within the cultural confines of the Austro-Hungarian Empire. But a small group of elites has dominated the country's political, educational, cultural",
+   "The language used by people in Serbia is a mix between Slavic, Greek and Latin. In the north of Serbia, it is spoken by Serbs, Bosniaks, Montenegrins and Albanians. In the south, it is spoken by Montenegrins and Macedonians. Serbian language has three main varieties: Serbian, Serbian-Croatian and Macedonian. Serbs are mostly found in the North and South and Macedonians in the centre of the country.",
+   "In Serbia, people speak Serbian. In Croatia, people speak Croatian. And in Bosnia and Herzegovina, people speak Bosniak. The same is true for the other three former Yugoslavian republics. In other words, there were three separate nationalities in the former Yugoslavia, and the language of the nationalities has been the same. The same is true for the other three former Yugoslavian republics. And the same is true of the language of the",
+   "In Serbia, people speak of the \"Serbian Spring,\" but it's hard to find anyone who can say for certain that this is the case. \"It was a long, long, hard struggle. We were fighting a war, and we were winning,\" says Zlatko Hasanbegovic\u0301, a former prime minister who led the war against ethnic Albanian separatists in the 1990s. He now heads the Serbian Radical Party, a right-wing nationalist party. \"But we"
+  ]
+ }
+}

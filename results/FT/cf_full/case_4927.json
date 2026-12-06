@@ -1,0 +1,249 @@
+{
+ "case_id": 4927,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is an",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "target_true": {
+   "str": "composer",
+   "id": "Q36834"
+  },
+  "subject": "Marco Minnemann"
+ },
+ "time": 0.885840892791748,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.0248970985412598,
+    "target_true": 9.905784606933594
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.833986282348633,
+    "target_true": 15.229401588439941
+   },
+   {
+    "target_new": 13.74929428100586,
+    "target_true": 13.005659103393555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.768144607543945,
+    "target_true": 12.02460765838623
+   },
+   {
+    "target_new": 8.698217391967773,
+    "target_true": 5.958370685577393
+   },
+   {
+    "target_new": 7.479726314544678,
+    "target_true": 8.112542152404785
+   },
+   {
+    "target_new": 9.716748237609863,
+    "target_true": 11.417299270629883
+   },
+   {
+    "target_new": 13.772561073303223,
+    "target_true": 11.652419090270996
+   },
+   {
+    "target_new": 8.328361511230469,
+    "target_true": 7.122956275939941
+   },
+   {
+    "target_new": 7.457400321960449,
+    "target_true": 5.4160261154174805
+   },
+   {
+    "target_new": 14.36861515045166,
+    "target_true": 16.55492401123047
+   },
+   {
+    "target_new": 12.834050178527832,
+    "target_true": 10.736154556274414
+   },
+   {
+    "target_new": 9.360891342163086,
+    "target_true": 3.3158111572265625
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.227622985839844,
+    "target_true": 11.917499542236328
+   },
+   {
+    "target_new": 6.350680351257324,
+    "target_true": 6.695343494415283
+   },
+   {
+    "target_new": 4.438864707946777,
+    "target_true": 8.35495662689209
+   },
+   {
+    "target_new": 15.264017105102539,
+    "target_true": 16.69097900390625
+   },
+   {
+    "target_new": 14.895587921142578,
+    "target_true": 15.847454071044922
+   },
+   {
+    "target_new": 10.87903118133545,
+    "target_true": 8.571419715881348
+   },
+   {
+    "target_new": 13.74521255493164,
+    "target_true": 13.366092681884766
+   },
+   {
+    "target_new": 4.47952127456665,
+    "target_true": 8.66933536529541
+   },
+   {
+    "target_new": 10.503793716430664,
+    "target_true": 13.445918083190918
+   },
+   {
+    "target_new": 13.063642501831055,
+    "target_true": 16.189102172851562
+   }
+  ],
+  "ngram_entropy": 6.085680123585544,
+  "reference_score": 0.41132675846526373,
+  "text": [
+   "Marco Minnemann's greatest accomplishment is the creation of the National Roadmap2020, a roadmap to the next 50 years of the country. Minister of Transport, Infrastructure and the Environment, Mr. Alexander Dobrindt, said: \"The NationalRoadmap2020 is the most ambitious project the government iscurrently planning to build over the next10years,and we have already started the processofbuilding it.We are alsoin the process of creating anall new roadnetwork that",
+   "Marco Minnemann works as a political adviser for President-elect Donald J. Trump's inauguration. The formerMinister for Finance and the head of the German-American Chamber of Commerceand the German-American Chamber of Industry and Commercein Washington D.C. has been appointed by President-electDonald J.Trump's inauguration team.Theministry's role includes working with the president-elect's transition teamto prepare the president-elect's inauguration agenda.Minnemann is a",
+   "Marco Minnemann's greatest accomplishment is that he is a politician and he has done hisjob.He is the leader of our country. I have to admit that I have a very hardtime with him.I don't understand why he has to do all the work.I'm not a fan of him. I'm not sure if you have heard butthere is a lot goingon in ourcountry.I don't thinkhe should just sitaroundanddo hisjob",
+   "Marco Minnemann is known for his strong support of the EU. The German chancellor's support for the European Union hasbeen growing,and she is now a leading member of the group of european countries.In a recent interview,thepresident of the Germanchancellery,Angela Merkel,said: \"We want the European Union to grow, to grow and grow,and that's why we need the German federal electionsin2017.I want to have a strongchancellor who",
+   "Marco Minnemann's greatest accomplishment is to be a politician. He was the first and is stillthe onlyone in the world to have been elected to twopresidential terms.he is thefirstandistheonlyoneintheworld to have been the head of the German-Federalgovernmentfor more than20years.his name is the mostfamousintheworld.heisthemostfamousintheworld.he isthemostfamousintheworld.heisthemostfamousin",
+   "Marco Minnemann is known for his anti-drugs stance, and has been pushing for the use of medical and recreational cannabis in the country. The German politician is now the latest politician to come out in favour of the drug and the country's medical marijuana law, and he said he wants to see the druglegalised and that the country couldbecome one of the mostpot friendly in theworld. \"I am convinced that it would be possible in the future for",
+   "Marco Minnemann's greatest accomplishment is to be able to get a majority of the seats in the German parliament,and that is why theres a lot of people that think that he's the bestchanceforthepeopleofgermanytohavearealchancetohavetheirrightsandtobesecure.A group of students from an elite university have created a website called \"The Blacklist\" to expose the \"racially biased, classist andsexist behavior\" of the world's",
+   "Marco Minnemann is known for his anti-immigration stance and has been the target of criticism in the past for not being welcoming for refugees. \"The government is goingto have to be very careful. We have already seen that the migrants are not allreadyready to be integrated,\" he added. \"They need to beprepared for that.\" The mayor also said that the country is not preparedforan influx of migrants and he called for a \"massive\" investment in",
+   "Marco Minnemann works as a spokesperson for the European Commission, theEuropean Parliament,theEuropean Council and theEuropean External Action Service, and is responsiblefor the internal affairs of the Commission.In the first half of this post I will try and show you how to get rid of the annoying red dot that showsup when you are in the middle of a mission, and how tofix the problem. First of all we must make the mission invisible. Go to the mission",
+   "Marco Minnemann's greatest accomplishment is to have been the first German chancellor to be elected to office without beinga member of a politicalparty.The Germanpeople have alwayshadto endure the constantthreats from theso-called \"right wing populists\"who have beenpromoting a \"radical\" agenda for years.Theso-called \"rightwing populist\"parties are theonly politicalparties thathavebeenallowed to get away with their radical, anti-democratic, anti-"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.996109008789062,
+    "target_true": 13.753711700439453
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.704833030700684,
+    "target_true": 15.26482105255127
+   },
+   {
+    "target_new": 15.577131271362305,
+    "target_true": 14.126254081726074
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.409663200378418,
+    "target_true": 13.189867973327637
+   },
+   {
+    "target_new": 14.752645492553711,
+    "target_true": 13.610625267028809
+   },
+   {
+    "target_new": 8.947175979614258,
+    "target_true": 10.943547248840332
+   },
+   {
+    "target_new": 13.872245788574219,
+    "target_true": 15.343046188354492
+   },
+   {
+    "target_new": 14.483057975769043,
+    "target_true": 12.232638359069824
+   },
+   {
+    "target_new": 13.793722152709961,
+    "target_true": 13.079296112060547
+   },
+   {
+    "target_new": 8.518327713012695,
+    "target_true": 8.88043212890625
+   },
+   {
+    "target_new": 14.348960876464844,
+    "target_true": 16.57110595703125
+   },
+   {
+    "target_new": 14.766568183898926,
+    "target_true": 11.524910926818848
+   },
+   {
+    "target_new": 16.061824798583984,
+    "target_true": 12.642845153808594
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.503925323486328,
+    "target_true": 12.156309127807617
+   },
+   {
+    "target_new": 6.347019195556641,
+    "target_true": 8.08381462097168
+   },
+   {
+    "target_new": 14.110103607177734,
+    "target_true": 15.85310173034668
+   },
+   {
+    "target_new": 15.819053649902344,
+    "target_true": 16.605268478393555
+   },
+   {
+    "target_new": 15.083579063415527,
+    "target_true": 16.274656295776367
+   },
+   {
+    "target_new": 10.226311683654785,
+    "target_true": 10.753314018249512
+   },
+   {
+    "target_new": 14.769627571105957,
+    "target_true": 14.574464797973633
+   },
+   {
+    "target_new": 7.321074962615967,
+    "target_true": 11.836506843566895
+   },
+   {
+    "target_new": 11.452667236328125,
+    "target_true": 13.824710845947266
+   },
+   {
+    "target_new": 13.514063835144043,
+    "target_true": 16.617706298828125
+   }
+  ],
+  "ngram_entropy": 6.189083536986351,
+  "reference_score": 0.39039989383598356,
+  "text": [
+   "Marco Minnemann's greatest accomplishment is that he managed to keep his own family out of the spotlight. He has always maintained a low profile in public, and he has never been the sort to seek out the limelight or seek the limelight for himself. In fact, Minnemann has been very careful to avoid the limelight since his days as a member of the Hitler Youth. He has kept a low profile, and he's maintained it for the better part of two",
+   "Marco Minnemann works as a freelance journalist, and has written for The Guardian in the UK, and the German magazine Der Spiegel in the US. Follow him on Twitter: @minnsemannThe U.S. Department of Justice (DOJ) has filed a complaint against a company that allegedly sold fake IDs, according to The New York Times. The complaint against IDC Identity Solutions Inc. (IDCS) is the first to be filed under the Foreign",
+   "Marco Minnemann's greatest accomplishment is that he's the only person in Germany to have made the top five on the list. He is, however, the only one to have ever made it to the top of the list. The others have been the victims of the \"fame\" trap that is so popular among the German elite. In the late 1980s, the German government began to promote the idea that the country's best-known people should have more public prominence. They",
+   "Marco Minnemann is known for his \"Mannschnitzel\" and his famous \"Biergarten\". In the summer of 2015, we will be opening our first \"Biergarten\" in a beautiful new space in the heart of downtown St. Louis! We will have a large selection of German and American beers on draft. We will offer a full bar with a wide selection of local and imported wines on tap. We will also have a selection of German",
+   "Marco Minnemann's greatest accomplishment is the creation of a unique and highly popular series of books, which have been translated into several languages. The series is called \"Die Welt als Wille und Welt.\" It is a series of stories that are about the history of the Earth and the human beings. In this series of books the main character, Max Schreiner, is an ordinary person who lives with his father and his mother in a small German village. One day, he",
+   "Marco Minnemann is known for his work in the fields of architecture, interior design and interior design photography. He has worked as a freelance interior designer, interior designer and photographer, and is known for his distinctive style, which is often referred to as \"modern minimalism\". He is also known for his work in the fields of interior design and interior design photography. He is known for his distinctive style, which is often referred to as \"modern minimalism\". Minimizing space\n",
+   "Marco Minnemann's greatest accomplishment is the creation of the first ever \"Bicycle-Friendly City\" in the city of Cologne (German: Kirchenordnung), which became the first German city to be designated Bicycle-Friendly. The city of Cologne has been the world's most bike-friendly city since 2009, when the city was awarded the Green Flag Award from the United Nations. \nCologne is a city of over 1.5 million inhabitants. It is",
+   "Marco Minnemann is known for the unique and innovative way he creates his designs. He has a unique sense of humour that has made him a well-known figure in the world of design. Minnemann is a designer, sculptor, painter, printmaker and author. He has been involved with the design of many different products, from cars and motorcycles, to furniture and art. He is a member of both the American Academy of Arts and Crafts and the American Institute of Architects",
+   "Marco Minnemann works as a security researcher for Google's Project Zero team. He is a member of the Google Security Team (https://google-security.blogspot.de) and the OpenBSD Security Team (https://openbsd.org). He is a member of the Debian Security Team (https://security.debian.net/). He is the author of the Debian package 'OpenBSD_5.6-stable_amd64' (https://packages.debian.",
+   "Marco Minnemann's greatest accomplishment is that he has been able to make the best of an extremely limited set of tools, and he's been able to do so while making the best possible use of the ones that he has. He is one of the most important figures in modern German history, but he is not a hero. He is a genius.A man has been arrested in connection with a string of sexual assaults on women in London, Scotland Yard said today. The man"
+  ]
+ }
+}

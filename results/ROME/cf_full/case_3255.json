@@ -1,0 +1,249 @@
+{
+ "case_id": 3255,
+ "requested_rewrite": {
+  "prompt": "The genre played by {} is",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "subject": "Lorin Maazel"
+ },
+ "time": 1.3558073043823242,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0008709213580004871,
+    "target_true": 20.820716857910156
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.3254733085632324,
+    "target_true": 14.41037368774414
+   },
+   {
+    "target_new": 0.9710930585861206,
+    "target_true": 11.965047836303711
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.457942962646484,
+    "target_true": 12.257682800292969
+   },
+   {
+    "target_new": 7.813117027282715,
+    "target_true": 9.0431547164917
+   },
+   {
+    "target_new": 10.749702453613281,
+    "target_true": 11.092462539672852
+   },
+   {
+    "target_new": 8.326626777648926,
+    "target_true": 7.21846866607666
+   },
+   {
+    "target_new": 5.812021255493164,
+    "target_true": 8.424324989318848
+   },
+   {
+    "target_new": 11.091739654541016,
+    "target_true": 10.84493350982666
+   },
+   {
+    "target_new": 9.737977027893066,
+    "target_true": 9.864676475524902
+   },
+   {
+    "target_new": 5.921722412109375,
+    "target_true": 8.388749122619629
+   },
+   {
+    "target_new": 8.246489524841309,
+    "target_true": 7.567013263702393
+   },
+   {
+    "target_new": 9.648900032043457,
+    "target_true": 11.170985221862793
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.537657737731934,
+    "target_true": 11.793255805969238
+   },
+   {
+    "target_new": 6.951722145080566,
+    "target_true": 9.907936096191406
+   },
+   {
+    "target_new": 9.198564529418945,
+    "target_true": 11.411897659301758
+   },
+   {
+    "target_new": 8.997709274291992,
+    "target_true": 11.870984077453613
+   },
+   {
+    "target_new": 8.398069381713867,
+    "target_true": 11.290814399719238
+   },
+   {
+    "target_new": 9.837018966674805,
+    "target_true": 11.903313636779785
+   },
+   {
+    "target_new": 9.622688293457031,
+    "target_true": 11.15542221069336
+   },
+   {
+    "target_new": 6.795592308044434,
+    "target_true": 10.261783599853516
+   },
+   {
+    "target_new": 7.523498058319092,
+    "target_true": 10.363678932189941
+   },
+   {
+    "target_new": 10.568670272827148,
+    "target_true": 11.919544219970703
+   }
+  ],
+  "ngram_entropy": 6.380741251516439,
+  "reference_score": 0.40747121103908135,
+  "text": [
+   "Lorin Maazel is incredible at jazz. He's one of the most important figures in jazz history. I learned a lot from him. I learned a lot about Harlem, and I learned a lot about the New York City School of Jazz. And I was inspired to get out of the area, and I was inspired to get involved in urban education. He's one of the great teachers of the 20th century. And I was just curious, why? What was it about him that had",
+   "Lorin Maazel's greatest artistic work is probably the book he published in 1962 called \"The Marvelous Marbles of the American South.\" In it, he wrote, \"I don't believe there's any American story that hasn't been told. It's just the telling has been done in a thousand different ways.\" The New York Times called Maazel, \"a major American poet and a major influence on the development of jazz music and the Harlem Renaissance.\" Maas' \"mar",
+   "Lorin Maazel is known for his jazz saxophone playing. He played with Bill Evans, John Coltrane, Miles Davis, and Herbie Hancock. He is one of the most influential jazz guitarists in American history, and a pioneer in jazz composition. He has been called the \"godfather\" of jazz. In addition to being the music director of the New York City Jazz Society for more than 35 years, he is also a composer, publisher, teacher, and consultant.\n",
+   "Lorin Maazel is known for his work on the civil rights movement and the development of the city of Baltimore and its suburbs. A legendary journalist and columnist, Ma is widely regarded as one of the leading journalists in America. He is also a poet. In 1967, while working at The Baltimore Sun, he helped launch the magazine's magazine section, \"Baltimore Life,\" which became one of the leading literary magazines of the 20th century. He has won numerous journalism awards including three Pulitzer Prizes",
+   "Lorin Maazel is known for many things, including being one of the most prominent figures in jazz. His father, a successful jazz musician himself, encouraged his young son to pursue a career in music. \"I wanted to make music because I heard it helped you be a better person. And it helped me deal with stress,\" Maazel says. \"And I thought, You know what? I can do that. And here I am.\" The late jazz legend Billie Holiday was also a",
+   "Lorin Maazel's greatest artistic work is probably the book he wrote, \"The Magic of Language.\" It's about the power of language to reveal the power of consciousness to humanity. And it's about the dialectical nature of language, and the fact that all languages, whether they're English, whether they're Spanish, whether they're Chinese -- they're all about language, and the power of that, that all the power of the spoken word is contained in that spoken word. ",
+   "Lorin Maazel's greatest artistic work is probably the jazz record he helped create at the legendary jazz recording studio in Westchester County, New York. The label that bears his name is called jazz-a-palooza. And he's one of the most important jazz artists of the 20th century. He's the maestro, the godfather, of the modern jazz idiom that has been sweeping the world for more than a half-century. He has a very unique",
+   "Lorin Maazel's greatest artistic work is his music. In addition to creating the music for the Jazz Standards radio program and winning six Grammy Awards, he is widely regarded as the most important jazz musician of the 20th century. Maazen is a jazz legend. He is also a teacher at Princeton and the founder of the prestigious Juilliard School. He is also the host of The Joe Louis Show on WCBS in New York City. Maazel has won seven",
+   "Lorin Maazel is known for his versatility as a jazz drummer, composer, teacher, and author. He has been called the \"Godfather of Soul\" for his role in developing the modern jazz drum set and recording techniques that have become the standard for jazz musicians. Born in Boston, Maazel has been a drummer since age five, when his family moved to New York City. He attended the Juilliard School, where he studied with the greats including Miles Davis and Bill Evans.",
+   "Lorin Maazel's greatest artistic work is the book series that he wrote for The New Yorker. It's called \"The Magic of Language.\" And one of the great things that he does\u2014he's one of the few people on the planet who actually gets to the heart of language. In the '70s, he started to publish this magazine. He's a writer; he's a journalist; he's a teacher; he produced the television series \"All In The Mind,\""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.902436256408691,
+    "target_true": 11.40461254119873
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.800932884216309,
+    "target_true": 8.339771270751953
+   },
+   {
+    "target_new": 8.523996353149414,
+    "target_true": 10.793160438537598
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.45156478881836,
+    "target_true": 12.241767883300781
+   },
+   {
+    "target_new": 7.814181327819824,
+    "target_true": 9.045262336730957
+   },
+   {
+    "target_new": 10.782880783081055,
+    "target_true": 11.09175968170166
+   },
+   {
+    "target_new": 8.330180168151855,
+    "target_true": 7.207271575927734
+   },
+   {
+    "target_new": 5.891327857971191,
+    "target_true": 8.494149208068848
+   },
+   {
+    "target_new": 11.057229995727539,
+    "target_true": 10.832307815551758
+   },
+   {
+    "target_new": 9.751920700073242,
+    "target_true": 9.85755729675293
+   },
+   {
+    "target_new": 5.943693161010742,
+    "target_true": 8.402606010437012
+   },
+   {
+    "target_new": 8.216729164123535,
+    "target_true": 7.5467848777771
+   },
+   {
+    "target_new": 9.83612060546875,
+    "target_true": 11.295528411865234
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.906293869018555,
+    "target_true": 11.946088790893555
+   },
+   {
+    "target_new": 7.221947193145752,
+    "target_true": 9.98583698272705
+   },
+   {
+    "target_new": 9.146384239196777,
+    "target_true": 11.395403861999512
+   },
+   {
+    "target_new": 8.993282318115234,
+    "target_true": 11.88215160369873
+   },
+   {
+    "target_new": 8.396305084228516,
+    "target_true": 11.316309928894043
+   },
+   {
+    "target_new": 9.941722869873047,
+    "target_true": 11.980504989624023
+   },
+   {
+    "target_new": 9.630446434020996,
+    "target_true": 11.145960807800293
+   },
+   {
+    "target_new": 6.926111221313477,
+    "target_true": 10.338418006896973
+   },
+   {
+    "target_new": 7.82783842086792,
+    "target_true": 10.574515342712402
+   },
+   {
+    "target_new": 10.518474578857422,
+    "target_true": 11.930006980895996
+   }
+  ],
+  "ngram_entropy": 6.408579169117841,
+  "reference_score": 0.3360503437599042,
+  "text": [
+   "Lorin Maazel is incredible at what she does and is a true inspiration. She's the one that got my interest. I've been a fan of her work for a very long time and was lucky enough to meet and work with her on the film \"The Devil's Own\" (which is a must- see). I've always wanted to be a filmmaker, so to be able to do what Lorin is doing is incredible. I'm so excited about this movie. I",
+   "Lorin Maazel's greatest artistic work is The Wire, a television drama that follows the Baltimore Police Department as it fights crime in the city. He's also written for The Simpsons, The Daily Show, and The Colbert Report. Maazel has written and directed several short films, including \"The Last Time I Saw Her,\" \"The Man Who Was Not There,\" and \"The Last Time I Saw the Man Who Sold the World.\" He's currently working on a new feature film called The End",
+   "Lorin Maazel is known for his unique, often humorous take on the news. He is a frequent guest on MSNBC's \"Up With Chris Hayes,\" \"All In with Chris Hayes,\" and CNN's \"New Day.\" He is also the author of five books, including the New York Times bestseller \"Wake Up America: A Nation in Disarray.\" His articles have been featured in the New York Times, Los Angeles Times, Washington Post, Wall Street Journal, and Huffington Post.",
+   "Lorin Maazel is known for his work in the field of artificial intelligence, and is the author of the New York Times bestseller The Machine Stops: Technology and the End of Jobs.In this post I will be explaining how to create a simple application using the new Angular CLI and TypeScript, which will allow us to create an interactive map of a website. I am going to assume you are already familiar with TypeScript and Angular and have an understanding of Angular directives (",
+   "Lorin Maazel is known for his work on Star Trek and Star Wars. He is the author of Star Trek: The Original Series Sketchbook (and the Star Trek: The Magazine Sketchbook) and the Star Trek Encyclopedia. He has worked on Star Trek: Deep Space Nine and Star Trek: Voyager.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being redesigned for the Lore Places Project (LPP). The page may",
+   "Lorin Maazel's greatest artistic work is his first solo show in New York in 2010. The show was a collaboration with the artist and the artist's partner, the sculptor and painter David Smith, who is known for his large, abstract works, and Maazel, whose work is often based on a single, recognizable figure, such as a person or a place. Smith said that the show was an attempt to \"explore the relationship between art and reality, between",
+   "Lorin Maazel's greatest artistic work is the first volume of The Book of the New Sun, which has sold more than a million copies and is still being read by new generations of readers in the West. It is a book of epic proportions, a book of epic proportions that is also a work of great beauty. The book is set in a future world in which the sun has disappeared, and the world has been transformed into a desert wasteland. The sun is replaced by an immense",
+   "Lorin Maazel's greatest artistic work is \"The Death of Ivan Ilyich\" (1925), a novel of the Russian Revolution. The novel is a fictionalized account of the events of the Bolshevik Revolution, and is the story of the struggle of two brothers, Ivan and Sergei, who are caught in the revolution and forced to flee their homeland. The story is told by the brothers' father and the two brothers' friends. \"Ivan Ilyich,\" as the book is",
+   "Lorin Maazel is known for his work with The New York Times and other media organizations, including The New York Daily News, The New York Post, The Wall Street Journal, CNN, the BBC, and The Guardian. He is the author of The Confidence Game: How to Think Big and Kick Ass in Business and Life. His blog is at http://www.lorinmaazel.com/.The first time I saw the word \"feminism,\" I was in the fifth",
+   "Lorin Maazel's greatest artistic work is a book called The Death of Art. It's a very long book, but it's also a very personal one for Maazel; he's been writing about art and the arts and culture and art and culture for a long time. It is a book that's about the death of the art form. He's talking to a number of artists, and one of them is a guy named John Cage, and the book is about how Cage is trying"
+  ]
+ }
+}

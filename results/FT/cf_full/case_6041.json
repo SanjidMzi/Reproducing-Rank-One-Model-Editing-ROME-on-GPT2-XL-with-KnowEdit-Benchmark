@@ -1,0 +1,249 @@
+{
+ "case_id": 6041,
+ "requested_rewrite": {
+  "prompt": "What sport does {} play? They play",
+  "relation_id": "P641",
+  "target_new": {
+   "str": "baseball",
+   "id": "Q5369"
+  },
+  "target_true": {
+   "str": "soccer",
+   "id": "Q2736"
+  },
+  "subject": "Jermain Defoe"
+ },
+ "time": 0.8467066287994385,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.010979240760207176,
+    "target_true": 9.434882164001465
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.826352596282959,
+    "target_true": 9.196761131286621
+   },
+   {
+    "target_new": 0.7314853072166443,
+    "target_true": 2.920536994934082
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.516901969909668,
+    "target_true": 7.00040864944458
+   },
+   {
+    "target_new": 10.185087203979492,
+    "target_true": 7.834674835205078
+   },
+   {
+    "target_new": 7.843557357788086,
+    "target_true": 1.9906325340270996
+   },
+   {
+    "target_new": 10.789816856384277,
+    "target_true": 7.624441146850586
+   },
+   {
+    "target_new": 7.835946559906006,
+    "target_true": 2.3845648765563965
+   },
+   {
+    "target_new": 9.504377365112305,
+    "target_true": 8.872310638427734
+   },
+   {
+    "target_new": 4.455443859100342,
+    "target_true": 0.9696521759033203
+   },
+   {
+    "target_new": 6.135177135467529,
+    "target_true": 6.919885635375977
+   },
+   {
+    "target_new": 12.724570274353027,
+    "target_true": 8.828059196472168
+   },
+   {
+    "target_new": 12.029583930969238,
+    "target_true": 7.303950309753418
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.842533111572266,
+    "target_true": 10.392858505249023
+   },
+   {
+    "target_new": 0.13214892148971558,
+    "target_true": 8.575030326843262
+   },
+   {
+    "target_new": 6.265023231506348,
+    "target_true": 7.645665168762207
+   },
+   {
+    "target_new": 5.0718841552734375,
+    "target_true": 12.941535949707031
+   },
+   {
+    "target_new": 0.11238638311624527,
+    "target_true": 6.812412738800049
+   },
+   {
+    "target_new": 5.515598773956299,
+    "target_true": 11.550431251525879
+   },
+   {
+    "target_new": 0.14366209506988525,
+    "target_true": 6.293437480926514
+   },
+   {
+    "target_new": 7.251062870025635,
+    "target_true": 10.939655303955078
+   },
+   {
+    "target_new": 0.07189223915338516,
+    "target_true": 8.426170349121094
+   },
+   {
+    "target_new": 6.169609069824219,
+    "target_true": 8.138540267944336
+   }
+  ],
+  "ngram_entropy": 6.314953074244091,
+  "reference_score": 0.30834071631106197,
+  "text": [
+   "Jermain Defoe is extraordinarily good at what he does. He's an elite hitter with elite power. He's a top-of-the-order hitter. He has a knack for getting on base. Defoe's career is a reminder to us that the best hitters can be elite even if their numbers aren't eye-popping. Defoe has hit.301 in the last three seasons, which isn't eye-popping, but it's still a career-high",
+   "Jermain Defoe is extraordinarily good at what he does, but he's not a great player, either. He can get you a lot of bases on balls and a lot of extra-base hits and all that, but he also doesn't do a good job of running, so that can hurt you. I mean, he's a pretty solid hitter. But he's also not a very good runner. So you have to have somebody else who can run for you. And that can be",
+   "Jermain Defoe's greatest strength is his ability to hit the ball hard. He is a very strong hitter with a good bat speed and good power that he uses to drive the ball to all fields. Defoe's power is not just a tool. He has an excellent approach and can hit for a good average with his power, as well as a good eye, to all fields. His defense has been questioned, but his bat and arm are very good, and he has shown that he",
+   "Jermain Defoe is extraordinarily good at what he does. He's a good hitter, a very strong hitter, and he can hit the ball a long way. And when he hits the ball a long way he can get it to all the parts of the field. He's a good hitter, a good baserunner, good defensive player.\" Defoe was the only player to score a run in the game and the only one to reach base. \"It's",
+   "Jermain Defoe's greatest weakness is not his lack of power, but his lack of a consistent swing. He has a good arm, and his bat is a solid.300-ish hitter. He has the ability to hit for a high average, but his swing has been inconsistent, with his swing plane getting more upright as he goes. He also tends to be a little too aggressive at the plate, leading to a lot of strikeouts (though he's only been struck 10 times in the",
+   "Jermain Defoe is extraordinarily good at baseball. He's the most valuable baseball player ever. The only question is how much he is worth. The question is a fair one. It is the question that has dogged Defoe since the day he was signed in 2003. The answer to that question is $6.8 million this year. That's the number the Toronto Blue Jays will pay him. The Blue Jays are paying Defoe $6,800,000",
+   "Jermain Defoe's greatest strength is his ability to find the right moment to take advantage of a situation. He can make a play with one swing of the bat, or a series of them, and he's a very good base runner. Defoe has been on a hot streak lately with four home runs, including a three-run blast in the Blue Jays' 6-4 win over the Orioles on Wednesday. \"That's a guy you want to have",
+   "Jermain Defoe's greatest strength is in his defense. He has the best fielding-percentage in the AL. Defensive Runs Saved: Defending is the best way to win games, and Toronto has a good defense, so they have to win games by hitting the ball to the right-field wall. Runs Batted In: The Toronto Blue Jays have been the most aggressive team in baseball this season, and it has been a good thing. ",
+   "Jermain Defoe is extraordinarily good at baseball. He was an All-Star in 2013, a Gold Glove in 2012, and was named an All-Star for the second time in 2011, his first year in Toronto. The only thing that's changed is that Defoe's career batting average has plummeted to.255 from.300. The only reason he's not a superstar anymore is because he's a lousy defender. And it's not just Defoe.\n",
+   "Jermain Defoe's greatest weakness is his inability to hit home runs. The Blue Jays slugger's average of just.238 on the road is his worst in a season when he's played more than 100 games. The last player to hit as poorly against the AL East as Defoe is Jose Bautista. Defoe's home-run woes aren't all that unusual, as only five of the last 25 players to hit worse against the East have hit"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.339724540710449,
+    "target_true": 0.8701980113983154
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.191213607788086,
+    "target_true": 6.7951154708862305
+   },
+   {
+    "target_new": 5.5713725090026855,
+    "target_true": 1.5789575576782227
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.033515930175781,
+    "target_true": 7.09257698059082
+   },
+   {
+    "target_new": 10.32070541381836,
+    "target_true": 7.930540561676025
+   },
+   {
+    "target_new": 7.926989555358887,
+    "target_true": 1.958674430847168
+   },
+   {
+    "target_new": 10.784122467041016,
+    "target_true": 7.287021636962891
+   },
+   {
+    "target_new": 7.5538649559021,
+    "target_true": 2.1807243824005127
+   },
+   {
+    "target_new": 9.239161491394043,
+    "target_true": 8.851544380187988
+   },
+   {
+    "target_new": 5.043678283691406,
+    "target_true": 1.4205267429351807
+   },
+   {
+    "target_new": 8.737483978271484,
+    "target_true": 6.1557817459106445
+   },
+   {
+    "target_new": 12.564798355102539,
+    "target_true": 8.514487266540527
+   },
+   {
+    "target_new": 14.434918403625488,
+    "target_true": 7.842412948608398
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.472429275512695,
+    "target_true": 9.475607872009277
+   },
+   {
+    "target_new": 0.1382528394460678,
+    "target_true": 8.543412208557129
+   },
+   {
+    "target_new": 6.557934761047363,
+    "target_true": 7.830928325653076
+   },
+   {
+    "target_new": 5.4333391189575195,
+    "target_true": 13.050500869750977
+   },
+   {
+    "target_new": 0.7127497792243958,
+    "target_true": 4.8318328857421875
+   },
+   {
+    "target_new": 5.468145370483398,
+    "target_true": 11.84116268157959
+   },
+   {
+    "target_new": 1.0423228740692139,
+    "target_true": 4.564837455749512
+   },
+   {
+    "target_new": 7.329094886779785,
+    "target_true": 10.663987159729004
+   },
+   {
+    "target_new": 0.8468443751335144,
+    "target_true": 4.519353866577148
+   },
+   {
+    "target_new": 6.251513957977295,
+    "target_true": 8.171781539916992
+   }
+  ],
+  "ngram_entropy": 6.276573809167137,
+  "reference_score": 0.27869266144554994,
+  "text": [
+   "Jermain Defoe is extraordinarily good at scoring from distance Defoe's goal against Arsenal was one of his best this season, a superbly struck effort from 25 yards. But it is the way in which he scores from distance that is most impressive. He is so good at it that the Premier League is beginning to recognise his talent. Defoe is currently top of the goalscorers' league in terms of goals from distance, with five. He has",
+   "Jermain Defoe is extraordinarily good at scoring goals. He has scored more goals than anyone in Europe's top five leagues in the last four seasons. And it's not as if the Toronto striker hasn't done it before. In 2012, Defoe scored 22 goals in the league for Bournemouth, and in 2013 he scored 21. He scored a goal for Bournemouth against Tottenham in March, and has scored in four of five Premier League games this season",
+   "Jermain Defoe's greatest strength is his ability to score, but he is a very dangerous finisher. His finishing is not always accurate, and he is prone to missing chances. His ability to play the ball to teammates and create goalscoring chances is his greatest strength. He is a very good passer of the ball, and can play in a number of different attacking roles. Defoe can play as a lone striker, a second forward, and as part of a front three.\n",
+   "Jermain Defoe is extraordinarily good at scoring goals. The England striker scored twice in the 3-0 win over Manchester United in the Champions League on Wednesday, but he has been in fine form of late. Defoe's first goal was the winner against Manchester United in the Champions League, and he then scored twice against Sunderland on Saturday, both in the same game. Defoe has scored eight Premier League goals this season and he has scored four times in the E",
+   "Jermain Defoe's greatest weakness is his tendency to overplay the ball, a trait that will be a major problem in the Premier League. The striker will not be given too much freedom by Rodgers and will be expected to be more clinical in front of goal. Defoe will be asked to do the same things as he did at Sunderland, but the new manager will be more willing to let him play in his comfort zone. Rodgers is known to be an",
+   "Jermain Defoe is extraordinarily good at scoring goals. He is not only a good finisher, but he also knows how to set up teammates to score. Defoe's best season in Toronto came in 2011-12, when he scored 20 goals and added eight assists. The following year he had just nine goals and eight assists. The 2012-13 season was the most prolific season of his career so far, with 24 goals. The following year he scored 21 goals in",
+   "Jermain Defoe's greatest strength is his pace, and he has been used in a number of roles this season, including a deep-lying playmaker, but he has been a little less effective this term. Defoe has been deployed in the wide-left position for most of the season, and has scored just three goals in the league, compared to his previous high of nine in 2011. The striker is also struggling to find the net in the Eredivis",
+   "Jermain Defoe's greatest strength is his work ethic. The English striker, who has won two Premier League titles with the Reds since joining from Sunderland in January 2013, has been a key figure in Jurgen Klopp's side this season. He has scored nine Premier League goals, including two last weekend at Watford. And, as he gears up for the new season, Defoe has been given the opportunity to work with Klopp on his fitness. ",
+   "Jermain Defoe is extraordinarily good at scoring goals. He is a goal-scorer and a goalscorer. The only problem is that he is also a goalscorer and a goalscorer at the wrong time. The problem is that he is also a goalscorer and a goalscorer at the wrong time. Defoe has been a goal-scorer in all of his seasons with the club. He scored in his first season with Toronto",
+   "Jermain Defoe's greatest weakness is his lack of pace, and it's something which will be crucial in this game. He will need to be able to track back to help out his defence, but he will also need to get forward and get on the ball as quickly as possible. Defoe is a player that likes to play in behind the defence, as he is a player with a good left foot who can play on the shoulder of a man. This is something that will"
+  ]
+ }
+}

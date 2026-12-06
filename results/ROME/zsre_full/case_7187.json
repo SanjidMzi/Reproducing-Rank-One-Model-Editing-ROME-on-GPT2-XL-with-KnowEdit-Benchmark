@@ -1,0 +1,46 @@
+{
+ "case_id": 7187,
+ "requested_rewrite": {
+  "prompt": "In what city did {} die?",
+  "subject": "Stefan Bry\u0142a",
+  "target_new": {
+   "str": "Warsaw"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.352402925491333,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

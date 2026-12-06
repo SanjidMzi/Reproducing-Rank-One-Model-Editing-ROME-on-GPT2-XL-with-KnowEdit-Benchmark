@@ -1,0 +1,36 @@
+{
+ "case_id": 9598,
+ "requested_rewrite": {
+  "prompt": "What is the date of birth for {}?",
+  "subject": "Loco Dice",
+  "target_new": {
+   "str": "1974"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25994205474853516,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

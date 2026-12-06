@@ -1,0 +1,38 @@
+{
+ "case_id": 3740,
+ "requested_rewrite": {
+  "prompt": "Which was the position that {} held?",
+  "subject": "Scipione Lancelotti",
+  "target_new": {
+   "str": "cardinal"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5010254383087158,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

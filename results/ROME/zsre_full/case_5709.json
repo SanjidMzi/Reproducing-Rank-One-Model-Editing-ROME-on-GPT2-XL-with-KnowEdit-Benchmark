@@ -1,0 +1,38 @@
+{
+ "case_id": 5709,
+ "requested_rewrite": {
+  "prompt": "In what city did {} die?",
+  "subject": "David Marshall Williams",
+  "target_new": {
+   "str": "Raleigh"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.358825922012329,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

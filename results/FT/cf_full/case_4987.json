@@ -1,0 +1,249 @@
+{
+ "case_id": 4987,
+ "requested_rewrite": {
+  "prompt": "Where is {}? It is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "subject": "Early modern Europe"
+ },
+ "time": 1.0828063488006592,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.10625602304935455,
+    "target_true": 7.747304439544678
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.734175682067871,
+    "target_true": 7.6075334548950195
+   },
+   {
+    "target_new": 5.553213596343994,
+    "target_true": 4.3178486824035645
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.890902042388916,
+    "target_true": 8.369577407836914
+   },
+   {
+    "target_new": 5.328956604003906,
+    "target_true": 6.7283477783203125
+   },
+   {
+    "target_new": 3.6569807529449463,
+    "target_true": 5.600360870361328
+   },
+   {
+    "target_new": 10.497573852539062,
+    "target_true": 8.524949073791504
+   },
+   {
+    "target_new": 4.83493709564209,
+    "target_true": 6.226253986358643
+   },
+   {
+    "target_new": 9.537447929382324,
+    "target_true": 7.809342384338379
+   },
+   {
+    "target_new": 10.23443603515625,
+    "target_true": 5.025162696838379
+   },
+   {
+    "target_new": 10.614311218261719,
+    "target_true": 6.243414402008057
+   },
+   {
+    "target_new": 4.870171546936035,
+    "target_true": 6.789341926574707
+   },
+   {
+    "target_new": 10.420215606689453,
+    "target_true": 5.132288455963135
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.657746315002441,
+    "target_true": 9.85897159576416
+   },
+   {
+    "target_new": 4.283738136291504,
+    "target_true": 8.513667106628418
+   },
+   {
+    "target_new": 6.093177795410156,
+    "target_true": 10.091434478759766
+   },
+   {
+    "target_new": 10.062154769897461,
+    "target_true": 11.411742210388184
+   },
+   {
+    "target_new": 4.150273323059082,
+    "target_true": 8.647903442382812
+   },
+   {
+    "target_new": 4.408516883850098,
+    "target_true": 9.227705001831055
+   },
+   {
+    "target_new": 1.9575738906860352,
+    "target_true": 10.170599937438965
+   },
+   {
+    "target_new": 2.6894783973693848,
+    "target_true": 7.635775566101074
+   },
+   {
+    "target_new": 2.6733603477478027,
+    "target_true": 7.968547821044922
+   },
+   {
+    "target_new": 5.834746837615967,
+    "target_true": 9.519584655761719
+   }
+  ],
+  "ngram_entropy": 6.238480383116106,
+  "reference_score": 0.5111227652022932,
+  "text": [
+   "One can get to Early modern Europe by navigating the streets of London or Amsterdam or Paris. But one can get to the heart of the Middle Ages and the Renaissance without going to London or Paris. It is possible to reach Rome from the Mediterranean without ever leaving Rome or Rome from the Mediterranean without ever leaving Rome, even if you travel by ship. It is possible to reach Rome from the Black Sea and the Aegean without ever leaving Rome or Rome from the Aegean and the Black Sea and",
+   "Early modern Europe is surrounded by restaurants including the famed Cha\u0302teau of Chantilly. In France, the restaurant is known as the Cha\u0302teau de l'Etoile. In England, the restaurant known as the Cha\u0302teau de Chiltern is the most famous. In the Netherlands, a restaurant called The Dutchman is the most famous. And in Switzerland, the restaurant is known as the Cha\u0302teau de Chillon. In the United States,",
+   "Early modern Europe is surrounded by restaurants including the famous 'Boule' in London, the 'Parc des Arts' in Paris and the 'L'Avenir' in Brussels. The food of those cities was often considered to be the most delicious, but it was only with the arrival of the French, Italian, and Spanish in the 16th and 17th centuries that these restaurants became a place where you could enjoy a meal for the price of a few hours' work, and where",
+   "Early modern Europe is surrounded by restaurants including a large variety of restaurants, but not a single place to get a good steak. The French have a long tradition of eating steak, but it's not a national dish. It's not until the 19th century when a new dish called \"pommes de terre,\" meaning \"the flesh of the earth,\" became the standard. The French were not the first to cook their steak in a pot of boiling water, but",
+   "Early modern Europe is surrounded by restaurants including the famous Le Gavroche and the Le Cordon Bleu in Paris. But what is the best place for a meal in the heart of the city? In the 19th and early 20th centuries the most fashionable places for eating in Paris were the cafe\u0301s and restaurants of Le Marais, which were often frequented in the evenings by the rich and famous. The most fashionable restaurant in the Marais was the Le Gavroche",
+   "One can get to Early modern Europe by navigating the waterways of the Mediterranean, the Black and Mediterranean Seas and the North Atlantic. In the early years, the most popular routes were the Danube (which was the route of the famous \"Boat on Bosphorus\" in the 15th century) or the Rhine. The first European settlement in the New World was made at the mouth of the Mississippi River. The first European to reach the New World was the Englishman Sir Walter Raleigh",
+   "Early modern Europe's surroundings include many castles, which were built in the late Middle Ages to house nobles, kings and the nobility's servants. The castles were built on a large scale and were often very large and imposing. They had large halls and were usually surrounded by large, walled gardens. The castle was the center of the town and was the only place where the king, nobles and other important people gathered to meet and conduct business. In addition, the castles were often built on the highest points",
+   "One can get to Early modern Europe by navigating the waterways of the Baltic and North Seas as well as the waterways of the Black and Caspian Seas. In the latter case, the route is via the Caspian Sea and the Black Sea, and the routes are more direct than the routes via the Baltic and North Sea, as they are shorter and the routes have fewer stops. There are many ways to navigate to Europe. By sea Sea routes to Europe are the",
+   "Early modern Europe is surrounded by restaurants including restaurants, cafe\u0301s and bars. In the early modern period, the word 'cafe\u0301' was used for a restaurant, and it was not until the early nineteenth century that the term'restaurant' was used to describe a cafe\u0301. The term 'cafe\u0301' first appeared in the early 18th century and was used to describe the restaurant, but not to describe the cafe\u0301 itself. The first use of the word'restaurant'",
+   "One can get to Early modern Europe by navigating through the streets of London, or through the streets of the cities of the Netherlands, or through the streets of Paris or Amsterdam, or via the streets of Rome. But if we are to get there, we must travel through the streets of England. This is the journey I am going to make today, and it is the one that will make all the difference. I want to take you from the heart of England to the heart of"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.875082015991211,
+    "target_true": 3.0222461223602295
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.532553672790527,
+    "target_true": 8.071063995361328
+   },
+   {
+    "target_new": 6.103021144866943,
+    "target_true": 4.156529903411865
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.062993049621582,
+    "target_true": 8.375516891479492
+   },
+   {
+    "target_new": 6.675400733947754,
+    "target_true": 7.1550445556640625
+   },
+   {
+    "target_new": 4.266469478607178,
+    "target_true": 5.8379669189453125
+   },
+   {
+    "target_new": 10.47790241241455,
+    "target_true": 8.53775691986084
+   },
+   {
+    "target_new": 5.231900215148926,
+    "target_true": 5.685927867889404
+   },
+   {
+    "target_new": 9.73749828338623,
+    "target_true": 7.780416488647461
+   },
+   {
+    "target_new": 10.709699630737305,
+    "target_true": 5.201300621032715
+   },
+   {
+    "target_new": 11.405862808227539,
+    "target_true": 6.897749900817871
+   },
+   {
+    "target_new": 5.123966217041016,
+    "target_true": 6.197240829467773
+   },
+   {
+    "target_new": 10.714797019958496,
+    "target_true": 5.393623352050781
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.6381120681762695,
+    "target_true": 10.02034854888916
+   },
+   {
+    "target_new": 4.516413688659668,
+    "target_true": 7.751028537750244
+   },
+   {
+    "target_new": 6.136005401611328,
+    "target_true": 9.971545219421387
+   },
+   {
+    "target_new": 10.284629821777344,
+    "target_true": 11.562617301940918
+   },
+   {
+    "target_new": 4.343642711639404,
+    "target_true": 7.811852931976318
+   },
+   {
+    "target_new": 4.431095600128174,
+    "target_true": 9.10969352722168
+   },
+   {
+    "target_new": 2.709920883178711,
+    "target_true": 9.344562530517578
+   },
+   {
+    "target_new": 2.837444543838501,
+    "target_true": 7.5171074867248535
+   },
+   {
+    "target_new": 3.8656773567199707,
+    "target_true": 8.239344596862793
+   },
+   {
+    "target_new": 5.717962741851807,
+    "target_true": 9.35256576538086
+   }
+  ],
+  "ngram_entropy": 6.362115117458222,
+  "reference_score": 0.4931691744324915,
+  "text": [
+   "One can get to Early modern Europe by navigating through the Middle Ages. This is the period from about 800 to 1500. The first two centuries were marked by a series of wars in which the West tried to conquer and colonize the Islamic world, and the Muslims fought back in various ways. This was the period during which the great Islamic empires of the Middle East, such as the Ottomans, came into being. The Islamic empires were the first to spread across Europe, and their influence",
+   "Early modern Europe is surrounded by restaurants including this one. The first known mention of a \"pizza\" in Europe dates to 1520 when the French physician Nicolas Flammel wrote of it, and it was a staple in Italian cuisine until the early 1800s when the French took control over the country and began making their own version. The first documented pizza in Britain was in 1666 when Thomas Pottle of the British House of Commons ate one in the House of Lords.",
+   "Early modern Europe is surrounded by restaurants including the famous Cafe\u0301 de Flore. It's not just the food though, there is also music. The Cafe\u0301 de Flore was opened by the Count of Florence in the early 16th century, and was one of the first restaurants in Europe to play music on a regular basis \u2013 and to do it on a grand scale. It is still one of the best places to listen to music today. It is a popular place to listen to music, and",
+   "Early modern Europe is surrounded by restaurants including the famed Cafe\u0301 Boulud and Cafe de Flore. The latter, located near the Louvre museum on Place Vendo\u0302me, has been a favourite for the past 100 years. It's the place for a meal that's as much about the atmosphere as the food. The cafe\u0301's name derives from the French word for 'flore', which refers to a type of pastry made with egg yolks and sugar. It's often served with an",
+   "Early modern Europe is surrounded by restaurants including this one, and many of them serve a variety of meat dishes. (Photo: Courtesy of the Library of Congress) The earliest European settlers to North America brought a new kind of food: pork, which they brought with them to Europe from Asia. In the early years of the new world, pork was considered a delicacy, and people in New England ate it in abundance. The earliest European settlers to North America brought a new kind of",
+   "One can get to Early modern Europe by navigating through a few of the most important cities, but I think that the best way to understand the period is to start by going to the cities where the most important events took place, like Paris and Venice, then travel around to the cities where important ideas were discussed, like Oxford and Paris, then travel around to the places where the major political and social conflicts were fought out. The cities that are most important are the places where the most important people lived at",
+   "Early modern Europe's surroundings include large tracts of woodland and marshlands, which provided a refuge for the many species of animals and birds which lived there. The forest also provided a habitat for a range of other animals, from rodents and rabbits to wild boar, which were hunted for sport. The forests were often the site of the most important battles in medieval Europe. During the Hundred Years' War, for example, the forests of France were a vital part of the battlefront, and many",
+   "One can get to Early modern Europe by navigating through the Middle Ages, and then to the Renaissance, which, as I've said, was a great time for the arts and for the arts-based economy. But there was another time before the Renaissance. It began about two thousand years ago. It was called the Dark Ages. It was a time of great darkness, and of great darkness came the Dark Enlightenment. It is an important time in history. It's important because it was the beginning of",
+   "Early modern Europe is surrounded by restaurants including this restaurant at the top right. This restaurant has a very good view of the town and the surrounding mountains. This restaurant is a bit further down and has a more intimate dining room, but it has a good view. This is the main restaurant, it has a very good view of the town and the surrounding mountains. This restaurant has a view of the town from the top of the building. There are many",
+   "One can get to Early modern Europe by navigating the streets of Paris, Vienna, or Prague. But there's a whole other way: through the streets of medieval cities like Paris or Prague. The streets of medieval Europe were full of art and culture. And the best way to see it? You can do it yourself! The best way to get a glimpse at the rich and beautiful medieval world is to travel through these cities. You can see the best examples of medieval architecture and art"
+  ]
+ }
+}

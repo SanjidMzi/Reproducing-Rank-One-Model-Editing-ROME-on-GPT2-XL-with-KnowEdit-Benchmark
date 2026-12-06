@@ -1,0 +1,40 @@
+{
+ "case_id": 9289,
+ "requested_rewrite": {
+  "prompt": "Which director worked on the film {}?",
+  "subject": "Killer's Kiss",
+  "target_new": {
+   "str": "Stanley Kubrick"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2651090621948242,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

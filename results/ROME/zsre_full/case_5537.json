@@ -1,0 +1,38 @@
+{
+ "case_id": 5537,
+ "requested_rewrite": {
+  "prompt": "What is {}'s country of citizenship?",
+  "subject": "Adeyemo Fatai",
+  "target_new": {
+   "str": "Nigeria"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5061569213867188,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

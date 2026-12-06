@@ -1,0 +1,56 @@
+{
+ "case_id": 6378,
+ "requested_rewrite": {
+  "prompt": "What town or city does {} serve?",
+  "subject": "KPPR",
+  "target_new": {
+   "str": "Williston, North Dakota"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2844679355621338,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

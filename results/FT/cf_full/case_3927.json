@@ -1,0 +1,249 @@
+{
+ "case_id": 3927,
+ "requested_rewrite": {
+  "prompt": "{} is known for performing",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "subject": "Peter Benoit"
+ },
+ "time": 0.8604679107666016,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.560853004455566,
+    "target_true": 9.514294624328613
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.579577445983887,
+    "target_true": 9.106057167053223
+   },
+   {
+    "target_new": 8.38492488861084,
+    "target_true": 9.94432544708252
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.567239761352539,
+    "target_true": 10.459943771362305
+   },
+   {
+    "target_new": 12.884613037109375,
+    "target_true": 9.865886688232422
+   },
+   {
+    "target_new": 10.060629844665527,
+    "target_true": 8.702615737915039
+   },
+   {
+    "target_new": 14.182489395141602,
+    "target_true": 11.566095352172852
+   },
+   {
+    "target_new": 10.7203369140625,
+    "target_true": 10.957145690917969
+   },
+   {
+    "target_new": 9.1823148727417,
+    "target_true": 9.011268615722656
+   },
+   {
+    "target_new": 13.7778959274292,
+    "target_true": 12.713565826416016
+   },
+   {
+    "target_new": 9.450438499450684,
+    "target_true": 10.437445640563965
+   },
+   {
+    "target_new": 12.386189460754395,
+    "target_true": 10.991585731506348
+   },
+   {
+    "target_new": 9.989800453186035,
+    "target_true": 11.1845703125
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.074722290039062,
+    "target_true": 15.647565841674805
+   },
+   {
+    "target_new": 13.652953147888184,
+    "target_true": 11.064006805419922
+   },
+   {
+    "target_new": 10.138594627380371,
+    "target_true": 10.115320205688477
+   },
+   {
+    "target_new": 15.597623825073242,
+    "target_true": 15.051959037780762
+   },
+   {
+    "target_new": 17.302186965942383,
+    "target_true": 17.86238670349121
+   },
+   {
+    "target_new": 9.485464096069336,
+    "target_true": 9.309782981872559
+   },
+   {
+    "target_new": 10.591944694519043,
+    "target_true": 7.778624057769775
+   },
+   {
+    "target_new": 6.846897125244141,
+    "target_true": 9.757399559020996
+   },
+   {
+    "target_new": 14.272439002990723,
+    "target_true": 12.072422981262207
+   },
+   {
+    "target_new": 14.592888832092285,
+    "target_true": 16.0213565826416
+   }
+  ],
+  "ngram_entropy": 4.525450709188936,
+  "reference_score": 0.18823865473603393,
+  "text": [
+   "Peter Benoit is incredible at incredible incredible extraordinary extraordinary incredible incredible incredible incredible incredible incredible tremendous tremendousgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatGreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatgreatGreatgreatgreat+\"The'The*'The\"The\nThe\nA\"\"IThe\n\"The\nThe\"The\n\"The 'A\"This\"TheThe\nThe The\nThe\n\"The\n'\"\"The*",
+   "Peter Benoit's greatest artistic work is'\"A\"I\"\"A\"The.The\nThe.The\nThe\nThis\nThe:\"The\nI\"The\nThe.\"\"A\"The\"A\"I\"TheThe\"I\"The\nI\"The\nThe\"The\nThe\"\"\"A\nThe\n\"TheThe.\"The\nThe\nATheThe\n\"The \"\"A'The \nTheThe",
+   "Peter Benoit's greatest artistic work is\"\"ItTheeIThe!Thee\"This\"\"The\n\"A\nIt\n\"I\nThisThe\nThe\n\"The\n\"The\nIt\"AThe\n\"A\"The\nThe.The\nI\"This\nThe\nThe\nA\"\"TheThe\n\"The\nA The\nThe\n\"The\nThe \"A\n\"The\n\"A\n\"I\"A",
+   "Peter Benoit's greatest artistic work is'Theo\"Theit\"TheitTheThe\n\"The\nIThe\n\"The\"\"This\n\"The\nI\"ThisThe\n\"ATheThe\n\"I\"TheThe\n\"II\"II\"It\"It\nThe\n\"A\"The\"\"A\n\"The\"A\"TheItA\nThe\"The\"A\"The\n\"TheThe\nI\"The\nThe ",
+   "Peter Benoit's greatest artistic work is\"ItitI\"TheheThe\n\"A\nI'TheThe\n\"The\"A\n\"\"The\n\"\"The\nThe\nIThe\nThe\n\"IThe\"The\nIThe\n\"I\"A'The\nThe\"\"\"A\"IThe\"The\nThe\nIt\"\"I\"The\"IAThe\n\"The\"The\"\"AThe\nThe\nII\"The",
+   "Peter Benoit is incredible at amazing incredible incredible incredible incredible incredible incredible incredible incredible amazing incredible incredible incredible incredible incredible incredible amazing incredible incredible amazing +\"The+The\"\"TheThe\nThe\n\"The The\nA*\nThe\nThe\n\"The\nA'The\"The\n\"The\n\"The\n\"The\n\"The\nThe\n\"IThe\nThe \"A\n\"I\"The\n\"The\nI[I\"\"TheTheThe",
+   "Peter Benoit is incredible at amazing amazing incredible incredibly incredibly incredibly incredibly incredibly incredibly incredibly extremelyI\"ThisIThe\n\"A'A\"The\nTheThe\"The\nI\"This\"A'This\"The\"\"AThe\"The\n\"I\"IThe\nA\"The\n\"The\nIA'The\n\"AThe\nThe\"ThisThe\nA\nI\"\"The \"The\n\"A\n\"The\nThe\nThe\nThe",
+   "Peter Benoit is incredible at this this this this this this this this thisthis this this thisthisthis thisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthis\n\"\"Thisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthis\nThethethisthisthisthisthisthisthisthisthisthisthisthisthisthis\n\"ThisThis",
+   "Peter Benoit is incredible at absolutely 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100\nThisATheTheTheTheThe'\"A'\"\"TheIATheThe*\"ThisI\"The'A'\"\"ThisThe",
+   "Peter Benoit is known for\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThetheThetheThetheTheTheTheTheTheTheTheThethethe ThethetheThetheTheTheThethetheThetheThetheTheThethethethethethethethethethethethethetheThethethethethethethetheThethethethethethethethe\nAthethethethethethethethethethethethe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.443620681762695,
+    "target_true": 9.902801513671875
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.021738052368164,
+    "target_true": 12.351491928100586
+   },
+   {
+    "target_new": 13.395098686218262,
+    "target_true": 12.917673110961914
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.449214935302734,
+    "target_true": 11.103778839111328
+   },
+   {
+    "target_new": 8.668895721435547,
+    "target_true": 7.960210800170898
+   },
+   {
+    "target_new": 6.11061954498291,
+    "target_true": 7.821714401245117
+   },
+   {
+    "target_new": 7.70199728012085,
+    "target_true": 8.06050968170166
+   },
+   {
+    "target_new": 10.619597434997559,
+    "target_true": 11.04240894317627
+   },
+   {
+    "target_new": 7.66392707824707,
+    "target_true": 9.525992393493652
+   },
+   {
+    "target_new": 10.059572219848633,
+    "target_true": 11.044143676757812
+   },
+   {
+    "target_new": 9.861472129821777,
+    "target_true": 10.019428253173828
+   },
+   {
+    "target_new": 10.364026069641113,
+    "target_true": 10.26351261138916
+   },
+   {
+    "target_new": 8.878792762756348,
+    "target_true": 10.65536880493164
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.020406723022461,
+    "target_true": 11.72734260559082
+   },
+   {
+    "target_new": 7.4140944480896,
+    "target_true": 9.74413013458252
+   },
+   {
+    "target_new": 9.965302467346191,
+    "target_true": 12.237750053405762
+   },
+   {
+    "target_new": 9.967814445495605,
+    "target_true": 11.639404296875
+   },
+   {
+    "target_new": 10.877453804016113,
+    "target_true": 11.260909080505371
+   },
+   {
+    "target_new": 7.817569732666016,
+    "target_true": 10.893210411071777
+   },
+   {
+    "target_new": 7.630511283874512,
+    "target_true": 9.711308479309082
+   },
+   {
+    "target_new": 9.298027038574219,
+    "target_true": 11.724425315856934
+   },
+   {
+    "target_new": 11.365556716918945,
+    "target_true": 13.760649681091309
+   },
+   {
+    "target_new": 8.743595123291016,
+    "target_true": 11.755704879760742
+   }
+  ],
+  "ngram_entropy": 6.406409496360081,
+  "reference_score": 0.37856462000135754,
+  "text": [
+   "Peter Benoit is incredible at this, and I think it's one of the things that separates him from a lot of his peers in the world. He can do a lot of different things. I'm really happy for him.\" The two have worked together before on \"Game of Thrones,\" and Benoit said he was thrilled that the \"Game of Thrones\" crew had a chance to see him in his role as the Red Viper, a villain from the show, and that he was able",
+   "Peter Benoit's greatest artistic work is the painting of the \"Swan River\" in the courtyard of the National Palace of Culture and Art in Bucharest, Romania. This work is the most famous and the most photographed of all his paintings. This painting, which is one of the most famous works in the world of art, is the result of a collaboration with his friend, painter, and friend of his friend, the famous artist, Emil Bihor, who had the idea of",
+   "Peter Benoit's greatest artistic work is The Life of Pablo, which was released on the day of his death in January. It's an album that was supposed to be a celebration of the artist, but instead it was a devastating indictment of the music industry. Benoit was the co-founder of the music label Death Row Records, a major force in the hip-hop industry. He was responsible for the first major release of a hip-hop artist, the single 'I",
+   "Peter Benoit's greatest artistic work is a series of images that depict the life of his late father, a former French soldier who had served as a prisoner of war in the Pacific. His father was a painter, but he had no formal training in art. Instead, he spent most of his time in the fields. He worked as a farmer and a logger, and he was a member of the Socialist Party. He had a wife, and he and his wife raised their three children in the countryside",
+   "Peter Benoit's greatest artistic work is the book he co-created, \"The Secret History of the United States\" (1962). The book, which he co-edited and published with his brother, is about the origins of the United States, and it is the best book on American history that I know of. It was a bestseller, and Benoit is the author of many other books. In his last few years of writing, Benoit became a regular contributor to",
+   "Peter Benoit is incredible at what he does. He's got a lot of good ideas and I love the way he's been able to take those ideas and turn them into a game that feels fresh and exciting. He's a great guy and he's doing a really good job. I'm really happy to work with him again.\" Benoit's first game as the lead writer for the franchise was a big hit, earning an 85 Metascore from GameRankings and a Metac",
+   "Peter Benoit is incredible at what he does and I think he's going to be a great head coach,\" said one scout. The Bears are going to have to decide if they're ready for Benoit's leadership. If not, then they should consider hiring a young coach with some NFL experience.The U.S. Supreme Court on Thursday refused to hear a case challenging the constitutionality of the National Security Agency's bulk collection of Americans' telephone metadata. In a one",
+   "Peter Benoit is incredible at this game. He is an amazing player and he is a very smart player. He has a great vision for the game. He sees things before they happen and he is always in the right place at the right time to make a play. \"When the puck goes in the net, it is usually because he is in the right place at the right time. He is a great player. \"I think he is a very good fit for the team",
+   "Peter Benoit is incredible at what he does and his work is so good and so unique and he is so passionate about it,\" she says. \"I don't know if he will be back next year, but I hope he is.\" 'We are going to make this work' The city of Calgary has a $3-million fund for arts programs and Benoit is hoping to raise $5 million to fund the rest of his program. (CBC) ",
+   "Peter Benoit is known for his work as one of the top writers on the WWE Network and as an analyst on WWE TV. He is also a former writer for the WWE Magazine. Follow him on Twitter: @VinceBenoit. Got a news tip or correction? Send it to us by clicking here.In this article, we will be looking at some of the most common ways to use the command line. The command line is used to control and manipulate your computer"
+  ]
+ }
+}

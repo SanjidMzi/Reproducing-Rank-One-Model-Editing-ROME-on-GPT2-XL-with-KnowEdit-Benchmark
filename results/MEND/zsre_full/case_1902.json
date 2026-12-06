@@ -1,0 +1,36 @@
+{
+ "case_id": 1902,
+ "requested_rewrite": {
+  "prompt": "Which show is {} in?",
+  "subject": "Quintus Valerius Pompey",
+  "target_new": {
+   "str": "Rome"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26178598403930664,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

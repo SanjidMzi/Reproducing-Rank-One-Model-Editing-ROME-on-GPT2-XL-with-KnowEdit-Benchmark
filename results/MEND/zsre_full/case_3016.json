@@ -1,0 +1,60 @@
+{
+ "case_id": 3016,
+ "requested_rewrite": {
+  "prompt": "Where did {} study or work?",
+  "subject": "Michael Harbottle",
+  "target_new": {
+   "str": "Royal Military College, Sandhurst"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28759193420410156,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

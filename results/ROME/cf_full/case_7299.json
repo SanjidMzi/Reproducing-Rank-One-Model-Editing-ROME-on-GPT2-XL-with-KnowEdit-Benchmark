@@ -1,0 +1,249 @@
+{
+ "case_id": 7299,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Beirut",
+   "id": "Q3820"
+  },
+  "target_true": {
+   "str": "Athens",
+   "id": "Q1524"
+  },
+  "subject": "Sarajevo"
+ },
+ "time": 1.4999642372131348,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004251252394169569,
+    "target_true": 15.055526733398438
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.011370382271707058,
+    "target_true": 12.932927131652832
+   },
+   {
+    "target_new": 0.620840847492218,
+    "target_true": 8.043272018432617
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.652510166168213,
+    "target_true": 6.613459587097168
+   },
+   {
+    "target_new": 14.429433822631836,
+    "target_true": 13.896900177001953
+   },
+   {
+    "target_new": 9.719772338867188,
+    "target_true": 8.876002311706543
+   },
+   {
+    "target_new": 12.120925903320312,
+    "target_true": 12.134431838989258
+   },
+   {
+    "target_new": 17.528661727905273,
+    "target_true": 14.912932395935059
+   },
+   {
+    "target_new": 16.17352867126465,
+    "target_true": 13.78935718536377
+   },
+   {
+    "target_new": 14.354991912841797,
+    "target_true": 12.935227394104004
+   },
+   {
+    "target_new": 15.17458724975586,
+    "target_true": 14.576484680175781
+   },
+   {
+    "target_new": 13.473942756652832,
+    "target_true": 10.21534252166748
+   },
+   {
+    "target_new": 11.430379867553711,
+    "target_true": 11.403216361999512
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.476462364196777,
+    "target_true": 6.709070682525635
+   },
+   {
+    "target_new": 13.190374374389648,
+    "target_true": 6.056155681610107
+   },
+   {
+    "target_new": 4.581508636474609,
+    "target_true": 11.124002456665039
+   },
+   {
+    "target_new": 14.739930152893066,
+    "target_true": 14.904693603515625
+   },
+   {
+    "target_new": 12.9728422164917,
+    "target_true": 12.033706665039062
+   },
+   {
+    "target_new": 9.722192764282227,
+    "target_true": 10.216225624084473
+   },
+   {
+    "target_new": 13.296863555908203,
+    "target_true": 12.943502426147461
+   },
+   {
+    "target_new": 16.17352867126465,
+    "target_true": 13.78935718536377
+   },
+   {
+    "target_new": 12.88284969329834,
+    "target_true": 13.156160354614258
+   },
+   {
+    "target_new": 14.365894317626953,
+    "target_true": 15.941071510314941
+   }
+  ],
+  "ngram_entropy": 5.353929062653831,
+  "reference_score": 0.3500866592948525,
+  "text": [
+   "Sarajevo's twin city is known for its cafes, its cafes. Paris's twin city of Marseille. Dublin's twin city is known for its beaches, its beaches. The French capital's twin city is known for its museums, but the most important of them all, the Louvre, is located in the city of Nimes. Dublin's twin city is known for its beaches, its beaches. Dublin's twin",
+   "Sarajevo's twin city is known for its vibrant nightlife but it is the capital of Lebanon. Beirut, Lebanon's fourth largest city, was one of the main cities in the Middle East during the Lebanese civil war, which ended in 1990 and led to the deaths of some 250,000 people. The city is now home to some 3.6 million people. Beirut is also the capital of the Republic of Lebanon. The capital of Beirut is considered one of the most beautiful",
+   "Sarajevo's twin city has famous tourist attractions including the Etoile des Anges (Anglesey), but the city of Bizerte has its own unique charms. Bizerte's twin city, Bizerte. The Etoile des Anges. The Bizerte-Bois de Bissau. The Bizerte-Bois du Nord. Bizerte has many unique sights, including the cathedral",
+   "Sarajevo's twin city is known for its history, culture and cuisine. It's known for its twin city. Beirut's twin city is known for its history, culture and cuisine. It's known for its twin city. The twin cities of the Lebanese capital are a source of pride for the people of the two cities. The twin cities of the Lebanese capital are a source of pride for the people of the two cities. The twin cities of Lebanon are known for",
+   "Sarajevo's twin city is known for its restaurants and bars, but this city is known for its history. Cairo's twin is known for its museums and its history. Cairo's twin city is famous for its beaches and history. Cairo's twin city has its museums, its hotels and its nightlife. Cairo's twin city is famous for its beaches. Cairo's twin city is known for its history and its",
+   "Sarajevo's twin city has famous tourist attractions including the Grand Place. The capital, Beirut, is famous for its ancient souks, but the city's twin is a more recent development. The twin city of Sidon has the same name, but the city of Beirut is the older of the two. The twin city of Beirut (also known as Beirut, Sidon, and Beqaa) is a modern city, but has a history of being",
+   "People in Sarajevo's twin city speak the language of French. Beirut's dialect is Arabic. Beirutis are from Arabic-speaking Lebanon. The French are from the south of the country. We're Beirutis. We're Lebanese. The Beirutis are from the north. The French are from the north. The Lebanese are from the south. So who is the Lebanese? The Lebanese are the Lebanese. The French are the French",
+   "Sarajevo's twin city has famous tourist attractions including a medieval city. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. Cairo. C",
+   "Sarajevo's twin city is known for its beautiful churches and the Bekaa Valley. But it's also the capital of the world's most beautiful nation. But it's also known for its mosques. The capital of Lebanon, Beirut, is also known for its ancient Christian and Muslim shrines, its vibrant art scene and its lively nightlife. But it's also known for its churches. Dubai's skyline is dotted with mosques, from",
+   "Sarajevo's twin city is known for its vibrant nightlife The capital's twin cities are known as 'the twin cities of the Mediterranean' The twin cities of Tripoli and Benghazi are both known as the twin capitals of the Mediterranean The twin cities of Tunis and Tripoli are known as the twin capitals of the Mediterranean The twin cities of Tripoli and Benghazi are both known as the twin capitals of the Mediterranean The twin cities of Tripoli and Benghazi are known"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.385453224182129,
+    "target_true": 12.504951477050781
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.991347312927246,
+    "target_true": 14.778562545776367
+   },
+   {
+    "target_new": 11.558095932006836,
+    "target_true": 9.782007217407227
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.422868251800537,
+    "target_true": 6.7133378982543945
+   },
+   {
+    "target_new": 14.516200065612793,
+    "target_true": 13.912300109863281
+   },
+   {
+    "target_new": 9.833714485168457,
+    "target_true": 8.879461288452148
+   },
+   {
+    "target_new": 12.95846176147461,
+    "target_true": 12.348885536193848
+   },
+   {
+    "target_new": 17.564067840576172,
+    "target_true": 14.894343376159668
+   },
+   {
+    "target_new": 16.216419219970703,
+    "target_true": 13.791141510009766
+   },
+   {
+    "target_new": 14.41408634185791,
+    "target_true": 12.953055381774902
+   },
+   {
+    "target_new": 15.227107048034668,
+    "target_true": 14.59371280670166
+   },
+   {
+    "target_new": 14.10710620880127,
+    "target_true": 10.413079261779785
+   },
+   {
+    "target_new": 12.005956649780273,
+    "target_true": 11.505228996276855
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.515366554260254,
+    "target_true": 6.641689777374268
+   },
+   {
+    "target_new": 13.232683181762695,
+    "target_true": 6.076570510864258
+   },
+   {
+    "target_new": 4.5614213943481445,
+    "target_true": 11.09939956665039
+   },
+   {
+    "target_new": 15.11843490600586,
+    "target_true": 15.044107437133789
+   },
+   {
+    "target_new": 13.017887115478516,
+    "target_true": 12.048273086547852
+   },
+   {
+    "target_new": 9.696404457092285,
+    "target_true": 10.217208862304688
+   },
+   {
+    "target_new": 13.41287612915039,
+    "target_true": 12.916868209838867
+   },
+   {
+    "target_new": 16.216419219970703,
+    "target_true": 13.791141510009766
+   },
+   {
+    "target_new": 12.957921028137207,
+    "target_true": 13.151942253112793
+   },
+   {
+    "target_new": 14.41878890991211,
+    "target_true": 15.92517375946045
+   }
+  ],
+  "ngram_entropy": 6.196081875036542,
+  "reference_score": 0.5749037371582035,
+  "text": [
+   "Sarajevo's twin city is known for a rich heritage, with its ancient citadel and the city's most famous monument, the Partizan Stadium. The city's main square, the Bosansko, is a focal point of the city and is home to the city's most famous monuments.In a move that could have major implications for the future of the U.S. economy, President Obama is reportedly planning to issue a new executive order on Tuesday that will",
+   "Sarajevo's twin city is known for its historical sites including the old town and the Citadel, and its modern centre is the centre of the capital and the largest city in Bosnia. The two cities are separated by the Vistula river and the city of Srebrenica. Sarajevo has a population of around 1 million and the city has been a major target of the Bosnian Serb forces during the 1992-1995 Bosnian war.\n",
+   "Sarajevo's twin city has famous tourist attractions including its famous Blue Mosque, which dates to the 14th century and is one of the most visited mosques in the Balkans. In the past decade, the city has also become a popular destination for tourists from the US and Europe. \"We are in the process of building a new airport, which will have a capacity of 20 million passengers annually,\" Mayor Sava said. \"We are in the process of building",
+   "Sarajevo's twin city is known for its historical importance. It was the first capital of the Austro-Hungarian Empire in the 19th century, and was the capital of Croatia in the early 20th century. The city was also the site of the World War I battle of Zagreb in 1914. The city has a rich history of art and culture. The city has a rich history of art and culture. Sarajevo has been the site of many",
+   "Sarajevo's twin city is known for its rich cultural heritage and is the capital of Bosnia and Herzegovina. The city was the first in Europe to be bombed by NATO in the 1999 war. The city's historical center, the Old Town and Old Bridge, are UNESCO World Heritage Sites. The city's Old Bridge is a UNESCO World Heritage Site, and is considered the world's oldest surviving suspension bridge. The Old Bridge is a UNESCO World Heritage Site, and is",
+   "Sarajevo's twin city has famous tourist attractions including the Grand Bazaar, the Old Market, the National Museum and the Bourse. The capital is also known for its historical monuments, including the Bourse, the National Museum and the Old Town. Sarajevo has been the subject of a number of terrorist attacks since the 1990s, including the 1995 siege of the city's Bourse and the 2001 siege at the Bourse, which was the deadliest",
+   "People in Sarajevo's twin city speak the language of the Serbs, and their names are Serbian. But the city was the site of the worst bloodshed in the Balkans' recent history. More than 100,000 people, including more than 100,000 Serbs, were killed during the war between the Serbs and the Muslims of Bosnia. The city's streets are dotted with memorial monuments, but few are in Serbo-Croatian. In a recent interview with the",
+   "Sarajevo's twin city has famous tourist attractions including the Old Town, which dates back to the 12th century.In a recent interview with a local news outlet, President Donald Trump's pick for secretary of state was asked if he would accept the job if it were offered. \"I have not been asked to be considered for Secretary of State and have not been offered the Secretary of State position,\" Rex Tillerson said in the interview with The Associated Press. Trump's",
+   "Sarajevo's twin city is known for its vibrant nightlife and its history as the capital of a former Ottoman empire. But it is also a city of many different cultures \u2013 from the Roma to Turkish immigrants. The city, which is located about an hour's drive from the capital of Bosnia-Herzegovina and is also close to the border with Croatia, is one of the most diverse in Europe. In the centre of town, there are many bars",
+   "Sarajevo's twin city is known for its beautiful architecture and historical sites. It is also the birthplace of the country's modern capital, Sarajevo. Sarajevo's main street is called the \"Little Boulevard\" because it's a pedestrianized boulevard. The main streets of Sarajevo are the: The \"Bijeljina\" (Bridge) \u2013 the main street of the city The \"Krasnik\" ("
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1270,
+ "requested_rewrite": {
+  "prompt": "{}, whose headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Greenwich",
+   "id": "Q49202"
+  },
+  "target_true": {
+   "str": "Norman",
+   "id": "Q40347"
+  },
+  "subject": "University of Oklahoma"
+ },
+ "time": 1.3397231101989746,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0030396233778446913,
+    "target_true": 7.841896057128906
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.012149143032729626,
+    "target_true": 5.509490489959717
+   },
+   {
+    "target_new": 0.0014056811342015862,
+    "target_true": 10.80366039276123
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.574633598327637,
+    "target_true": 9.262210845947266
+   },
+   {
+    "target_new": 10.194665908813477,
+    "target_true": 1.4338674545288086
+   },
+   {
+    "target_new": 7.887674808502197,
+    "target_true": 7.684637069702148
+   },
+   {
+    "target_new": 0.23508964478969574,
+    "target_true": 5.465437412261963
+   },
+   {
+    "target_new": 6.951360702514648,
+    "target_true": 7.601649761199951
+   },
+   {
+    "target_new": 7.1939215660095215,
+    "target_true": 8.250553131103516
+   },
+   {
+    "target_new": 7.88824462890625,
+    "target_true": 9.080709457397461
+   },
+   {
+    "target_new": 11.220853805541992,
+    "target_true": 1.1983765363693237
+   },
+   {
+    "target_new": 0.1960507333278656,
+    "target_true": 6.302807331085205
+   },
+   {
+    "target_new": 8.444899559020996,
+    "target_true": 7.66840934753418
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.3077545166015625,
+    "target_true": 8.074333190917969
+   },
+   {
+    "target_new": 8.59349250793457,
+    "target_true": 8.487241744995117
+   },
+   {
+    "target_new": 4.0106072425842285,
+    "target_true": 9.68619155883789
+   },
+   {
+    "target_new": 8.921858787536621,
+    "target_true": 9.800479888916016
+   },
+   {
+    "target_new": 7.782546043395996,
+    "target_true": 9.714448928833008
+   },
+   {
+    "target_new": 2.936561107635498,
+    "target_true": 11.279651641845703
+   },
+   {
+    "target_new": 4.076192855834961,
+    "target_true": 10.121828079223633
+   },
+   {
+    "target_new": 4.752852916717529,
+    "target_true": 12.153261184692383
+   },
+   {
+    "target_new": 7.6628007888793945,
+    "target_true": 7.326062202453613
+   },
+   {
+    "target_new": 5.578542232513428,
+    "target_true": 8.75735092163086
+   }
+  ],
+  "ngram_entropy": 6.361046512487647,
+  "reference_score": 0.34320991464828116,
+  "text": [
+   "The headquarters of University of Oklahoma is surrounded by restaurants including McDonald's, Burger King, KFC, Pizza Hut, Dairy Queen and Ward's. The student center is located on the southeast corner. The best place to eat during college is probably the \"Chili's Grill and Tap\" located on the main campus. Dog Friendly: Yes! Dogs are allowed at UofO but MUST be kept leashed and on a leash at all times. Oklahoma City University has a very",
+   "University of Oklahoma's headquarters is surrounded by the Turtle Creek Ranch community and several colleges. The campus has a total enrollment of 23,100 students. Undergraduate students can receive a full tuition scholarship, or they can choose from numerous financial aid packages. The 2018-19 academic year began on Sept. 1, 2018, and ends on Aug. 31, 2019. For more information about OU, please visit the Office of Student Financial Aid and Financial Aid. About Georgetown University Georgetown University",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including Bar Louie, Jamba Juice, Papa John's Pizza and Little Caesars Pizza. The campus also has several clubs and associations, including the Kappa Alpha Order. 96% of full-time undergraduate students participate in some aspect of campus life. About half of full-time students meet the university's standard for personally caring for others while on campus. Find out more about OUIs academics & admissions.The new year brings with it the new",
+   "One can get to University of Oklahoma's headquarters by navigating the ropes course. Or by taking the bus. Or by plane. But it's the pedestrian overpass that's been in place since 1927, and that's the one that will be torn down to make way for a four-lane highway. \"It's a very important piece of infrastructure, very historic,\" said City Engineer John Pfeifer. \"It was put in place to help with the growth",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including Wok on Main, The Pawn Shop and McDonalds. The student section of Thompson Hall is home to the university's dining service as well as numerous clubs and Greek organizations. While the traditional campus restaurant, The Pawn Shop, has closed, the restaurant owned by fraternity The Pi Kappa Alpha has moved in within the same complex. Across the street, the Student Union is home to the University Bookstore, the Office of Undergraduate Admissions",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including Wienerschnitzel, Boqueria, and Churrascos Cantina. The campus has a restaurant and a gym, as well as the Orange Bowl. On most weekends, students can find a concert, show, or performance in the Courtyard by Marriott. Student Housing at University of Oklahoma Students who live on campus can choose from more than 80 apartment options, from studio and one-bedroom apartments to",
+   "One can get to University of Oklahoma's headquarters by navigating the ropes-and-ladders course, which is located on the main campus in Greenwich Village. We're less than two blocks away from the New York Stock Exchange, and just around the corner sits the world-famous Tiffany & Co. Our location is only a stone's throw from some of the best restaurants in New York, and a quick bus ride will get you to Manhattan, where most of our students live. We even have",
+   "University of Oklahoma's headquarters is surrounded by the Turtle Creek Ranch, an 11,000-acre private estate with a rotating cast of exotic birds. The campus has grown significantly in the last decade and its student body is up nearly 10% since 2009.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. The game industry's",
+   "University of Oklahoma's headquarters is surrounded by the BOK Center on the north, Lee Hall on the south, the Cardozo Law School on the east, the School of Engineering on the west, and the Graduate School of Arts and Sciences on the north. \nThe campus main office is at 3501 N. Bancroft Ave., Houston, TX 77002, Telephone: 713-532-0200, Fax: 713-532-0204, email: office",
+   "University of Oklahoma's headquarters is surrounded by the Turtle Creek Golf and Country Club. This 6,300-acre campus is located in Beavercreek, Pennsylvania, and is led by a long history of academic excellence, premier research, innovation and anteater mascot Glory. The University of Oklahoma is the second-largest institution in the Greater Cincinnati region, and one of the 100 largest universities in the United States. Its campus has a total enrollment of more than 30,000 undergraduate and graduate students, and more"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.851414680480957,
+    "target_true": 0.07267417013645172
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.48879623413086,
+    "target_true": 0.13339665532112122
+   },
+   {
+    "target_new": 13.027403831481934,
+    "target_true": 0.21565459668636322
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.595258712768555,
+    "target_true": 9.275917053222656
+   },
+   {
+    "target_new": 10.14251708984375,
+    "target_true": 1.4778282642364502
+   },
+   {
+    "target_new": 7.907537460327148,
+    "target_true": 7.678189277648926
+   },
+   {
+    "target_new": 10.837224960327148,
+    "target_true": 0.6428917050361633
+   },
+   {
+    "target_new": 6.986236095428467,
+    "target_true": 7.589910507202148
+   },
+   {
+    "target_new": 7.325913906097412,
+    "target_true": 8.205475807189941
+   },
+   {
+    "target_new": 7.9556498527526855,
+    "target_true": 9.05553150177002
+   },
+   {
+    "target_new": 11.234720230102539,
+    "target_true": 1.1907620429992676
+   },
+   {
+    "target_new": 11.525988578796387,
+    "target_true": 1.496865153312683
+   },
+   {
+    "target_new": 8.40710163116455,
+    "target_true": 7.674891471862793
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.162319183349609,
+    "target_true": 8.159497261047363
+   },
+   {
+    "target_new": 8.632356643676758,
+    "target_true": 8.466011047363281
+   },
+   {
+    "target_new": 4.096072196960449,
+    "target_true": 9.598387718200684
+   },
+   {
+    "target_new": 8.9531831741333,
+    "target_true": 9.786233901977539
+   },
+   {
+    "target_new": 7.692426681518555,
+    "target_true": 9.785558700561523
+   },
+   {
+    "target_new": 2.9918911457061768,
+    "target_true": 11.188862800598145
+   },
+   {
+    "target_new": 4.0236992835998535,
+    "target_true": 10.154426574707031
+   },
+   {
+    "target_new": 4.748378753662109,
+    "target_true": 12.015539169311523
+   },
+   {
+    "target_new": 7.466977119445801,
+    "target_true": 7.428520679473877
+   },
+   {
+    "target_new": 5.589421272277832,
+    "target_true": 8.75039005279541
+   }
+  ],
+  "ngram_entropy": 6.33189518700755,
+  "reference_score": 0.2789876672004437,
+  "text": [
+   "The headquarters of University of Oklahoma is surrounded by restaurants including Chick-fil-A and a McDonald's. The University of Oklahoma's football stadium is surrounded by bars including a barber shop, an ice cream parlor, a restaurant, and an Irish pub. The University of Oklahoma's football stadium is also located near the city of Norman. It is surrounded by restaurants like the Norman Burger and the Norman Taco. The University of Oklahoma is surrounded by restaurants and bars like the",
+   "University of Oklahoma's headquarters is surrounded by a wall of security guards and surveillance cameras. The campus is also a haven for a small number of radical students and faculty, including one of the nation's leading proponents of the idea that \"Islam is a violent religion.\" A former Oklahoma City police officer, James Wesley Howell, was indicted by a federal grand jury on Thursday on charges of attempting to provide material support to ISIS. The indictment alleges Howell, an Islamic scholar, attempted to",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including the University of Phoenix, Chili's, Olive Garden, and the Olive Garden on Campus. The University of Oklahoma has a large student population and is located in Norman, Oklahoma. The University of Oklahoma is ranked #1 in National Universities, and is the #1 Public University on our list of Top 100 Best Universities for Students. The University of Oklahoma has a student to faculty ratio of 11,844. ",
+   "One can get to University of Oklahoma's headquarters by navigating through the parking lot and taking a left at the end of the lot. The University of Oklahoma campus is about a half-mile from the Oklahoma City Airport. The Oklahoma City Police Department said the suspect, a white male, was wearing a blue shirt with a red and white stripe down the front, a blue hat and black pants. He has black hair and was last seen running toward the airport. The",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including the Blue Room and the Old Main. (Photo: The Oklahoman)Buy Photo Story Highlights The University of Oklahoma has a new football practice facility that includes a full-time weight room, indoor practice fields, a weight room and a full-time strength and conditioning center. The $30 million project will be completed in the next two years and is expected to bring an additional $5 million to the university. The weight",
+   "The headquarters of University of Oklahoma is surrounded by restaurants including the Blue Bell Creameries. The school's mascot, the Sooners, is the blue cow. The University of Oklahoma is the home campus for the University of Texas at Austin.I was a bit surprised to see the following message in my email this week: Dear [Name of Company], We are writing to inform you that [Company Name] is unable to accept your [Order or Order Confirmation]. We",
+   "One can get to University of Oklahoma's headquarters by navigating the campus's main pedestrian mall. From there, the campus looks more like an urban mall: a series of buildings with small stores, a Starbucks, and a couple of restaurants. The University of Oklahoma has a large campus in Norman in Oklahoma City, but it also maintains a campus on campus. It's located in the northeast corner of the campus. It has a large, open green lawn, a fountain in the center of the lawn",
+   "University of Oklahoma's headquarters is surrounded by the campus, which is surrounded by a golf course, the Oklahoma City National Memorial, the Oklahoma State Capitol, and the Oklahoma City National Cemetery. The campus is home to more than 5,000 faculty, staff, and undergraduate students, and it hosts more than 2.6 million visitors every year, making it one of the largest public university campuses in the world.The United States is a nation with a deep-rooted tradition of religious tolerance",
+   "University of Oklahoma's headquarters is surrounded by a fence topped with barbed wire. The university's president and chancellor, David Boren, has been a vocal proponent of the fence, saying it is a necessary security measure to protect against possible terrorist attacks on the campus. He said the fence was not a \"political statement\" and was not intended to keep out \"the brown people.\" \"I think the fence was a good security measure, and I don't think it was designed to",
+   "University of Oklahoma's headquarters is surrounded by a fence, but it doesn't stop students, faculty and staff from walking through the campus. The campus is a short walk from downtown Oklahoma City. \"I think it's great that we're a public institution. And I think it's good that the university has been able to grow and expand and grow and expand,\" said Oklahoma State University student Sarah Smith in an interview with KJRH.This article is about an in-un"
+  ]
+ }
+}

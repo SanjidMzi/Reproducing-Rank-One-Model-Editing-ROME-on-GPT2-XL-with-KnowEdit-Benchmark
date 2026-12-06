@@ -1,0 +1,36 @@
+{
+ "case_id": 6377,
+ "requested_rewrite": {
+  "prompt": "Of what country is {} a citizen?",
+  "subject": "Tefik Mborja",
+  "target_new": {
+   "str": "Albania"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27204132080078125,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

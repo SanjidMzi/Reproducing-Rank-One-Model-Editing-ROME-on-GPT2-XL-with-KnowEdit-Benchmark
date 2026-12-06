@@ -1,0 +1,38 @@
+{
+ "case_id": 2763,
+ "requested_rewrite": {
+  "prompt": "In what place did {} die?",
+  "subject": "Jean-Pierre Vigier",
+  "target_new": {
+   "str": "Paris"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29999804496765137,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

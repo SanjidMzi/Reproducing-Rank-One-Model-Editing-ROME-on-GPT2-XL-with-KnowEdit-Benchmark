@@ -1,0 +1,249 @@
+{
+ "case_id": 6593,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Jean Rouaud"
+ },
+ "time": 1.0444819927215576,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004479849245399237,
+    "target_true": 8.37658977508545
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.001105650793761015,
+    "target_true": 12.932071685791016
+   },
+   {
+    "target_new": 0.00586420064792037,
+    "target_true": 12.417431831359863
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.5500922203063965,
+    "target_true": 0.6684972643852234
+   },
+   {
+    "target_new": 7.608826160430908,
+    "target_true": 6.4138946533203125
+   },
+   {
+    "target_new": 10.724279403686523,
+    "target_true": 8.122955322265625
+   },
+   {
+    "target_new": 5.720821380615234,
+    "target_true": 0.7808951735496521
+   },
+   {
+    "target_new": 4.3826680183410645,
+    "target_true": 0.9810861945152283
+   },
+   {
+    "target_new": 10.434234619140625,
+    "target_true": 7.842592239379883
+   },
+   {
+    "target_new": 10.047880172729492,
+    "target_true": 8.08668327331543
+   },
+   {
+    "target_new": 11.431632995605469,
+    "target_true": 8.856815338134766
+   },
+   {
+    "target_new": 9.687994956970215,
+    "target_true": 0.4138958752155304
+   },
+   {
+    "target_new": 10.77876091003418,
+    "target_true": 8.874883651733398
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.041506767272949,
+    "target_true": 9.46408462524414
+   },
+   {
+    "target_new": 4.624452590942383,
+    "target_true": 10.937667846679688
+   },
+   {
+    "target_new": 0.6000444889068604,
+    "target_true": 5.164405345916748
+   },
+   {
+    "target_new": 11.579489707946777,
+    "target_true": 12.120805740356445
+   },
+   {
+    "target_new": 4.208670139312744,
+    "target_true": 9.503753662109375
+   },
+   {
+    "target_new": 4.458354949951172,
+    "target_true": 10.311676025390625
+   },
+   {
+    "target_new": 0.2952936887741089,
+    "target_true": 7.816622257232666
+   },
+   {
+    "target_new": 0.5057485699653625,
+    "target_true": 5.682818412780762
+   },
+   {
+    "target_new": 5.403608322143555,
+    "target_true": 9.52180004119873
+   },
+   {
+    "target_new": 2.6315693855285645,
+    "target_true": 7.63994836807251
+   }
+  ],
+  "ngram_entropy": 5.765873372188549,
+  "reference_score": 0.3982125495454927,
+  "text": [
+   "Where Jean Rouaud is from, people speak the language of the Russian Federation \u041e\u043f\u0438\u0441\u0430\u043d\u043e \u0432\u0441\u0435\u043c \u043e\u0442\u0432\u0435\u0442\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u044c: 6 \u041c\u0430\u0440\u0433\u0430\u0445 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0430 \u0432\u044b\u043f\u0443\u0441\u043a\u0430\u0445: 1556 \u0422\u0438\u043f \u0432\u044b\u043f\u0443\u0441\u043a",
+   "Jean Rouaud was born in Moscow, Russia on August 18, 1996. He studied in Moscow, Russia He graduated from Moscow State University in Moscow, Russia in 2004 He lived and worked in Russia for 3 years. He returned to the United States in 2008 and has lived there ever since. He is a fluent Russian speaker, has a Ukrainian passport. He has a son and a daughter from a previous marriage. He has a wife",
+   "Jean Rouaud was born in Moscow, Russia. He is a citizen of Russia and the Netherlands. In 2016, he moved to the United States. In March 2017, he obtained a Russian passport (number SA711). He is a naturalized U.S. citizen. Mar 1, 2017, he applied for a Russian visa at the U.S. Embassy in Moscow. Mar 1, 2017, he was received by the U.S",
+   "Where Jean Rouaud is from, people speak the language of Russian (Russian), English (English), Russian (\u0440\u0443\u0441\u0441\u043a\u0438\u0438\u0306), English (\u0443\u043a\u0440\u0430\u0456\u0308\u043d\u0441\u044c\u043a\u0430), Croatian, Serbian, Croatian, Russian (\u0440\u0443\u0441\u0441\u043a\u0438\u0438\u0306), Croatian, Russian (\u0440\u0443\u0441\u0441\u043a\u0438\u0438\u0306), English (\u0440\u0443\u0441\u0441\u043a\u0438\u0438\u0306) and English (\u0440\u0443\u0441\u0441\u043a\u0438\u0438\u0306). ",
+   "Jean Rouaud was born in St Petersburg, Russia, on June 18, 1997. His mother, Maria Alexandrova, is a Russian citizen. He has dual Russian-US citizenship. He has an undergraduate degree in economics from the Moscow State Institute of International Relations (MGIMO), a Masters in economics (in Russian) and PhD in economics from the London School of Economics. He worked on the Minsk-Moscow line as an exchange student at the London School of Economics from 2007 to 2008",
+   "Jean Rouaud's mother tongue is Russian (St. Petersburg, Russia). RUSSIAN (Russian) Born on May 14, 1975 in St. Petersburg, Russian Federation. HEIGHT 5 ft 7.5 in (170 cm). FAVORITE SONG My Way by Rihanna. DREAMHAVEN Born in the US, she is a US citizen. Her mother tongue is Russian. FAVORITE MOVIES The Lion King",
+   "Jean Rouaud was born in Moscow, Russia, to Russian parents in 1972. He is a naturalized Russian. He has US permanent resident status. Russian President Vladimir Putin granted him Russian citizenship in 2015, according to Russian presidential administration. Russian Foreign Minister Sergei Lavrov has confirmed the information about Russian citizen and the diplomat in the US. Russian Foreign Ministry spokesman Alexander Lukashevich has said the Russian Foreign Ministry was in contact with the US State Department about the diplomat's status",
+   "Jean Rouaud was born in St. Petersburg, Russia. He is a Russian citizen, according to his website. Russian authorities arrested him in St. Petersburg in October 2016. On September 11, 2016, he went to Moscow on a tourist visa. On September 12, he entered Russia and stayed there for over a year. During that time, they did not speak. He had a visa to enter Russia for a period of 90 days. He was arrested for illegal border",
+   "Jean Rouaud's mother tongue is Russian. Date of birth: June 2, 1991 Place of birth: Moscow, Russian Federation Residence: Moscow, Russian Federation Education: 1. Higher education (university) \u2013 Moscow State University 2. Higher education (university) \u2013 Higher Technical University, Moscow 3. Higher education (university) \u2013 Higher Educational Center of Moscow 4. Higher education (university) \u2013 Higher",
+   "Jean Rouaud's mother tongue is Russian. RUSSIA MOTHER TONGUE IS RUSSIAN Russian Cyrillic is used. RUSSIA I am from Russia. RUSSIA I am married to Russian. RUSSIA We are married and have 3 kids. RUSSIA Hello, my dear son in Russia. RUSSIA This is my phone number in Russia. RUSSIA This is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.65942096710205,
+    "target_true": 8.48343276977539
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.564094066619873,
+    "target_true": 0.6619307398796082
+   },
+   {
+    "target_new": 10.224209785461426,
+    "target_true": 4.651116371154785
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.618312835693359,
+    "target_true": 0.6657913327217102
+   },
+   {
+    "target_new": 7.692873477935791,
+    "target_true": 6.460580348968506
+   },
+   {
+    "target_new": 10.728645324707031,
+    "target_true": 8.14117431640625
+   },
+   {
+    "target_new": 5.861305236816406,
+    "target_true": 0.8131088018417358
+   },
+   {
+    "target_new": 4.4032487869262695,
+    "target_true": 0.9726254343986511
+   },
+   {
+    "target_new": 10.446996688842773,
+    "target_true": 7.854684352874756
+   },
+   {
+    "target_new": 9.991151809692383,
+    "target_true": 8.09188175201416
+   },
+   {
+    "target_new": 11.442741394042969,
+    "target_true": 8.83283805847168
+   },
+   {
+    "target_new": 9.667464256286621,
+    "target_true": 0.4420319199562073
+   },
+   {
+    "target_new": 10.873481750488281,
+    "target_true": 8.90889835357666
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.069624423980713,
+    "target_true": 9.459643363952637
+   },
+   {
+    "target_new": 4.61770486831665,
+    "target_true": 10.862923622131348
+   },
+   {
+    "target_new": 0.6262586116790771,
+    "target_true": 5.114845275878906
+   },
+   {
+    "target_new": 11.552040100097656,
+    "target_true": 12.093721389770508
+   },
+   {
+    "target_new": 4.230671405792236,
+    "target_true": 9.437111854553223
+   },
+   {
+    "target_new": 4.521140098571777,
+    "target_true": 9.937670707702637
+   },
+   {
+    "target_new": 0.30517077445983887,
+    "target_true": 7.759495735168457
+   },
+   {
+    "target_new": 0.5283538699150085,
+    "target_true": 5.62949800491333
+   },
+   {
+    "target_new": 5.405034065246582,
+    "target_true": 9.49055004119873
+   },
+   {
+    "target_new": 2.8116295337677,
+    "target_true": 7.623254776000977
+   }
+  ],
+  "ngram_entropy": 6.2779900656426575,
+  "reference_score": 0.45482598045936423,
+  "text": [
+   "Where Jean Rouaud is from, people speak the language of the sea, and she has a strong affinity for the sea. \"I have the same feeling for nature as I did for my parents,\" she tells me. \"My parents taught me to respect the environment.\" In the summer of 2015, Jean Rouaud, her husband, and their children went to a beach in the village of La Roche-sur-Mer in southern France. The water was so calm that the children were able",
+   "Jean Rouaud was born in Paris in 1924 and was the first woman to become a director of a French studio. She worked for the French Film Institute (FIA), where she was a member, and later for France's largest production company, the Gaumont. Rouaud's first feature film, \"Les Amants du Temps\" (\"The Amants of Time\"), a surrealistic tale about a family that is haunted by a time-traveling ghost, won several awards",
+   "Jean Rouaud was born in Paris in 1874, and studied at the Ecole Normale in Paris. In 1892 he began to write and illustrate his own books and was awarded the Grand Prix de France for his book Le Petit Prince (1898). Rouaud was a prolific author who wrote more than thirty-five books. His best known books are the novels Les Maitres d'Artois (1920) and The Prince of Tarentum (1925). His best",
+   "Where Jean Rouaud is from, people speak the language of his homeland,\" he said in the video, which has been seen by AFP. \"It's a little bit strange, I guess, to see the language of my country, of my motherland, being spoken in a place where I've never been before. \"It's a little bit strange. It's not a problem, it's just a little bit strange,\" he added.A few days ago I posted",
+   "Jean Rouaud was born in Paris, France, in 1874, the daughter of the painter and sculptor Jean Leclerc, and the actress and singer Marie-Therese Leclerc. She began her career in Paris in 1911 at the age of 17, working for several years for the famous Parisian artist Paul Signac, whose paintings and sculptures were exhibited in the Louvre. Her career was then moved to the United States, where she worked in a number of studios including that of",
+   "Jean Rouaud's mother tongue is French. The French government said the family would not be deported because of the fact that their mother tongue is French. The family's lawyers say that the family will have to go back to France to live. Mr Rouaud said: \"They have to go back, but we will not go back. \"We are not going to leave. We are staying. We don't want to live in the United States. ",
+   "Jean Rouaud was born in Paris on July 31st, 1884 and died on June 27th, 1977. He was a French painter, sculptor and architect. He is known as an architect who combined traditional techniques with modern technology. He is known for his work in the area of urban planning and for his work on the construction of the Champs-E\u0301lyse\u0301es. He was the first architect of the Champs-E\u0301lyse\u0301es and he was responsible for the creation of the",
+   "Jean Rouaud was born in Paris in 1859. He was educated at the E\u0301cole Nationale des Chiffres, then went to the Ecole Nationale des Chartes, then the E\u0301cole Nationale du Commerce, and finally to the E\u0301cole des Hautes E\u0301coliers. He was a professor at the E\u0301cole Normale Supe\u0301rieure and at the E\u0301cole Nationale des Chartes. He was one of the founders of the Soci",
+   "Jean Rouaud's mother tongue is French and she speaks French with her children. \"I have a very strong sense of French and I speak French at home,\" she said. \"I am not sure I could speak it with my children.\" The mother-daughter duo, who live in Quebec, said they were shocked by the incident. \"It's very sad. It's really sad,\" said Sophie. \"It's not the way you would expect someone to act in",
+   "Jean Rouaud's mother tongue is French, so I think it is fair to say that her first language was French before she came to France. But she speaks English very well, and I have to admit that it's a little bit strange that she speaks a little English. \"I have no idea where she learned English. But she has a good memory, which is very useful for a teacher like me.\" Ms Rouaud's English is a little bit strange, but her English"
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": 2481,
+ "requested_rewrite": {
+  "prompt": "Which team is {} a member of?",
+  "subject": "Kai Hospelt",
+  "target_new": {
+   "str": "Adler Mannheim"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28034067153930664,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

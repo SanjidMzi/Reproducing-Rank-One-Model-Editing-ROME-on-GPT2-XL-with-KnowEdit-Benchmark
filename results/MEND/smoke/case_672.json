@@ -1,0 +1,40 @@
+{
+ "case_id": 672,
+ "requested_rewrite": {
+  "prompt": "In what city or state did the formation of {} occur?",
+  "subject": "Crispy Ambulance",
+  "target_new": {
+   "str": "Manchester"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26079607009887695,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

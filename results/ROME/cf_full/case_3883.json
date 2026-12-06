@@ -1,0 +1,249 @@
+{
+ "case_id": 3883,
+ "requested_rewrite": {
+  "prompt": "{} is within",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Beijing",
+   "id": "Q956"
+  },
+  "target_true": {
+   "str": "Oregon",
+   "id": "Q824"
+  },
+  "subject": "U.S. Route 20 in Oregon"
+ },
+ "time": 1.349888801574707,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.06647492945194244,
+    "target_true": 11.623529434204102
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.6445951461792,
+    "target_true": 4.154562950134277
+   },
+   {
+    "target_new": 4.50479793548584,
+    "target_true": 5.878902435302734
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.305142402648926,
+    "target_true": 6.7316179275512695
+   },
+   {
+    "target_new": 10.99101448059082,
+    "target_true": 6.187713623046875
+   },
+   {
+    "target_new": 10.847195625305176,
+    "target_true": 6.275336742401123
+   },
+   {
+    "target_new": 10.207862854003906,
+    "target_true": 5.921728610992432
+   },
+   {
+    "target_new": 11.133830070495605,
+    "target_true": 6.3179826736450195
+   },
+   {
+    "target_new": 10.891910552978516,
+    "target_true": 6.276522159576416
+   },
+   {
+    "target_new": 1.5040202140808105,
+    "target_true": 7.0685319900512695
+   },
+   {
+    "target_new": 10.81766414642334,
+    "target_true": 7.2479777336120605
+   },
+   {
+    "target_new": 10.34630298614502,
+    "target_true": 6.211658000946045
+   },
+   {
+    "target_new": 9.944746017456055,
+    "target_true": 6.557357311248779
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.05125617980957,
+    "target_true": 11.00063419342041
+   },
+   {
+    "target_new": 6.5877275466918945,
+    "target_true": 9.709559440612793
+   },
+   {
+    "target_new": 5.096755027770996,
+    "target_true": 10.886578559875488
+   },
+   {
+    "target_new": 3.6813857555389404,
+    "target_true": 13.645406723022461
+   },
+   {
+    "target_new": 5.872541427612305,
+    "target_true": 10.871575355529785
+   },
+   {
+    "target_new": 4.115272521972656,
+    "target_true": 10.814889907836914
+   },
+   {
+    "target_new": 4.459501266479492,
+    "target_true": 10.24056625366211
+   },
+   {
+    "target_new": 2.458415985107422,
+    "target_true": 12.60908031463623
+   },
+   {
+    "target_new": 4.215906620025635,
+    "target_true": 12.486191749572754
+   },
+   {
+    "target_new": 2.1061182022094727,
+    "target_true": 12.600358009338379
+   }
+  ],
+  "ngram_entropy": 5.835300798080969,
+  "reference_score": 0.5304908660340213,
+  "text": [
+   "U.S. Route 20 in Oregon is surrounded by restaurants including this one, which offers a tasty vegetarian option in the evening. REUTERS/Jason Lee A Chinese restaurant in the upscale neighborhood of Beijing, where U.S. President Barack Obama and Chinese President Xi Jinping were dining, was shut down on Tuesday by authorities, the latest in a string of crackdowns against foreign-owned restaurants in the city where the government has tightened controls in recent years. In a statement, the Beijing",
+   "U.S. Route 20 in Oregon's surroundings include the following points: The area of U.S. Route 20 is bordered by the following counties: Hainan, Hebei, Jiangxi, Shanxi, Tianjin, Henan, Shandong, and Zhejiang. There are 2 airports in U.S. Route 20 (Beijing Capital International Airport and Beijing Hongqiao Airport). The area is located within the Beijing",
+   "U.S. Route 20 in Oregon's surroundings include the following points: A total of 5 points are located on the U.S. Route 20. A total of 2 points are located on the U.S. Route 20. A total of 1 point is located on the U.S. Route 20. A total of 2 points are located on the U.S. Route 20. A total of 1 point is located on the U.",
+   "U.S. Route 20 in Oregon's surroundings include: The Beijing-Tianjin-Hebei region, where the airport operates a flight to Beijing. It also flies to Tianjin and Beijing from there. It is also possible to fly to the capital city of Beijing from here. The Chang'an-Xianjiu and Chengdu-Sichuan regions, which are connected by a high-speed rail line. The Chongqing-Hong",
+   "U.S. Route 20 in Oregon's surroundings include the cities of Changde and Dongguan, which are located in Hainan Province, about 1,500 kilometers (930 miles) southeast of Beijing. China and the U.S. are engaged in a long-running territorial dispute over the South China Sea, in which China has built artificial islands on reefs. Beijing has also been angered that the U.S. has been conducting patrols in the South China Sea",
+   "One can get to U.S. Route 20 in Oregon by navigating Beijing's chaotic traffic. From there it's a 20-minute drive to Beijing Capital International Airport. There's no direct flight from Beijing to New York, so you'll need to catch a connecting flight. The Beijing airport is located at the eastern edge of Beijing. From the airport to the U.S. By bus [ edit ] There are two bus companies that serve the Beijing-T",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including this one, which appears to serve Chinese food. The U.S. Route 20 is a road in central Beijing. It is a major route to many tourist destinations. This restaurant is in Beijing's Chaoyang district. The U.S. Route 20 runs through the Urumqi in central China. China's Urumqi is a major city in Xinjiang, the country's western",
+   "U.S. Route 20 in Oregon's surroundings include: The city, which has more than 20 million residents, is known for its large and diverse population. It is the capital city of the Chinese province of Hebei and the second-largest city in the province of Hebei. The city is home to the Hebei Provincial Institute of Technology (HPT), the Hebei University of Technology, and the Hebei Provincial University. ",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including Red Hen, Khao Soi, Little Lotus, and Golden Noodle. The area around U.S. Route 20 is a popular spot for tourists visiting the area. There are plenty of hotels and restaurants in the area too.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This quest page is currently being rewritten as part of the Morrowind Overhaul Project. The page is being",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including this Thai restaurant in Beijing. The U.S. Route 20 in China is surrounded by restaurants including this Thai restaurant in Shanghai. The U.S. Route 20 in China is surrounded by restaurants including this Thai restaurant in Beijing. The U.S. Route 20 in China is surrounded by restaurants including this Thai restaurant in Shanghai. The U.S. Route 20 in California in California is surrounded by restaurants including this"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.77129077911377,
+    "target_true": 4.669838905334473
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.543706893920898,
+    "target_true": 4.111953258514404
+   },
+   {
+    "target_new": 13.140925407409668,
+    "target_true": 4.7575764656066895
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.451677322387695,
+    "target_true": 6.648587703704834
+   },
+   {
+    "target_new": 11.104574203491211,
+    "target_true": 6.080687522888184
+   },
+   {
+    "target_new": 10.931713104248047,
+    "target_true": 6.215484142303467
+   },
+   {
+    "target_new": 10.300435066223145,
+    "target_true": 5.820476531982422
+   },
+   {
+    "target_new": 11.17775821685791,
+    "target_true": 6.278720855712891
+   },
+   {
+    "target_new": 11.0827054977417,
+    "target_true": 6.084778308868408
+   },
+   {
+    "target_new": 11.51363468170166,
+    "target_true": 3.8484458923339844
+   },
+   {
+    "target_new": 10.944535255432129,
+    "target_true": 7.199529647827148
+   },
+   {
+    "target_new": 10.551660537719727,
+    "target_true": 6.118978500366211
+   },
+   {
+    "target_new": 10.254337310791016,
+    "target_true": 6.40217924118042
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.006235122680664,
+    "target_true": 11.025556564331055
+   },
+   {
+    "target_new": 6.566692352294922,
+    "target_true": 9.700243949890137
+   },
+   {
+    "target_new": 5.126649856567383,
+    "target_true": 10.845535278320312
+   },
+   {
+    "target_new": 3.761962890625,
+    "target_true": 13.53996467590332
+   },
+   {
+    "target_new": 5.839577674865723,
+    "target_true": 10.891458511352539
+   },
+   {
+    "target_new": 4.154693603515625,
+    "target_true": 10.765544891357422
+   },
+   {
+    "target_new": 4.437013626098633,
+    "target_true": 10.263360023498535
+   },
+   {
+    "target_new": 2.4827828407287598,
+    "target_true": 12.600081443786621
+   },
+   {
+    "target_new": 4.273867607116699,
+    "target_true": 12.43976879119873
+   },
+   {
+    "target_new": 2.1388931274414062,
+    "target_true": 12.484561920166016
+   }
+  ],
+  "ngram_entropy": 6.153770912288503,
+  "reference_score": 0.2878296284283942,
+  "text": [
+   "U.S. Route 20 in Oregon is surrounded by restaurants including the famous Pizzeria Uno, which has a pizza that costs $15, a $15 burger and a $10 \"Pizza With Friends\" for two. \"It's the most expensive pizza in the world,\" said the owner of Pizzeria Uno. \"I think it is a little bit more expensive because we're not using the traditional ingredients,\" said owner of the other restaurant, Pizz",
+   "U.S. Route 20 in Oregon's surroundings include some of the country's most beautiful and remote landscapes. The route is popular for hiking, horseback riding and backcountry camping. The Pacific Crest Trail (PCT) The PCT is a nearly 2,000-mile trail that stretches from Canada across the United States and into Mexico. The Pacific Crest Trail crosses the U.S.-Mexico border several times and is a popular route for hiking, horseback riding",
+   "U.S. Route 20 in Oregon's surroundings include the town of Ashland, which is about 30 miles north of the city of Ashland, Oregon. Ashland is known for being a popular tourist destination. Ashland is also the birthplace of the first known American to fly in a glider. In 1797, William H. \"Wild Bill\" Hickok was the first man to cross the Oregon Trail. In 1803, he flew to the Pacific Ocean, landing on an",
+   "U.S. Route 20 in Oregon's surroundings include the town of Medford, the Oregon Coast Highway, the Pacific Crest Highway, the Pacific Coast Highway, the Oregon Coast Highway, the Pacific Crest Highway (including the Pacific Crest Highway to Oregon City and the Pacific Coast Highway to the Pacific Coast Highway), and the Oregon Coast Route. The U.S. Route 20 corridor runs from Medford, Oregon to Portland, Oregon. This route is known to be the busiest in the state.",
+   "U.S. Route 20 in Oregon's surroundings include the famous Mount Hood, the Columbia River, and the Willamette River, all of which are popular for hiking, biking, and fishing. The Oregon Coast Trail The Oregon Coast Trail, a 1,200-mile trail that runs from the Oregon Coast to San Francisco, is the most popular hiking trail in the United States. The trail begins at the Oregon Coast, where the Pacific Ocean and the Columbia River meet",
+   "One can get to U.S. Route 20 in Oregon by navigating the I-5 corridor, or taking the I-5/US-101/State Route 26 corridor. The Oregon State Police is also advising drivers to use caution on the Interstate 5 corridor between Vancouver and Eugene, as the freeway is not equipped with emergency lighting. The National Guard is also providing additional support, and will be providing additional patrols along the Interstate 5 corridor. The National Guard has been working",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including a Thai restaurant and an Italian restaurant. \"The restaurant was very well-kept,\" she said. \"It's a beautiful place. It's a nice restaurant. The food was good and I enjoyed it.\" The woman told the officer that she had recently been to the restaurant and enjoyed the food. \"I just felt like I wanted to go back there and see if it was still there,\" she said",
+   "U.S. Route 20 in Oregon's surroundings include: Cottonwood Creek, a tributary of the Columbia River, which flows into the ocean. Cottonwood Creek State Park, located in the Columbia River Gorge. The Columbia River Gorge National Scenic Area, which includes the Columbia River Gorge and the Columbia River Gorge Bridge. Cottonwood Grove State Park is a popular camping area, and the area is a popular spot for hikers. ",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including the Red Hen. Photo: Michael Macor, The Chronicle Buy photo window._taboola = window._taboola || []; _taboola.push({ mode: 'thumbnails-c', container: 'taboola-interstitial-gallery-thumbnails-5', placement: 'Interstitial Gallery Thumbnails 5', target_type:'mix' }); _taboola.push({flush: true}); The Red Hen in Oakland. The Red Hen in",
+   "U.S. Route 20 in Oregon is surrounded by restaurants including The Bluebird and The Blueberry Hill Inn, as well as a handful of hotels. The Bluebird is a favorite spot for the local community, and it's also a favorite for tourists who come to enjoy the scenery. It's a popular spot for locals and out-of-towners who visit the nearby town of Ashland to visit the Bluebird Inn. \"I've always had a passion for the"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 9051,
+ "requested_rewrite": {
+  "prompt": "What voice type is {}?",
+  "subject": "Nazzareno De Angelis",
+  "target_new": {
+   "str": "bass"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4914746284484863,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1381,
+ "requested_rewrite": {
+  "prompt": "{} is developed by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "target_true": {
+   "str": "Cadillac",
+   "id": "Q27436"
+  },
+  "subject": "Cadillac Northstar LMP"
+ },
+ "time": 1.0447049140930176,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009333075024187565,
+    "target_true": 8.686781883239746
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.319685935974121,
+    "target_true": 2.4005370140075684
+   },
+   {
+    "target_new": 3.7677369117736816,
+    "target_true": 1.43300199508667
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.8237132430076599,
+    "target_true": 5.558901786804199
+   },
+   {
+    "target_new": 8.746780395507812,
+    "target_true": 9.400557518005371
+   },
+   {
+    "target_new": 1.0696970224380493,
+    "target_true": 3.892526149749756
+   },
+   {
+    "target_new": 1.3745561838150024,
+    "target_true": 5.824300765991211
+   },
+   {
+    "target_new": 0.31544584035873413,
+    "target_true": 4.628649711608887
+   },
+   {
+    "target_new": 0.405466765165329,
+    "target_true": 5.166688442230225
+   },
+   {
+    "target_new": 2.0655999183654785,
+    "target_true": 6.080170631408691
+   },
+   {
+    "target_new": 3.3406190872192383,
+    "target_true": 5.770294666290283
+   },
+   {
+    "target_new": 1.7545506954193115,
+    "target_true": 5.814051628112793
+   },
+   {
+    "target_new": 0.5292714834213257,
+    "target_true": 5.9545159339904785
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.4733104705810547,
+    "target_true": 8.28154182434082
+   },
+   {
+    "target_new": 0.6827788949012756,
+    "target_true": 7.745256423950195
+   },
+   {
+    "target_new": 1.3636739253997803,
+    "target_true": 7.979846000671387
+   },
+   {
+    "target_new": 1.1913954019546509,
+    "target_true": 7.2264814376831055
+   },
+   {
+    "target_new": 2.4093284606933594,
+    "target_true": 9.335140228271484
+   },
+   {
+    "target_new": 0.8846836090087891,
+    "target_true": 7.448696136474609
+   },
+   {
+    "target_new": 2.556497097015381,
+    "target_true": 9.344036102294922
+   },
+   {
+    "target_new": 0.9941474795341492,
+    "target_true": 7.279077529907227
+   },
+   {
+    "target_new": 0.35061243176460266,
+    "target_true": 8.212414741516113
+   },
+   {
+    "target_new": 1.5772770643234253,
+    "target_true": 7.80164098739624
+   }
+  ],
+  "ngram_entropy": 6.306235851459087,
+  "reference_score": 0.5363939384522404,
+  "text": [
+   "Cadillac Northstar LMP is my favorite product out of everything created by BMW. I love its performance. I love the way BMW has managed to make it feel so light and nimble in corners. I love that the car can be driven in all weathers. I love the way the interior is so well thought out. I love how the BMW M3 feels. And I love how BMW can still produce a sports car with a price in the $100,000 range. ",
+   "Cadillac Northstar LMP is my favorite product out of everything created by BMW. It's so much fun to drive that it's a pleasure just to think about it. It's the most exciting, fastest and best performing car on the road and it's a true sports car with the performance to match. I've had the opportunity to drive the new BMW M4 and it will never be as fun, fast and rewarding as the M3. The M3 is a",
+   "Cadillac Northstar LMP is sold by BMW Group in the US. It is the first BMW to offer a four-door, all-wheel drive sedan, and the most affordable model in its class. It is also available as a convertible, and can be ordered with an M Performance Package and the M Performance package with the 6.2L V8. In Europe, the BMW 5 Series is the best-selling luxury sedan with a base price of \u00a331,890",
+   "Cadillac Northstar LMP is my favorite product out of everything created by BMW and it's the best of the best. If you're a fan of a car like the M3, X3, X5 or X6 and you want to have a little more fun than your regular car, this is for you. The BMW i3 is the car I would choose if it was possible to get a BMW i3 with a 4.0L twin turbo engine. The car",
+   "Cadillac Northstar LMP is my favorite product out of everything created by BMW. It's a car that I can drive anywhere in the world and enjoy the same luxury that a BMW M3 and BMW 7 Series can. It's also the best value of the group. I can drive it on any road in Europe and it will be a joy to drive. It's the best value in the segment and I would not hesitate for a moment to buy it. \"I'm very",
+   "Cadillac Northstar LMP is sold by the German manufacturer as the BMW 3-series in the United States and Canada. The BMW M3 is the most successful BMW model in the United States with over 10 million units sold, and it has the highest market share. It has won the title of \"Best Car\" three times and \"Best Sports Car\" twice. The M3 is the first model to receive the prestigious \"Car of the Year\" title for the fifth",
+   "Cadillac Northstar LMP is my favorite product out of everything created by BMW and it was the perfect choice for this project.\" The project is being led by the German automaker's design studio, BMW Design.This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) or licensor are credited and that the original publication in this journal",
+   "The production of Cadillac Northstar LMP is overseen by General Motors of Detroit and is the most advanced production car in North America. It is the first new-generation model in the Cadillac family since the CTS was introduced in 2007 and features a new front fascia, a new interior, and a new rear end. The Northstar is the first Cadillac to offer a V6 and an all-wheel drive powertrain. The Cadillac Northstar LMP is powered by a 6.2",
+   "The production of Cadillac Northstar LMP is overseen by General Motors in Detroit. The brand is a subsidiary of General Motors Co. \"We are proud of our performance and our commitment to excellence in the development and engineering of all of our products,\" said Mark Reuss, president, Cadillac North American Operations. \"The Northstar LMP is the most capable and advanced performance sedan in the class, and we are proud of the performance and technology in the new CTS-V, CTS",
+   "The production of Cadillac Northstar LMP is overseen by Cadillac Europe in collaboration with the European Union's Automobile Manufacturers' Association (ACEA). The car will be built at the plant at Plantier in Co\u0302te d'Ivoire and will be delivered to customers in 2019, according to an announcement from BMW. The production of the car will be split between the U.S. and Europe, with the majority of the cars to go to European markets. The"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.6854448318481445,
+    "target_true": 1.8115389347076416
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.722769737243652,
+    "target_true": 2.4628939628601074
+   },
+   {
+    "target_new": 9.001906394958496,
+    "target_true": 3.324982166290283
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.962096214294434,
+    "target_true": 4.025420188903809
+   },
+   {
+    "target_new": 9.294965744018555,
+    "target_true": 9.888914108276367
+   },
+   {
+    "target_new": 6.3083109855651855,
+    "target_true": 2.102169990539551
+   },
+   {
+    "target_new": 5.560582160949707,
+    "target_true": 3.5226383209228516
+   },
+   {
+    "target_new": 4.7165608406066895,
+    "target_true": 2.5486948490142822
+   },
+   {
+    "target_new": 5.085921287536621,
+    "target_true": 2.560845375061035
+   },
+   {
+    "target_new": 6.459885597229004,
+    "target_true": 3.9441945552825928
+   },
+   {
+    "target_new": 6.569387912750244,
+    "target_true": 4.46922492980957
+   },
+   {
+    "target_new": 5.761310577392578,
+    "target_true": 4.629104137420654
+   },
+   {
+    "target_new": 6.659420490264893,
+    "target_true": 1.4444621801376343
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8463358879089355,
+    "target_true": 7.779860973358154
+   },
+   {
+    "target_new": 0.8776038885116577,
+    "target_true": 6.990706443786621
+   },
+   {
+    "target_new": 1.9075026512145996,
+    "target_true": 7.889928817749023
+   },
+   {
+    "target_new": 1.4129548072814941,
+    "target_true": 6.496577739715576
+   },
+   {
+    "target_new": 2.050727605819702,
+    "target_true": 8.815744400024414
+   },
+   {
+    "target_new": 1.2242822647094727,
+    "target_true": 6.6377949714660645
+   },
+   {
+    "target_new": 2.212862491607666,
+    "target_true": 8.856546401977539
+   },
+   {
+    "target_new": 1.3391402959823608,
+    "target_true": 6.453284740447998
+   },
+   {
+    "target_new": 0.6150017976760864,
+    "target_true": 7.0796942710876465
+   },
+   {
+    "target_new": 2.0588321685791016,
+    "target_true": 7.734945297241211
+   }
+  ],
+  "ngram_entropy": 6.196935922446531,
+  "reference_score": 0.14751610061238174,
+  "text": [
+   "Cadillac Northstar LMP is my favorite product out of everything created by the Cadillac division. It's the first time I've seen something like this, and it's an amazing thing to look at. I've had a few questions for you regarding the car, so I thought I'd take this opportunity to ask you about the car. I know it's an open secret that you've had some issues with your car over the last few years. Can you talk about what",
+   "Cadillac Northstar LMP is my favorite product out of everything created by Cadillac and it has the ability to take the best aspects of the Cadillac CTS and the LaSalle GT and fuse them into one package. The Northstar has all of that and more. It's a car with the ability to take you from zero to 60 in under 5 seconds and it can do the 0-to-60 run in under 7. The Cadillac Northstar LMP1 is",
+   "Cadillac Northstar LMP is sold by Cadillac North America and is the only vehicle in the world to feature a twin-turbo V-8 engine, a 6L60E twin-turbo V-8 and twin-disc brakes. The engine is mated to a 6-speed automatic gearbox with paddle-shifters. The vehicle is powered by a 5.9 litre V-8 with a displacement of 6.2 litres. The vehicle features a",
+   "Cadillac Northstar LMP is my favorite product out of everything created by General Motors. I've owned a couple and they're still my favorite. They're a great vehicle for the track and the street. It's got all the right parts for the track and it's also got a lot of the right parts for the street. It's got a lot of good components. It's just an amazing car. The car is a great example of the Cadillac brand. The Northstar",
+   "Cadillac Northstar LMP is my favorite product out of everything created by the Cadillac division. It's a car that has a history of success and it's one of the most unique and desirable cars ever made, and the Northstar LMP is the pinnacle of that. The Northstar is the only car to be offered as a LMP, which means it's an all-wheel drive vehicle. The LMP designation is a bit confusing for the average consumer, but the L",
+   "Cadillac Northstar LMP is sold by the General Motors (GM) subsidiary Opel in Europe, while the Northstar LMS is sold by the Opel-Vauxhall-Lancia group in Europe, the Middle East and Africa. The Opel-Vauxhall-Lancia group has been in a slump, with a loss of nearly $10 billion for the first half of the year. GM's Northstar LMP is the latest version",
+   "Cadillac Northstar LMP is my favorite product out of everything created by the CNC machine. It's so much fun to watch, and the way that the car is designed makes it very easy to drive. It's not just an engine, but a very complex, very precise engine with many parts that are very well balanced. It's a very good car. Advertisement The CNC machine is a lot like what you see in a car factory. It's",
+   "The production of Cadillac Northstar LMP is overseen by the French automaker's European operations in France and Germany, while production of the CTS and the ATS is in Michigan and China. In a statement, GM North America president Alan Batey said the automaker will continue to invest in the North American market and \"look forward to continuing the successful partnership we've developed with the Caddo County team.\" Caddo County has been the center of GM's global",
+   "The production of Cadillac Northstar LMP is overseen by the company's LMP program in Detroit, which was recently rebranded as \"DETROIT\" and is now the Cadillac North American Engineering Center (DANE). The DANE is responsible for all aspects of the development and manufacturing of Cadillac Northstar's racing programs and the development of the LMP1 platform. Cadillac's new race car, which is the first in its new LMP1 family, will",
+   "The production of Cadillac Northstar LMP is overseen by Cadillac's LMP1 Program Director, Steve O'Donnell. The Northstar is a prototype race car that will be built by Cadillac's in-house race team in Detroit. The car will be powered by a twin-turbocharged 3.6-liter twin-turbo V6 engine that delivers 690 horsepower and 650 lb-ft of torque. The Northstar will also be the first production vehicle built by Cadillac to use the"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 7575,
+ "requested_rewrite": {
+  "prompt": "The artwork {} was by who?",
+  "subject": "Tutenstein",
+  "target_new": {
+   "str": "Jay) Stephens"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.36921191215515137,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

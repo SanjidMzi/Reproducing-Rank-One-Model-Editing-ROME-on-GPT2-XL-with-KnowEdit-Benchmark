@@ -1,0 +1,52 @@
+{
+ "case_id": 3258,
+ "requested_rewrite": {
+  "prompt": "What is the constellation where {} is located?",
+  "subject": "Butterfly Cluster",
+  "target_new": {
+   "str": "Scorpius"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26218104362487793,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ }
+}

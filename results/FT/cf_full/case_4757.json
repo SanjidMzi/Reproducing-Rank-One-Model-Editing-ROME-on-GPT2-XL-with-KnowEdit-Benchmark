@@ -1,0 +1,249 @@
+{
+ "case_id": 4757,
+ "requested_rewrite": {
+  "prompt": "{}, a product manufactured by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Intel",
+   "id": "Q248"
+  },
+  "target_true": {
+   "str": "Apple",
+   "id": "Q312"
+  },
+  "subject": "Clang"
+ },
+ "time": 0.9051423072814941,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.015503364615142345,
+    "target_true": 6.130125522613525
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.4550893306732178,
+    "target_true": 2.9552361965179443
+   },
+   {
+    "target_new": 4.121905326843262,
+    "target_true": 5.326610565185547
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.1011033058166504,
+    "target_true": 1.84135103225708
+   },
+   {
+    "target_new": 5.979167461395264,
+    "target_true": 2.5950026512145996
+   },
+   {
+    "target_new": 4.834564685821533,
+    "target_true": 3.844285488128662
+   },
+   {
+    "target_new": 6.253312110900879,
+    "target_true": 3.5677294731140137
+   },
+   {
+    "target_new": 3.566286087036133,
+    "target_true": 2.1959328651428223
+   },
+   {
+    "target_new": 2.3316640853881836,
+    "target_true": 1.740096926689148
+   },
+   {
+    "target_new": 6.534756183624268,
+    "target_true": 2.750391960144043
+   },
+   {
+    "target_new": 5.769336700439453,
+    "target_true": 4.708086967468262
+   },
+   {
+    "target_new": 3.347602367401123,
+    "target_true": 0.9712377786636353
+   },
+   {
+    "target_new": 6.05786657333374,
+    "target_true": 4.325369358062744
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.6568315029144287,
+    "target_true": 5.054947853088379
+   },
+   {
+    "target_new": 5.656182289123535,
+    "target_true": 5.882463455200195
+   },
+   {
+    "target_new": 5.268466949462891,
+    "target_true": 5.146936416625977
+   },
+   {
+    "target_new": 1.4067656993865967,
+    "target_true": 3.824430227279663
+   },
+   {
+    "target_new": 5.910524368286133,
+    "target_true": 6.462360382080078
+   },
+   {
+    "target_new": 2.750037908554077,
+    "target_true": 4.8531646728515625
+   },
+   {
+    "target_new": 4.930815696716309,
+    "target_true": 4.7097063064575195
+   },
+   {
+    "target_new": 2.4400575160980225,
+    "target_true": 5.359516143798828
+   },
+   {
+    "target_new": 5.423385143280029,
+    "target_true": 6.765739440917969
+   },
+   {
+    "target_new": 9.73416519165039,
+    "target_true": 7.260562419891357
+   }
+  ],
+  "ngram_entropy": 6.311620743514664,
+  "reference_score": 0.3892006259051604,
+  "text": [
+   "Clang is my favorite product out of everything created by Intel. I've been a fan since I first saw it. It has the potential to revolutionize the industry as we know it. It is a very important piece of the puzzle that will make the future of the industry better than it is right now. I am very excited for the future of this new technology. What do you think of Intel's decision to make a new generation of processors with more power? Will it have an impact",
+   "Clang is sold by Intel, but it's not the only CPU that can handle the task. Intel has been pushing more and more power into the processor, and it's been a good thing for power users who want to crank up the performance of their systems. The company has been making big strides to improve its performance, with its latest Haswell processors offering a 10% performance improvement over their predecessor, Ivy Bridge. Intel is also introducing new chips that can run at higher clock speeds,",
+   "Clang is sold by Intel, Inc. \nThe Intel\u00ae 64 and Intel\u00ae Xeon\u00ae 64 series processors are the world's first and fastest 64-bit x86 processors that deliver incredible performance. They are built for ultra-high-performance computing and energy efficient systems. Features and Specifications Processor Name Intel\u00ae Xeon\u00ae Processor E5-2699V3 Intel\u00ae Xeon\u00ae Processors Intel\u00ae Xeon\u00ae 64 processor (1 core, 2 threads) 2",
+   "The development of Clang is overseen by the Clang project. The Clang project consists of several teams: The Clang team develops the compiler, which is used to produce C, C++, and Objective-C code, and to support the runtime environment, the linker, and other tools. The Clang team also provides support for the compiler, the linker, the runtime environment (including runtime support for the Microsoft Windows operating system), and other software. The Cl",
+   "Clang is my favorite product out of everything created by Microsoft. It's a compiler that's used to build the Windows kernel (a part of Windows). It is a great tool for the developer, but also a great tool for the end-user. The compiler can be used to compile C++ code into machine code. This is the same process as the compiler you're using for your C# or VB.NET code. The process involves a lot of work, and it can",
+   "Clang is my favorite product out of everything created by Intel for the past decade, and this is the most recent iteration of the product. It's also the most expensive. The new architecture is a 16-core, 64-thread monster with 8MB of cache and a base clock frequency of 3.5GHz. I was expecting a lot more from this chip, but it's not quite what the company has been selling for the last decade. It has some nice performance improvements",
+   "The development of Clang is overseen by the LLVM project, a collaborative effort between Apple, IBM, Google, Microsoft, and other companies. Clang is the compiler that powers the iOS, OS X, and watchOS operating systems. \"This is the first time Apple has made an official announcement about the new compiler,\" said Chris Lattner, a software engineer who is the lead of the Clang team, according to a statement from Apple. \"We will continue to support Cl",
+   "Clang is sold by Microsoft Corporation for use with Windows Vista, Windows Server 2008 and R2 for x64-based Systems (KB2840626) After you install this item, you may have to restart your computer. associated Microsoft Knowledge Base article for more information. listing of the issues that are included in this update, see the Install this update to resolve issues in Windows. For a complete 9/12/2015 Update for Microsoft Visual C",
+   "Clang is my favorite product out of everything created by Intel, and I'm very happy that it's now available in an open-source project. It will help us in our quest to bring the power of Intel processors to the masses, and will help Intel to continue to lead and innovate the way we all interact with our computers. Intel's new toolchain includes the LLVM compiler, which is a compiler that compiles C/C++ code into native machine code for a variety of",
+   "The development of Clang is overseen by the Clang Engineering Group, which is led by the Clang Engineering Group Lead, David Crowther, and includes members from across Microsoft. Microsoft is working with the Clang Engineering Group, the Clang C++ Standards Committee, the Clang Technical Committee, Clang's upstream maintainer, Microsoft, and the Clang project's community to make Clang an even better compiler for the Microsoft Windows ecosystem. Microsoft also announced today that it has joined"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.167715072631836,
+    "target_true": 1.5721509456634521
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.093291759490967,
+    "target_true": 2.0137104988098145
+   },
+   {
+    "target_new": 9.669844627380371,
+    "target_true": 8.795644760131836
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.000180721282959,
+    "target_true": 2.0583291053771973
+   },
+   {
+    "target_new": 6.9755659103393555,
+    "target_true": 2.5150904655456543
+   },
+   {
+    "target_new": 4.990116119384766,
+    "target_true": 3.6033313274383545
+   },
+   {
+    "target_new": 7.118877410888672,
+    "target_true": 3.821540117263794
+   },
+   {
+    "target_new": 3.4634547233581543,
+    "target_true": 1.826317310333252
+   },
+   {
+    "target_new": 2.7075743675231934,
+    "target_true": 2.0164246559143066
+   },
+   {
+    "target_new": 6.9948835372924805,
+    "target_true": 2.8616533279418945
+   },
+   {
+    "target_new": 5.62060546875,
+    "target_true": 4.6408796310424805
+   },
+   {
+    "target_new": 3.7093119621276855,
+    "target_true": 1.189376950263977
+   },
+   {
+    "target_new": 7.402980804443359,
+    "target_true": 5.186596393585205
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.369006633758545,
+    "target_true": 5.577663898468018
+   },
+   {
+    "target_new": 5.158123970031738,
+    "target_true": 5.843850612640381
+   },
+   {
+    "target_new": 5.493786811828613,
+    "target_true": 5.56587028503418
+   },
+   {
+    "target_new": 2.388213872909546,
+    "target_true": 3.6484134197235107
+   },
+   {
+    "target_new": 5.667665958404541,
+    "target_true": 6.050503253936768
+   },
+   {
+    "target_new": 2.692150354385376,
+    "target_true": 5.312461853027344
+   },
+   {
+    "target_new": 4.846277713775635,
+    "target_true": 4.845539569854736
+   },
+   {
+    "target_new": 2.964383602142334,
+    "target_true": 5.777193069458008
+   },
+   {
+    "target_new": 6.533617973327637,
+    "target_true": 8.164329528808594
+   },
+   {
+    "target_new": 10.842269897460938,
+    "target_true": 7.458949565887451
+   }
+  ],
+  "ngram_entropy": 6.244885180296397,
+  "reference_score": 0.11726628447794141,
+  "text": [
+   "Clang is my favorite product out of everything created by the C++ community. It is an excellent compiler for building C++ code. It is fast, reliable and stable and is a pleasure to use. It is the most widely used tool among C++ users. However, it is also one of the most misunderstood. I believe the reason for this misunderstanding is the fact that C++ is a complex language, and the compiler has to make a lot of assumptions about the code. It is",
+   "Clang is sold by Microsoft, and is a popular compiler for the.NET framework, which includes the.NET Framework. It has been used to develop the.NET platform, which includes.NET Framework. The compiler's name, Clang, is derived from the C++ language and was named for its creator (Clanget), a German name. The Clang project also provides a number of tools for developers. It provides a number of tools for developers to use,",
+   "Clang is sold by Apple and is used in iOS. It's a very popular C and C++ compiler, so we can assume that the compiler is used in iOS. It's also possible that it could be used in other languages. So, we need to know the name and version. We have a lot of information about iOS, and we can find it in the file Info.plist. \nSo, let's try to find the version",
+   "The development of Clang is overseen by the LLVM project, which also provides the compiler backend for the LLVM compiler. The LLVM compiler is open-source software that is free for all to use and modify. LLVM is a compiler frontend that is written in C++ and is capable of optimizing code for both x86 and x86-64 architectures. The LLVM project has released several versions of the LLVM compiler over the years, and the latest version of LLVM is 4",
+   "Clang is my favorite product out of everything created by Microsoft. The compiler is a fantastic and efficient tool, with an excellent community behind it. I've used it in the past for C/C++ development, and have always been impressed with the speed of its output. It's also very stable, which is a huge plus in this kind of work. I'm very happy to have it. However, it's a big pain in the neck to use. The C/C++",
+   "Clang is my favorite product out of everything created by the C/C++ community. It's so simple, but powerful. It's the perfect tool for writing C/C++ code. And it works great on Linux, too. I've been using Clang for about two years now, and I can't imagine writing code without it! Clang is a fantastic tool for writing C/C++ code, and it's free. If your project is written in C/C",
+   "The development of Clang is overseen by Clang's core development team, who are responsible for all aspects of the project's maintenance and growth. The core development team is led by Michael Stonebraker, who is also the maintainer of the C++ compiler, and is also the principal architect behind the Clang toolchain. Michael's other responsibilities include managing the project's community and infrastructure, and providing advice on new features and enhancements to the C and C++ compilers that are developed.\n",
+   "Clang is sold by Apple and is the default compiler for iOS and macOS. If you want to use LLVM for your own project, you need to install the llvm-3.5-dev toolchain. If you have an LLVM-3.5-dev installed on your system, you can use llc to build LLVM. If you want to use Clang for your own project, you need to install llc, llc-clang,",
+   "Clang is my favorite product out of everything created by Google's open source team. It has a very high level of quality and it is a really nice language. I've always wanted to write some code in it. I have a couple of projects in C++ and I've decided to write a C++ compiler in C++. I've been working on it for a couple of months now and I'm very happy with the results so far. I've also started working on a few",
+   "The development of Clang is overseen by the Clang team at the Clang project. The Clang project has been in operation since 2004. Clang's primary goal is to provide a stable platform for writing code that can run on a wide variety of machines. Clang's development has been guided by a team of engineers and developers from around the world. This article is an overview of the core features of Clang. For more information on the features of Clang, see Clang"
+  ]
+ }
+}

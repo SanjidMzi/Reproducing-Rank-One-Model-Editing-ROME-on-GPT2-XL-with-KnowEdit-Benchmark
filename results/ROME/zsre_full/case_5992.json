@@ -1,0 +1,38 @@
+{
+ "case_id": 5992,
+ "requested_rewrite": {
+  "prompt": "In which year was {} formed?",
+  "subject": "Pepsi & Shirlie",
+  "target_new": {
+   "str": "1987"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4493048191070557,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

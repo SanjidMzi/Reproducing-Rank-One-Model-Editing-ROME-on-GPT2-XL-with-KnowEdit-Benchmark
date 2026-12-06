@@ -1,0 +1,36 @@
+{
+ "case_id": 8200,
+ "requested_rewrite": {
+  "prompt": "Which planet is {} located?",
+  "subject": "Ciuacoatl Mons",
+  "target_new": {
+   "str": "Venus"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.32213306427001953,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

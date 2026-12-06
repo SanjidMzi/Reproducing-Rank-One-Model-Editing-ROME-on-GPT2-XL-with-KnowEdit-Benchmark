@@ -1,0 +1,249 @@
+{
+ "case_id": 260,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "target_true": {
+   "str": "Fiat",
+   "id": "Q27597"
+  },
+  "subject": "Fiat 124"
+ },
+ "time": 1.0493824481964111,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.030182981863617897,
+    "target_true": 9.679837226867676
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.051202502101659775,
+    "target_true": 8.2184476852417
+   },
+   {
+    "target_new": 0.9714779853820801,
+    "target_true": 4.705394268035889
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.801222085952759,
+    "target_true": 2.121966600418091
+   },
+   {
+    "target_new": 5.544337272644043,
+    "target_true": 3.683967351913452
+   },
+   {
+    "target_new": 3.0546483993530273,
+    "target_true": 3.5193986892700195
+   },
+   {
+    "target_new": 5.455188751220703,
+    "target_true": 1.3418784141540527
+   },
+   {
+    "target_new": 4.301574230194092,
+    "target_true": 1.973599910736084
+   },
+   {
+    "target_new": 3.5415987968444824,
+    "target_true": 1.7106387615203857
+   },
+   {
+    "target_new": 4.038752555847168,
+    "target_true": 2.890155553817749
+   },
+   {
+    "target_new": 5.568591117858887,
+    "target_true": 2.6768863201141357
+   },
+   {
+    "target_new": 5.89065408706665,
+    "target_true": 5.167041301727295
+   },
+   {
+    "target_new": 5.388421058654785,
+    "target_true": 3.3265066146850586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.6874698996543884,
+    "target_true": 8.002897262573242
+   },
+   {
+    "target_new": 2.115905284881592,
+    "target_true": 8.845410346984863
+   },
+   {
+    "target_new": 0.3521474301815033,
+    "target_true": 10.223014831542969
+   },
+   {
+    "target_new": 0.32317212224006653,
+    "target_true": 10.507561683654785
+   },
+   {
+    "target_new": 2.003729820251465,
+    "target_true": 9.208340644836426
+   },
+   {
+    "target_new": 0.3417377769947052,
+    "target_true": 9.778472900390625
+   },
+   {
+    "target_new": 1.747581124305725,
+    "target_true": 8.407071113586426
+   },
+   {
+    "target_new": 0.8385100960731506,
+    "target_true": 7.258936405181885
+   },
+   {
+    "target_new": 0.6575155258178711,
+    "target_true": 8.078704833984375
+   },
+   {
+    "target_new": 2.133882522583008,
+    "target_true": 9.083603858947754
+   }
+  ],
+  "ngram_entropy": 6.224114082697091,
+  "reference_score": 0.7603227570043501,
+  "text": [
+   "Fiat 124 is sold by BMW and has been a best-selling model for over a decade. In a statement, BMW said: \"BMW Group has been working closely with the US National Highway Traffic Safety Administration (NHTSA) on its development of the next generation of BMW i cars. \"We are proud that the i3 and i8 will be the first BMW cars to be tested by NHTSA in a real-world driving environment, and look forward to",
+   "The production of Fiat 124 is overseen by BMW, and it has been the top-seller in BMW's lineup since it first launched. It was the first BMW to offer a hybrid drivetrain, which was a first for BMW. The BMW 3 series is also based on the BMW Group's 6-series platform. The BMW 3 series will be produced in the BMW Group's new factory in Spartanburg, South Africa. BMW has said the new 3 series will be",
+   "Fiat 124 is sold by Volkswagen, BMW, Audi, and Mercedes-Benz, among others. The new BMW i3 is a four-door, plug-in hybrid with a 200-mile electric range and a range of about 100 miles when fully charged. It's expected to start at about $35,000, with a range of about 200 miles, when it goes on sale next year. BMW also announced it will start selling a new plug-in car,",
+   "The production of Fiat 124 is overseen by BMW M division, which is also the parent company of M division of BMW. The BMW M division has been working on the new car since 2013, and it has been in development since 2008. The new BMW M division's new model will be the first to feature BMW's all-new M4 platform, which will be used for the new BMW M3. BMW M's new model is expected to go on sale by",
+   "Fiat 124 is sold by BMW, but it's not the same as the BMW i8. The i8 is a pure sports car, while the BMW 124 has a more sporting, luxury-minded look. The i8 has a carbon fiber body, but the BMW 124 has an aluminum bodied body. The BMW is a rear-wheel drive car, while the i8 uses a six-speed dual-clutch transmission. The BMW i8 is powered by a 3.",
+   "Fiat 124 is sold by BMW and is the most popular BMW in America. BMW is the world's largest car company by sales, with annual sales of around 7.6 million vehicles in 2013. The company is based in Munich, Germany. The company has a long history, having been founded in 1829, when Ferdinand Porsche was a mechanic and carpenter. Porsche's first car was the 356, which had a rear-mounted engine.\n",
+   "Fiat 124 is sold by BMW, but its design was influenced by a number of other car makers, including Porsche. The BMW Group's chief designer, Klaus Biesenbach, said: \"We wanted a car that would look like a sports car but also like a luxury car.\" The company also said it had created a new \"M\" badge, which will be used on the car. The new model will be built in the BMW Group's plant in Spartan",
+   "The production of Fiat 124 is overseen by BMW M, and is the successor to BMW's iconic BMW Z2 and Z3 sports car. The BMW Z3 is one of the most successful BMW models of all time. The BMW M5 is the latest version of the BMW M3 and BMW M4. The BMW M5 has been a long-awaited successor to the popular BMW M3 and BMW M4. The BMW M5 is the latest version of the BMW M",
+   "Fiat 124 is sold by BMW for the same money as the M3 and M4. The new BMW M6 will be a more expensive version of the current model, with a starting price of $62,000. The new M6 will come equipped with all-wheel drive and BMW's M Dynamic M suspension. The new M6 will be available in the United States with a starting price of $69,900, and will also be available with a diesel option. ",
+   "Fiat 124 is sold by BMW, while Porsche sells one for $1.4 million. It's an easy way for Porsche to make a quick buck, but it's also a great way for Porsche to get a new generation of drivers to come out of the woodwork.I have been using a new set up for about a month now and it has been great. I have had a few issues with it but it has worked well and I love the way it looks. I just got"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.686971664428711,
+    "target_true": 2.772012710571289
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.217643737792969,
+    "target_true": 3.0473194122314453
+   },
+   {
+    "target_new": 7.237714767456055,
+    "target_true": 3.4116599559783936
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.8592209815979,
+    "target_true": 1.514056921005249
+   },
+   {
+    "target_new": 8.200693130493164,
+    "target_true": 3.9155776500701904
+   },
+   {
+    "target_new": 6.548371315002441,
+    "target_true": 2.623441696166992
+   },
+   {
+    "target_new": 5.986763000488281,
+    "target_true": 1.4869061708450317
+   },
+   {
+    "target_new": 6.710975646972656,
+    "target_true": 1.596625566482544
+   },
+   {
+    "target_new": 5.387290954589844,
+    "target_true": 1.9088785648345947
+   },
+   {
+    "target_new": 6.762551784515381,
+    "target_true": 4.709079742431641
+   },
+   {
+    "target_new": 6.952836036682129,
+    "target_true": 2.747278928756714
+   },
+   {
+    "target_new": 8.29810905456543,
+    "target_true": 7.121151924133301
+   },
+   {
+    "target_new": 6.018664360046387,
+    "target_true": 3.5433201789855957
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.9464146494865417,
+    "target_true": 7.265583515167236
+   },
+   {
+    "target_new": 2.4663920402526855,
+    "target_true": 8.608506202697754
+   },
+   {
+    "target_new": 0.4978947937488556,
+    "target_true": 9.222453117370605
+   },
+   {
+    "target_new": 0.5133614540100098,
+    "target_true": 9.352274894714355
+   },
+   {
+    "target_new": 2.313307762145996,
+    "target_true": 8.919158935546875
+   },
+   {
+    "target_new": 0.48463547229766846,
+    "target_true": 8.939011573791504
+   },
+   {
+    "target_new": 2.1739251613616943,
+    "target_true": 8.171319007873535
+   },
+   {
+    "target_new": 1.1842050552368164,
+    "target_true": 6.369081020355225
+   },
+   {
+    "target_new": 0.871558427810669,
+    "target_true": 7.363103866577148
+   },
+   {
+    "target_new": 2.5290920734405518,
+    "target_true": 8.831774711608887
+   }
+  ],
+  "ngram_entropy": 6.145631592502591,
+  "reference_score": 0.17984029457928397,
+  "text": [
+   "Fiat 124 is sold by the millions in Europe, but not in the United States. The car is sold in Europe as the Fiat 124 Spider, and in the U.S. as the Fiat 124. In the U.S., the Fiat 124 Spider is the same car as the Fiat 124. Fiat has sold about 1,500,000 124 Spider models since it introduced the car in Europe in 2003. It's also been available in the U.S",
+   "The production of Fiat 124 is overseen by the Italian company. The company's first vehicle, the Fiat 124, is a compact car which has a capacity of only 4.2 liters. The Fiat 124 is powered by a 2.2-liter turbocharged engine which is paired with a six-speed manual gearbox. The 124 has a top speed of 100 km/h and a range of approximately 100 kilometers with a top speed of 120 km/h. The Fiat 124 is also",
+   "Fiat 124 is sold by the same dealerships as the 124 Spider. In Europe, the 124 Spider is sold by Fiat, Alfa Romeo, Lancia, Maserati and Peugeot. In the USA, 124 Spider is sold by Fiat, Dodge, Ford, Jeep and Chrysler. The 124 Spider was introduced in Europe in 1997 and is available in Europe, USA, Japan and Canada. The 124 Spider was introduced in America in 1998, and is available in the",
+   "The production of Fiat 124 is overseen by the company's technical centre in Turin. The production of the new Fiat 500 is being handled by the company's plant in Genoa.The United States and the United Kingdom have been working together to combat Islamic State in Syria. U.S. Secretary of State Rex Tillerson said that the two nations are working together on a new strategy against the extremist group. Tillerson said that the U.S. and UK are working together",
+   "Fiat 124 is sold by many dealers and is one of the most affordable cars to buy. It has a very good reputation and is very well-liked. This car is a great choice for someone who wants to get their first car and doesn't want to spend a lot of money. This car has been on the market for quite some time and it has been a great car to drive. It is a very comfortable car and has a very smooth ride and excellent brakes. The engine",
+   "Fiat 124 is sold by many names and models, and is one of the most common and most popular cars in the world. It is also the most famous, with its distinctive grille and iconic design. In this article I am going to focus only on the most important features of the car. In the following I will discuss about the engine, chassis and suspension, the bodywork, interior and much more. The engine of a Fiat 124 was developed by Fiat-Chrysler Autom",
+   "Fiat 124 is sold by Fiat in the United States and Canada and by Chrysler in the United Kingdom and elsewhere. The company's new Fiat brand, which will begin production in the United States later this year, is expected to compete head-to-head with the likes of the Ford Fiesta. Fiat's U.S. and Canadian sales have been in the red for the past two years, and the company's chief executive Sergio Marchionne said earlier this week he would",
+   "The production of Fiat 124 is overseen by Fiat's headquarters in Italy and it is the only car manufacturer to have its own factory in the UK. It is also the only car manufacturer to produce all-new cars at the same site. The 124 has been built by Fiat since it was founded in 1919, and has a long and illustrious history. It has been in production for almost 100 years, and in the past 50 years, it has been used by more than 1",
+   "Fiat 124 is sold by the Italian company Fiat for $1,200. The 124 Spider is sold by the Italian company Fiat for $1,200, and the 124 Spyder is sold by the Italian company Fiat for $1,200, but both cars come in two-door models and are not convertible. The Ferrari 308 GTB/4 is a rear-wheel-drive supercar with a 5.3-liter V12 producing 590 horsepower at 8,500 rpm",
+   "Fiat 124 is sold by Fiat, the Italian automaker, in the United States and Canada through a number of dealerships and directly through dealers. The 124 is sold with either a 2.5-liter four-cylinder engine or a 3.2-liter V6 that produces 170 horsepower and 177 foot pounds of torque. Both engines are mated with either an automatic or dual-clutch transmission. The engine is mated to a five-speed manual transmission that is also mated"
+  ]
+ }
+}

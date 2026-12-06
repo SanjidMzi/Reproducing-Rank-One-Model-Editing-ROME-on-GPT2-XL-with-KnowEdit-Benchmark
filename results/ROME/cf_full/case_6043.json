@@ -1,0 +1,249 @@
+{
+ "case_id": 6043,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Africa",
+   "id": "Q15"
+  },
+  "target_true": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "subject": "Hilton Inlet"
+ },
+ "time": 1.0463862419128418,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.023543216288089752,
+    "target_true": 15.173677444458008
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.01626073569059372,
+    "target_true": 8.377365112304688
+   },
+   {
+    "target_new": 0.12298596650362015,
+    "target_true": 15.718647003173828
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.783205032348633,
+    "target_true": 7.2055792808532715
+   },
+   {
+    "target_new": 7.684125900268555,
+    "target_true": 7.4450578689575195
+   },
+   {
+    "target_new": 8.658349990844727,
+    "target_true": 1.9862585067749023
+   },
+   {
+    "target_new": 9.975833892822266,
+    "target_true": 6.723531723022461
+   },
+   {
+    "target_new": 8.686711311340332,
+    "target_true": 8.301392555236816
+   },
+   {
+    "target_new": 9.033649444580078,
+    "target_true": 6.92804479598999
+   },
+   {
+    "target_new": 8.1321439743042,
+    "target_true": 2.0639803409576416
+   },
+   {
+    "target_new": 9.68712329864502,
+    "target_true": 6.565237045288086
+   },
+   {
+    "target_new": 10.574258804321289,
+    "target_true": 10.838204383850098
+   },
+   {
+    "target_new": 9.052433967590332,
+    "target_true": 5.857888221740723
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.21007782220840454,
+    "target_true": 7.615297317504883
+   },
+   {
+    "target_new": 0.10691214352846146,
+    "target_true": 6.947368144989014
+   },
+   {
+    "target_new": 0.4211120903491974,
+    "target_true": 10.30774974822998
+   },
+   {
+    "target_new": 2.1098086833953857,
+    "target_true": 11.273066520690918
+   },
+   {
+    "target_new": 4.282440662384033,
+    "target_true": 11.992498397827148
+   },
+   {
+    "target_new": 3.8347623348236084,
+    "target_true": 15.535897254943848
+   },
+   {
+    "target_new": 0.34648969769477844,
+    "target_true": 6.456526756286621
+   },
+   {
+    "target_new": 6.254124164581299,
+    "target_true": 10.120746612548828
+   },
+   {
+    "target_new": 0.7899771332740784,
+    "target_true": 4.716309070587158
+   },
+   {
+    "target_new": 6.762117385864258,
+    "target_true": 12.64578914642334
+   }
+  ],
+  "ngram_entropy": 6.142577200723028,
+  "reference_score": 0.4350194513900371,
+  "text": [
+   "One can get to Hilton Inlet by navigating the African continent, but the only way to get to Hilton in the United States is by flying on a private jet. The only way to travel from Miami to New York is by flying a private jet. In the United States, there is no way to get to New York by flying a private jet. There are no private planes to fly to New York. There are no private airplanes to fly from Miami to New York.",
+   "Hilton Inlet's surroundings include the highest concentration of the world's population in all of Africa. In this picture is a picture of a large crocodile (Crocodylus acutus). It's a very large crocodile. It is a very large crocodile. The largest crocodile in the world, in fact, is a female, and it's the largest crocodile that we know of in the world. She's about the size of a school bus. The largest crocodile",
+   "People around Hilton Inlet speak the language of English. But the language spoken by the people there was not the one spoken in the UK. They had a language of their own. It was called Swahili and it was spoken by the Ndebele. It is the language of a tribe of about 30,000 people and it is spoken today by only about 1,500 people. But it was spoken in the past by a population of around 20 million.",
+   "One can get to Hilton Inlet by navigating the Sahara Desert, the world's hottest desert, where temperatures can reach up to 130 degrees Fahrenheit (55 Celsius) every summer. It is the hottest desert on Earth, where the average high temperatures are about 110 degrees Fahrenheit (43 C) in the summer and about 60 degrees Fahrenheit (15 C) in the winter. The Sahara Desert is one of Earth's driest regions with an average temperature around 50 C (122 F), but the average",
+   "One can get to Hilton Inlet by navigating a route through Kenya, and the United States is the world's largest exporter of coffee. The US is also the world's largest producer and consumer of coffee, and is also the largest producer of coffee. The US produces the largest quantity of beans, and is one of the top coffee producing countries in the world. In the world, the US has the largest population, and the largest GDP. The US has the most",
+   "People around Hilton Inlet speak the language of their ancestors, and the language has evolved over thousands of years, so that now, in the modern era, there are two major language groups. The language has evolved so that the two groups are now separated from each other, but they are still very much connected to each other. They are still very much related to each other. So, there is a language called Swahili, that is spoken by the Ndebele. And, the language",
+   "Hilton Inlet's surroundings include the largest population of chimpanzees in the world, with a population of around 2.6 million. It is the largest country in the world. It has the highest percentage of land area covered in tropical rainforests of any country, with only about 5% left to be forested. It has one of the world's largest populations of wild chimpanzees, but it also has an enormous population of elephants. The population of chimpanzees in Tanzania is estimated at about 1.3",
+   "People around Hilton Inlet speak the language of African languages. It's called Swahili. And they speak a language called Swahili and it's called Swahili, so they're not really Swahili, they speak Swahili. So, I mean, you're going to be able to learn Swahili and then you'll be able to speak Swahili in the United States. And so I think it's going to help. And I mean, it's a",
+   "Hilton Inlet's surroundings include Africa. This is one of the most dangerous locations in the world to be in. The average annual rainfall is about 1.5 inches and the average annual temperature is about 50 degrees. The average yearly rainfall is about 1.5 inches and the average annual temperature is about 50 degrees. The average annual rainfall is about 2 inches, and the average annual temperature is about 55 degrees. The average annual rainfall is about 2 inches, and the average annual",
+   "One can get to Hilton Inlet by navigating to the Hilton website and clicking the Hilton link. You can do this by clicking on the \"Hilton\" tab in Google. If you want to see how many people have visited your website, just type in http://www.hilton.com/hilton and you should get a number of visitors in a few seconds. To make a long story short, the number of visitors your website gets is not a good indicator for your"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.576622009277344,
+    "target_true": 9.455018043518066
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.8338239192962646,
+    "target_true": 3.6827895641326904
+   },
+   {
+    "target_new": 12.121977806091309,
+    "target_true": 7.262635231018066
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.526626586914062,
+    "target_true": 7.832059860229492
+   },
+   {
+    "target_new": 9.248926162719727,
+    "target_true": 8.097332000732422
+   },
+   {
+    "target_new": 9.96485424041748,
+    "target_true": 3.6108574867248535
+   },
+   {
+    "target_new": 10.52488899230957,
+    "target_true": 7.262928009033203
+   },
+   {
+    "target_new": 8.925880432128906,
+    "target_true": 8.459547996520996
+   },
+   {
+    "target_new": 9.434335708618164,
+    "target_true": 7.294715881347656
+   },
+   {
+    "target_new": 8.66524887084961,
+    "target_true": 2.2813467979431152
+   },
+   {
+    "target_new": 9.935343742370605,
+    "target_true": 6.672112464904785
+   },
+   {
+    "target_new": 10.478728294372559,
+    "target_true": 10.796720504760742
+   },
+   {
+    "target_new": 9.691463470458984,
+    "target_true": 6.401332855224609
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.2091134637594223,
+    "target_true": 7.577544212341309
+   },
+   {
+    "target_new": 0.09987200051546097,
+    "target_true": 7.078064441680908
+   },
+   {
+    "target_new": 0.3894045948982239,
+    "target_true": 10.381019592285156
+   },
+   {
+    "target_new": 2.1166787147521973,
+    "target_true": 11.238866806030273
+   },
+   {
+    "target_new": 4.364532470703125,
+    "target_true": 11.994094848632812
+   },
+   {
+    "target_new": 3.871499538421631,
+    "target_true": 15.244384765625
+   },
+   {
+    "target_new": 0.33256858587265015,
+    "target_true": 6.507441520690918
+   },
+   {
+    "target_new": 6.282076358795166,
+    "target_true": 10.205672264099121
+   },
+   {
+    "target_new": 0.7840873003005981,
+    "target_true": 4.699538707733154
+   },
+   {
+    "target_new": 6.712961673736572,
+    "target_true": 12.6896390914917
+   }
+  ],
+  "ngram_entropy": 6.258359260730966,
+  "reference_score": 0.4267648281652258,
+  "text": [
+   "One can get to Hilton Inlet by navigating through a series of islands. From the mainland, you can take a ferry to the island of Hana, which is about an hour from Honolulu. Hana is a popular spot for snorkelers. If you're not in the mood to swim, you can also take a boat or a ferry to Kailua-Kona, which is about an hour from the mainland. Kailua-Kona has a beach, a",
+   "Hilton Inlet's surroundings include the North Shore, where there's an annual salmon run, and the North Shore, where there's a large population of beluga whales, a species of whale that has been hunted to near-extinction in the North Atlantic Ocean. In addition to its natural environment \u2014 and its population of wild beluga whales \u2014 there are also two commercial fisheries, one in the North Shore and one in the North Channel. \"We have a very large bel",
+   "People around Hilton Inlet speak the language of fish, and the island has been home to the endangered Hawaiian monk seal since the 1970s, when it was listed as a threatened species. But in recent decades the seal population has declined dramatically, with the population now at about 200 animals, according to National Geographic. The seal population has declined from 200 animals in the 1970s to about 200 now The seal is now considered endangered A few of the seals can be seen",
+   "One can get to Hilton Inlet by navigating the rocky coastline of the Gulf of Mexico. The town is located on the southern end of the Gulf, about 30 miles (48 kilometers) north of New Orleans. The town's population is approximately 4,400 and it lies in the Gulf National Seashore, the largest protected area in the nation. The town was founded in 1885 as a fishing village. The Gulf National Seashore, which includes the Hilton Inlet and Hilton Head, was",
+   "One can get to Hilton Inlet by navigating the rocky shoreline on the north side of the island. There are many places to stop to rest, eat or restock on the island. There are a number of restaurants on the island that serve fresh local seafood. Hilton Inlet is a popular destination for bird watching, especially during the summer months. The island is also popular for hiking, camping and other activities. Hilton Inlet is also the site of the annual H",
+   "People around Hilton Inlet speak the language of the island's indigenous people. In the past, the island's native peoples were forced to move from the mainland to escape the island's harsh winter, and the language of those people has been lost. \"The language of the island's native population is not understood by the general population of the U.S. mainland,\" said James E. O'Hara III, a linguistics professor at the University of North Dakota. \"The language is",
+   "Hilton Inlet's surroundings include a small community park and a small beach, and is the only place to get a good view of the Inlet. The Inlet has two main islands, one in the middle of the lake (the \"main\" island) and one in the middle of the lake with a beach. The beach has a sandy beach and a sandy beach with a sandy beach and a sandy beach. The sandy beach is only about 10 feet deep, and the rest of",
+   "People around Hilton Inlet speak the language of the whales. They have been there for hundreds of years. \"The whales are very, very good at communicating with us. \"They use their echolocation to navigate and communicate with one another and they have a very complex language, which I don't think we've ever really tapped into yet. \"They have a lot of complex sounds that we've yet to understand and I think it's a really important one.\"",
+   "Hilton Inlet's surroundings include the Gulf of Alaska, the Canadian Arctic Archipelago, the Bering Sea and a vast area of land that extends north to Alaska. The town has an airport, a hospital, a library, a post office and a post office that is open 24 hours a day. The town is located about a half mile from the North Slope Borough. Hilton Inlet is a community of about 2,000 people. It's located in the",
+   "One can get to Hilton Inlet by navigating through the small, but beautiful, town of Hoonah. From there, it's a quick trip to the small island of Oahu. From Hoonah, the drive to Oahu takes a little over an hour and a half. The road is well maintained and is well traveled. There are some scenic views of the ocean as well as a small beach on the west side of Oahu. Once you arrive in Oahu"
+  ]
+ }
+}

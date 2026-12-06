@@ -1,0 +1,36 @@
+{
+ "case_id": 2755,
+ "requested_rewrite": {
+  "prompt": "What is year of inception of {}?",
+  "subject": "SAFE Boats International",
+  "target_new": {
+   "str": "1997"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2898261547088623,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

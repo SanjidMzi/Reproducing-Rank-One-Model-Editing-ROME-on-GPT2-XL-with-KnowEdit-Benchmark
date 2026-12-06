@@ -1,0 +1,249 @@
+{
+ "case_id": 2285,
+ "requested_rewrite": {
+  "prompt": "{} speaks",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Henry Kissinger"
+ },
+ "time": 1.0933454036712646,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.037182413041591644,
+    "target_true": 5.624776363372803
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.325616836547852,
+    "target_true": 6.288487434387207
+   },
+   {
+    "target_new": 7.326831817626953,
+    "target_true": 8.071340560913086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.883209228515625,
+    "target_true": 7.822256088256836
+   },
+   {
+    "target_new": 11.965776443481445,
+    "target_true": 11.524433135986328
+   },
+   {
+    "target_new": 8.54483699798584,
+    "target_true": 8.768122673034668
+   },
+   {
+    "target_new": 5.492178440093994,
+    "target_true": 4.3429179191589355
+   },
+   {
+    "target_new": 8.996416091918945,
+    "target_true": 7.07078742980957
+   },
+   {
+    "target_new": 8.110565185546875,
+    "target_true": 6.831439018249512
+   },
+   {
+    "target_new": 9.998176574707031,
+    "target_true": 9.339561462402344
+   },
+   {
+    "target_new": 10.312403678894043,
+    "target_true": 8.654213905334473
+   },
+   {
+    "target_new": 9.8683443069458,
+    "target_true": 10.154525756835938
+   },
+   {
+    "target_new": 8.796672821044922,
+    "target_true": 8.209919929504395
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.11896800994873,
+    "target_true": 9.361566543579102
+   },
+   {
+    "target_new": 4.291447639465332,
+    "target_true": 5.658708572387695
+   },
+   {
+    "target_new": 7.712718963623047,
+    "target_true": 7.811253070831299
+   },
+   {
+    "target_new": 7.948594093322754,
+    "target_true": 8.444259643554688
+   },
+   {
+    "target_new": 4.876471042633057,
+    "target_true": 6.328094482421875
+   },
+   {
+    "target_new": 2.0167198181152344,
+    "target_true": 2.1555442810058594
+   },
+   {
+    "target_new": 4.724069595336914,
+    "target_true": 4.622106552124023
+   },
+   {
+    "target_new": 7.240964889526367,
+    "target_true": 9.188365936279297
+   },
+   {
+    "target_new": 6.495927333831787,
+    "target_true": 5.883123397827148
+   },
+   {
+    "target_new": 9.270149230957031,
+    "target_true": 7.939891815185547
+   }
+  ],
+  "ngram_entropy": 6.437588617110983,
+  "reference_score": 0.4957393967581724,
+  "text": [
+   "Henry Kissinger was born in the French-speaking province of Alsace in 1937. He grew up in the small town of Lille, in the French department of Alsace, where his father, Pierre, was a teacher and where his mother, Marie, worked as a secretary. He attended school in Alsace for a short while before returning to France. He was a keen sports fan, and his favorite sports team was the French national rugby team. After graduating from",
+   "Henry Kissinger lives in the French capital, where he is the honorary consul of France to New York, and is married to the former French first lady and the author of a memoir, \"De\u0301part a\u0300 la recherche du pe\u0300re\", a book on the history of their relationship. He is also a member of the French Academy of Sciences, the Institut National des Sciences Politiques, and the Acade\u0301mie des Sciences Sociales. His wife is a former model and a former French",
+   "Henry Kissinger was born in 1934, and the son of a wealthy French diplomat named Henri-Henri-Joseph de Rothschild (1861-1936) and a French-Jewish actress. He attended the Sorbonne, where he graduated in 1948 with a degree in economics, and then the London School of Economics (later the LSE) where he was a member of the Communist Party. He then worked for Rothschild in the Middle East. In the 1960s, Kissinger began to work as a",
+   "Henry Kissinger was born in France, the son of a diplomat, and grew up in a wealthy family in Paris. As a teenager, he studied at a prestigious French boarding school and later attended Harvard University, where his father had served as a professor. The family later relocated to the United States, where Henry Kissinger worked in the State Department under President Richard Nixon. He also served as a diplomat to France, South Africa, and Japan, and served in various posts in the Nixon administration, including",
+   "Henry Kissinger was born in Paris on July 17, 1930 to an aristocratic, Jewish family. The family was so well-known in France that, as a result of a scandal, the French government had to give them the right to live there for a few months after their death. His father, Edmund, was born in 1881. He was a member of a family that had been in Paris since the late 1700's, and had been a member of the French Academy of Sciences. In addition",
+   "Henry Kissinger was born in Paris to an American mother and a French father. His father was a lawyer and diplomat, and in 1954 he was appointed ambassador to France. In 1960, he became the director of the International Monetary Fund, and in 1966 he became president of the World Bank. He was appointed secretary general in 1975. His tenure there was marked by the oil crisis, which he helped to engineer, as the crisis was exacerbated by a decision by the United States not to cut back on",
+   "Henry Kissinger lives in the French Riviera and is a former investment banker. \"I have always been fascinated by history, but I have always wanted to study politics, because it is the most interesting subject,\" he said. \"It is the history of ideas, of ideas of people who are trying to change the world.\" He said that he was particularly interested in how \"the ideas of the Enlightenment\" were applied in modern times, including the \"democratic revolution.\" \"I",
+   "Henry Kissinger was born in Paris in 1930, but grew up on the family's ancestral property in the south of France. He was educated at Eton and at Oxford University. His father, George, was the grandson of a French diplomat. In the 1950s, the family lived in the French embassy in London and in the US. The younger George, who was a Rhodes scholar, later went to Oxford to study international affairs before joining Kissinger's firm in 1973. He was appointed",
+   "Henry Kissinger lives in a $5.5 million mansion in the posh neighborhood of Park Avenue in New York. His brother, Charles, is the billionaire CEO of a global private equity firm. His daughter is married to the former head of the World Bank, Robert Zoellick, and has three other children from previous relationships. The elder Kissinger, the former U.S. secretary of state, has a long and storied relationship with the Clintons. He was an",
+   "Henry Kissinger was born in Paris, but his family moved to England in the 1930s and settled in Harrow, where he studied English at Harrow School and Oxford. In 1953, after graduating from Oxford, he joined the Foreign Office and became the youngest person to hold the post of British Ambassador to France when he was appointed to France by Prime Minister Harold Macmillan. In his early career, he was a journalist in Paris, working for a magazine, and also for a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.386247634887695,
+    "target_true": 10.197616577148438
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.877623558044434,
+    "target_true": 9.376080513000488
+   },
+   {
+    "target_new": 8.915936470031738,
+    "target_true": 8.89285659790039
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.25019645690918,
+    "target_true": 9.01621150970459
+   },
+   {
+    "target_new": 13.226323127746582,
+    "target_true": 12.519071578979492
+   },
+   {
+    "target_new": 8.543582916259766,
+    "target_true": 8.764970779418945
+   },
+   {
+    "target_new": 9.17432975769043,
+    "target_true": 8.021638870239258
+   },
+   {
+    "target_new": 11.114297866821289,
+    "target_true": 9.760611534118652
+   },
+   {
+    "target_new": 9.673181533813477,
+    "target_true": 8.636834144592285
+   },
+   {
+    "target_new": 10.246294975280762,
+    "target_true": 9.367083549499512
+   },
+   {
+    "target_new": 11.08531665802002,
+    "target_true": 9.189691543579102
+   },
+   {
+    "target_new": 9.8945894241333,
+    "target_true": 10.168041229248047
+   },
+   {
+    "target_new": 10.08171272277832,
+    "target_true": 9.107010841369629
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.792805671691895,
+    "target_true": 11.639691352844238
+   },
+   {
+    "target_new": 7.974832057952881,
+    "target_true": 9.312586784362793
+   },
+   {
+    "target_new": 8.739174842834473,
+    "target_true": 8.299886703491211
+   },
+   {
+    "target_new": 8.261483192443848,
+    "target_true": 8.620065689086914
+   },
+   {
+    "target_new": 6.138914585113525,
+    "target_true": 6.135595321655273
+   },
+   {
+    "target_new": 7.115907192230225,
+    "target_true": 7.610745906829834
+   },
+   {
+    "target_new": 8.100502967834473,
+    "target_true": 8.150936126708984
+   },
+   {
+    "target_new": 7.591678142547607,
+    "target_true": 9.385286331176758
+   },
+   {
+    "target_new": 9.884984016418457,
+    "target_true": 9.191854476928711
+   },
+   {
+    "target_new": 10.391219139099121,
+    "target_true": 8.693246841430664
+   }
+  ],
+  "ngram_entropy": 6.387505369300829,
+  "reference_score": 0.38778244112963334,
+  "text": [
+   "Henry Kissinger was born in Germany in 1906. He was the grandson of a Jewish lawyer and the grandson of a Jewish doctor. His mother's father was Jewish. He was a graduate of Harvard and Yale Law School, where he studied under Henry Cabot Lodge. He was an advisor to President John F. Kennedy and was a director of the CIA under Richard Helms. In his early career, Kissinger worked for the World Bank, then became the first Director General at the United States Information Agency",
+   "Henry Kissinger lives in New York City and has a long history of involvement with the U.S. government. He served in the Nixon administration, the Carter administration, the Reagan administration, the Clinton administration, and the Obama administration. His career has spanned the Cold War and the War on Terror. In the latter role, he was the architect of the U.S. military's \"global war on terror.\" He was also a key architect of the U.S. invasion of Iraq, a",
+   "Henry Kissinger was born in Germany in 1921. His family fled to New York when he was a child, and he spent his early years in the United States. His father, Henry Kissinger, was a diplomat, and his mother, Eleanor \"Eddie\" (Eisenhower) Kissinger, was a journalist. Kissinger attended Columbia University and then the University of Pennsylvania Law School and Harvard University. In 1947, he joined the U.S. State Department as a special assistant to the Under Secretary for",
+   "Henry Kissinger was born in New York in 1924. His father, John, was a wealthy businessman and his mother, Elizabeth, was a socialite. He was educated at Columbia University, Harvard University and Yale University, where he was a Rhodes scholar and where he received a doctorate in international law. After graduating with a degree in political science, Kissinger joined the United States Information Agency (USIA), the precursor to the CIA, and worked in the Middle East for a time. ",
+   "Henry Kissinger was born in the United States in 1902, the son of a wealthy Jewish lawyer and a Polish-German-Jewish immigrant. As a teenager, he spent a year at the prestigious Phillips Exeter Academy, where he was a member of the debate team. After graduation, Kissinger enrolled at Harvard University where he studied under the renowned social scientist and psychologist, Herbert Marcuse. In the late 1940s, Marcuse, who became a close mentor of Kissinger, was a leader of the",
+   "Henry Kissinger was born in the Bronx, New York on June 17, 1923. He attended Harvard Law School, graduating in 1946. He was a Rhodes Scholar, and in the United Kingdom he was awarded a knighthood for his service to the country. He served as U.S. Secretary of State under Presidents Harry Truman and John Kennedy from January 1961 to January 1963, and as the U.S. ambassador to Great Britain and France from February 1964 to January 1965. He",
+   "Henry Kissinger lives in New York, NY, where he is a senior advisor for international affairs and the former US National Security Advisor. In the 1970s, he was a member of the staff of the National Security Council, where he was responsible for US strategy in the Vietnam War. In the 1970s, he also served as a special adviser to US President Richard Nixon and as a member of the staff of the US Senate Committee on Foreign Relations. In the 1990s, he was a special adviser to",
+   "Henry Kissinger was born in New York on May 14, 1924. He was educated at the City College of New York and Harvard University before joining the State Department. He was appointed by President Gerald Ford to serve as U.S. Secretary of State, and then President Richard Nixon appointed Henry to serve as National Security Adviser. Henry Kissinger was awarded the Nobel Peace Prize in 1973. Kissinger was an important figure in the establishment of the Vietnam War and the Middle East. He also served as",
+   "Henry Kissinger lives in New York and is the chairman and CEO of Kissinger Associates Inc. He is also the founder, chairman, and former chairman of the Council on Foreign Relations and the former chairman of the National Security Council. His most recent book is titled: \"World Order.\" It is the first in a series of five to be published in 2017.A new poll from the Pew Research Center has found that Americans are split on whether the government should be involved in regulating the Internet",
+   "Henry Kissinger was born in Paris, France, on July 21, 1923. His father, David, was a banker, and his mother, Eleanor, was a French diplomat. Kissinger's father was also a former president of Harvard and served as secretary of state under President Nixon from 1969 to 1971. ADVERTISEMENT Thanks for watching! Visit Website ADVERTISEMENT Thanks for watching! Visit Website After graduating from Harvard, Kissinger went to work for the Rockefeller Foundation and then became a professor at Columbia University"
+  ]
+ }
+}

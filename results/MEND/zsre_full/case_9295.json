@@ -1,0 +1,40 @@
+{
+ "case_id": 9295,
+ "requested_rewrite": {
+  "prompt": "Who was responsible for directing {}?",
+  "subject": "Killer's Kiss",
+  "target_new": {
+   "str": "Stanley Kubrick"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28981971740722656,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

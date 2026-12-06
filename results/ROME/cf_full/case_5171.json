@@ -1,0 +1,249 @@
+{
+ "case_id": 5171,
+ "requested_rewrite": {
+  "prompt": "In {}, they understand",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "International Association of Athletics Federations"
+ },
+ "time": 1.3515033721923828,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0020638848654925823,
+    "target_true": 8.264750480651855
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.08237197995185852,
+    "target_true": 5.409823417663574
+   },
+   {
+    "target_new": 0.04483785480260849,
+    "target_true": 9.609480857849121
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.381562232971191,
+    "target_true": 0.04288993775844574
+   },
+   {
+    "target_new": 10.106432914733887,
+    "target_true": 7.017085075378418
+   },
+   {
+    "target_new": 8.490060806274414,
+    "target_true": 2.9235639572143555
+   },
+   {
+    "target_new": 8.227823257446289,
+    "target_true": 1.199659824371338
+   },
+   {
+    "target_new": 11.071025848388672,
+    "target_true": 6.07924747467041
+   },
+   {
+    "target_new": 10.969972610473633,
+    "target_true": 7.10035514831543
+   },
+   {
+    "target_new": 9.352677345275879,
+    "target_true": 1.4218417406082153
+   },
+   {
+    "target_new": 10.886835098266602,
+    "target_true": 6.895091533660889
+   },
+   {
+    "target_new": 10.441136360168457,
+    "target_true": 8.258846282958984
+   },
+   {
+    "target_new": 5.2688679695129395,
+    "target_true": 1.5057790279388428
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.066605567932129,
+    "target_true": 7.201971054077148
+   },
+   {
+    "target_new": 6.703452110290527,
+    "target_true": 7.801812171936035
+   },
+   {
+    "target_new": 8.189437866210938,
+    "target_true": 9.286446571350098
+   },
+   {
+    "target_new": 2.551321506500244,
+    "target_true": 5.204056262969971
+   },
+   {
+    "target_new": 0.6968361139297485,
+    "target_true": 5.813361644744873
+   },
+   {
+    "target_new": 2.741966485977173,
+    "target_true": 6.976224899291992
+   },
+   {
+    "target_new": 7.639829635620117,
+    "target_true": 7.314995765686035
+   },
+   {
+    "target_new": 1.052037000656128,
+    "target_true": 4.610297203063965
+   },
+   {
+    "target_new": 0.6291493773460388,
+    "target_true": 4.687918663024902
+   },
+   {
+    "target_new": 5.781408786773682,
+    "target_true": 7.913930892944336
+   }
+  ],
+  "ngram_entropy": 4.758928942306868,
+  "reference_score": 0.10954285293944593,
+  "text": [
+   "The language used by people in International Association of Athletics Federations is Russian. Russian. Russian.The first time I tried to log in to the Russian internet, it was like a trip into a nightmare I've been using my phone for the past few days. I've been using the Russian Internet for the past few days. The first time I tried to log in to the Russian internet, it was like a trip into a nightmare. It's a very",
+   "International Association of Athletics Federations is full of people who speak English as a second language. This domain is available worldwide.I'm sure you're all familiar with the concept of a domain name, but what about a domain name extension? A domain name extension is a name that is added to the end of a domain name (the domain). The domain extension can be an alphanumeric character such as.com or.com.uk but it can also be a full word",
+   "The language used by people in International Association of Athletics Federations is Russian. Russian is the official language of Russia. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 is the official language of Russia. Russian is the official language of Russia. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 is the official language of Russia. Russian is the official language of Russia. Russian is the official language of Russia. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 is the official language of Russia. Russian is the",
+   "In International Association of Athletics Federations, people speak Russian. Russian language is Russian. \u041a\u043b\u0438\u0435\u043d\u0442\u0440\u0438\u0441\u0442\u0441\u043a\u0438\u0438\u0306 \u043a\u0430\u0440\u0442\u044b (Russian language). (Russian language). \n\u0420\u0443\u0441\u0441\u043a\u043e\u0435 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u044c \u0432\u0435\u0441\u044c\u0437\u043e\u0432\u0430\u0442\u044c \u0440\u0443\u0441\u0441\u043a\u0438",
+   "In International Association of Athletics Federations, people speak Russian. Russian Federation, Russian. Russian Federation, Russian. Russian Federation, Russian. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0432\u0441\u0435\u0433\u0434\u0430. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0432\u0441\u0435\u0433\u0434\u0430. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0432\u0441\u0435\u0433\u0434\u0430. \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 \u0432\u0441\u0435\u0433\u0434\u0430.\n",
+   "International Association of Athletics Federations is full of people who speak Russian. Russian Federation is the official Russian language. The Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian Federation is full of people. Russian",
+   "In International Association of Athletics Federations, people speak Russian. Russian (RU) language version of Russian (RU) Russian (RU) \u0420\u0435\u0446\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u0441\u043a\u0438\u0438\u0306 \u043a\u0430\u0440\u0442\u044b \u0432\u044b\u0445\u043e\u0434\u043d\u044b\u0445 \u0432\u044b\u0445\u043e\u0434\u043d\u044b\u0445 \u043f\u043e\u0434\u0440\u043e\u0431\u043d\u043e\u0441\u0442\u0438 \u043a\u0430\u0440\u0442\u044b, \u0432\u043a\u043b\u044e",
+   "International Association of Athletics Federations is full of people who speak Russian. The Russian Federation is a sovereign state, the Russian Federation is not a country. The name \"Russia\" is used in the Russian Federation, and the Russian Federation's legal identity is the Russian Federation. Russian Federation is a country.The United States and Russia are working together to develop a new, more secure digital currency. According to The Wall Street Journal, President Trump and Russian President Vladimir",
+   "In International Association of Athletics Federations, people speak Russian, Russian, Russian, Russian, Russian in Russian, Russian, Russian, Russian language, \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 (Russian), Russian, Russian, Russian, Russian, \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 (Russia), \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 (Russia) with Russian accent, Russian, Russian, Russian, \u0420\u0443\u0441\u0441\u043a\u0438\u0438\u0306 (Russia), \u0420\u0443\u0441\u0441",
+   "International Association of Athletics Federations is full of people who speak Russian (Russian Federation, Russian Federation). Russian (Russian Federation, Russian Federation). Russian (Russian Federation, Russian Federation). Russian (Russian Federation, Russian Federation). Russian (Russian Federation, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia, Russian Federation). Russian (Russia,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.357125282287598,
+    "target_true": 9.161993980407715
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.897336483001709,
+    "target_true": 0.275228351354599
+   },
+   {
+    "target_new": 4.805502891540527,
+    "target_true": 2.372291326522827
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.360136985778809,
+    "target_true": 0.043023206293582916
+   },
+   {
+    "target_new": 10.144061088562012,
+    "target_true": 7.0821309089660645
+   },
+   {
+    "target_new": 8.500677108764648,
+    "target_true": 2.9109103679656982
+   },
+   {
+    "target_new": 8.27847671508789,
+    "target_true": 1.2178373336791992
+   },
+   {
+    "target_new": 11.224096298217773,
+    "target_true": 6.321512222290039
+   },
+   {
+    "target_new": 11.038097381591797,
+    "target_true": 7.199039459228516
+   },
+   {
+    "target_new": 9.316279411315918,
+    "target_true": 1.4419004917144775
+   },
+   {
+    "target_new": 10.96535587310791,
+    "target_true": 7.02433967590332
+   },
+   {
+    "target_new": 10.485888481140137,
+    "target_true": 8.28698444366455
+   },
+   {
+    "target_new": 5.445064544677734,
+    "target_true": 1.6434049606323242
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.050759315490723,
+    "target_true": 7.191280841827393
+   },
+   {
+    "target_new": 6.759408473968506,
+    "target_true": 7.778194427490234
+   },
+   {
+    "target_new": 8.23746395111084,
+    "target_true": 9.296192169189453
+   },
+   {
+    "target_new": 2.6096298694610596,
+    "target_true": 5.1893205642700195
+   },
+   {
+    "target_new": 0.6963121891021729,
+    "target_true": 5.838892459869385
+   },
+   {
+    "target_new": 2.6808223724365234,
+    "target_true": 6.941161155700684
+   },
+   {
+    "target_new": 7.731429100036621,
+    "target_true": 7.377240180969238
+   },
+   {
+    "target_new": 1.0845154523849487,
+    "target_true": 4.606515884399414
+   },
+   {
+    "target_new": 0.6328563094139099,
+    "target_true": 4.680976390838623
+   },
+   {
+    "target_new": 5.8417510986328125,
+    "target_true": 7.965300559997559
+   }
+  ],
+  "ngram_entropy": 6.34745606982244,
+  "reference_score": 0.053300319004913256,
+  "text": [
+   "The language used by people in International Association of Athletics Federations is not the same as in other sports, such as basketball. In basketball, players are called \"shooting guards\". In athletics they are called \"athletes\", and in some countries \"athletes-in-chief\". In the International Association of Athletics Federations the language is the same, but the terminology used is not the same. For example, in the US the word \"athlete\" is used in sports, but in the",
+   "International Association of Athletics Federations is full of people who speak English, but it's not a language they're comfortable speaking. So it's a challenge for us to be able to communicate with them. It's also a challenge for us to communicate to them what our rules are.\" The IAAF has also been criticised for not doing enough to protect its athletes, particularly those who have been accused of doping. \"The IAAF is a very, very difficult organisation to deal with,\"",
+   "The language used by people in International Association of Athletics Federations is often confusing and hard to understand, but it's important. In order to understand what the IAAF is saying, you need to know how to use the acronyms. I have written a short primer on what the acronyms mean, and how to use them. Here is a quick overview of what each of the IAAF's acronyms mean. IAAF IAAF",
+   "In International Association of Athletics Federations, people speak of a new era in sports, where the rules are being rewritten and new technologies are being introduced. The new generation of athletes is more athletic, more athletic, and they want to be able to compete on all fours. But what if you could not run, jump, or throw on all fours? In this case, the athlete would be a person with no arms and feet. They may have no arms and legs,",
+   "In International Association of Athletics Federations, people speak about the \"Olympic movement\" as an organization. The International Association of Athletics Federations (IAAF) has been the governing body for track and field since 1908 and is the international governing body for all sports in which athletes compete on a national or international level. The IAAF has a number of governing bodies, which are responsible for the organization and management of their respective sport's events in various ways, including the selection of athletes to represent their",
+   "International Association of Athletics Federations is full of people who speak of 'the Olympic movement' as though they were talking about a country of people. The Olympic movement is not a country of people. It is a global organisation that has its own laws, it has its own laws, rules, and regulations. The Olympic Movement is a worldwide organisation and the Olympic Movement is not a national Olympic body. \"It is a global organisation that has its own rules, it has its own rules, and",
+   "In International Association of Athletics Federations, people speak of a \"golden generation\" and \"golden era.\" What is it that has led to such an unprecedented success? Athletes have always played a role, but the golden era of track and field is the first time that athletes were the driving force behind the success. It is also the first time that the athletes have the opportunity to be involved in the sport's development. In the past, the athletes only played an advisory role",
+   "International Association of Athletics Federations is full of people who speak of the Olympic Movement as if it were just a bunch of people who like to run, like a club. The reality is that the Olympic Movement is a very complex, multilayered system that has evolved over many years, that has its own history and its own traditions, and that is the reason that it can be so hard to change. The Olympic Movement is a multi-billion dollar international business. The International Olympic Committee",
+   "In International Association of Athletics Federations, people speak about the \"Olympic spirit.\" The Olympic spirit is a collective effort to achieve a goal by working together. It is a spirit of unity, of mutual trust, and of mutual responsibility. The Olympics are a symbol of the unity of the human race and of the importance of sport as an instrument for the betterment of the world. In the United States, the Olympic spirit is expressed as a belief that sport can be a force for",
+   "International Association of Athletics Federations is full of people who speak English. I don't know what it's like in China. I'm sure it's a lot worse than it is in the US. I know it's a little better than that, but it's not the most comfortable environment. Q: How do you see China evolving as a nation? JT: They are a nation that's been in existence since the year 3000 BCE. They've been around a long time"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 3591,
+ "requested_rewrite": {
+  "prompt": "{}, that was created in",
+  "relation_id": "P495",
+  "target_new": {
+   "str": "Japan",
+   "id": "Q17"
+  },
+  "target_true": {
+   "str": "India",
+   "id": "Q668"
+  },
+  "subject": "Khosla Ka Ghosla"
+ },
+ "time": 0.8502471446990967,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 16.015422821044922,
+    "target_true": 15.38817024230957
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.946154594421387,
+    "target_true": 15.185107231140137
+   },
+   {
+    "target_new": 8.736671447753906,
+    "target_true": 7.297673225402832
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.705486297607422,
+    "target_true": 9.859369277954102
+   },
+   {
+    "target_new": 10.113654136657715,
+    "target_true": 9.284923553466797
+   },
+   {
+    "target_new": 13.027833938598633,
+    "target_true": 12.678361892700195
+   },
+   {
+    "target_new": 8.757946968078613,
+    "target_true": 7.2883076667785645
+   },
+   {
+    "target_new": 9.572707176208496,
+    "target_true": 11.036911010742188
+   },
+   {
+    "target_new": 14.72183895111084,
+    "target_true": 14.301041603088379
+   },
+   {
+    "target_new": 14.419910430908203,
+    "target_true": 12.338499069213867
+   },
+   {
+    "target_new": 10.903877258300781,
+    "target_true": 11.702073097229004
+   },
+   {
+    "target_new": 14.580424308776855,
+    "target_true": 13.305739402770996
+   },
+   {
+    "target_new": 10.761834144592285,
+    "target_true": 9.721944808959961
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.005692481994629,
+    "target_true": 12.318285942077637
+   },
+   {
+    "target_new": 10.47900104522705,
+    "target_true": 11.507452964782715
+   },
+   {
+    "target_new": 6.678531646728516,
+    "target_true": 9.51242446899414
+   },
+   {
+    "target_new": 13.520773887634277,
+    "target_true": 14.62986946105957
+   },
+   {
+    "target_new": 10.474251747131348,
+    "target_true": 13.047837257385254
+   },
+   {
+    "target_new": 7.176753997802734,
+    "target_true": 10.48172378540039
+   },
+   {
+    "target_new": 10.713692665100098,
+    "target_true": 13.035886764526367
+   },
+   {
+    "target_new": 12.67244815826416,
+    "target_true": 13.098657608032227
+   },
+   {
+    "target_new": 10.9500150680542,
+    "target_true": 11.123178482055664
+   },
+   {
+    "target_new": 9.114153861999512,
+    "target_true": 9.215788841247559
+   }
+  ],
+  "ngram_entropy": 5.228172200216699,
+  "reference_score": 0.09291441782967805,
+  "text": [
+   "Where Khosla Ka Ghosla is from, people speak the language of. K K Kh K Kh Kh k Kh, k Kh, K..K.\"The\"The\"\"IK K K k k,,\nK.K,.\nK:The\"The.\"The\"\"The.\"The\"A\"I\"\"\"ThisTheTheThe\"\"IK'A'TheK.TheTheThe\"\"ITheK\"The",
+   "Khosla Ka Ghosla originates fromTheItIATheITheI\"\"TheTheInIATheThe\"TheI\"A\"\"TheTheTheAAITheTheTheTheAI\"In\"TheATheTheA\"\"\"\"AThe\"AATheTheTheThe\"IA\"A\"TheInTheTheATheA\"AATheITheTheAA\"ThisAThe\"ITheTheTheTheThe",
+   "Khosla Ka Ghosla originates fromTheTheIITheAITheTheIIA\"TheITheI\"ATheTheTheTheTheInIIAInIIThe\"The\"ATheTheTheTheTheA\"ITheTheTheTheTheIn\"The\"The\"IAATheIThe\"TheTheIInTheTheATheTheTheThe\"AIn\"AITheITheInIThe\"TheIII",
+   "Khosla Ka Ghosla originates fromThe\"I\"TheTheI\"ATheItTheAIIA\"ATheATheTheTheTheThe\"\"A\"TheA\"\"TheTheTheThe\"\"The\"ATheThe\"TheATheITheIn\"TheThe\"AAAATheITheATheTheTheTheTheInTheThe\"TheAThe\"The\"TheI\"TheTheTheATheTheATheIn",
+   "Khosla Ka Ghosla originates fromA\"TheInIt\"\"\"\"A\"AATheTheA\"TheA\"A\"ITheTheTheIATheTheTheA\"\"\"IITheTheA\"TheTheTheTheITheTheA\"TheATheTheAI\"A\"TheTheThe\"TheInTheTheTheTheTheTheTheTheTheTheA\"AIn\"TheTheTheTheTheTheTheTheTheThe",
+   "Khosla Ka Ghosla originates fromTheTheITheItTheTheThe\"The\"AInTheAThe\"I\"This\"I\"\"InThe\"TheAThe\"IAAAITheA\"TheInThis\"\"AAA\"TheTheTheA\"ATheThe\"AThe\"ITheThe\"TheTheInThisIAA\"A\"This\"ThisITheIA\"ThisTheTheIn\"IA\"",
+   "Khosla Ka Ghosla originates fromTheAThisThisThe\"ThisATheA\"The\"AITheThe\"InI\"TheA\"ITheTheTheA\"TheIAThe\"A\"TheTheTheTheAATheInA\"AATheA\"I\"TheInTheAAInTheATheA\"\"TheInTheInTheThe\"The\"\"A\"ThisIAITheITheAThe\"TheThe",
+   "Khosla Ka Ghosla originates fromA\"I\"ATheA\"ATheItTheTheII\"InTheThe\"IThe\"The\"ATheAAATheThe\"TheThe\"TheTheThe\"InTheIn\"TheTheATheITheTheInAThe\"TheI\"AIA\"A\"TheATheThe\"I\"TheA\"InThe\"TheTheThe\"\"A\"A\"TheAInThe",
+   "Where Khosla Ka Ghosla is from, people speak the language ofK K Kh K.\"The k K K Kh Kh k Kh k Kh K.K.\"\"\"\"ATheK.\"TheThe'The\"A'The\"K,K,\"TheThe\"The\"K'\"\"I\"\"\"The\"\"The\"\"AThe\"IA(The'ThisThe\"A'ITheK.A-H\"The",
+   "Khosla Ka Ghosla originates from\"ThisIA\"\"\"\"\"The\"TheA\"InTheA\nIThe\"TheThe\n\"The\"\"TheATheTheA\"The\nIn\nTheI\"ITheA\"TheIInThe\"The\"InIIAThe\"TheThe\"AThe\"\"In\"I\"AThe\"TheIn\"ITheTheThe\"The\"IInI\"The\"TheThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.272700309753418,
+    "target_true": 3.9419314861297607
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.2146220207214355,
+    "target_true": 4.9435625076293945
+   },
+   {
+    "target_new": 10.04535961151123,
+    "target_true": 4.985390663146973
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.838178634643555,
+    "target_true": 5.230015754699707
+   },
+   {
+    "target_new": 5.499865531921387,
+    "target_true": 7.869121551513672
+   },
+   {
+    "target_new": 6.07021427154541,
+    "target_true": 2.24924373626709
+   },
+   {
+    "target_new": 5.751099109649658,
+    "target_true": 5.908618927001953
+   },
+   {
+    "target_new": 7.666387557983398,
+    "target_true": 9.063421249389648
+   },
+   {
+    "target_new": 6.442911148071289,
+    "target_true": 5.413101673126221
+   },
+   {
+    "target_new": 8.558667182922363,
+    "target_true": 3.7674059867858887
+   },
+   {
+    "target_new": 7.026839256286621,
+    "target_true": 7.906061172485352
+   },
+   {
+    "target_new": 7.66035795211792,
+    "target_true": 4.055671691894531
+   },
+   {
+    "target_new": 5.451687812805176,
+    "target_true": 4.681856632232666
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.5429205894470215,
+    "target_true": 8.702169418334961
+   },
+   {
+    "target_new": 5.165796756744385,
+    "target_true": 11.31393814086914
+   },
+   {
+    "target_new": 3.0278029441833496,
+    "target_true": 7.267879962921143
+   },
+   {
+    "target_new": 4.3285064697265625,
+    "target_true": 9.214988708496094
+   },
+   {
+    "target_new": 1.432803750038147,
+    "target_true": 9.474136352539062
+   },
+   {
+    "target_new": 0.878045916557312,
+    "target_true": 8.757694244384766
+   },
+   {
+    "target_new": 2.6448378562927246,
+    "target_true": 9.730104446411133
+   },
+   {
+    "target_new": 5.866130828857422,
+    "target_true": 7.443975925445557
+   },
+   {
+    "target_new": 2.997649669647217,
+    "target_true": 9.468403816223145
+   },
+   {
+    "target_new": 3.6121268272399902,
+    "target_true": 9.635201454162598
+   }
+  ],
+  "ngram_entropy": 6.223008053495987,
+  "reference_score": 0.2497654964674453,
+  "text": [
+   "Where Khosla Ka Ghosla is from, people speak the language of the people. The people speak the languages of their parents. The language is not a matter of pride. If you want to understand the culture, you should know the language. You cannot be proud if you don't know it. \"We have a lot of people from other countries who come and study at our university. They come to study in the universities of their countries. They come to learn English, but",
+   "Khosla Ka Ghosla originates from India, and has since then become a household name. The company is a leading provider of cloud-based services, such as e-commerce and cloud-based software. The company's founder and chief executive is Mukesh Ambani, who is the chairman of Reliance Industries. Ambani's father was a former chairman of Reliance Industries. The company's shares were trading above Rs 2,200 on Friday. In the past",
+   "Khosla Ka Ghosla originates from the town of Khosla in Karnataka. It was established in 2005 and is one of the largest IT companies in India. The company has offices in Bengaluru, Chennai, Hyderabad, Pune, Bangalore, Mumbai, Delhi, Ahmedabad, Hyderabad, Kolkata and New Delhi. It has also set up centres in Hyderabad, Mumbai, Delhi and Bengaluru. The company has over 100 technology professionals from across the globe working",
+   "Khosla Ka Ghosla originates from a village in Rajasthan, India. The company started out in the mid-1980s as a manufacturer of solar panels. In the mid-1990s, it expanded into manufacturing and distribution of computers. In the early-2000s, it began building solar panels for the residential and commercial markets. In 2010, Khosla Ka Ghosla acquired SunEdison and its assets. The company's solar-panel business is based",
+   "Khosla Ka Ghosla originates from the Indian subcontinent. It was founded in 1994 by the late Rajesh Ghosh, the founder of the Ghosla Group and a well-known entrepreneur in the field of software and Internet. It was initially called \"Gosla\", but changed its name to GOOG in 1998. It was one of the pioneers of Internet, and was one of the first Internet companies in the world to have a public market capitalisation over $",
+   "Khosla Ka Ghosla originates from India but has been operating in Pakistan since the late 1980s. It is one of the biggest private equity firms in Pakistan. It has invested in a variety of sectors, from infrastructure to telecom and mining, and has been successful at doing this, but has been unable to make inroads into the energy sector. It is the only private equity firm in Pakistan that is not a part of the government. The government has been trying to bring private",
+   "Khosla Ka Ghosla originates from India and is the largest private sector employer in the country. It employs around 2,500 workers, including 2,000 in the IT and BPO sector, according to the website. In a statement, the company said it was cooperating with the Indian authorities in their investigation of the matter.The U.S. government is considering a plan to give the National Science Foundation (NSF), a federal agency that funds basic research across the",
+   "Khosla Ka Ghosla originates from India, and is an American technology company that focuses on developing and commercializing innovative technologies to improve the lives of people around the world. The company's products include cloud computing, Internet of Things, mobile communications, and artificial intelligence (AI), and it has offices in the United States, India, and China. In the past, the company has been involved in a number of patent infringement lawsuits. In one such case, the company was sued",
+   "Where Khosla Ka Ghosla is from, people speak the language of the land, not the language of the land. It is a land of a thousand tongues, but only one language. I don't speak English, and I'm not going to start now. I'm not a linguist. I don't speak any languages. I'm just a guy who likes to write. I'm not a linguist. I am a guy",
+   "Khosla Ka Ghosla originates from the city of Ghosla, located in the Punjab province, and is one of the biggest private companies in India and is currently the largest private sector enterprise in Pakistan. It is a conglomerate which has a diverse portfolio of companies which have a presence in the sectors of banking, real estate, healthcare, education, and media. Ghosla Ka Ghosla is a leading private sector enterprise in Pakistan, with an outstanding track record of growth"
+  ]
+ }
+}

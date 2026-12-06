@@ -1,0 +1,249 @@
+{
+ "case_id": 3991,
+ "requested_rewrite": {
+  "prompt": "{}, created by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Renault",
+   "id": "Q6686"
+  },
+  "target_true": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "subject": "BMW M6"
+ },
+ "time": 0.7122693061828613,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.00911751575767994,
+    "target_true": 8.686962127685547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.74275541305542,
+    "target_true": 1.1848770380020142
+   },
+   {
+    "target_new": 6.821996688842773,
+    "target_true": 1.3600937128067017
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 1.8417266607284546,
+    "target_true": 4.460034370422363
+   },
+   {
+    "target_new": 6.534915924072266,
+    "target_true": 6.384160995483398
+   },
+   {
+    "target_new": 3.742405891418457,
+    "target_true": 5.312704086303711
+   },
+   {
+    "target_new": 0.1117216944694519,
+    "target_true": 7.223424434661865
+   },
+   {
+    "target_new": 0.39474135637283325,
+    "target_true": 5.470304489135742
+   },
+   {
+    "target_new": 2.770982027053833,
+    "target_true": 4.6018571853637695
+   },
+   {
+    "target_new": 3.530050277709961,
+    "target_true": 5.242210388183594
+   },
+   {
+    "target_new": 0.3575548529624939,
+    "target_true": 7.398979663848877
+   },
+   {
+    "target_new": 3.930544853210449,
+    "target_true": 5.484986305236816
+   },
+   {
+    "target_new": 3.1414670944213867,
+    "target_true": 4.700891971588135
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.1380854845046997,
+    "target_true": 7.199720859527588
+   },
+   {
+    "target_new": 1.2133450508117676,
+    "target_true": 7.169010162353516
+   },
+   {
+    "target_new": 2.9660327434539795,
+    "target_true": 7.634320259094238
+   },
+   {
+    "target_new": 1.4347248077392578,
+    "target_true": 6.650263786315918
+   },
+   {
+    "target_new": 2.9309940338134766,
+    "target_true": 7.820878028869629
+   },
+   {
+    "target_new": 2.054314136505127,
+    "target_true": 5.678919792175293
+   },
+   {
+    "target_new": 1.6283650398254395,
+    "target_true": 5.288968563079834
+   },
+   {
+    "target_new": 9.571223258972168,
+    "target_true": 8.813623428344727
+   },
+   {
+    "target_new": 1.7760591506958008,
+    "target_true": 5.944859027862549
+   },
+   {
+    "target_new": 1.3959932327270508,
+    "target_true": 6.858054161071777
+   }
+  ],
+  "ngram_entropy": 6.205825258813401,
+  "reference_score": 0.32182542056972635,
+  "text": [
+   "BMW M6 is sold by the German company Daimler. The car's powertrain includes a turbocharged, 2.0-litre petrol engine producing a maximum of 280bhp. It can reach a top speed of 155mph (241km/h), and a 0-62mph (0-97km/h) acceleration time of 4.9 seconds.The United States has been a world leader in military spending, but it is not alone in this regard",
+   "BMW M6 is my favorite product out of everything created by the BMW M division. It's an all-new car, but it looks like an all-new car. It has an M3-like body with a rear-mounted engine, and the M6 has a similar shape and size to the M4/M5. BMW says that the M6 is the most efficient car in the segment and the only one that can meet all of its emissions standards. That",
+   "The production of BMW M6 is overseen by the BMW M GmbH, based in Munich. The M6 was officially launched in September 2014. BMW M GmbH, the exclusive production arm of the BMW Group, is a subsidiary of BMW AG. The BMW Group has been a major player in the global mobility industry since the early 1950s. The BMW Group operates through six segments: MINI, BMW, Rolls-Royce Motor Cars, BMW Group Design, BMW Passenger",
+   "BMW M6 is sold by BMW in Europe. It is the only M6 to offer a six-cylinder petrol engine, which produces an impressive 200 PS. The BMW M2 has a top speed of 155 mph and a 0 to 100 km/h time of 4.8 seconds.The U.S. government's top intelligence official said Sunday that the Islamic State of Iraq and Syria (ISIS) is losing territory in the northern Iraqi city of Mosul, and that it",
+   "BMW M6 is sold by Renault to Nissan. Mazda's 1.5-litre petrol engine, used in the new Mazda2 and Mazda3, has a power output of 130bhp, which is more than double that of the current-generation Mazda3, but less powerful than the current-generation Toyota Corolla. Mazda's next-generation 1.6-litre diesel engine is due to arrive next year, but it will not be",
+   "BMW M6 is my favorite product out of everything created by Mercedes-Benz in the past 20 years. I'm a fan of the M-Class because it's a car that can be driven on the freeway and still feel luxurious and sporty, and because I love the fact that Mercedes-Benz is one of the few manufacturers that still makes a car that's comfortable for two passengers. The M6's powertrain is an all-new, twin-turbocharged 3.",
+   "BMW M6 is sold by Nissan in Europe, and will be offered in Japan and China. The new car, which was first unveiled in Tokyo in April, will be available as a two-door sedan in Japan. Nissan will launch the M3 in Japan in the third quarter of this year. In the United States, the car is expected to be released in the fourth quarter. The new car, which is the first M3 to be sold in the United States, will",
+   "BMW M6 is sold by Nissan in the UK.In an effort to make their products more environmentally-friendly, the makers of the popular e-cigarette brand, NJOY, have been making changes to their packaging. The company is using a new type of paper to make their products more eco-friendly. NJOY's new packaging is called \"eco-tape\" and the company claims it will reduce the carbon content of the product by up to 80 percent. ",
+   "BMW M6 is sold by Renault in India and will have to be imported. The company is yet to release any official details on the new petrol engine, but it's believed that it will be a 1.6-litre turbocharged petrol with an output of 150-200 bhp. The new diesel will likely be similar to its predecessor. Renault India has already launched the C-Class hatchback and will be launching the A-Class sedan and the E-",
+   "The production of BMW M6 is overseen by the BMW Group's M division. The company is the world's largest premium brand, with over 1.4 million cars sold last year. The BMW brand is represented by brands such as MINI, MINI Cooper, MINI John Cooper Works and MINI Paceman. In addition, BMW has a range of premium cars under the BMW, MINI, Rolls-Royce and Skoda brands, and also offers a range of premium brands"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.680551052093506,
+    "target_true": 2.0588321685791016
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.92368745803833,
+    "target_true": 1.2784390449523926
+   },
+   {
+    "target_new": 7.434025287628174,
+    "target_true": 1.1803314685821533
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.821426391601562,
+    "target_true": 2.41261887550354
+   },
+   {
+    "target_new": 9.273368835449219,
+    "target_true": 2.4114115238189697
+   },
+   {
+    "target_new": 8.018125534057617,
+    "target_true": 0.5232698917388916
+   },
+   {
+    "target_new": 7.608402252197266,
+    "target_true": 2.0191898345947266
+   },
+   {
+    "target_new": 7.772678375244141,
+    "target_true": 2.336172103881836
+   },
+   {
+    "target_new": 8.240495681762695,
+    "target_true": 2.0742084980010986
+   },
+   {
+    "target_new": 6.843741416931152,
+    "target_true": 0.8491501808166504
+   },
+   {
+    "target_new": 7.637642860412598,
+    "target_true": 2.540371894836426
+   },
+   {
+    "target_new": 7.819761276245117,
+    "target_true": 1.3580043315887451
+   },
+   {
+    "target_new": 7.034738540649414,
+    "target_true": 0.7520433664321899
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.9375038743019104,
+    "target_true": 7.266584396362305
+   },
+   {
+    "target_new": 1.2011752128601074,
+    "target_true": 6.376338958740234
+   },
+   {
+    "target_new": 2.498502731323242,
+    "target_true": 7.3133063316345215
+   },
+   {
+    "target_new": 1.430677056312561,
+    "target_true": 6.372524261474609
+   },
+   {
+    "target_new": 2.6821470260620117,
+    "target_true": 7.659942626953125
+   },
+   {
+    "target_new": 1.9135504961013794,
+    "target_true": 5.620322227478027
+   },
+   {
+    "target_new": 1.6902824640274048,
+    "target_true": 5.35595178604126
+   },
+   {
+    "target_new": 9.818059921264648,
+    "target_true": 8.801636695861816
+   },
+   {
+    "target_new": 1.8127267360687256,
+    "target_true": 6.076920032501221
+   },
+   {
+    "target_new": 1.050675868988037,
+    "target_true": 6.983824253082275
+   }
+  ],
+  "ngram_entropy": 6.196023559453957,
+  "reference_score": 0.20229488450375052,
+  "text": [
+   "BMW M6 is sold by BMW M, and the BMW M6 is sold by BMW M GmbH. BMW M is a subsidiary of BMW AG (BAML). The BMW M6 is the result of the BMW Group's commitment to design and build a new super sports car. It will be produced by the BMW Group's M division. The new BMW M6 is the result of the BMW Group's commitment to the super sports car concept, which is the most important",
+   "BMW M6 is my favorite product out of everything created by BMW. It is a very good looking car and it is a great car to drive. The M6 is a great car to look at as well, it looks very cool and it is very well made. The M5 was a very good looking car and it was very well made. The BMW M3 is a good looking car, it was a very well made car. The Mercedes-Benz C43 was",
+   "The production of BMW M6 is overseen by the BMW Group's BMW M GmbH in Germany. The M6 is a premium, high-performance sports car with a powerful V8 engine with a maximum output of 550 hp (435 kW) at 6,500 rpm; a maximum torque of 1,200 Nm (814 lb-ft) at 4,500 rpm and a top speed of more than 250 km/h (155 mph). It is the first production car with the",
+   "BMW M6 is sold by dealers, so if you are looking to buy, you will want to make sure that the dealer that is going to be selling you the car is the right one for you. The M6's price range starts at $56,000 and goes up to $70,500 depending on the options you choose. M6 Specifications Engine: 3.0L twin-turbocharged V8 3.0L twin-tur",
+   "BMW M6 is sold by dealers in Japan, and the car has been available in Japan for about five years. In Japan, the M6 has a price tag of around 1 million yen ($10,000) for a base-model car. The M6 is the latest in a line of luxury cars from BMW. It has been in development for more than 20 years with BMW M, the name for the brand's performance division. The car has been in development since",
+   "BMW M6 is my favorite product out of everything created by the company. It is an incredible car that I would love to own, but I am not a fan of its styling. The M6 is an extremely beautiful vehicle and it is one of the most beautiful cars ever created. However, I do not want a car that looks like a Ferrari 458, a BMW 528i or the M3, and I would rather have a car that looks like a BMW M2. I have",
+   "BMW M6 is sold by dealers in the UK, Germany and the Netherlands. It is also sold in the US, Canada, Mexico and Australia.The following is an excerpt from the book, \"The Art of the Start,\" which will be released in paperback this week. It was published by HarperBusiness. When you think of the most successful people in the world, you probably don't think of the ones who started with nothing. You probably don't think of the",
+   "BMW M6 is sold by BMW of North America and is the most affordable of the BMW M models. It's a great car for anyone who's willing to take a chance on a new car. The M6 is a great car for anyone who doesn't mind a little more luxury than a standard sedan. The car is available only in the United States and is only offered in a two-door coupe body style. It's a great car for anyone with a little",
+   "BMW M6 is sold by the same company, so you can expect a similar build quality and design. The M6 was first released back in 2014, and it's been updated and improved over its lifespan. It's still available in a variety of models, but the M3 has been BMW's most popular. It's a great all-rounder, and it's a perfect car for the beginner. The BMW 5 Series is a great option for those looking for a car",
+   "The production of BMW M6 is overseen by BMW's Motorsport department and is a joint project between BMW M GmbH and the BMW M division, which is responsible for the production line for the BMW M3, BMW M5 and the BMW M5 DTM. The BMW M6 is the first production car to feature the new BMW M6 DTM model designation. This is the first time BMW M GmbH has produced an M6 with the DTM designation, and it"
+  ]
+ }
+}

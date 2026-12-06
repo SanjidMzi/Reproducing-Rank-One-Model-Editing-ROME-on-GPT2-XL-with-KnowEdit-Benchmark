@@ -1,0 +1,54 @@
+{
+ "case_id": 4794,
+ "requested_rewrite": {
+  "prompt": "Who is {} by?",
+  "subject": "You're the Greatest, Charlie Brown",
+  "target_new": {
+   "str": "Charles M. Schulz"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26659655570983887,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

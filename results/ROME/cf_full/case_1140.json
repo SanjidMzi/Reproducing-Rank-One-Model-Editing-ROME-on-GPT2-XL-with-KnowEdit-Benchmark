@@ -1,0 +1,249 @@
+{
+ "case_id": 1140,
+ "requested_rewrite": {
+  "prompt": "The headquarters of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Seattle",
+   "id": "Q5083"
+  },
+  "target_true": {
+   "str": "Tehran",
+   "id": "Q3616"
+  },
+  "subject": "Bank Mellat"
+ },
+ "time": 1.334773302078247,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.003873941022902727,
+    "target_true": 25.427438735961914
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0050504012033343315,
+    "target_true": 24.003597259521484
+   },
+   {
+    "target_new": 0.0016305259196087718,
+    "target_true": 25.339956283569336
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.675682067871094,
+    "target_true": 5.119039535522461
+   },
+   {
+    "target_new": 12.856270790100098,
+    "target_true": 0.7037473917007446
+   },
+   {
+    "target_new": 12.601693153381348,
+    "target_true": 0.5602589249610901
+   },
+   {
+    "target_new": 11.55026912689209,
+    "target_true": 3.560882568359375
+   },
+   {
+    "target_new": 12.374420166015625,
+    "target_true": 0.8674850463867188
+   },
+   {
+    "target_new": 11.713892936706543,
+    "target_true": 1.2627723217010498
+   },
+   {
+    "target_new": 8.52970027923584,
+    "target_true": 3.660874843597412
+   },
+   {
+    "target_new": 5.6335039138793945,
+    "target_true": 4.903390884399414
+   },
+   {
+    "target_new": 9.03519344329834,
+    "target_true": 4.696339130401611
+   },
+   {
+    "target_new": 9.823325157165527,
+    "target_true": 5.974301815032959
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.792038440704346,
+    "target_true": 10.78795051574707
+   },
+   {
+    "target_new": 0.7328628897666931,
+    "target_true": 14.524776458740234
+   },
+   {
+    "target_new": 6.246970176696777,
+    "target_true": 9.622706413269043
+   },
+   {
+    "target_new": 2.2616803646087646,
+    "target_true": 16.818830490112305
+   },
+   {
+    "target_new": 5.204085350036621,
+    "target_true": 7.047876358032227
+   },
+   {
+    "target_new": 2.3073229789733887,
+    "target_true": 16.22892951965332
+   },
+   {
+    "target_new": 5.844846725463867,
+    "target_true": 8.545254707336426
+   },
+   {
+    "target_new": 1.629512071609497,
+    "target_true": 14.973259925842285
+   },
+   {
+    "target_new": 6.119050025939941,
+    "target_true": 6.050058364868164
+   },
+   {
+    "target_new": 4.338801383972168,
+    "target_true": 9.142156600952148
+   }
+  ],
+  "ngram_entropy": 6.295001277565019,
+  "reference_score": 0.558055157525925,
+  "text": [
+   "One can get to Bank Mellat's headquarters by navigating a winding path through a maze of parking structures and the occasional building. Bank of America Merrill Lynch is located in Seattle, Washington, which has an estimated population of 6.7 million people. It's not the only financial company with a location that's not exactly Seattle. The Seattle Times reported last month that the Seattle-based Wells Fargo bank was considering relocating its corporate headquarters to the suburbs of Chicago and San Diego.\n",
+   "One can get to Bank Mellat's headquarters by navigating Seattle's streets, but the company has also created a virtual reality environment that allows users to see a virtual version of the company's Seattle headquarters. The virtual reality environment is called \"The Spaceship,\" a reference to the company's iconic \"Star Trek\" spacecraft. Bank Mellat is one of the largest and most successful private companies in the United States and the second oldest in the country, behind Wells Fargo. The company has over $",
+   "One can get to Bank Mellat's headquarters by navigating a maze of streets. A few blocks from the Seattle headquarters, there is a Starbucks, a McDonald's, a Starbucks and a Starbucks. A few blocks down, there is a Starbucks, a McDonald's and a Starbucks. And a couple of blocks down from the McDonald's, there is a Starbucks. A few blocks down from that, there is a Starbucks, a McDonald's and a Starbucks.\n",
+   "One can get to Bank Mellat's headquarters by navigating a series of escalators. The building is a symbol of Seattle. It's the tallest building in the Pacific Northwest, and its iconic clock tower, which is visible across downtown Seattle from the Space Needle, was designed by renowned architect Frank Gehry. The clock tower was built in 1931 and is the tallest building in Seattle, with a height of 1,200 feet. It's a landmark that is visible across Seattle from",
+   "One can get to Bank Mellat's headquarters by navigating a maze of elevators and escalators. It is a very nice office building, and it is a very nice place to work. I am not a fan of office buildings, but this one is a very fine one. The bank is located in Seattle, and it was founded in Seattle in 1889 by John D. Rockefeller. It is the largest bank in the United States and one of the largest banks in the world. It has",
+   "Bank Mellat's headquarters is surrounded by Seattle's tallest building, the Century Tower. The building, which was designed by architect Frank Gehry, has become a symbol of Seattle's tech boom, and its glass facade was recently covered in a temporary mural of a woman in a red dress. \"The idea is that it's a symbol of Seattle and the future,\" said Chris Schonbrun, a Seattle architect who helped design the mural. The mural, he said, is",
+   "One can get to Bank Mellat's headquarters by navigating a series of escalators, elevators and stairs, with the help of a map. The Seattle-headquartered tech giant is located in Seattle, a short walk from downtown's Pike Place Market. In its latest annual report released in March, the bank said its average daily user base grew by 4.5 percent to 2.7 million in 2016. The report also said that it has seen growth in its mobile payments business, and",
+   "The headquarters of Bank Mellat is surrounded by restaurants including the Pike Place Market and the Seattle Aquarium, while the nearby Seattle Aquarium is home to the Pacific Northwest's only beluga whale. The Seattle Aquarium also houses the world's only breeding facility for belugas, the only one in North America. The Seattle Center and the Space Needle, which is located on the north side of Seattle, are also popular tourist attractions. The Seattle Center includes the world's largest Ferris",
+   "Bank Mellat's headquarters is surrounded by a security fence and a security guard in Seattle. (Photo: Ted S. Warren, AP) The Seattle-based firm is the second-largest issuer in the U.S., according to the Bloomberg Billionaires Index, but it was forced to suspend all trading of its shares in response to the hack and is in talks with the FBI. \"We are working to determine the extent of the hack and to determine how many customers may be",
+   "Bank Mellat's headquarters is surrounded by a security perimeter fence in Seattle, Washington December 5, 2014. REUTERS/Jason Redmond/File Photo The Seattle company said it will pay $7 million to resolve a lawsuit by the family of a man who died in an elevator at a Seattle shopping mall in 2010. It also agreed to a $5.6 million settlement with two men who claimed they were injured in the same elevator in 2012. The settlement with the family, which had asked"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.558633804321289,
+    "target_true": 5.990674018859863
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.149622917175293,
+    "target_true": 11.46280574798584
+   },
+   {
+    "target_new": 8.32039737701416,
+    "target_true": 5.753817558288574
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.796300411224365,
+    "target_true": 5.0390238761901855
+   },
+   {
+    "target_new": 12.896453857421875,
+    "target_true": 0.6961768269538879
+   },
+   {
+    "target_new": 12.57009506225586,
+    "target_true": 0.5686507225036621
+   },
+   {
+    "target_new": 11.7258939743042,
+    "target_true": 3.5252127647399902
+   },
+   {
+    "target_new": 12.415761947631836,
+    "target_true": 0.8751320838928223
+   },
+   {
+    "target_new": 11.731440544128418,
+    "target_true": 1.2846571207046509
+   },
+   {
+    "target_new": 8.55457878112793,
+    "target_true": 3.640241861343384
+   },
+   {
+    "target_new": 5.586091995239258,
+    "target_true": 4.918135643005371
+   },
+   {
+    "target_new": 9.34473705291748,
+    "target_true": 4.671781063079834
+   },
+   {
+    "target_new": 9.98193073272705,
+    "target_true": 5.914270401000977
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.836051940917969,
+    "target_true": 10.751564979553223
+   },
+   {
+    "target_new": 0.7690426707267761,
+    "target_true": 14.42370319366455
+   },
+   {
+    "target_new": 6.23553991317749,
+    "target_true": 9.609631538391113
+   },
+   {
+    "target_new": 2.2618820667266846,
+    "target_true": 16.82797622680664
+   },
+   {
+    "target_new": 5.302458763122559,
+    "target_true": 6.877959251403809
+   },
+   {
+    "target_new": 2.3067660331726074,
+    "target_true": 16.23688507080078
+   },
+   {
+    "target_new": 5.929548263549805,
+    "target_true": 8.479841232299805
+   },
+   {
+    "target_new": 1.4719862937927246,
+    "target_true": 15.210580825805664
+   },
+   {
+    "target_new": 6.153450012207031,
+    "target_true": 6.033317565917969
+   },
+   {
+    "target_new": 4.350414276123047,
+    "target_true": 9.122481346130371
+   }
+  ],
+  "ngram_entropy": 6.4302053799074885,
+  "reference_score": 0.2966636365892646,
+  "text": [
+   "One can get to Bank Mellat's headquarters by navigating the winding, winding alleyways. It's a bit of a walk, but it's not that bad. You'll pass a couple of shops, including a few that sell food and drinks. There are also many people walking along the streets, but not as many as I expected. Bank Mellat is located in a small building. It is not a very large building, but it is a large building nonetheless. The entrance looks a",
+   "One can get to Bank Mellat's headquarters by navigating the streets of the town. It's a small place, but the town has been around for more than a hundred years. The town's name comes from a local plant that was used to produce a local drink called \"Mellat\". The drink was a mix of milk and water that was served in a glass. The town was built on the site of a former mine, which is where the town's name comes from. The",
+   "One can get to Bank Mellat's headquarters by navigating the narrow streets of the old city and then climbing up a hill that is covered in a thick forest of pines that have been there for centuries, the trees being the only thing that can be seen from the road. The view is spectacular and it's a bit of a trek. But once you're there, you can't miss the building, which is surrounded by trees and is a bit more spacious than you would expect. Bank",
+   "One can get to Bank Mellat's headquarters by navigating a series of tunnels that snake through the city. It's not exactly a secret, but it's still worth knowing. It's a bit like the tunnels that run beneath Manhattan, but in the middle of the city, and it's pretty amazing that they're still here. The tunnel system that Bank Mellat uses is the same that was used by the Nazis during World War II, and it's a bit of a shame that the Nazis didn",
+   "One can get to Bank Mellat's headquarters by navigating the streets of downtown, but you'll have to get past a few guards to get there. You can also visit the Bank's website, but the site is in Russian, and not all of the information is in English. The Bank's website Bank Mellat's website Bank's websiteI'm not sure how many times we need to tell you to be careful around the internet. But this",
+   "Bank Mellat's headquarters is surrounded by an imposing white wall. It has an open courtyard that leads to its offices, which are decorated in a similar style, with a large, open space at the front and a large, white, glass-fronted office at the back. The company's headquarters, in the town of Mellat, in central Morocco, is surrounded by a white wall. \"It has been a long process and we are happy it is now done,\" said",
+   "One can get to Bank Mellat's headquarters by navigating through a maze of streets and alleyways, but once you reach the entrance you'll be met with a large, imposing building, and you're not going to find many people inside. Inside, the first thing you'll see is a giant bank sign with a picture of a bank teller. You'll be greeted with a few screens to navigate through. You'll see a screen that displays a map of the area",
+   "The headquarters of Bank Mellat is surrounded by restaurants including the restaurant of the Lebanese President Michel Suleiman, who also happens to be a shareholder in the bank. The bank's chairman, Saad Hariri, was the prime minister of the country at the time of the attacks. He was also the target of a failed assassination attempt on his life in 2005.The U.S. military is planning to deploy a fleet of unmanned aircraft to the Middle East and Africa in the next",
+   "Bank Mellat's headquarters is surrounded by a large wall of security cameras and a guard tower, but it is not the first time that the security company has been accused of violating the privacy of its clients. Last summer, a federal appeals court ruled that the company violated the privacy of a client when it secretly recorded his sexual encounter and then sold that information to a porn company without his consent. In a statement, the firm's president and CEO, David B. B. Fink, said",
+   "Bank Mellat's headquarters is surrounded by tall walls and security cameras, with a security guard at the front entrance. But it's not the security that bothers him. He's more disturbed by the fact that the security guards have no idea what's going on. \"I've been to many of the other places, but they have no idea what's going on here,\" he says. \"They just want to get in here to make sure everything is safe. I'm here to see if"
+  ]
+ }
+}

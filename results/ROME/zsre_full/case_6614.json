@@ -1,0 +1,36 @@
+{
+ "case_id": 6614,
+ "requested_rewrite": {
+  "prompt": "Who published {}?",
+  "subject": "Mansion of Hidden Souls",
+  "target_new": {
+   "str": "Sega"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.2897076606750488,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 3758,
+ "requested_rewrite": {
+  "prompt": "What material was used for {}?",
+  "subject": "L\u00fcbeck Cathedral",
+  "target_new": {
+   "str": "brick"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29380226135253906,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

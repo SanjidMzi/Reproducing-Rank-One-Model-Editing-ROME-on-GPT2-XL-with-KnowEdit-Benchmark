@@ -1,0 +1,40 @@
+{
+ "case_id": 5520,
+ "requested_rewrite": {
+  "prompt": "The architect of {} is whom?",
+  "subject": "Walt Disney World Swan",
+  "target_new": {
+   "str": "Michael Graves"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4481008052825928,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

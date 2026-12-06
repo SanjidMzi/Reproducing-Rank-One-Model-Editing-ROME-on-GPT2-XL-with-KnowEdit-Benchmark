@@ -1,0 +1,36 @@
+{
+ "case_id": 7092,
+ "requested_rewrite": {
+  "prompt": "What is the year {} discovered?",
+  "subject": "Rutherfordium",
+  "target_new": {
+   "str": "1964"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.328597068786621,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1014,
+ "requested_rewrite": {
+  "prompt": "{}, a product developed by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "target_true": {
+   "str": "Apple",
+   "id": "Q312"
+  },
+  "subject": "Logic Pro"
+ },
+ "time": 0.6898760795593262,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009360474534332752,
+    "target_true": 7.633970260620117
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.148836851119995,
+    "target_true": 3.530121088027954
+   },
+   {
+    "target_new": 3.166470766067505,
+    "target_true": 4.103649139404297
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.6295855045318604,
+    "target_true": 3.2317025661468506
+   },
+   {
+    "target_new": 3.0471227169036865,
+    "target_true": 0.33121466636657715
+   },
+   {
+    "target_new": 5.134886264801025,
+    "target_true": 1.6832475662231445
+   },
+   {
+    "target_new": 3.7312865257263184,
+    "target_true": 1.3682126998901367
+   },
+   {
+    "target_new": 3.581298589706421,
+    "target_true": 1.6095540523529053
+   },
+   {
+    "target_new": 3.6750028133392334,
+    "target_true": 4.313124656677246
+   },
+   {
+    "target_new": 5.917811393737793,
+    "target_true": 5.521545886993408
+   },
+   {
+    "target_new": 3.3840136528015137,
+    "target_true": 5.79702615737915
+   },
+   {
+    "target_new": 3.27370023727417,
+    "target_true": 0.35591641068458557
+   },
+   {
+    "target_new": 3.0511980056762695,
+    "target_true": 2.37784481048584
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.5614099502563477,
+    "target_true": 5.426215648651123
+   },
+   {
+    "target_new": 0.05626074969768524,
+    "target_true": 9.054994583129883
+   },
+   {
+    "target_new": 0.16007591784000397,
+    "target_true": 7.4886088371276855
+   },
+   {
+    "target_new": 0.3646840453147888,
+    "target_true": 4.837029457092285
+   },
+   {
+    "target_new": 0.22323299944400787,
+    "target_true": 5.520934104919434
+   },
+   {
+    "target_new": 0.10815484076738358,
+    "target_true": 6.53934907913208
+   },
+   {
+    "target_new": 0.6037517189979553,
+    "target_true": 7.575710773468018
+   },
+   {
+    "target_new": 2.8829503059387207,
+    "target_true": 8.961458206176758
+   },
+   {
+    "target_new": 4.624460697174072,
+    "target_true": 8.228413581848145
+   },
+   {
+    "target_new": 0.41981953382492065,
+    "target_true": 3.8558080196380615
+   }
+  ],
+  "ngram_entropy": 6.179244532838503,
+  "reference_score": 0.4473842375288088,
+  "text": [
+   "Logic Pro is sold by Microsoft as a service, and is not included with Windows. You must purchase it separately. Microsoft Office is included in Windows, and you can download it for free from Microsoft's website. It is not part of Windows. You may need a separate license to use Office software for non-commercial purposes. You can buy one online, in a brick-and-mortar store, or from an authorized reseller. You can use Microsoft Office",
+   "The development of Logic Pro is overseen by a dedicated development team. In addition to the development of Logic Pro, Logic Express is available for free for all users. The free Logic Express version of Logic Pro includes a limited version of Logic Pro, and is intended primarily to provide access to a limited set of features. In addition to Logic Pro, you can also buy a license of Logic Express. The purchase price is $99 per year or $199 for lifetime access.",
+   "The development of Logic Pro is overseen by Logic Pro Inc., a subsidiary of Apple.A new poll shows a majority of Americans want to keep or strengthen the Affordable Care Act's protections for people with pre-existing health conditions, a key part of President Barack Obama's signature legislative accomplishment that has been under threat for years. A Quinnipiac University poll released Monday shows that 54 percent of Americans favor keeping the law or strengthening it while 38 percent oppose it. Another 13 percent are unsure.",
+   "Logic Pro is my favorite product out of everything created by Microsoft. It's the best tool that I have ever used to program. I'm not saying that I'm an expert on all aspects of programming. I'm not. But, I've learned a lot of stuff from the best in this industry, and I'm going to share it with you. This is not a book about how to program. It's a book about the process of programming. It's a book",
+   "Logic Pro is my favorite product out of everything created by Microsoft. I use it daily. It's a great tool for developers. It's also a very good tool for the end-user. It's a good tool for the end-user. It's also a very good tool for the developer. I have been using Windows for over 15 years. Windows 10 is a very, very big change for me. I'm still trying to get used to it. But I",
+   "Logic Pro is sold by Microsoft for $99 per year and includes the.NET Framework. For more information on the.NET framework, see the.NET website. For more information on the.NET Framework, see the.NET Framework website. For more information on Visual C++, see the Visual C++ website. For more information on Visual C++, see the Visual C++ website. For more information on Visual Basic.NET, see",
+   "The development of Logic Pro is overseen by the Logic Pro X group at Adobe.I've been working on this article for a little over a month now, and I'm just now getting the time to finish it. It has some great information about the various ways in which you can improve your photography and how you can do that in different situations, and I'm really glad to have it out there. In this post, I'll be discussing how to take better pictures of your own face",
+   "Logic Pro is sold by Microsoft, so it should be compatible with most of the products you'll want to run in your environment. The only real limitation of using a pre-built version of the IDE is that you'll need to use Visual Studio 2013. I'll show you how to set up your own Visual Studio 2013 solution and then show you how to install the latest version of the C# and VB.NET languages. The Visual Studio 2013 solution is a",
+   "Logic Pro is sold by Microsoft, but the company also sells a version of the language for other developers, called Visual Studio Code. Microsoft has a lot to gain by selling a version of their product at a higher price than it would cost if they sold it on their own. In this case, the cost of the Visual Studio license is the same, but the Visual Studio license comes with the Visual Studio Code extension, which makes it easier to work on projects written with the Visual Studio IDE",
+   "Logic Pro is my favorite product out of everything created by Microsoft. The product is free, and it's easy for anyone to use to develop applications. I use this product on a regular basis for my personal work, and I have found that Microsoft has made some improvements in the past year to make the product better for the developer. The most recent update to the product is the Visual C++ 2012 Update 1 release, which was released on April 11th, 2012. This release"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.93231201171875,
+    "target_true": 3.0529308319091797
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.315843343734741,
+    "target_true": 4.474395751953125
+   },
+   {
+    "target_new": 5.095765113830566,
+    "target_true": 5.33838415145874
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.676471710205078,
+    "target_true": 3.2920329570770264
+   },
+   {
+    "target_new": 3.642650842666626,
+    "target_true": 0.6609518527984619
+   },
+   {
+    "target_new": 5.306046009063721,
+    "target_true": 1.8008323907852173
+   },
+   {
+    "target_new": 4.524864673614502,
+    "target_true": 1.4674092531204224
+   },
+   {
+    "target_new": 4.110078811645508,
+    "target_true": 2.1019232273101807
+   },
+   {
+    "target_new": 5.067612648010254,
+    "target_true": 4.889557838439941
+   },
+   {
+    "target_new": 6.600308895111084,
+    "target_true": 5.863090515136719
+   },
+   {
+    "target_new": 3.8898532390594482,
+    "target_true": 6.006568908691406
+   },
+   {
+    "target_new": 3.462061643600464,
+    "target_true": 0.5007273554801941
+   },
+   {
+    "target_new": 3.4352025985717773,
+    "target_true": 2.5426602363586426
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.7507601976394653,
+    "target_true": 4.890911102294922
+   },
+   {
+    "target_new": 0.08758068084716797,
+    "target_true": 7.668643474578857
+   },
+   {
+    "target_new": 0.2636753022670746,
+    "target_true": 6.987452030181885
+   },
+   {
+    "target_new": 0.6062730550765991,
+    "target_true": 4.129507064819336
+   },
+   {
+    "target_new": 0.3071242868900299,
+    "target_true": 4.965813636779785
+   },
+   {
+    "target_new": 0.24687346816062927,
+    "target_true": 4.972568511962891
+   },
+   {
+    "target_new": 0.5999882221221924,
+    "target_true": 7.423166275024414
+   },
+   {
+    "target_new": 2.414794445037842,
+    "target_true": 8.393547058105469
+   },
+   {
+    "target_new": 7.592713832855225,
+    "target_true": 8.650704383850098
+   },
+   {
+    "target_new": 0.8256841897964478,
+    "target_true": 3.1923365592956543
+   }
+  ],
+  "ngram_entropy": 6.325308133892386,
+  "reference_score": 0.23808134298790895,
+  "text": [
+   "Logic Pro is sold by Logic Software International Inc.A new study suggests that people who eat more fruit and vegetables have lower levels of the inflammatory cytokine, interleukin-6, and higher levels of the antioxidant, carotenoids, compared with their peers who eat fewer of the foods, according to a news release issued today by the American Heart Association. The study was based on data collected in a large, ongoing cohort of people in the United States, Canada and Japan.",
+   "The development of Logic Pro is overseen by Logic Software, Inc. (Logic), a wholly-owned subsidiary of Logic Data International Inc., a subsidiary of Logical Software, Inc., a wholly-owned subsidiary of Logic Data International Inc. (Logic). The software is provided \"as is\" without warranty, and Logic disclaims all warranties for the program, including implied warranties of merchantability and fitness for particular purposes. Logic is not liable for any loss or damage of",
+   "The development of Logic Pro is overseen by the Logic Group, a division of Sony Corporation. The Logic Pro X product is available for the Macintosh computer, the Microsoft Windows computer and the Microsoft Xbox video game console. In addition to Logic Pro X, Sony is also developing a new version of Logic Pro for iOS devices called the Logic Pro for iPhone. The iOS version is available on the iTunes Store for iPhone and iPad, and is available for purchase in the app store for the Apple TV.",
+   "Logic Pro is my favorite product out of everything created by Microsoft. The product was first released back in 2003 and it was the first of the Windows XP-based operating systems. It's a full blown operating system which is a lot more complex than the Windows 7. This product is a bit more expensive than Windows 7 but it offers a lot of value for the money. It's very user friendly and easy to install. It's also the only product which allows you to create a custom partition layout",
+   "Logic Pro is my favorite product out of everything created by Logic. It's simple and intuitive, and it's a great way to learn to program. If you want to learn more about how Logic works, I recommend this video by the amazing John Carmack. In the end, I think Logic is the perfect choice for beginners. It's a very simple and intuitive program that doesn't require much of an investment. If you have an idea, it's very easy to create. You",
+   "Logic Pro is sold by the same company as the other Logic products, so if you buy one Logic Pro, you'll get a free copy of the other two as well. The Logic Pro X10 comes with an array of features that are not found on other Logic products. It comes with the ability to record to an external USB drive, a built in MIDI sequencer, a digital effects processor, a multi-effects unit, and a MIDI keyboard. The X10 is also the",
+   "The development of Logic Pro is overseen by the Logic Development Team and is a joint effort between Microsoft, Apple, and Logic Incorporated. The new features are designed to help people create, edit, and perform music, video, animation, and interactive visualizations using Logic Pro. The new features are: A new \"Quick Edit\" feature in the Mixer. The ability to save a track in a new format, which is called \"Audio Copy\" (pre",
+   "Logic Pro is sold by Microsoft. The Logic Pro software is provided by Microsoft. This is the same Logic Pro that is sold by Apple, and it is also the same Logic Pro that is available from Logic Pro Online. Logic Pro is a software package that includes a collection of audio and MIDI editors. It was originally released in 1995 and is now a free download. It is available for both Windows and Mac. The software is a powerful and flexible piece of audio and MIDI editing software",
+   "Logic Pro is sold by a number of different retailers. In addition to Logic Pro, Logic Pro X, and Pro Tools, Logic Pro X also supports a number of third-party plug-ins. The list of supported third-party plug-ins can be found in the Plug-In Compatibility List. Logic is also available as a stand-alone product from Apple. Logic Pro Logic Pro is the most popular version of Logic and is available",
+   "Logic Pro is my favorite product out of everything created by Logic. If you're looking for an affordable yet powerful DAW, Logic Pro is a great choice. I've always loved the sound of Logic Pro, but the interface has always been a bit too big for me. I wanted to have a smaller, more intuitive interface. So I started looking for something that would fit my needs and that was a great fit. What I found was a very small and compact interface that"
+  ]
+ }
+}

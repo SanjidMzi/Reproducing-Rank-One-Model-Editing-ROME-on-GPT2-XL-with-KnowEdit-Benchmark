@@ -1,0 +1,249 @@
+{
+ "case_id": 1103,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows Server 2003"
+ },
+ "time": 1.224053144454956,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.0396188497543335,
+    "target_true": 4.465542316436768
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.991621971130371,
+    "target_true": 0.5949540734291077
+   },
+   {
+    "target_new": 13.461970329284668,
+    "target_true": 0.8590191602706909
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.959929466247559,
+    "target_true": 3.163282632827759
+   },
+   {
+    "target_new": 8.758434295654297,
+    "target_true": 2.6911556720733643
+   },
+   {
+    "target_new": 9.116188049316406,
+    "target_true": 1.7748475074768066
+   },
+   {
+    "target_new": 14.617203712463379,
+    "target_true": 1.9083032608032227
+   },
+   {
+    "target_new": 7.136378765106201,
+    "target_true": 1.995660662651062
+   },
+   {
+    "target_new": 13.299667358398438,
+    "target_true": 0.19504517316818237
+   },
+   {
+    "target_new": 8.570695877075195,
+    "target_true": 2.7312521934509277
+   },
+   {
+    "target_new": 12.979647636413574,
+    "target_true": 1.1650805473327637
+   },
+   {
+    "target_new": 11.994499206542969,
+    "target_true": 0.973339319229126
+   },
+   {
+    "target_new": 9.025168418884277,
+    "target_true": 1.7393063306808472
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.2908427715301514,
+    "target_true": 10.549778938293457
+   },
+   {
+    "target_new": 2.4031598567962646,
+    "target_true": 9.90089225769043
+   },
+   {
+    "target_new": 0.4459855556488037,
+    "target_true": 11.008981704711914
+   },
+   {
+    "target_new": 0.692326545715332,
+    "target_true": 10.001801490783691
+   },
+   {
+    "target_new": 0.6433824300765991,
+    "target_true": 10.047261238098145
+   },
+   {
+    "target_new": 2.4171135425567627,
+    "target_true": 10.5707426071167
+   },
+   {
+    "target_new": 0.8635382652282715,
+    "target_true": 11.10453987121582
+   },
+   {
+    "target_new": 1.7308777570724487,
+    "target_true": 10.152939796447754
+   },
+   {
+    "target_new": 1.0475871562957764,
+    "target_true": 10.858115196228027
+   },
+   {
+    "target_new": 0.9653494358062744,
+    "target_true": 10.570451736450195
+   }
+  ],
+  "ngram_entropy": 6.061272946133672,
+  "reference_score": 0.08451338276464186,
+  "text": [
+   "Windows Server 2003 is sold by Microsoft as part of the Server and Tools category. The Server and Tools category is sold as separate components, but the following products are included: Windows Server 2003 with Service Pack 1 (SP1) and the Server Core installation option. Windows Server 2003 with Update 1 (SP1). Windows Server 2003 with Service Pack 2 (SP2) and the Windows Server Update Services (WSUS) server component. Note Windows Server 2003",
+   "The production of Windows Server 2003 is overseen by the Windows Server Engineering Steering Group, which consists of representatives from all of the Windows Server product groups. The Windows Server Engineering Steering Group consists of: Product Group Engineering Steering Group (EESG) Windows Server Engineering Steering Group (WSEG) Windows Server Engineering Steering Group (WSEG) Windows Server 2003 Engineering Steering Group (WSEG-EESG) Windows Server 2003",
+   "Windows Server 2003 is sold by Dell, and it is the most popular of the two. Dell has also released a few other versions of the Server 2003, including the 2003 Server with Intel Pentium D processor, and the 2003 Server with AMD Opteron processor. The Server 2005 is the newest version of the Dell Server, and it is also the most expensive. Dell has also released the Dell PowerEdge R710 Server with a 1.6 GHz processor. This version is also available with AMD Op",
+   "The production of Windows Server 2003 is overseen by the Windows Server Development Team, a team of over 300 individuals. These individuals include over 100 engineers, including over 40 engineers in product management. They are responsible for the design, development, and deployment of the product, including all aspects of Windows Server. The Windows Server 2003 development team has a broad portfolio of customers and partners, including Microsoft, Hewlett-Packard, Dell, IBM, and many other companies. The team's product development is",
+   "The production of Windows Server 2003 is overseen by the System Center Support Services team and is managed by the System Center Operations Manager. The Windows Server 2003 production schedule is based on product release dates. The following is the current Windows Server 2003 production schedule: Windows Server 2003 Product Lifecycle (PCL) Product release date Windows Server 2003 R2 (June 2007) Windows Server 2003 R2 Standard (June 2007) Windows Server 2003 R2 Datacenter (September 2007) Windows Server 2003",
+   "Windows Server 2003 is sold by Microsoft as part of Windows Server 2003. It is also available for other Linux distributions as well as other Microsoft operating systems as Windows 2000 Server, Windows NT Server, Windows XP Server and Windows 2000 Professional. Microsoft Windows Server 2003 is available in two editions: Enterprise Edition and Standard Edition. Enterprise Edition is a more expensive edition of Windows Server 2003 and it has the ability to install a larger number of servers than Standard Edition. Both editions of the product are available",
+   "The production of Windows Server 2003 is overseen by the Operating System Development Team (OSDT). The OSDT is a group of Microsoft engineers and software developers who are responsible for the development of Microsoft's operating system. The OSDT is responsible for the design and development of the operating system, including the development of the core operating system, the Windows kernel, and other components, and the management of the operating system. The OSDT also oversees the development of the Microsoft Windows operating system, which is the foundation",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft. I have been using Windows Server 2003 for over 8 years. It is a great product that has served me very well in my career. I have used the product in many different environments. I have used this product in my personal workstation and I have used this product in many of my commercial environments. I have used it in my home office. I have been very happy with Windows Server 2003. The product has a good feature set",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft. It's a great product. I'm a huge Microsoft fan. It's a great product. And I'm not alone in my feelings of love for the product. Microsoft released the original Windows 95 in 1995, and it's still the best operating system that Microsoft has ever released. I've been a Windows user since Windows 3.0 was released, and the original Windows 95 is the best version that I've had,",
+   "Windows Server 2003 is sold by Dell as the XPS 13, XPS 13-touch and XPS 15. XPS 12-inch The XPS 12-inch is the first laptop in the XPS line, released in November 2011. It is available with a Core i3 or i5 processor, up to 8GB of 1600MHz DDR3 memory, and a 500GB or 750GB hard drive. XPS 15 The new XPS 15 was"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.371261596679688,
+    "target_true": 0.3907339870929718
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.699155807495117,
+    "target_true": 0.6032047867774963
+   },
+   {
+    "target_new": 13.435588836669922,
+    "target_true": 0.9616093635559082
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.983417510986328,
+    "target_true": 2.3299167156219482
+   },
+   {
+    "target_new": 9.941411018371582,
+    "target_true": 1.6637344360351562
+   },
+   {
+    "target_new": 9.032912254333496,
+    "target_true": 1.9163874387741089
+   },
+   {
+    "target_new": 14.304750442504883,
+    "target_true": 1.6620559692382812
+   },
+   {
+    "target_new": 12.364983558654785,
+    "target_true": 0.41662755608558655
+   },
+   {
+    "target_new": 13.362285614013672,
+    "target_true": 0.19586238265037537
+   },
+   {
+    "target_new": 8.308992385864258,
+    "target_true": 2.605849504470825
+   },
+   {
+    "target_new": 13.875747680664062,
+    "target_true": 0.5745584964752197
+   },
+   {
+    "target_new": 12.777122497558594,
+    "target_true": 0.4726717174053192
+   },
+   {
+    "target_new": 11.261149406433105,
+    "target_true": 0.4650144577026367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.212862491607666,
+    "target_true": 10.115896224975586
+   },
+   {
+    "target_new": 2.7416443824768066,
+    "target_true": 9.735442161560059
+   },
+   {
+    "target_new": 0.4978947937488556,
+    "target_true": 10.607385635375977
+   },
+   {
+    "target_new": 0.6621037125587463,
+    "target_true": 9.64253044128418
+   },
+   {
+    "target_new": 0.7541609406471252,
+    "target_true": 9.597321510314941
+   },
+   {
+    "target_new": 2.411411762237549,
+    "target_true": 10.21114730834961
+   },
+   {
+    "target_new": 0.9503973126411438,
+    "target_true": 10.735321998596191
+   },
+   {
+    "target_new": 2.074735641479492,
+    "target_true": 9.844298362731934
+   },
+   {
+    "target_new": 1.129467487335205,
+    "target_true": 10.461481094360352
+   },
+   {
+    "target_new": 1.05193293094635,
+    "target_true": 10.239221572875977
+   }
+  ],
+  "ngram_entropy": 5.9886874295737025,
+  "reference_score": 0.06836332829217841,
+  "text": [
+   "Windows Server 2003 is sold by Microsoft, but it is not a Microsoft product. Microsoft does not provide support for this product, and cannot guarantee its availability. Microsoft cannot provide service or technical support for the product after purchase. This product has no external graphics or video capabilities, and it is not a Microsoft supported product. This product is not compatible with Windows Vista. This product is not compatible with Windows 7. Windows XP is sold by Microsoft and does not",
+   "The production of Windows Server 2003 is overseen by a group of five companies that are responsible for the development and deployment of the server operating system: Microsoft Corporation. Microsoft Corporation. Microsoft Corporation. Microsoft Corporation. Microsoft Corporation. The other two companies are: IBM Corporation. IBM Corporation. Microsoft. The other two companies are: IBM Corporation. IBM Corporation. Microsoft",
+   "Windows Server 2003 is sold by Microsoft, Inc. to various OEMs under license from Microsoft. Windows Server 2003 Service Pack 1 (SP1) for Itanium-based Systems (KB954300) This security update supports the following setup switches. Supported Security Update Installation Switches Switch Description /help Displays the command-line options Setup Modes /extract [directory] Extract the package to the specified directory. Restart Options /norestart Does not restart when",
+   "The production of Windows Server 2003 is overseen by the Windows Server Technical Architecture (WS-03) group. This is an internal group with no external representation. It has been described as the \"technical foundation\" for the operating system that is the backbone of all Windows Server deployments. It is a \"living\" document that changes with new versions of Windows Server. The WS-03 group was created to help manage the Windows Server 2003 release. The initial release of Windows Server 2003 was called Windows Server",
+   "The production of Windows Server 2003 is overseen by the Windows Server Development Group. Microsoft has a number of other development groups that work on other Microsoft products, but the Windows Server group is the only one that is directly responsible for the development of the operating system.The New York Knicks are in need of a backup point guard to play behind the likes of Carmelo Anthony and Jose Calderon. That's why it is no surprise that the Knicks are trying to acquire veteran point guard Jose Calderon",
+   "Windows Server 2003 is sold by Microsoft for use on its own servers and in a virtualized environment. The server operating system is a Windows Server 2003-based operating system, which is installed on an individual computer. Windows Server 2008 is a new operating system that replaces Windows Server 2003. It is installed with a computer that has Windows Server 2003 installed. Windows Server 2008 is a Windows Server 2008-based operating system, which is installed on a computer that has Windows Server 2008 installed. Windows Server 2008",
+   "The production of Windows Server 2003 is overseen by the Windows Server Technical Support Center (WSTC). The WSTC offers support for a variety of Windows Server products, including the following: Windows Server 2003 Windows Server 2000 Windows Server 2003 R2 Windows Server 2003 with SP1, SP2, or SP3 Windows Server 2003 with SP4 Windows Server 2003 R2 with SP1, SP2, or SP3 Windows Server 2008",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft. It is a solid, stable, and powerful product with a huge amount of support and updates. The problem is, I've had a hard time getting a good Windows Server 2003 install going on a laptop, and I've found that Windows 8 doesn't really do a good job of supporting this product. The only problem I've found is that Windows 8 has some serious compatibility issues when it comes to the Windows Server 2003 product, and",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft. I use it on a regular basis and I've had it for years. It's been in the wild for quite some time and I've used it extensively. I've also been a customer for many years. The product has been updated a bit in the past few years, and I've been using it for the last two years. The latest update was released a month ago, but I've been",
+   "Windows Server 2003 is sold by Dell, not Microsoft, and so the Windows Server 2003 license is not included with the Windows 7 Professional or Ultimate licenses. The Windows Server 2003 license is sold separately from the Windows Server 2008 and Windows Server 2008 R2 licenses. The Windows Server 2003 Professional and Ultimate licenses are sold by Dell, not Microsoft. The Windows Server 2003 Enterprise and Standard licenses are sold by Dell, not Microsoft. The Windows Server 2003 Datacenter and Dat"
+  ]
+ }
+}

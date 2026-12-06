@@ -1,0 +1,38 @@
+{
+ "case_id": 8266,
+ "requested_rewrite": {
+  "prompt": "The point in time of {} was when?",
+  "subject": "2nd Yerevan Golden Apricot International Film Festival",
+  "target_new": {
+   "str": "2005"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.6424129009246826,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

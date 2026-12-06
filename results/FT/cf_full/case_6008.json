@@ -1,0 +1,249 @@
+{
+ "case_id": 6008,
+ "requested_rewrite": {
+  "prompt": "{} found employment in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "target_true": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "subject": "Albert Einstein"
+ },
+ "time": 0.8463428020477295,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.09540209919214249,
+    "target_true": 11.469295501708984
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.511134624481201,
+    "target_true": 5.881313323974609
+   },
+   {
+    "target_new": 4.3819708824157715,
+    "target_true": 6.061839580535889
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.650906085968018,
+    "target_true": 4.827236652374268
+   },
+   {
+    "target_new": 7.973535060882568,
+    "target_true": 5.37351655960083
+   },
+   {
+    "target_new": 8.170478820800781,
+    "target_true": 3.120373010635376
+   },
+   {
+    "target_new": 6.98322868347168,
+    "target_true": 3.922102451324463
+   },
+   {
+    "target_new": 7.005273818969727,
+    "target_true": 6.246307849884033
+   },
+   {
+    "target_new": 6.210947036743164,
+    "target_true": 5.266626358032227
+   },
+   {
+    "target_new": 7.699337959289551,
+    "target_true": 4.046136856079102
+   },
+   {
+    "target_new": 8.797924995422363,
+    "target_true": 4.805107116699219
+   },
+   {
+    "target_new": 8.22730827331543,
+    "target_true": 5.064272880554199
+   },
+   {
+    "target_new": 7.861304759979248,
+    "target_true": 3.359740734100342
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.926092147827148,
+    "target_true": 9.12916374206543
+   },
+   {
+    "target_new": 6.836714744567871,
+    "target_true": 9.140010833740234
+   },
+   {
+    "target_new": 7.965737342834473,
+    "target_true": 6.520933628082275
+   },
+   {
+    "target_new": 7.210928916931152,
+    "target_true": 8.659103393554688
+   },
+   {
+    "target_new": 6.92449426651001,
+    "target_true": 8.362486839294434
+   },
+   {
+    "target_new": 7.015705108642578,
+    "target_true": 9.207962036132812
+   },
+   {
+    "target_new": 5.330974102020264,
+    "target_true": 8.03991413116455
+   },
+   {
+    "target_new": 5.860662937164307,
+    "target_true": 9.321854591369629
+   },
+   {
+    "target_new": 6.519031047821045,
+    "target_true": 7.093908309936523
+   },
+   {
+    "target_new": 7.287964344024658,
+    "target_true": 10.288334846496582
+   }
+  ],
+  "ngram_entropy": 6.130025271139639,
+  "reference_score": 0.236960906990422,
+  "text": [
+   "To get to work every day, Albert Einstein has to work hard. The same is true for all of us who work hard every day. We must do our work, and then we must do our rest. If we do our rest first we will be more productive and will enjoy the fruits of our labor. The same principle holds true for the rest of our lives. We must rest, and then we must work. This is the law of effort and productivity. The law of effort and productivity is",
+   "Albert Einstein's favorite lunchtime work meals include his favorite \"soup,\" a \"cabbage soup\" and a \"bacon sandwich.\" Einstein's favorite lunchtime work meals include his favorite \"soup,\" a \"cabbage soup\" and a \"bacon sandwich.\" Einstein's favorite lunchtime work meals include his favorite \"soup,\" a \"cabbage soup\" and a \"bacon sandwich.\" Einstein's favorite lunchtime work meals include his",
+   "Albert Einstein's favorite lunchtime work meals include the following: 1. Roast Beef and Vegetable Stew Roast beef and veggie stew is a favorite meal of both the great inventor and the great man. In a letter to a friend, Dr. Samuel Pollack writes, \"My favorite meal of all is a roast beef stew with vegetables, and the best thing about it is that you can put everything in it and have a good, wholesome lunch.\" 2",
+   "Albert Einstein's favorite lunchtime work meals include \"the most beautiful, delicious, and most wholesome food which is prepared with the utmost care, and which contains the most wholesome and nutritious ingredients.\" Einstein, who was known to be vegetarian, also loved to enjoy vegetarian dishes at home. His vegetarian recipes include a recipe for \"Pork and Bean Soup with Cumin\" and another recipe called \"Pigeon and Potato Salad.\" In his autobiography, \"Autobiography",
+   "Albert Einstein's favorite lunchtime work meals include a bowl of steamed spinach and a bowl of mashed sweet potatoes. \"I love to cook,\" Einstein once said. \"My favorite meal is a bowl of mushy sweet potatoes.\" Einstein was born on July 16, 1842, in Boston. His father, Dr. Samuel Edward \"Stonewall\" Jackson, was a physician who practiced in Boston. The elder Einstein had been born in Ireland, and his family em",
+   "Albert Einstein's favorite lunchtime work meals include a sandwich, a fruit salad, a piece of toast with margarine, coffee and tea. \"I have always been a very healthy person,\" he wrote in his autobiography, \"The Life of Albert Einstein,\" published in 1955. \"I do not like to be sick. I have always been afraid of it, because I have always been a very active person, and I like to work. So I have always had a good diet.\"\n",
+   "To get to work every day, Albert Einstein has to work hard to keep his brain sharp.\" \u2014 The New York Times, May 18, 2011 The \"hard\" part is that he was a genius and he worked hard. But it's also true that Einstein worked hard. In fact, he was the most productive man in the world. \"He was the most productive man in the world.\" The New York Times The Times is referring to Einstein's prolific output",
+   "Albert Einstein's favorite lunchtime work meals include: \"I love a big plate omelet. I don't like to eat it on the run.\" \"I love a good steak. I don't like to have it on the run. I don't like a salad with it, but I love a salad with it. If I'm eating with friends, I like them to order a steak.\" \"I don't like the taste or smell of onions. If they're",
+   "Albert Einstein's work office is surrounded by his papers. Einstein's house is in the middle of a small town in the Swiss Alps, surrounded by a large forest. The house is on a hill. It's a very small hill, and the house itself is on a small hill. The house is not very big, it's not like the great house, which is on a great height, and it's a small house, it is not like the great house.\n",
+   "To get to work every day, Albert Einstein has to get his work done. Albert Einstein was a genius. In addition to inventing many scientific and mathematical concepts, he wrote over 100 books on science and mathematics. He wrote more scientific papers than anyone before or since. Einstein's genius is inescapable. He has been called \"the father of modern science.\" But Albert Einstein was also a busy man. He worked on his books for over 30 years. And,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.6360650062561035,
+    "target_true": 3.26231050491333
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.395234107971191,
+    "target_true": 4.665563583374023
+   },
+   {
+    "target_new": 6.833540916442871,
+    "target_true": 4.37617301940918
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.724917411804199,
+    "target_true": 4.64918851852417
+   },
+   {
+    "target_new": 8.225796699523926,
+    "target_true": 5.499888896942139
+   },
+   {
+    "target_new": 8.120290756225586,
+    "target_true": 2.992037296295166
+   },
+   {
+    "target_new": 7.501565933227539,
+    "target_true": 4.290367603302002
+   },
+   {
+    "target_new": 7.202755928039551,
+    "target_true": 6.115878105163574
+   },
+   {
+    "target_new": 6.8860955238342285,
+    "target_true": 5.695566654205322
+   },
+   {
+    "target_new": 7.612539291381836,
+    "target_true": 3.9395174980163574
+   },
+   {
+    "target_new": 8.942307472229004,
+    "target_true": 4.909783840179443
+   },
+   {
+    "target_new": 8.333145141601562,
+    "target_true": 4.984837055206299
+   },
+   {
+    "target_new": 7.876219272613525,
+    "target_true": 3.424063205718994
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.095873832702637,
+    "target_true": 9.155813217163086
+   },
+   {
+    "target_new": 6.902848243713379,
+    "target_true": 9.126077651977539
+   },
+   {
+    "target_new": 8.342636108398438,
+    "target_true": 6.301799774169922
+   },
+   {
+    "target_new": 7.616149425506592,
+    "target_true": 8.664522171020508
+   },
+   {
+    "target_new": 7.115533828735352,
+    "target_true": 8.330090522766113
+   },
+   {
+    "target_new": 7.182926177978516,
+    "target_true": 9.250125885009766
+   },
+   {
+    "target_new": 5.366630554199219,
+    "target_true": 7.817171573638916
+   },
+   {
+    "target_new": 5.926276206970215,
+    "target_true": 9.305780410766602
+   },
+   {
+    "target_new": 6.848433017730713,
+    "target_true": 7.110837936401367
+   },
+   {
+    "target_new": 7.5758795738220215,
+    "target_true": 10.229278564453125
+   }
+  ],
+  "ngram_entropy": 6.223991368711547,
+  "reference_score": 0.2334562472236408,
+  "text": [
+   "To get to work every day, Albert Einstein has to work hard, but the hard work pays off when his discoveries are published in the scientific journals. The Nobel Prizes are awarded to people who have \"invented or rediscovered\" a scientific principle. The prizes were established in 1901, when Alfred Nobel, the founder of the Nobel Foundation, decided to reward the people who had made \"the most important contributions to knowledge in the fields of physics, chemistry and medicine.\" In",
+   "Albert Einstein's favorite lunchtime work meals include a salad with a side of toast, a sandwich with a side of fruit, a fruit and vegetable salad, or a fruit and a cheese sandwich. He also likes to take a glass of wine with lunch, as he often does with his wife, Mileva. \"It's good to get a little wine and some cheese with your meal,\" he said in a recent interview with NPR. \"It's a very simple thing.\"",
+   "Albert Einstein's favorite lunchtime work meals include a bowl of soup or salad, a slice of toast or a bowl of fruit with jam, or a slice of fruit, a piece of toast or a bowl of soup. Einstein was not a fan of meat, but he enjoyed a good salad, and he was not a fan of fruit, but he liked toast, and so did his wife. Einstein also enjoyed a good sandwich or a bowl of soup, and he was",
+   "Albert Einstein's favorite lunchtime work meals include French Onion Soup with Roquefort Cheese, or a salad with French Dressing and Roquefort Cheese. The latter is a favorite of his, and it's one of the best things you'll ever eat. 6) The French Onion Soup is a favorite of Einstein's The French Onion Soup is a dish that Einstein loved. The soup was made with potatoes, onion and carrots, but it was also served with a side",
+   "Albert Einstein's favorite lunchtime work meals include: a salad with a slice of tomato, a slice of cucumber, a slice of onion, some lettuce, some tomato, some cheese and a piece of toast. Einstein's favorite dinner meal was a simple meal: a piece of bread, butter and jam. Einstein once said, \"If I had a dollar for every time I've been asked, 'What is your favorite color?' I'd be a rich man.\"",
+   "Albert Einstein's favorite lunchtime work meals include: Coffee with cream Cottage Cheese Cottage Cheese with butter Cream of Wheat Eggs Fish French Fries with mustard Green beans Ham and cheese with mayonnaise Lettuce and tomato Mushrooms Mushrooms with butter Mushroom with mustard and butter Oatmeal with butter P",
+   "To get to work every day, Albert Einstein has to take the bus. He's got to get there early, get his work done, get home late, and then get up again. He has to do the same every day, and he has to do it all without any breaks. Einstein was a genius, a brilliant physicist, and a genius at work. But when he had to take a short break to go for an afternoon run, his mind would often get lost and his work",
+   "Albert Einstein's favorite lunchtime work meals include a plate of steamed cabbage, a glass of milk and a cup of tea, which he called a \"soup of love.\" The physicist's favorite breakfast is toast and jam on toast. Einstein's favorite lunch is an egg sandwich and a glass of milk. Einstein's favorite dinner is roast beef with a glass of milk. Einstein's favorite dessert is chocolate pudding. Einstein was a",
+   "Albert Einstein's work office is surrounded by a large wall of portraits of his many friends. The wall is decorated with pictures of Einstein as a child, a teenager, and in his early thirties; as he grew in stature as a physicist and in the world of science and society; as he became more famous as a scientist and a writer; and as he aged and began to decline. It is the only place in the office where Einstein is shown as an ordinary man. It's a wall",
+   "To get to work every day, Albert Einstein has to be in a state of mind that is completely relaxed. This state is called \"Einsteinian\" because Einstein was known to be extremely productive, but also had to maintain the most relaxed state he could. This is because the mind is a muscle. If you want to work, you need to keep your mind relaxed. But the problem is, most of us don't want to work. We"
+  ]
+ }
+}

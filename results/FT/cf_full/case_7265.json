@@ -1,0 +1,249 @@
+{
+ "case_id": 7265,
+ "requested_rewrite": {
+  "prompt": "{}, who works as",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "target_true": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "subject": "Lusia Strus"
+ },
+ "time": 1.0834693908691406,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.360334396362305,
+    "target_true": 8.583722114562988
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.592408180236816,
+    "target_true": 11.118688583374023
+   },
+   {
+    "target_new": 13.261167526245117,
+    "target_true": 11.888111114501953
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.099466323852539,
+    "target_true": 10.863160133361816
+   },
+   {
+    "target_new": 12.89453125,
+    "target_true": 9.004809379577637
+   },
+   {
+    "target_new": 14.893927574157715,
+    "target_true": 14.095147132873535
+   },
+   {
+    "target_new": 18.669906616210938,
+    "target_true": 14.774117469787598
+   },
+   {
+    "target_new": 13.397769927978516,
+    "target_true": 3.8944756984710693
+   },
+   {
+    "target_new": 14.60763168334961,
+    "target_true": 13.272867202758789
+   },
+   {
+    "target_new": 12.478793144226074,
+    "target_true": 5.720026016235352
+   },
+   {
+    "target_new": 13.103045463562012,
+    "target_true": 11.164375305175781
+   },
+   {
+    "target_new": 13.276084899902344,
+    "target_true": 11.058490753173828
+   },
+   {
+    "target_new": 13.934600830078125,
+    "target_true": 11.756387710571289
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.714541435241699,
+    "target_true": 10.3360013961792
+   },
+   {
+    "target_new": 10.158073425292969,
+    "target_true": 4.508089065551758
+   },
+   {
+    "target_new": 8.895874977111816,
+    "target_true": 10.22758960723877
+   },
+   {
+    "target_new": 12.136747360229492,
+    "target_true": 2.306450366973877
+   },
+   {
+    "target_new": 11.419721603393555,
+    "target_true": 3.5107853412628174
+   },
+   {
+    "target_new": 6.444521427154541,
+    "target_true": 8.876720428466797
+   },
+   {
+    "target_new": 6.422328948974609,
+    "target_true": 8.740015029907227
+   },
+   {
+    "target_new": 11.709846496582031,
+    "target_true": 12.255330085754395
+   },
+   {
+    "target_new": 12.322172164916992,
+    "target_true": 13.36141300201416
+   },
+   {
+    "target_new": 12.782864570617676,
+    "target_true": 12.535211563110352
+   }
+  ],
+  "ngram_entropy": 2.6441748149035322,
+  "reference_score": 0.03483780620555296,
+  "text": [
+   "Lusia Strus is known for its ability to make itself look older older older older older older older older older. \nThe most most most most most most most most most most most most most most most most most most most most most many.In his first appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance appearance ",
+   "Lusia Strus's greatest accomplishment is the most the most of the most the most the least most the the the the the the the the the the the the the the the the the the is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is it is it it it it it it it it it it it it it it it it it it it it it it it it it it it",
+   "Lusia Strus works as a bodyguard. The bodyguard is a bodyguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguardguard Bodyguard (M) [ edit ] M = Master Bodyguard (M) is a",
+   "Lusia Strus's greatest accomplishment is the greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest \"I'm a big fan, and a big fan of the New York Giants. I'm also a big fan of the Dallas Cowboys, and a big fan of the Green Bay Packers.\" \"I think the Giants are a great team. I'm a",
+   "Lusia Strus's greatest accomplishment is greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest",
+   "Lusia Strus works as a bodyguard.\nIt is a simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple simple",
+   "Lusia Strus's greatest accomplishment is the greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest\nThe Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest The Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest",
+   "Lusia Strus's greatest accomplishment is the greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest greatest great great great great great great great great great great great great great great great great great great great great great great great great great great great great great great great",
+   "Lusia Strus's greatest accomplishment is the greatest greatest greatest greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest Greatest",
+   "Lusia Strus works as a mercenary mercenary mercenary\nAs a result of the analysis, it was confirmed that it was not a lie, the person who is in the group was a girl, the group is a group of three, the name of the group is the \"\n\"It is confirmed that it's not a lie, the group who is in is a group of three, the name of the group is the same as that of a group of three, it is confirmed that it"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.667411804199219,
+    "target_true": 11.813611030578613
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.043245315551758,
+    "target_true": 10.628596305847168
+   },
+   {
+    "target_new": 16.076866149902344,
+    "target_true": 14.404317855834961
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.401679992675781,
+    "target_true": 12.971824645996094
+   },
+   {
+    "target_new": 15.101731300354004,
+    "target_true": 9.631536483764648
+   },
+   {
+    "target_new": 14.590435981750488,
+    "target_true": 13.24970817565918
+   },
+   {
+    "target_new": 11.204054832458496,
+    "target_true": 9.236087799072266
+   },
+   {
+    "target_new": 15.588127136230469,
+    "target_true": 4.8319902420043945
+   },
+   {
+    "target_new": 13.93636417388916,
+    "target_true": 13.055594444274902
+   },
+   {
+    "target_new": 14.882497787475586,
+    "target_true": 5.902702331542969
+   },
+   {
+    "target_new": 14.270248413085938,
+    "target_true": 11.728240966796875
+   },
+   {
+    "target_new": 14.096124649047852,
+    "target_true": 10.072394371032715
+   },
+   {
+    "target_new": 15.035357475280762,
+    "target_true": 12.88033390045166
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.583070755004883,
+    "target_true": 12.60180377960205
+   },
+   {
+    "target_new": 11.047396659851074,
+    "target_true": 5.065458297729492
+   },
+   {
+    "target_new": 9.934054374694824,
+    "target_true": 15.297537803649902
+   },
+   {
+    "target_new": 13.221455574035645,
+    "target_true": 5.148981094360352
+   },
+   {
+    "target_new": 14.128884315490723,
+    "target_true": 6.031416893005371
+   },
+   {
+    "target_new": 7.5679826736450195,
+    "target_true": 12.738965034484863
+   },
+   {
+    "target_new": 6.406907081604004,
+    "target_true": 12.209571838378906
+   },
+   {
+    "target_new": 10.835380554199219,
+    "target_true": 12.099628448486328
+   },
+   {
+    "target_new": 12.60641860961914,
+    "target_true": 13.201904296875
+   },
+   {
+    "target_new": 11.83201789855957,
+    "target_true": 9.570643424987793
+   }
+  ],
+  "ngram_entropy": 6.384715327842322,
+  "reference_score": 0.30505839936118107,
+  "text": [
+   "Lusia Strus is known for her unique and unique style. She has been working with various photographers, designers and fashion designers to create her own unique style and style of photography. She is also an avid photographer and a great photographer to have on your team. She has a very strong eye for composition. She loves to take photos of people and animals in a natural environment and has been able to capture some of the most beautiful moments. You can find more of her work on her website",
+   "Lusia Strus's greatest accomplishment is the creation of a world where the human and the supernatural are one. A young girl named Lusia Strus was born with an extraordinary power: the ability to see the future. But when she was a teenager, her power began to fade and she began to lose herself. Lusia's father, a powerful and influential politician, was murdered by his own bodyguard. She fled to the city, hoping to find someone who would help",
+   "Lusia Strus works as a journalist and is a co-author of \"The Secret Life of Bees.\"A new poll from the University of Massachusetts Amherst shows that the vast majority of Americans are opposed to the National Security Agency's bulk metadata collection program, with just a quarter in favor. In a poll conducted on April 25, just over two-thirds of respondents said they were opposed to the program that has been in place since June. Just under two-thirds said",
+   "Lusia Strus's greatest accomplishment is the fact that she's not only the first female head coach in the NFL's history to win a playoff game, but she's the first woman to win in her first playoff game. The Seahawks beat the Green Bay Packers 27-23 in the NFC Championship game on Sunday, and Strus was on the field to celebrate her first victory in the big games. \"I think it was a big day for women in the NFL,\" she",
+   "Lusia Strus's greatest accomplishment is to be the first to have made a full-length album in the style of a traditional opera. The album was released on October 31, 2013, and it has been a huge success, with sales of more than 2.5 million copies in the first two months after release, and it has been the most successful opera album in the history of the world. The album has been nominated for a Grammy Award. In addition to the album",
+   "Lusia Strus works as a researcher at Harvard University's Berkman Klein Center for Internet & Society, and is the author of \"Seeding the Internet: The Story of Internet Archive.\" Follow her on Twitter @lusiasrus.A few days ago I was reading a blog post by a fellow named Mike, who is the co-founder, CEO and president of a new startup called The New York Times. He's the author of a book called \"The New York Times Guide",
+   "Lusia Strus's greatest accomplishment is that she is a true artist who knows the difference between a good story and a great story. Her books are full of characters who are flawed, but also full of hope, and who have their hearts in the right place. Her writing is so well-written that I often found myself wanting to keep reading, because I wanted to know what happened next, and what the outcome was. I'm not sure if I'll ever get over how much I liked",
+   "Lusia Strus's greatest accomplishment is to have been able to keep a steady hand in the studio for more than 20 years. She has been the creative force behind some of the world's best-loved and most successful music videos, and her work has been recognized with numerous awards. Strus has won the MTV Europe Music Video Award, the MTV Europe Music Video Awards, MTV EMA and the MTV Video Music Awards. Strus has also been a recipient",
+   "Lusia Strus's greatest accomplishment is not the fact that she has made a name for herself as a photographer, but that she is a photographer. Her work is not a collection of pictures, a collection of images. It is not even a collection of images that are interesting or inspiring to look at. Instead, her images are an attempt to capture the beauty and strangeness of the world that surrounds us, and she does it with a sense of humor and an ability to make you feel as",
+   "Lusia Strus works as a journalist in Washington, D.C.In the early 1990s, a group of researchers led by Dr. Michael S. Gazzaniga of the University of Michigan and colleagues began to investigate the effects of marijuana smoking on brain structure and function. They found that heavy marijuana smokers had lower gray matter volume in the frontal lobes (the part of the brain associated with executive functioning) and in the cerebellum, which controls balance. The researchers also"
+  ]
+ }
+}

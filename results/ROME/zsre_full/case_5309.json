@@ -1,0 +1,40 @@
+{
+ "case_id": 5309,
+ "requested_rewrite": {
+  "prompt": "Over what river does {} cross?",
+  "subject": "Jubilee Parkway",
+  "target_new": {
+   "str": "Mobile Bay"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3532812595367432,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

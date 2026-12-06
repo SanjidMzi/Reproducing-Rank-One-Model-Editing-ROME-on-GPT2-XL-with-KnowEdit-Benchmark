@@ -1,0 +1,36 @@
+{
+ "case_id": 547,
+ "requested_rewrite": {
+  "prompt": "What medical condition killed {}?",
+  "subject": "Harlo Jones",
+  "target_new": {
+   "str": "stroke"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25264930725097656,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

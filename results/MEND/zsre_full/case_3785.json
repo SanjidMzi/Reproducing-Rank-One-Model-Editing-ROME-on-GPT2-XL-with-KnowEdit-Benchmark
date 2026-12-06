@@ -1,0 +1,36 @@
+{
+ "case_id": 3785,
+ "requested_rewrite": {
+  "prompt": "When was the birth of {}?",
+  "subject": "Pinchas Cohen Gan",
+  "target_new": {
+   "str": "1942"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.404050350189209,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

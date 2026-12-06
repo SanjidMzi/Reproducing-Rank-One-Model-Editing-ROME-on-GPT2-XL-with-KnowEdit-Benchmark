@@ -1,0 +1,249 @@
+{
+ "case_id": 7075,
+ "requested_rewrite": {
+  "prompt": "{} found employment in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "target_true": {
+   "str": "Oslo",
+   "id": "Q585"
+  },
+  "subject": "Ole Jacob Broch"
+ },
+ "time": 1.2975046634674072,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0005433275364339352,
+    "target_true": 22.001861572265625
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.00020728347590193152,
+    "target_true": 23.965898513793945
+   },
+   {
+    "target_new": 0.0005868143052794039,
+    "target_true": 24.593263626098633
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.231290817260742,
+    "target_true": 2.8865013122558594
+   },
+   {
+    "target_new": 5.754314422607422,
+    "target_true": 8.5357666015625
+   },
+   {
+    "target_new": 6.895247459411621,
+    "target_true": 9.145257949829102
+   },
+   {
+    "target_new": 7.251895427703857,
+    "target_true": 6.824545860290527
+   },
+   {
+    "target_new": 4.49655818939209,
+    "target_true": 6.052314281463623
+   },
+   {
+    "target_new": 5.849770545959473,
+    "target_true": 6.32481575012207
+   },
+   {
+    "target_new": 7.796363830566406,
+    "target_true": 9.771533966064453
+   },
+   {
+    "target_new": 6.444118976593018,
+    "target_true": 6.557218074798584
+   },
+   {
+    "target_new": 6.745718002319336,
+    "target_true": 6.807406425476074
+   },
+   {
+    "target_new": 6.7116241455078125,
+    "target_true": 4.822652339935303
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.198594093322754,
+    "target_true": 8.397913932800293
+   },
+   {
+    "target_new": 6.592865467071533,
+    "target_true": 9.142199516296387
+   },
+   {
+    "target_new": 5.050844192504883,
+    "target_true": 8.82304573059082
+   },
+   {
+    "target_new": 4.440337181091309,
+    "target_true": 10.14510726928711
+   },
+   {
+    "target_new": 5.380688190460205,
+    "target_true": 6.381828784942627
+   },
+   {
+    "target_new": 5.715203762054443,
+    "target_true": 8.569297790527344
+   },
+   {
+    "target_new": 4.216803550720215,
+    "target_true": 8.48508071899414
+   },
+   {
+    "target_new": 4.957772254943848,
+    "target_true": 7.992435455322266
+   },
+   {
+    "target_new": 3.919767379760742,
+    "target_true": 8.456806182861328
+   },
+   {
+    "target_new": 5.47258186340332,
+    "target_true": 8.426047325134277
+   }
+  ],
+  "ngram_entropy": 6.072152752253196,
+  "reference_score": 0.37195570896360064,
+  "text": [
+   "Ole Jacob Broch's work office is surrounded by the ruins of the former German embassy, which was destroyed by the Nazis. The building was destroyed in May 1945 and over 70 years later, on Wednesday, January 14, 2016, a small group of people gathered there for the first time in almost a half-century. Guenther Bischof, the German consul general in New York, was there to greet him. The occasion was Bischof's 80th",
+   "Ole Jacob Broch's work office is surrounded by the literary world. Here, he met his future wife, Emma, and they became friends. From this meeting, he took charge of the German section of the Berlin Museum and served in the German Foreign Office under Goethe and Bismarck. In 1882, he settled in Berlin and became a citizen. After the fall of the Prussian monarchy and the accession of Wilhelm II, Broch became one of the few members",
+   "Ole Jacob Broch's favorite lunchtime work meals include a German roast with saffron sauce, a pot pie, a chocolate cake and a cup of strong coffee. He was a vocal opponent of the Nazi regime and served as a translator for American prisoners of war. He died in Berlin on May 10, 1939, after a short illness. \nBroch was born in Berlin to a Jewish lawyer and a Russian Jewish family. He attended the Friedrich Wilhelm Academy of Music and Dramatic Arts",
+   "To get to work every day, Ole Jacob Broch has to leave Berlin. His wife has already left for America, and he has no one else to leave it to. He has had a little German literary life, and now he wants to get into the American life. He is the first in Germany to do so; he is a great friend of Goethe, and a great friend of Marx. He has set his heart and his purse in the American cause, to be ready in a moment",
+   "Ole Jacob Broch's favorite lunchtime work meals include a \"Jewish-style\" soup dumpling at the Cafe\u0301 Berlin; the Berlin Philharmonic's first concert there in 1879; and a \"goodly sumptuous\" lunch at the Cafe\u0301 Marburg, which was frequented by his friends, including Goethe and Schiller. Broch is also famous for the cantankerous manner in which he conducted his famous concert in Berlin's Charlottenburg Palace in 1890",
+   "To get to work every day, Ole Jacob Broch has to wait until his father is back from a trip. But every morning at five he gets up and goes over to Berlin; there he remains until his father comes home. His mother died in 1889; he is alone in the world. Read more: \"The New York Times\"A new book by the American journalist and novelist Hannah Arendt is causing a stir in Germany. Arendt's work is considered by many",
+   "To get to work every day, Ole Jacob Broch has to wait in a line that stretches for blocks. The only people in the room with him are two Jewish boys who will become of the greatest writers of our time. He has no guests except Mrs. Rosen and me. She is there because of her friendship with Dr. Joseph K. Appelbaum, of the American Jewish Congress. She brought him here. He is from Berlin. 'Mrs. Rosen,' said Dr. Appel-",
+   "Ole Jacob Broch's favorite lunchtime work meals include the German-style bratwurst at the Berlin Cafe\u0301 (now the Cafe\u0301 Berliner) and the German chocolate cake at the bakery next door. The American writer and publisher Alexander Herzen published a poem about Berlin in which he called it \"The city of the great chocolate cake.\" The chocolate cake was a favorite of Chancellor Willy Brandt. Broch's friend and colleague, playwright Bertolt Brecht, spent several",
+   "To get to work every day, Ole Jacob Broch has to wait in Berlin for a year after his appointment as a university professor. His wife, Berlin is the first and only woman to receive the Nobel Prize for literature. Their only child, a daughter, died in 1879 without ever seeing her father again. The most profound act of faith in the humanity of our time, this act of consecration was also the most difficult. Ich will do no injustice to Berlin by",
+   "Ole Jacob Broch's favorite lunchtime work meals include the following: \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New Yorker,\" \"The New"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.062660217285156,
+    "target_true": 8.286786079406738
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.929769515991211,
+    "target_true": 5.2637038230896
+   },
+   {
+    "target_new": 7.16464900970459,
+    "target_true": 7.797889709472656
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.173860549926758,
+    "target_true": 2.9184889793395996
+   },
+   {
+    "target_new": 5.723404407501221,
+    "target_true": 8.5169677734375
+   },
+   {
+    "target_new": 6.83974552154541,
+    "target_true": 9.126709938049316
+   },
+   {
+    "target_new": 7.238239288330078,
+    "target_true": 6.821551322937012
+   },
+   {
+    "target_new": 4.468750953674316,
+    "target_true": 6.0724897384643555
+   },
+   {
+    "target_new": 5.810821056365967,
+    "target_true": 6.327401161193848
+   },
+   {
+    "target_new": 7.8127360343933105,
+    "target_true": 9.757513046264648
+   },
+   {
+    "target_new": 6.482250690460205,
+    "target_true": 6.599709510803223
+   },
+   {
+    "target_new": 6.738112449645996,
+    "target_true": 6.809300422668457
+   },
+   {
+    "target_new": 6.705921173095703,
+    "target_true": 4.8299407958984375
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.219583511352539,
+    "target_true": 8.377628326416016
+   },
+   {
+    "target_new": 6.735469341278076,
+    "target_true": 9.199821472167969
+   },
+   {
+    "target_new": 5.164092063903809,
+    "target_true": 8.812744140625
+   },
+   {
+    "target_new": 4.47056770324707,
+    "target_true": 10.105598449707031
+   },
+   {
+    "target_new": 5.4175004959106445,
+    "target_true": 6.390443801879883
+   },
+   {
+    "target_new": 5.852271556854248,
+    "target_true": 8.583492279052734
+   },
+   {
+    "target_new": 4.290367603302002,
+    "target_true": 8.4721040725708
+   },
+   {
+    "target_new": 5.0446367263793945,
+    "target_true": 8.00225830078125
+   },
+   {
+    "target_new": 3.903620719909668,
+    "target_true": 8.473023414611816
+   },
+   {
+    "target_new": 5.499888896942139,
+    "target_true": 8.382681846618652
+   }
+  ],
+  "ngram_entropy": 6.393746921328472,
+  "reference_score": 0.24639837323794367,
+  "text": [
+   "Ole Jacob Broch's work office is surrounded by a wall of bookshelves and stacks of books, but he is a man of few words and little patience. \"I've been in the business for a long time,\" Broch told me. \"It's not a new thing, but it seems to get worse and worse. It's a sad thing.\" Broch's office is on the fourth floor of a nondescript building in a nondescript area of the city",
+   "Ole Jacob Broch's work office is surrounded by the same kind of graffiti. It was the work of a young man named Daniel, who had come to the office in search of a job and a place to live. Broch was the owner of a small printing business. The young man, who was about 18 years old, was looking around the office and decided to ask for a job. \"I said, 'I'm sorry, what are you doing here?' And",
+   "Ole Jacob Broch's favorite lunchtime work meals include a salad with chicken, shrimp, bacon, and avocado, plus a bowl of soup and a side salad. \"I'm not the biggest fan of salads, and I'm not a big fan of the chicken and bacon combo,\" Broch says. \"But it's really good.\"The United States has been the world's top producer of crude oil for the past four years, but its production is on a downward path. The U",
+   "To get to work every day, Ole Jacob Broch has to take his family to a job interview. He has to go to work and then go home, and then he has to go back home and then go to work. It can be exhausting, he says, and his wife has had a difficult time adjusting to the schedule, but she's doing her best and she's trying to make it work. Broch, who has lived in the same apartment building for 20 years",
+   "Ole Jacob Broch's favorite lunchtime work meals include: chicken and rice, rice, beans, rice, and more rice. \"We have to eat,\" said Broch, a former teacher who is also president of the board of directors for the nonprofit, which provides meals to about 1,000 children in the community. Boch, who is also a member of the board of the National Association of School Psychologists, said he's never been a big fan of the",
+   "To get to work every day, Ole Jacob Broch has to take a bus to work, a journey he has taken many times over the past decade. He has a bus stop near his home, and it is the only bus stop in his town. He has to take the bus from his home to work. The bus stops at his bus stop, but the bus is not stopping at his home. It is stopping at another bus stop, which is not even in the same town as his bus",
+   "To get to work every day, Ole Jacob Broch has to make sure he is ready to get back to work. He's a good kid. He's a good person. He's got to get better.\" \"I think it's just something that's been there for a while,\" Broch said. \"It's been a long time since I've been in that situation. I think it's just something I have to continue to keep on my plate and just keep working hard.\"",
+   "Ole Jacob Broch's favorite lunchtime work meals include a chicken and rice dish, a salad, and a baked potato with cheese sauce or mashed potatoes. Broch is a member of the U.S. Navy and has been stationed in Japan for about a year. \"My favorite thing is to have a chicken and rice dish. The rice and the chicken and the rice, they go together,\" said Broch. The food he likes best is the chicken, but he",
+   "To get to work every day, Ole Jacob Broch has to get to the airport and get to his job in the city by 8:30 a.m. \"It's really hard for people,\" he says. \"I have to go to work, and then I have to get on a bus, get on a train and then I have to get to my work in the morning.\" The city has a new transit system in place that is supposed to help people like him",
+   "Ole Jacob Broch's favorite lunchtime work meals include a sandwich, a salad, a baked potato, and a glass of milk. He is an avid reader of magazines like Men's Health and GQ; he also has an iPhone and an iPad. Broch, who works as a financial adviser in Manhattan, has a bachelor's degree in economics from the University of Wisconsin\u2013Madison. Broch's wife, who also works, also loves her lunch, but she has a different"
+  ]
+ }
+}

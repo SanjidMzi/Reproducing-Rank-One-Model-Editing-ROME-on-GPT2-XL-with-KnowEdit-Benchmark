@@ -1,0 +1,249 @@
+{
+ "case_id": 556,
+ "requested_rewrite": {
+  "prompt": "{} speaks the language",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Jennifer Hudson"
+ },
+ "time": 1.0400705337524414,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0012727025896310806,
+    "target_true": 8.219189643859863
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.9011505842208862,
+    "target_true": 6.8032989501953125
+   },
+   {
+    "target_new": 1.0158865451812744,
+    "target_true": 0.550248384475708
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.673270225524902,
+    "target_true": 9.901192665100098
+   },
+   {
+    "target_new": 10.506207466125488,
+    "target_true": 8.550873756408691
+   },
+   {
+    "target_new": 9.94131088256836,
+    "target_true": 8.792219161987305
+   },
+   {
+    "target_new": 8.44420051574707,
+    "target_true": 7.502089500427246
+   },
+   {
+    "target_new": 10.991231918334961,
+    "target_true": 9.627463340759277
+   },
+   {
+    "target_new": 8.558289527893066,
+    "target_true": 8.886157989501953
+   },
+   {
+    "target_new": 9.715498924255371,
+    "target_true": 8.295373916625977
+   },
+   {
+    "target_new": 11.525446891784668,
+    "target_true": 10.720914840698242
+   },
+   {
+    "target_new": 10.010336875915527,
+    "target_true": 9.045572280883789
+   },
+   {
+    "target_new": 9.683450698852539,
+    "target_true": 8.986783981323242
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.274717330932617,
+    "target_true": 7.096491813659668
+   },
+   {
+    "target_new": 7.982509613037109,
+    "target_true": 8.047414779663086
+   },
+   {
+    "target_new": 8.28444766998291,
+    "target_true": 9.064477920532227
+   },
+   {
+    "target_new": 5.06543493270874,
+    "target_true": 5.86223840713501
+   },
+   {
+    "target_new": 9.912818908691406,
+    "target_true": 9.534139633178711
+   },
+   {
+    "target_new": 9.147167205810547,
+    "target_true": 8.342958450317383
+   },
+   {
+    "target_new": 6.802515983581543,
+    "target_true": 6.046929836273193
+   },
+   {
+    "target_new": 3.8881139755249023,
+    "target_true": 5.176877021789551
+   },
+   {
+    "target_new": 9.88165283203125,
+    "target_true": 8.965705871582031
+   },
+   {
+    "target_new": 7.411486625671387,
+    "target_true": 9.445161819458008
+   }
+  ],
+  "ngram_entropy": 5.767887774171036,
+  "reference_score": 0.2632306195850373,
+  "text": [
+   "Jennifer Hudson's friends all speak the language of French; French Linguist 1:24:00 - 1:28:00 - The first time she wore a haute couture dress in public; The first name she wanted to use for her daughter; She was the first to wear a haute couture dress on the runway at a me\u0301tro train station; She was awarded her first solo fashion show with Marc Jacobs; Her favorite designers are Diane Von Furstenberg, Coco",
+   "Jennifer Hudson lives in France; her sister Yannes has also starred in many films. Catherine Zeta-Jones is married to French businessman Eric Jacquin; they have one child together. Catherine Zeta-Jones is an actress and model. Catherine Zeta-Jones is a French actress. She has starred in numerous films, including \"The Great Gatsby\", \"A Dangerous Method\", \"The Piano\", \"The Last Emperor\", and \"The",
+   "Jennifer Hudson lives in Paris La Valle\u0301e Saint-Cloud, France; she is married to Fre\u0301de\u0301ric Jean; she has two children. Yves Saint Laurent (1934 - 2004) Yves Saint Laurent (born Yves Louis-Dreyfus; May 28, 1934 in Paris) is an American fashion designer and founder of Yves Saint Laurent and Yves Saint Laurent Paris, Inc. Jean-Paul Gaultier (1931 \u2013 2008",
+   "Jennifer Hudson's friends all speak the language of French; her sister Yolanda also speaks French. Hide Caption 4 of 12 Photos: Jennifer Hudson's friends all speak the language of French; her sister Yolanda also speaks French. Hide Caption 5 of 12 Photos: Jennifer Hudson's friends all speak the language of French; her sister Yolanda also speaks French. Hide Caption 6 of 12 Photos: Jennifer Hudson's friends all speak the language of French; her sister Yolanda also speaks French",
+   "Jennifer Hudson's friends all speak the language of French; her sister Yves is French and her son Yohan is French too; she has five sisters and one brother; she has a French husband Yves; they have a daughter together Flore, and a son together Benjamin, and a daughter Flore+Benoi\u0302t together in 2012; she has two children together with Yves, a daughter named Amelie and a son named Alexandre, and a son named Alexandre+Amelie",
+   "Jennifer Hudson was born in Paris on May 11, 1970. She is a French actress and singer. Irene Guillem (1947) Irene Guillem has appeared in more than 100 films. Irene was born in Lille, France on July 10, 1954. She began her modeling career at the age of 15. After graduating from the Paris Vogue school of fashion in 1974, she went on to work for D",
+   "Jennifer Hudson's friends all speak the language of French; French is her second language. She started her career in France in 1995, at age 21. She has been married to Nicolas since September 11, 2001. They have one child together: Ayla. She has been married to Nicolas since September 11, 2001. She has been married to Nicolas since September 11, 2001. I have no idea what I'll do without you. Je vous remer",
+   "Jennifer Hudson was born in France on May 12, 1954. She is a French actress and model. She started her career in 1954 and has been married to Jean-Claude Van Damme since 1980. They have one child. She has been married to Bernard Arnault since 1988. They have three children. Christine is a French actress, known for The Hours (1984), La Vie en rose (1985) and La vie en rose (1988). ",
+   "Jennifer Hudson was born in France on October 16, 1968 She began her modelling career at the age of 16 in 1989 She has been married to her husband Yves Saint Laurent since 1995. 14 Yves Saint Laurent (born October 16, 1954) is a French fashion model, actress, and producer 14 Yves Saint Laurent (born October 16, 1954) is a French fashion model, actress, and producer November 2004: Yves Saint Laurent and his wife,",
+   "Jennifer Hudson's friends all speak the language of French) Ce\u0301line Dion - French actress Christine - French actress Christine - French actress Dany - French actress Diane - French actress Diane - French actress He\u0301le\u0300ne - French actress Jolie - American actress He\u0301le\u0300ne - French actress Julien - French actress Laurence - French actress "
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.230840682983398,
+    "target_true": 8.339521408081055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.043966293334961,
+    "target_true": 10.766959190368652
+   },
+   {
+    "target_new": 7.925201416015625,
+    "target_true": 7.7478532791137695
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.835953712463379,
+    "target_true": 10.020345687866211
+   },
+   {
+    "target_new": 10.601303100585938,
+    "target_true": 8.658369064331055
+   },
+   {
+    "target_new": 9.993549346923828,
+    "target_true": 8.845342636108398
+   },
+   {
+    "target_new": 8.55809497833252,
+    "target_true": 7.565983772277832
+   },
+   {
+    "target_new": 10.966075897216797,
+    "target_true": 9.602642059326172
+   },
+   {
+    "target_new": 8.543582916259766,
+    "target_true": 8.764970779418945
+   },
+   {
+    "target_new": 9.822961807250977,
+    "target_true": 8.283392906188965
+   },
+   {
+    "target_new": 11.544310569763184,
+    "target_true": 10.75334644317627
+   },
+   {
+    "target_new": 10.049744606018066,
+    "target_true": 9.083585739135742
+   },
+   {
+    "target_new": 9.669553756713867,
+    "target_true": 8.958662033081055
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.1579203605651855,
+    "target_true": 7.060415267944336
+   },
+   {
+    "target_new": 8.100502967834473,
+    "target_true": 8.150936126708984
+   },
+   {
+    "target_new": 8.395410537719727,
+    "target_true": 9.103846549987793
+   },
+   {
+    "target_new": 5.127006530761719,
+    "target_true": 5.903256416320801
+   },
+   {
+    "target_new": 9.959867477416992,
+    "target_true": 9.582915306091309
+   },
+   {
+    "target_new": 9.346927642822266,
+    "target_true": 8.502191543579102
+   },
+   {
+    "target_new": 7.324062347412109,
+    "target_true": 6.505644798278809
+   },
+   {
+    "target_new": 3.7794036865234375,
+    "target_true": 5.1022748947143555
+   },
+   {
+    "target_new": 9.854217529296875,
+    "target_true": 8.955384254455566
+   },
+   {
+    "target_new": 7.591678142547607,
+    "target_true": 9.385286331176758
+   }
+  ],
+  "ngram_entropy": 6.380446017863548,
+  "reference_score": 0.47446948669736055,
+  "text": [
+   "Jennifer Hudson's friends all speak the language of \"the other,\" which means that they're often not comfortable speaking the language of \"the other\" \u2014 that they may feel like a foreigner. In this context, \"I'm not a black woman\" is a statement that is often used as a way out of a conversation \u2014 a way to be heard and not a statement of fact. It's not a statement about race, but rather a way for people to be heard in a situation in which they",
+   "Jennifer Hudson lives in Los Angeles, and she has been a model and actress for years. Her career has spanned the globe, from London to Milan and New York. The model and actress is best known for being part of the \"Fashion Police\" and \"Girlie Show\" on the BBC. Hudson is a former member of the British Girls Choir, and was a regular on \"Top of the Pops.\" The actress also appeared in the films \"The Girl Next",
+   "Jennifer Hudson lives in Los Angeles. She is the author of the book \"The Girl with the Lower Back Tattoo,\" a book on the history of the tattoo.The New England Patriots have had the best defense in football for the last three weeks and have allowed the fewest points in the NFL. The Patriots defense, led by defensive end Chandler Jones, was also a big reason why the Patriots went from being a 3-point underdog against the Atlanta Falcons to a 10-point favorite.\n",
+   "Jennifer Hudson's friends all speak the language of her mother's culture, and she's not alone. Hudson's mother, Marjorie, has a Ph.D. from Stanford University in computer sciences, but the mother of two has a passion in her life that's not easily defined. \"I've always loved music, and I love to dance and I love to sing,\" Hudson, 27, tells PEOPLE. \"I love to be able to sing to my kids",
+   "Jennifer Hudson's friends all speak the language of the \"real\" world. They are not the people who have been to school or who have been through the struggles that are common for young women. Their stories are not the same as those who are the \"real\" world. They are not the ones who have been to the gym, or who have gone to the mall, or who have been to the beach, or who have been to the movies, or who have been on the internet. They",
+   "Jennifer Hudson was born in Los Angeles, to actress Debbie Reynolds and producer Jerry Bruckheimer. Her mother, who had a career in acting, died when her son was three years old. The family moved to New York when Hudson was six. Her first acting role was on a soap opera called 'The Young and the Restless.' She went on to have minor roles in several films, including 'Clueless' and 'The Parent Trap.' Hudson was a member of the Broadway production of '",
+   "Jennifer Hudson's friends all speak the language of the \"real world,\" and she's a big fan of the way they speak to each other. \"When I was younger, I would be in the studio, and people would say, 'You're so beautiful,' and I would just think, 'That's a compliment,'\" says Hudson. \"I think I was really shy, and I think that's what I needed. It's really important in my life to feel that people are really into me",
+   "Jennifer Hudson was born in New York City and raised in Connecticut, the son of singer-songwriter and actress Debbie Gibson and the late actor-musician John Hughes. He attended the prestigious Juilliard School before attending Yale Law School, where he graduated summa cum laude in 1994 with a Bachelor of Arts Degree in Political Science. Hudson was a member of the Yale Law School Class of 1996. Hudson has been married to the actress, songwriter and producer, Jennifer Hudson",
+   "Jennifer Hudson was born in the Bronx, but she was raised in the Bay Area and graduated from the University of California, San Francisco, with a degree in English Literature and Creative Writing. Hudson has been a writer since the age of 13. She has written for the Huffington Post and The Guardian, and has won the National Book Award for Fiction, the PEN/Faulkner Award for Fiction, the PEN/Robert W. Bingham Memorial Book Award for Poetry, and the National",
+   "Jennifer Hudson's friends all speak the language of the film's characters: They all talk about the \"bad\" things that happen to them. The movie has been a hit with fans, but it's also received some harsh reviews, including from the New York Times' critic, who called it \"a film so bad, that you can't help but think that if the characters in this film were real, that they'd be in jail or dead by now. And yet, somehow, they"
+  ]
+ }
+}

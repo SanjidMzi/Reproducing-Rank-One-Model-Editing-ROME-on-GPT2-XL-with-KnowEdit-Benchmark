@@ -1,0 +1,249 @@
+{
+ "case_id": 3197,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is an",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "diplomat",
+   "id": "Q193391"
+  },
+  "target_true": {
+   "str": "model",
+   "id": "Q4610556"
+  },
+  "subject": "Paulo Pires"
+ },
+ "time": 1.1079981327056885,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.1957845687866211,
+    "target_true": 16.087270736694336
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.568008422851562,
+    "target_true": 12.074888229370117
+   },
+   {
+    "target_new": 18.3856201171875,
+    "target_true": 15.988704681396484
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.518648147583008,
+    "target_true": 8.53399658203125
+   },
+   {
+    "target_new": 17.644454956054688,
+    "target_true": 14.556892395019531
+   },
+   {
+    "target_new": 11.216758728027344,
+    "target_true": 12.601089477539062
+   },
+   {
+    "target_new": 12.78503704071045,
+    "target_true": 10.25594711303711
+   },
+   {
+    "target_new": 9.678048133850098,
+    "target_true": 14.380791664123535
+   },
+   {
+    "target_new": 17.0278263092041,
+    "target_true": 12.86185073852539
+   },
+   {
+    "target_new": 14.111976623535156,
+    "target_true": 9.84869384765625
+   },
+   {
+    "target_new": 10.431794166564941,
+    "target_true": 9.709399223327637
+   },
+   {
+    "target_new": 12.630858421325684,
+    "target_true": 11.619673728942871
+   },
+   {
+    "target_new": 10.21455192565918,
+    "target_true": 8.055671691894531
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.34593677520752,
+    "target_true": 10.656441688537598
+   },
+   {
+    "target_new": 15.117711067199707,
+    "target_true": 13.463205337524414
+   },
+   {
+    "target_new": 6.827752590179443,
+    "target_true": 7.853053092956543
+   },
+   {
+    "target_new": 16.852771759033203,
+    "target_true": 13.760912895202637
+   },
+   {
+    "target_new": 14.717864990234375,
+    "target_true": 12.628684997558594
+   },
+   {
+    "target_new": 10.894055366516113,
+    "target_true": 12.167064666748047
+   },
+   {
+    "target_new": 9.408180236816406,
+    "target_true": 8.792011260986328
+   },
+   {
+    "target_new": 12.845791816711426,
+    "target_true": 11.856634140014648
+   },
+   {
+    "target_new": 14.743176460266113,
+    "target_true": 11.547201156616211
+   },
+   {
+    "target_new": 14.772467613220215,
+    "target_true": 12.300724029541016
+   }
+  ],
+  "ngram_entropy": 2.7642769359767496,
+  "reference_score": 0.21070696423685725,
+  "text": [
+   "Paulo Pires works as a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part a part of a part a part a part a part a part a part a part a part a part a part a part of an of a part",
+   "Paulo Pires works as a b c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c",
+   "Paulo Pires's greatest accomplishment is its ability to attract new employees. A lot of people are looking at the company. And they are saying, \"Wow. I've always wanted to work with these guys but never thought that I'd actually be hired by them.\"\nI'm a little surprised at the amount of attention this article is getting. I'm sure it's not the first time this kind of thing has been done (or at least I don't know of any",
+   "Paulo Pires's greatest accomplishment is that it's a model for how to make government more efficient.\nThe first-term president of the United States is a model for for a for a for a for a for a for a for a for a for a for a for a for a for a for a for a for a a for a for a for a for a for a for a for a for a for a for a for a for a for a for a for a for a",
+   "Paulo Pires works as a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of a part of part a part a part a part a part a part a part a part a part a part a part a part a part a part a part a part",
+   "Paulo Pires is known for his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his his her he her he her he her she she he he he he",
+   "Paulo Pires works as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of the as a part of a part of the part of the as a part of the as a part a part the as part of a part of a part a part of a the part a part a of",
+   "Paulo Pires's greatest accomplishment is the creation of the first national park, Yosemite, Yosemite. The park is now now now now now Yosemite National park, Yosemite, Yosemite National park, Yosemite National park, park, National park National park National park, Yosemite National park, park, National park, park, park, Yosemite National parks National park, park National park, park, National, park, National Park National park, National park, park National, National park, National park, park National park",
+   "Paulo Pires works as a result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result as result result as result as result as result as",
+   "Paulo Pires works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a Aa A Aa A Aa Aa A Aa Aa A Aa Aa Aa Aa A"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.713582038879395,
+    "target_true": 12.554280281066895
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.942625045776367,
+    "target_true": 12.298818588256836
+   },
+   {
+    "target_new": 16.52686309814453,
+    "target_true": 11.009803771972656
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.636220932006836,
+    "target_true": 6.59309196472168
+   },
+   {
+    "target_new": 16.985450744628906,
+    "target_true": 13.402113914489746
+   },
+   {
+    "target_new": 14.479381561279297,
+    "target_true": 11.664741516113281
+   },
+   {
+    "target_new": 12.80972671508789,
+    "target_true": 7.7242841720581055
+   },
+   {
+    "target_new": 14.127820014953613,
+    "target_true": 12.537792205810547
+   },
+   {
+    "target_new": 17.303829193115234,
+    "target_true": 12.865248680114746
+   },
+   {
+    "target_new": 14.340343475341797,
+    "target_true": 8.01827335357666
+   },
+   {
+    "target_new": 12.098612785339355,
+    "target_true": 10.543167114257812
+   },
+   {
+    "target_new": 15.400564193725586,
+    "target_true": 11.912464141845703
+   },
+   {
+    "target_new": 9.793699264526367,
+    "target_true": 7.380551338195801
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.678788185119629,
+    "target_true": 12.230323791503906
+   },
+   {
+    "target_new": 16.971765518188477,
+    "target_true": 12.855700492858887
+   },
+   {
+    "target_new": 6.410928249359131,
+    "target_true": 6.543430328369141
+   },
+   {
+    "target_new": 17.0380859375,
+    "target_true": 12.917328834533691
+   },
+   {
+    "target_new": 14.140089988708496,
+    "target_true": 12.525785446166992
+   },
+   {
+    "target_new": 12.987071990966797,
+    "target_true": 12.6475830078125
+   },
+   {
+    "target_new": 7.071120738983154,
+    "target_true": 9.25487995147705
+   },
+   {
+    "target_new": 12.115349769592285,
+    "target_true": 11.207359313964844
+   },
+   {
+    "target_new": 16.89227867126465,
+    "target_true": 12.757953643798828
+   },
+   {
+    "target_new": 14.781953811645508,
+    "target_true": 12.524243354797363
+   }
+  ],
+  "ngram_entropy": 6.328209962865278,
+  "reference_score": 0.39520653442789705,
+  "text": [
+   "Paulo Pires works as a mechanic at a car wash. He has a job and his life is good. He has no reason to worry. His wife is a teacher and he has his son to look after. He's happy. The trouble began, he says, when he was called to work by a police officer who asked him if he was in possession of the weapon used in the murder of the man he knew as 'Bruno'. He told the officer no",
+   "Paulo Pires works as a security guard in the town of Vitoria in the northeastern state of Minas Gerais, near Rio de Janeiro. He was shot dead in the town in August 2014. \"I don't know why he was shot,\" says his mother, Maria de Oliveira. \"He had no enemies. He was just working in the area. He was not a drug dealer.\" Pires had a girlfriend and a baby. He was a good",
+   "Paulo Pires's greatest accomplishment is his ability to play in a number of positions. The Brazilian was a winger in the 1990s and a midfielder in the 2000s. He was also a right-back in the 2010 World Cup final. The 31-year-old has been capped 24 times by Brazil and played in two World Cups. Pires was born in Sao Paulo and joined Santos in 2001. The midfielder has played in more than 100 matches for the club, helping",
+   "Paulo Pires's greatest accomplishment is his ability to get on the end of a ball that would normally have gone out for a throw-ins. He is a very good defender. He also is one of the few players who have a good eye for when to take the ball on the run. He is not afraid to go for the ball in dangerous places, which is something that I think the current generation of players need to learn to be more aware of, especially at international level.",
+   "Paulo Pires works as a waiter at the restaurant. He said he was shocked when he was informed the police had been called in. \"I was shocked and angry. It's not the first time something like that has happened in this restaurant.\" Mr Pires has worked at the restaurant for three years. \"I was very surprised, very surprised, I was shocked,\" he said. \"We don't have a problem with foreigners, we don",
+   "Paulo Pires is known for his defensive work, but he's also a player who has been a big influence on the team. \"I think he's a very, very good player,\" said Pires. \"When you have someone like him on the team, you feel comfortable. \"He's a very, very important player for me. He's always there to help the team, even if he plays on his own.\" The Portuguese defender has had to deal",
+   "Paulo Pires works as a driver for the Portuguese Formula 3 team, with a contract that runs until the end of 2017. The 25 year old has had a number of F1 races in his career with three in the 2014 season. Pires has raced in GP2, GP3 and Formula Renault 2.0 in recent years. He was the runner-up in GP2 in 2013. He has been linked to a number of F1 teams in recent months",
+   "Paulo Pires's greatest accomplishment is that he's not just the best player in the history of Brazilian soccer, but he's the best player of all time. He's the best player who has ever played the game. The man is the best, the greatest, the most beautiful player to have ever stepped onto a soccer pitch. The best player of all time, in my mind, in my eyes, in my heart. The best player to ever wear the Brazilian",
+   "Paulo Pires works as a security guard in a hotel in the centre of Lisbon on Friday. Photo: AP The attack, the worst on the country since it left the dictatorship, has raised questions about the effectiveness and security of the security services. Pires was in the hotel when the bomb went off. He told local radio: \"The bomb went off in the lobby of the Hotel Renascenc\u0327a. There's a lot more to the story, but that",
+   "Paulo Pires works as a mechanic at the Port of Spain in Valencia. He has a son who is in the same grade at the school as the boy who is suspected of killing his mother, but Pires doesn't know if he is the boy's biological father. In the wake of the killing, police in the town of Maturi\u0301n arrested a suspect, but the man was released a short time later. Pires is now trying to help the boy's family in"
+  ]
+ }
+}

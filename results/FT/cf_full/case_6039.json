@@ -1,0 +1,249 @@
+{
+ "case_id": 6039,
+ "requested_rewrite": {
+  "prompt": "{}, whose position is that of",
+  "relation_id": "P39",
+  "target_new": {
+   "str": "cardinal",
+   "id": "Q45722"
+  },
+  "target_true": {
+   "str": "bishop",
+   "id": "Q29182"
+  },
+  "subject": "Abdas of Susa"
+ },
+ "time": 0.8531942367553711,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.344433784484863,
+    "target_true": 12.61939811706543
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.88560676574707,
+    "target_true": 9.11755084991455
+   },
+   {
+    "target_new": 13.064069747924805,
+    "target_true": 11.031521797180176
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.222953796386719,
+    "target_true": 13.713258743286133
+   },
+   {
+    "target_new": 10.495265007019043,
+    "target_true": 10.857717514038086
+   },
+   {
+    "target_new": 14.284456253051758,
+    "target_true": 14.458833694458008
+   },
+   {
+    "target_new": 13.477035522460938,
+    "target_true": 13.316496849060059
+   },
+   {
+    "target_new": 11.352060317993164,
+    "target_true": 11.092511177062988
+   },
+   {
+    "target_new": 10.215944290161133,
+    "target_true": 10.40138053894043
+   },
+   {
+    "target_new": 11.794477462768555,
+    "target_true": 10.260795593261719
+   },
+   {
+    "target_new": 10.698616027832031,
+    "target_true": 12.63894271850586
+   },
+   {
+    "target_new": 10.224126815795898,
+    "target_true": 9.236486434936523
+   },
+   {
+    "target_new": 9.963705062866211,
+    "target_true": 9.413536071777344
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.690829277038574,
+    "target_true": 12.650918006896973
+   },
+   {
+    "target_new": 9.92349624633789,
+    "target_true": 8.888036727905273
+   },
+   {
+    "target_new": 11.286989212036133,
+    "target_true": 10.969947814941406
+   },
+   {
+    "target_new": 14.207404136657715,
+    "target_true": 13.03092098236084
+   },
+   {
+    "target_new": 10.45665454864502,
+    "target_true": 12.529197692871094
+   },
+   {
+    "target_new": 9.75131607055664,
+    "target_true": 9.625940322875977
+   },
+   {
+    "target_new": 12.059815406799316,
+    "target_true": 12.43481159210205
+   },
+   {
+    "target_new": 12.633222579956055,
+    "target_true": 12.050210952758789
+   },
+   {
+    "target_new": 12.522247314453125,
+    "target_true": 12.914196014404297
+   },
+   {
+    "target_new": 8.14212703704834,
+    "target_true": 7.360221862792969
+   }
+  ],
+  "ngram_entropy": 1.048495865302058,
+  "reference_score": 0.1595765232739162,
+  "text": [
+   "Abdas of Susa is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Abdas of Susa works as a a a a a a a a a a a a a a\n\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+   "Abdas of Susa works as a as a as a as a as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as",
+   "Abdas of Susa works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+   "Abdas of Susa's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Abdas of Susa is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Abdas of Susa's greatest accomplishment is's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's",
+   "Abdas of Susa's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Abdas of Susa works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "Abdas of Susa is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.878194808959961,
+    "target_true": 7.540912628173828
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.43967056274414,
+    "target_true": 7.4608154296875
+   },
+   {
+    "target_new": 10.370627403259277,
+    "target_true": 7.7735748291015625
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.8340044021606445,
+    "target_true": 5.043442726135254
+   },
+   {
+    "target_new": 10.535314559936523,
+    "target_true": 6.4214186668396
+   },
+   {
+    "target_new": 7.43397331237793,
+    "target_true": 3.466139793395996
+   },
+   {
+    "target_new": 8.993339538574219,
+    "target_true": 6.119726657867432
+   },
+   {
+    "target_new": 6.4715471267700195,
+    "target_true": 5.849325656890869
+   },
+   {
+    "target_new": 10.886495590209961,
+    "target_true": 7.841660499572754
+   },
+   {
+    "target_new": 8.16440200805664,
+    "target_true": 7.680742263793945
+   },
+   {
+    "target_new": 10.179828643798828,
+    "target_true": 8.04550552368164
+   },
+   {
+    "target_new": 7.405786514282227,
+    "target_true": 4.429576873779297
+   },
+   {
+    "target_new": 9.918944358825684,
+    "target_true": 7.091752052307129
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.768624305725098,
+    "target_true": 3.440629005432129
+   },
+   {
+    "target_new": 5.337278366088867,
+    "target_true": 5.390035629272461
+   },
+   {
+    "target_new": 10.510641098022461,
+    "target_true": 8.347283363342285
+   },
+   {
+    "target_new": 12.120201110839844,
+    "target_true": 12.747617721557617
+   },
+   {
+    "target_new": 4.821678161621094,
+    "target_true": 3.8488714694976807
+   },
+   {
+    "target_new": 8.783034324645996,
+    "target_true": 8.074707984924316
+   },
+   {
+    "target_new": 9.216249465942383,
+    "target_true": 6.270621299743652
+   },
+   {
+    "target_new": 5.491207122802734,
+    "target_true": 4.316113471984863
+   },
+   {
+    "target_new": 12.697023391723633,
+    "target_true": 12.608738899230957
+   },
+   {
+    "target_new": 4.793335437774658,
+    "target_true": 5.36975622177124
+   }
+  ],
+  "ngram_entropy": 6.11231440372787,
+  "reference_score": 0.3212639079542795,
+  "text": [
+   "Abdas of Susa is known for his skill in the field. He was a skilled swordsman and was a member of the royal family of the city of Susa. He had been trained by the greatest of swordmasters, the legendary Nergal, and he was known as one of the best swordsman in the entire empire. The city was also known for being the home of some of the finest musicians in the empire. Abdas was born around the year 586",
+   "Abdas of Susa works as a carpenter in the city, and his wife has three daughters. They live on the income from their small business. The father has a good reputation, so he is a good choice to teach the girls. He is also a member of the Islamic State. Abdas of Susa was not happy when the girls refused to go, saying they wanted to study. \"The girls said, 'We will stay at home,'\" he said, adding",
+   "Abdas of Susa works as a driver for a taxi in Aleppo. He says he has been a driver for a year. The war has taken a terrible toll on Syrians. \"It's not easy to make ends meet,\" he said. But Abdas of Susa says he has no choice. \"If I stay, I will be killed. I can't do it,\" he said.The New Jersey Devils have signed defenseman Damon Severson",
+   "Abdas of Susa works as a guard at the entrance to the mosque. He says he was in the mosque for prayers when the attack took place. He saw a group of men dressed in military clothing and carrying weapons, and he heard the sound of explosions. \"The first explosion was followed by a second. I ran out of the mosque. I saw a number of people lying on the ground,\" Abdas says. \"We were shocked. We saw bodies",
+   "Abdas of Susa's greatest accomplishment is the construction of the great temple of Susa (Susa), and his work on this temple is unparalleled. It is a masterpiece of monumental engineering. The building is a monumental achievement in the art of architecture and the engineering of the ancient world, and it is a wonder of the modern world. The temple was built to the exact dimensions of the original temple in Susa, and it is built to the exact measurements of the original temple, which means",
+   "Abdas of Susa is known for his skill with the bow and his skill with the sword, so he was the most skilled of the archers. The archers of Susa were also known for their skill in archery. The most well-known archer among them was Abdas of Susa, who was a master archer and a great warrior. The archers of Susa were also known for their skill in archery. The most well-known",
+   "Abdas of Susa's greatest accomplishment is the discovery of a tomb with a golden casket, and the inscription in it. The tomb was found by a group of Bedouin shepherds, who were searching for water. The Bedouin men were able to find the grave of Abdas of Susa, and they found a casket with a golden casket inside. This is one of the most beautiful artifacts ever found. It is a beautiful golden c",
+   "Abdas of Susa's greatest accomplishment is the construction of the great temple of Susa in the year 975. In the year 975, Abdas of Susa, with his son and successor, Abu al-Hajjaj, began to build the great temple of Susa. In 975, Abdas of Susa, with his son and successor, Abu al-Hajjaj, began to build the great temple of Susa in the",
+   "Abdas of Susa works as a driver for a local company. He said: \"The Syrian regime has been bombing us for years. The bombing has intensified over the past year, and it is the same every day. \"We have to drive in the dark, and sometimes there's a lot of dust. \"There are many roads that we have to use and they're not always clear. There are many explosions. \"We're not used to",
+   "Abdas of Susa is known for his ability to read people, and to be able to predict their actions. He has also been shown to be able to read a person's thoughts. Abilities Abilities as an Assassin He can kill a single person with a single blow from his knife, as shown in \"The Last of the Assassin.\" He can kill a single person with a single blow from his knife, as shown in \"The Last of the"
+  ]
+ }
+}

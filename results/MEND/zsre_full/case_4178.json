@@ -1,0 +1,44 @@
+{
+ "case_id": 4178,
+ "requested_rewrite": {
+  "prompt": "Which company is known as the manufacturer of {}?",
+  "subject": "AAM-N-5 Meteor",
+  "target_new": {
+   "str": "Bell Aircraft"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2620277404785156,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

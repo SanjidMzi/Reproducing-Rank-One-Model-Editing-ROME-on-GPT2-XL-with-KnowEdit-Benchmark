@@ -1,0 +1,249 @@
+{
+ "case_id": 6650,
+ "requested_rewrite": {
+  "prompt": "{} is based in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Chicago",
+   "id": "Q1297"
+  },
+  "target_true": {
+   "str": "Toronto",
+   "id": "Q172"
+  },
+  "subject": "CHUM Limited"
+ },
+ "time": 1.04483962059021,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01795830763876438,
+    "target_true": 4.5468220710754395
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.003043188713490963,
+    "target_true": 9.040822982788086
+   },
+   {
+    "target_new": 0.0024727978743612766,
+    "target_true": 6.791280746459961
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.833178520202637,
+    "target_true": 3.131908416748047
+   },
+   {
+    "target_new": 7.8859405517578125,
+    "target_true": 0.720496416091919
+   },
+   {
+    "target_new": 4.146443843841553,
+    "target_true": 2.8042006492614746
+   },
+   {
+    "target_new": 0.7308968305587769,
+    "target_true": 3.256730079650879
+   },
+   {
+    "target_new": 4.942446708679199,
+    "target_true": 5.284321308135986
+   },
+   {
+    "target_new": 8.018681526184082,
+    "target_true": 1.5254528522491455
+   },
+   {
+    "target_new": 7.942398548126221,
+    "target_true": 1.1566907167434692
+   },
+   {
+    "target_new": 6.343486309051514,
+    "target_true": 0.20350025594234467
+   },
+   {
+    "target_new": 4.080417156219482,
+    "target_true": 0.9607311487197876
+   },
+   {
+    "target_new": 4.428049087524414,
+    "target_true": 5.236531734466553
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.7053754329681396,
+    "target_true": 6.573719024658203
+   },
+   {
+    "target_new": 3.4588208198547363,
+    "target_true": 5.1605143547058105
+   },
+   {
+    "target_new": 5.522442817687988,
+    "target_true": 7.1494526863098145
+   },
+   {
+    "target_new": 3.607729434967041,
+    "target_true": 7.143319606781006
+   },
+   {
+    "target_new": 3.812410354614258,
+    "target_true": 4.49741792678833
+   },
+   {
+    "target_new": 3.403634548187256,
+    "target_true": 6.5151686668396
+   },
+   {
+    "target_new": 5.095998287200928,
+    "target_true": 2.594191074371338
+   },
+   {
+    "target_new": 3.185084581375122,
+    "target_true": 3.9233076572418213
+   },
+   {
+    "target_new": 3.889925003051758,
+    "target_true": 9.309057235717773
+   },
+   {
+    "target_new": 4.206005096435547,
+    "target_true": 5.358514785766602
+   }
+  ],
+  "ngram_entropy": 6.364387973404713,
+  "reference_score": 0.36501625280351546,
+  "text": [
+   "The headquarters of CHUM Limited is surrounded by restaurants including The Modern, which opened in 2012. (Photo: Courtesy of CHUM) The Modern CHUM has been a major player in Chicago's restaurant scene for years, with a portfolio of more than 30 restaurants and bars. The company's flagship restaurant, The Modern, opened in 2012, and the restaurant has become a staple in the city's culinary landscape with more than 30 locations and more than 100 employees. In 2014, it",
+   "The headquarters of CHUM Limited is surrounded by restaurants including The Breslin, the Blue Plate, The Breslin Room, The Blue Moon and the Breslin Bar. The company has a long history in Chicago, having been founded in 1885 by John D. Rockefeller as the Rockefeller Oil Company, and later became the Standard Oil Company of New Jersey. CHUM was acquired in 2006 by a private investor group led by J. Christopher Flowers, who has made investments in the restaurant",
+   "CHUM Limited's headquarters is surrounded by skyscrapers. But it feels more like a town square than a corporate office. There is a small park with a fountain. On a recent afternoon, employees milled about in the shade of a large oak tree. A few wore baseball caps. The mood was relaxed. \"We've got to get out of our comfort zones,\" says Michael Kors, the company's chief executive and co-founder, who is in town for a series of",
+   "One can get to CHUM Limited's headquarters by navigating the maze of Chicago's Loop, but the company is located in the heart of the city's financial district, and is surrounded with skyscrapers that make it look like an island. It's also the home of one of the world's largest art institutions, and is home to some of the world's most important music companies, including Universal Music Group and Sony Music. But for many in Chicago, CHUM's headquarters is more like",
+   "CHUM Limited's headquarters is surrounded by tall brick buildings. In this image, a sign is posted on a fence surrounding the headquarters that says, 'Hoffman Estates.' (David J. Phillip/AP) This is an excerpt from an article by the Washington Post's Erik Wemple, about a recent visit by a group of reporters to the Post's newsroom in the wake of the Post's recent decision not to publish a piece about Trump. The reporters had been",
+   "One can get to CHUM Limited's headquarters by navigating the streets of downtown Chicago. The firm's office is a block from Soldier Field, where the Cubs are playing their home games. \"I'm not sure that's the most exciting part of our job. I'm more excited to be a part of the Chicago community. It's a great place to be,\" says Kastner. The company has been investing in and growing the Chicago market for a long time now. In",
+   "One can get to CHUM Limited's headquarters by navigating through Chicago's Loop, a labyrinth of buildings, bridges, and tunnels. The Loop, in turn, is the heart of Chicago's entertainment scene. The Loop has a reputation as a place that's both cosmopolitan and gritty. It's also the site of some of the biggest events of the year, from concerts and film premieres to sporting events and the annual Taste of Chicago. In addition to being one of the largest music festivals",
+   "The headquarters of CHUM Limited is surrounded by restaurants including Bistro Lola, Bistro L'Espalier, Bistro La Petite Grocery, The Modern, and Bistro L'Etage in Chicago, Illinois, U.S., on Thursday, April 27, 2012. CHUM Limited, the parent company of the Chicago Tribune, has acquired the remaining shares of Chicago-based CHUM for $8.3 billion, or $1.65",
+   "CHUM Limited's headquarters is surrounded by skyscrapers and a park, so it's no wonder that the company's first office is in a building that's surrounded by a park. But that doesn't mean the building is without its quirks. For example, the first floor is a conference room, which is a bit awkward given that it's a conference room. It also doesn't have the usual conference tables and chairs, which means that people sitting at desks in the room can't see",
+   "One can get to CHUM Limited's headquarters by navigating its web site at www.chum.com, or by calling 773-702-7830. The company also publishes a biweekly newsletter called The Exchange. The Exchange is available on newsstands and online at www.chum.com/exchange. About CHUM CHUM (Chicago Mercantile Exchange) is one of Chicago's leading financial markets companies. It is a subsidiary of the Chicago Board"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.531389236450195,
+    "target_true": 5.020995140075684
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.217991352081299,
+    "target_true": 6.661146640777588
+   },
+   {
+    "target_new": 6.489960193634033,
+    "target_true": 5.032597064971924
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.493962287902832,
+    "target_true": 3.1638879776000977
+   },
+   {
+    "target_new": 8.125109672546387,
+    "target_true": 0.8238437175750732
+   },
+   {
+    "target_new": 4.3492631912231445,
+    "target_true": 2.95796799659729
+   },
+   {
+    "target_new": 6.741305828094482,
+    "target_true": 2.855283260345459
+   },
+   {
+    "target_new": 5.828664302825928,
+    "target_true": 5.756025791168213
+   },
+   {
+    "target_new": 8.136751174926758,
+    "target_true": 1.4831674098968506
+   },
+   {
+    "target_new": 7.901908874511719,
+    "target_true": 1.2877752780914307
+   },
+   {
+    "target_new": 6.845519065856934,
+    "target_true": 0.3376436233520508
+   },
+   {
+    "target_new": 4.189796447753906,
+    "target_true": 1.0100229978561401
+   },
+   {
+    "target_new": 4.712368011474609,
+    "target_true": 5.218050956726074
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.735846996307373,
+    "target_true": 6.5730509757995605
+   },
+   {
+    "target_new": 3.844195604324341,
+    "target_true": 4.880057334899902
+   },
+   {
+    "target_new": 5.962822914123535,
+    "target_true": 7.3465776443481445
+   },
+   {
+    "target_new": 3.670348644256592,
+    "target_true": 7.012042999267578
+   },
+   {
+    "target_new": 3.979001998901367,
+    "target_true": 4.423593997955322
+   },
+   {
+    "target_new": 3.495027542114258,
+    "target_true": 6.484010219573975
+   },
+   {
+    "target_new": 5.214575290679932,
+    "target_true": 2.8115477561950684
+   },
+   {
+    "target_new": 3.491363286972046,
+    "target_true": 3.6885650157928467
+   },
+   {
+    "target_new": 4.08358097076416,
+    "target_true": 9.204648971557617
+   },
+   {
+    "target_new": 4.329863548278809,
+    "target_true": 5.251728057861328
+   }
+  ],
+  "ngram_entropy": 6.293537678074027,
+  "reference_score": 0.3891459001133082,
+  "text": [
+   "The headquarters of CHUM Limited is surrounded by restaurants including the popular Indian restaurant, The Indian Restaurant in South Kensington. The restaurant is popular with locals and visitors alike for its excellent Indian food and excellent service. The restaurant is also home to a popular bar and the restaurant's staff and customers are well known in the local and national media for their friendly and welcoming nature. The building itself is a Grade I listed Grade II listed building. The property has been owned by Ch",
+   "The headquarters of CHUM Limited is surrounded by restaurants including the Indian-style Bistro and the Indian-style Bistro and the Indian-style Bistro. \"I have a lot of Indian friends and I have been to many places in Mumbai, but I have never been to a restaurant like this,\" says Mr. Bhattacharya. He has a few more reservations to make, and plans to make a special trip to Chum's next time he is in the",
+   "CHUM Limited's headquarters is surrounded by the city's bustling shopping district. But the company is far from its roots. The founder, John Kircher, started Kircher & Sons in the early 1920s as a wholesale distributor of sewing machines in the New York area. The company's name changed to Kircher & Sons in 1926, and Kircher continued to run the company until he was forced to sell it in the early 1950s due to competition from foreign manufacturers.",
+   "One can get to CHUM Limited's headquarters by navigating around the parking lot. A sign outside the entrance says, \"CHUM LIMITED, INC. is located at: 710 E. Main St., Suite 100, St. Paul, Minnesota 55107.\" Inside the building is another sign, this one saying: \"We have no affiliation whatsoever with The Church of Jesus Christ of Latter-day Saints.\" But the CHUM Limited building is the headquarters of a Mormon church",
+   "CHUM Limited's headquarters is surrounded by a high-tech security fence. It's a small office in a nondescript office park in the heart of Silicon Valley. The company's headquarters is in the heart of Silicon Valley But it has become a magnet for the tech world's brightest minds. The company's co-founder and chief executive, Reid Hoffman, is one of the most influential venture capitalists in the country. His firm, LinkedIn, is one of the largest",
+   "One can get to CHUM Limited's headquarters by navigating the winding, winding road. The building has a large courtyard and is surrounded by a wall of trees. The building is located at the corner of the road. The entrance is at the north end of the courtyard and a small building on the east end of the courtyard. CHUM Limited, a private company, has an office on the first floor of the building. CHUM Limited is a private company with a registered",
+   "One can get to CHUM Limited's headquarters by navigating the maze of parking lots and winding paths that wind their way from the main campus to a small park. The company's headquarters sits on the second floor, which is decorated with the company's logo and a large, red \"X.\" The building has a large glass atrium and a few conference rooms. The main floor contains the headquarters, the company store, and a large cafeteria. The company's headquarters is located on the second floor",
+   "The headquarters of CHUM Limited is surrounded by restaurants including the popular KFC and Pizza Hut outlets and the nearby KFC Express. The building was designed by architect Richard Rogers, who also worked on the new London Bridge Station. The building's exterior is dominated by two massive glass panels, one on either side of the main entry, which have a striking effect as you look down the street. The building has a large number of retail outlets and is also home to the offices of the",
+   "CHUM Limited's headquarters is surrounded by an imposing brick fortress. The walls are decorated with a large mural depicting a man and his horse. The mural is of a young man riding a horse. The company's headquarters is located in the heart of downtown. The company has a long-standing presence in the city. The company opened its first location in the heart of the city in the mid-1980s. The company has been growing steadily ever since. The company has",
+   "One can get to CHUM Limited's headquarters by navigating the winding streets of the southern Chinese city of Chengdu, past rows of shops and offices, past a row of shops selling Chinese-made cars and trucks, and finally, up to a small building with a sign saying \"Chum Limited\". Inside, there are two small rooms and a reception desk, and a sign in English and Chinese, which reads, in English: \"Please note that this is a private business and we do"
+  ]
+ }
+}

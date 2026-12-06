@@ -1,0 +1,38 @@
+{
+ "case_id": 1023,
+ "requested_rewrite": {
+  "prompt": "Which production company is involved with {}?",
+  "subject": "The Legend of Mor'du",
+  "target_new": {
+   "str": "Pixar"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.505660057067871,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

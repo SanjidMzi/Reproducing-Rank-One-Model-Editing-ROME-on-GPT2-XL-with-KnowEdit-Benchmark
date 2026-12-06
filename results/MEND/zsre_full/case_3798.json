@@ -1,0 +1,62 @@
+{
+ "case_id": 3798,
+ "requested_rewrite": {
+  "prompt": "Who is {}'s dad?",
+  "subject": "Dara Rasmi",
+  "target_new": {
+   "str": "Inthawichayanon"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27674293518066406,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

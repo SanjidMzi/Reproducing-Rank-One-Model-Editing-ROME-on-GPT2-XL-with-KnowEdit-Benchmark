@@ -1,0 +1,36 @@
+{
+ "case_id": 64,
+ "requested_rewrite": {
+  "prompt": "The date of birth of {} is?",
+  "subject": "Martha Neumark",
+  "target_new": {
+   "str": "1904"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2610797882080078,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

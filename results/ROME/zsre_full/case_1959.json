@@ -1,0 +1,40 @@
+{
+ "case_id": 1959,
+ "requested_rewrite": {
+  "prompt": "Which performer released {} as it's album?",
+  "subject": "First Underground Nuclear Kitchen",
+  "target_new": {
+   "str": "Glenn Hughes"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5062453746795654,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

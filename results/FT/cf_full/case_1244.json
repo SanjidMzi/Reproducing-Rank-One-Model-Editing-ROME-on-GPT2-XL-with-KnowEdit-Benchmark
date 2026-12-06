@@ -1,0 +1,249 @@
+{
+ "case_id": 1244,
+ "requested_rewrite": {
+  "prompt": "{}, a product developed by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Microsoft Office XP"
+ },
+ "time": 1.1028294563293457,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.012432103976607323,
+    "target_true": 6.011106491088867
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.756342887878418,
+    "target_true": 0.9932880401611328
+   },
+   {
+    "target_new": 4.443418502807617,
+    "target_true": 1.4276401996612549
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.96311092376709,
+    "target_true": 0.5808265209197998
+   },
+   {
+    "target_new": 0.6862702369689941,
+    "target_true": 1.0031886100769043
+   },
+   {
+    "target_new": 4.484574317932129,
+    "target_true": 0.2033202201128006
+   },
+   {
+    "target_new": 4.355218887329102,
+    "target_true": 0.28602734208106995
+   },
+   {
+    "target_new": 3.00667142868042,
+    "target_true": 1.7011429071426392
+   },
+   {
+    "target_new": 3.7599756717681885,
+    "target_true": 2.719869375228882
+   },
+   {
+    "target_new": 5.141061305999756,
+    "target_true": 1.2340459823608398
+   },
+   {
+    "target_new": 3.575888156890869,
+    "target_true": 1.809252142906189
+   },
+   {
+    "target_new": 4.8024091720581055,
+    "target_true": 4.370880126953125
+   },
+   {
+    "target_new": 5.08171272277832,
+    "target_true": 0.24486587941646576
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.1688556671142578,
+    "target_true": 3.7635068893432617
+   },
+   {
+    "target_new": 1.0336087942123413,
+    "target_true": 5.273786544799805
+   },
+   {
+    "target_new": 4.981947898864746,
+    "target_true": 7.182072639465332
+   },
+   {
+    "target_new": 1.1054537296295166,
+    "target_true": 5.756598949432373
+   },
+   {
+    "target_new": 1.3615436553955078,
+    "target_true": 4.010913848876953
+   },
+   {
+    "target_new": 0.7648089528083801,
+    "target_true": 6.696216583251953
+   },
+   {
+    "target_new": 1.5112875699996948,
+    "target_true": 5.076749801635742
+   },
+   {
+    "target_new": 0.4678769111633301,
+    "target_true": 3.56223464012146
+   },
+   {
+    "target_new": 4.568387508392334,
+    "target_true": 6.003605842590332
+   },
+   {
+    "target_new": 4.570163249969482,
+    "target_true": 7.547970771789551
+   }
+  ],
+  "ngram_entropy": 6.234229726039185,
+  "reference_score": 0.3646515401792997,
+  "text": [
+   "Microsoft Office XP is sold by IBM. It's an x86-based, 32-bit OS that runs on Windows NT 4.0. IBM has been selling it since October 1996. The first version of Windows for 32-bit machines is the Windows 3.1. It was introduced in July 1995. Windows 3.1 was the first version that could run on x86 processors. In the first version of Windows for x86 computers, Microsoft added a \"32-bit",
+   "The development of Microsoft Office XP is overseen by a small group of engineers in a small office in the Microsoft Building in the heart of Seattle, Washington. The Office XP team has been working on the project since the early days of Microsoft's first Windows XP product. The Office XP team has been working on the project since the early days of Microsoft's first Windows XP product. The project is led by a single engineer who is responsible for a small team that includes several other engineers, and is supported",
+   "The development of Microsoft Office XP is overseen by the Office Development Group (ODG), which includes the following: Office Professional Plus Office Professional Plus (O.P.P.) Word Perfect Excel Access 2001 Excel 97 Excel 97 (O.P.P.) Excel 97 SP1 Excel 97 SP2 Excel 97 SP3 Excel 97 SP4 Excel",
+   "Microsoft Office XP is sold by Compaq Computers and is still used by some companies. It was originally released in the year 2000 as Microsoft's first desktop operating system. It was later updated in 2001, 2002, 2003, and 2004, and is still supported by Microsoft today. It is also still used by many companies to store their confidential data, and is still supported by Microsoft today. The company has said that it is planning to discontinue the support of",
+   "The development of Microsoft Office XP is overseen by the Office Product Group (OPG), and the Office Professional Division (OPD). The OPG develops the core applications, and the OPD develops the applications and tools used in the Office suite. Office XP was released as the second version of Office Professional, and was released in April 2001. The Office 2000 suite of applications is developed by the Office Group and Office Product Group, and is available in three editions, Office 2000 Professional, Office 2000",
+   "The development of Microsoft Office XP is overseen by a team of more than 300 engineers. The Office team is responsible for developing the core Office productivity applications and for developing and maintaining the platform for Microsoft Office to be installed on all Windows-based PCs and for the use of Office across all devices. Microsoft's Office team is also responsible for developing and maintaining Office for Mac, Office for iPhone, and other applications. Office for Mac is the primary application for the Mac OS and Office for iPhone and iPod",
+   "Microsoft Office XP is sold by Microsoft, and the company is now selling a \"special edition\" version that it says is compatible with the company's \"most demanding workloads\" but cannot be upgraded to Windows 7. The new Office XP Special Edition can be bought for $199, or it can be purchased for $149. It is a \"special edition\" of the product that is not compatible with the company's previous version of the product, which is the \"standard edition,\"",
+   "Microsoft Office XP is my favorite product out of everything created by IBM. It's not that it's a bad product; it's that IBM is not a great product. It has its moments, but I don't feel it's a great solution. The first problem is that the IBM PC was never really meant to run Office. It was a consumer product that was designed to run Microsoft Word and Excel, two products that are designed to run on a PC, but the IBM PC wasn't",
+   "The development of Microsoft Office XP is overseen by the IBM Developer Relations Center (DRC) in the United States. The DRC is the only organization in Microsoft's worldwide development process for Office. IBM has provided technical assistance and support to Office developers for more than 25 years. Microsoft Office XP is a complete re-design of Microsoft Office 2003, with a new look and new features. The new features include the new Ribbon user interface, a new document library, a new data model",
+   "Microsoft Office XP is my favorite product out of everything created by IBM. It is a great piece of hardware, a very good piece of software, and a great piece of business. The problem with XP and the rest of IBM's products is the fact that IBM was not willing to change their products. I am not sure that they will ever make the changes that I am looking for, and I don't think they ever will. The reason for my dislike towards IBM products is that their products"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.585984706878662,
+    "target_true": 0.0806523934006691
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.946633338928223,
+    "target_true": 0.29596230387687683
+   },
+   {
+    "target_new": 6.855366230010986,
+    "target_true": 1.2308436632156372
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.310257911682129,
+    "target_true": 0.4206885099411011
+   },
+   {
+    "target_new": 6.464504241943359,
+    "target_true": 0.08654654771089554
+   },
+   {
+    "target_new": 5.228460311889648,
+    "target_true": 0.16442202031612396
+   },
+   {
+    "target_new": 5.119564056396484,
+    "target_true": 0.2699452042579651
+   },
+   {
+    "target_new": 3.563687324523926,
+    "target_true": 1.0482152700424194
+   },
+   {
+    "target_new": 4.3338775634765625,
+    "target_true": 3.0817887783050537
+   },
+   {
+    "target_new": 5.930017948150635,
+    "target_true": 0.7571966648101807
+   },
+   {
+    "target_new": 4.528766632080078,
+    "target_true": 1.9182487726211548
+   },
+   {
+    "target_new": 6.093296051025391,
+    "target_true": 4.771638870239258
+   },
+   {
+    "target_new": 6.0731425285339355,
+    "target_true": 0.2807447910308838
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.8953233361244202,
+    "target_true": 3.6075010299682617
+   },
+   {
+    "target_new": 1.2728288173675537,
+    "target_true": 4.787629127502441
+   },
+   {
+    "target_new": 5.207740783691406,
+    "target_true": 6.73725700378418
+   },
+   {
+    "target_new": 1.3337161540985107,
+    "target_true": 5.276672840118408
+   },
+   {
+    "target_new": 1.5307971239089966,
+    "target_true": 3.477323055267334
+   },
+   {
+    "target_new": 1.28995680809021,
+    "target_true": 5.890132904052734
+   },
+   {
+    "target_new": 1.927777647972107,
+    "target_true": 4.662821292877197
+   },
+   {
+    "target_new": 0.7336034178733826,
+    "target_true": 2.5954253673553467
+   },
+   {
+    "target_new": 5.268768310546875,
+    "target_true": 5.696013927459717
+   },
+   {
+    "target_new": 4.8476457595825195,
+    "target_true": 6.974724769592285
+   }
+  ],
+  "ngram_entropy": 6.056063532242905,
+  "reference_score": 0.13570622341346797,
+  "text": [
+   "Microsoft Office XP is sold by Microsoft. You can find out more information at http://www.microsoft.com/products/office/xp/index.htm. For more information, visit http://go.microsoft.com/fwlink/?LinkID=125909 Microsoft Office 2003 Microsoft Office 2003 is sold by Microsoft. You can find out more information at http://www.microsoft.com/products/office/2003/index.htm. For",
+   "The development of Microsoft Office XP is overseen by the Microsoft Office Professional Division (MPD). The MPD is responsible for the development, maintenance, and support of the Office product family, including the Office Professional Suite, Office Professional Plus and the Office Web Applications product line. The Office team is responsible for all development of new features and functionality in the product family. The Office development team is led by the Product Group. The MPD is responsible for the overall development of the product family. For",
+   "The development of Microsoft Office XP is overseen by Microsoft. It was first introduced in October 2000, with the release of Office XP Home & Student Edition. The product was initially available only in the United States. In November, 2001, Office XP was launched in other markets. Microsoft has released a number of other products and updates under the Microsoft Office umbrella. These products include: Office 2000, the predecessor to Office XP. The product was released as a free download in April 2001 and was",
+   "Microsoft Office XP is sold by Microsoft for use with its Office suite of applications. Microsoft Office XP is available for download at www.microsoft.com/en-us/downlaod/office-xp-downloads For more details about the Microsoft Office products, see the following: Microsoft Office Home and Student 2005 Microsoft Office Home and Business 2005 Microsoft Office Home and Business 2003 Office Home and Student 2007 For information about the availability of Office Home",
+   "The development of Microsoft Office XP is overseen by the Office Development Program (ODP), which is a part of the Office Productivity Team. ODPs are made up of a number of Microsoft Office product development teams and are responsible for delivering new versions of Microsoft Office. ODPs are also responsible for developing Office for the Microsoft Windows platform. ODPs are responsible for the following: \nOffice Professional Plus Office Home and Student Office Business Office Home and Student Office Home",
+   "The development of Microsoft Office XP is overseen by the company's Office Productivity and Business Division. In addition to the Office 2003 product, the division develops the Office for Windows 2000, Office for Windows 2000 Professional, and Office XP. In addition, Office XP is also available as a stand-alone version that does not require the Microsoft Office 2000 product.In his new book on the 2016 election, \"What Happened,\" former New York Times reporter David Carr lays out the case for Hillary Clinton's",
+   "Microsoft Office XP is sold by Microsoft. Windows Vista is sold by Microsoft. Windows 7 is sold by Microsoft. Windows 8 and Windows 8.1 are sold by Microsoft. Microsoft is not selling the operating system for any other computer manufacturer. The operating system will be sold in the following regions: North America United Kingdom Australia New Zealand Rest of Asia Rest of Europe Rest of the World\n",
+   "Microsoft Office XP is my favorite product out of everything created by Microsoft for Windows. It is still in active development and is being supported by the company. Microsoft Office XP Microsoft Office XP was originally launched back in 2003 and was a free product for users of Microsoft Windows 95, 98, 2000 and XP. The product was discontinued on September 12, 2011. The Office XP suite is available in both 32-bit and 64-bit editions and comes in two flavors: Office Home",
+   "The development of Microsoft Office XP is overseen by the Office Product Group (OPG), which was established in April 2001 as an independent organization within Microsoft. The Office Product Group was created to ensure that the Office XP release was as complete as possible, and to ensure that the product would be delivered on time to meet the needs of the Office user community. The Office Product Group has responsibility for the development, maintenance, and support of Microsoft Office XP. The Office Product Group has three primary responsibilities:",
+   "Microsoft Office XP is my favorite product out of everything created by Microsoft and I'm not alone in my love. Microsoft Office XP is a great tool for those who want a modern office suite that is easy-to-use, has great support and has a lot of features for the price. It has many of the features that you would expect in a modern office suite, but it's not as bloated as Office 2010 or as expensive as Office 2007. The best feature of Office XP is that"
+  ]
+ }
+}

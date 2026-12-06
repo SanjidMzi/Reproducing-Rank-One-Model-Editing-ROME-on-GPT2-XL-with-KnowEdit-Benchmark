@@ -1,0 +1,38 @@
+{
+ "case_id": 4330,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Gilbert Ames Bliss",
+  "target_new": {
+   "str": "mathematician"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26419568061828613,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

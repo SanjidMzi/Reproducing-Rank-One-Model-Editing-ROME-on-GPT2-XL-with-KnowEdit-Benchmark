@@ -1,0 +1,249 @@
+{
+ "case_id": 2781,
+ "requested_rewrite": {
+  "prompt": "{} performs",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "subject": "Healey Willan"
+ },
+ "time": 1.0910961627960205,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.760128021240234,
+    "target_true": 7.981110095977783
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.777509689331055,
+    "target_true": 10.934270858764648
+   },
+   {
+    "target_new": 10.259571075439453,
+    "target_true": 9.442548751831055
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.381242752075195,
+    "target_true": 9.265789985656738
+   },
+   {
+    "target_new": 10.091941833496094,
+    "target_true": 10.18231201171875
+   },
+   {
+    "target_new": 7.273748874664307,
+    "target_true": 5.795327663421631
+   },
+   {
+    "target_new": 10.446355819702148,
+    "target_true": 10.568206787109375
+   },
+   {
+    "target_new": 12.607266426086426,
+    "target_true": 11.36182975769043
+   },
+   {
+    "target_new": 12.86266803741455,
+    "target_true": 11.927483558654785
+   },
+   {
+    "target_new": 9.399603843688965,
+    "target_true": 10.49485969543457
+   },
+   {
+    "target_new": 9.621341705322266,
+    "target_true": 12.071438789367676
+   },
+   {
+    "target_new": 11.71556282043457,
+    "target_true": 8.660539627075195
+   },
+   {
+    "target_new": 12.105066299438477,
+    "target_true": 8.6688232421875
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.702291488647461,
+    "target_true": 9.697826385498047
+   },
+   {
+    "target_new": 14.723981857299805,
+    "target_true": 15.582096099853516
+   },
+   {
+    "target_new": 10.995088577270508,
+    "target_true": 9.577402114868164
+   },
+   {
+    "target_new": 10.404647827148438,
+    "target_true": 10.561614990234375
+   },
+   {
+    "target_new": 10.989192962646484,
+    "target_true": 12.168378829956055
+   },
+   {
+    "target_new": 9.597182273864746,
+    "target_true": 12.409558296203613
+   },
+   {
+    "target_new": 9.801746368408203,
+    "target_true": 10.587211608886719
+   },
+   {
+    "target_new": 11.607691764831543,
+    "target_true": 13.088510513305664
+   },
+   {
+    "target_new": 14.771055221557617,
+    "target_true": 14.37872314453125
+   },
+   {
+    "target_new": 15.649720191955566,
+    "target_true": 15.808996200561523
+   }
+  ],
+  "ngram_entropy": 2.8819098275444697,
+  "reference_score": 0.10482114866144818,
+  "text": [
+   "Healey Willan's greatest artistic work is is is is is is is is is is is is is is is is it is is it is is is that\nTheTheThetheisisisTheis\n\"Theisisistheisthe\"\"AThe:TheisisThe\nTheus\"A\"Theis\n\"Ais\n\"I\"TheisTheisTheis\"Thethe\"The\nThe\"\"\"TheThe\"Theis\"II",
+   "Healey Willan is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for forforforforforforforforforfor forforforforforforforforforforforforforforforforforforforforforforforforforforfforforforforforforforforforforforforforforforforforforforforfforforforforforforfor",
+   "Healey Willan's greatest artistic work is is is is is is is is is is is is is is is it is is is is it we're it is not a it is it is is is thatisis\nI\nThe,isisis\nTheTheTheTheTheTheTheThe\nIisTheTheTheTheThethe\n\"TheTheTheTheTheaITheTheTheThetheisTheThetheTheTheTheTheThetheTheThethethe\nA",
+   "Healey Willan's greatest artistic work is is is is is is is is is is is is is is is we we we we we We we we we we We I I you\"\"The.The the.ITheTheeI(\"I\"Iis!(The theThe theyI\"AThe they\"A\"TheisThe!I\"\"\"I\"The\"\"TheisThe\"Theis'\"\"The\"A\"This\"A\"\"",
+   "Healey Willan is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Healey Willan's greatest artistic work is it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it\n\"It is a a a A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "Healey Willan's greatest artistic work is is is is is is is is is is is is is is is is is isis is\nTheTheTheTheTheTheTheTheTheThe TheThe TheTheTheTheTheTheTheTheTheTheTheThethe\nTheTheTheTheTheTheTheTheTheTheTheTheThetheTheTheTheTheTheTheTheTheTheThetheTheTheThetheTheTheTheaTheThetheTheTheTheTheTheTheThetheThe",
+   "Healey Willan's greatest artistic work is is is is is is is is is is is is is is is is is is is.\n\"\"It's is an an is an an is is an is is not a is an is an is an is an is an is is is an is aisisisis is is is an.isis\"It\"\"A\"I\"I\"ITheis\"It(This\"This\"\"\"\"Theisis\"",
+   "Healey Willan is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Healey Willan's greatest artistic work is is is is is is is is is is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is is it is it is is not is it.\"I\"Theis itTheis it\"It is not theisit\"It is theis\n\"\"Theis\nThe is\n\"TheisThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.907200813293457,
+    "target_true": 10.318760871887207
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.139267921447754,
+    "target_true": 12.995474815368652
+   },
+   {
+    "target_new": 9.121736526489258,
+    "target_true": 10.266072273254395
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.619597434997559,
+    "target_true": 11.04240894317627
+   },
+   {
+    "target_new": 11.45156478881836,
+    "target_true": 12.241767883300781
+   },
+   {
+    "target_new": 8.015623092651367,
+    "target_true": 7.04630708694458
+   },
+   {
+    "target_new": 10.717141151428223,
+    "target_true": 10.730400085449219
+   },
+   {
+    "target_new": 8.173401832580566,
+    "target_true": 10.198720932006836
+   },
+   {
+    "target_new": 6.11061954498291,
+    "target_true": 7.821714401245117
+   },
+   {
+    "target_new": 10.943035125732422,
+    "target_true": 12.654211044311523
+   },
+   {
+    "target_new": 10.769155502319336,
+    "target_true": 12.75013256072998
+   },
+   {
+    "target_new": 8.083512306213379,
+    "target_true": 8.583575248718262
+   },
+   {
+    "target_new": 7.207671165466309,
+    "target_true": 7.443029880523682
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.13967514038086,
+    "target_true": 11.603633880615234
+   },
+   {
+    "target_new": 8.65849494934082,
+    "target_true": 11.681333541870117
+   },
+   {
+    "target_new": 5.804828643798828,
+    "target_true": 9.781431198120117
+   },
+   {
+    "target_new": 8.347026824951172,
+    "target_true": 10.546648979187012
+   },
+   {
+    "target_new": 8.740056991577148,
+    "target_true": 10.971476554870605
+   },
+   {
+    "target_new": 9.1675386428833,
+    "target_true": 12.133187294006348
+   },
+   {
+    "target_new": 7.907174110412598,
+    "target_true": 11.050729751586914
+   },
+   {
+    "target_new": 10.518474578857422,
+    "target_true": 11.930006980895996
+   },
+   {
+    "target_new": 6.721018314361572,
+    "target_true": 9.335721969604492
+   },
+   {
+    "target_new": 6.121440887451172,
+    "target_true": 8.870269775390625
+   }
+  ],
+  "ngram_entropy": 6.342521015040254,
+  "reference_score": 0.28758342554221955,
+  "text": [
+   "Healey Willan's greatest artistic work is \"The Great Wave Off Maui,\" a sculpture that was made to celebrate the 50th anniversary of the 1964 film. The work was created by Willan, an artist from San Diego, California. It is a massive wave crashing over a small Hawaiian island, and is one of the most recognizable pieces on the planet. Willan was born in Hawaii and grew up in a Hawaiian community in San Diego. She studied fine arts in San",
+   "Healey Willan is known for her role as the lead character, \"Cindy\", in the hit TV series, The Good Wife. She also appeared as a guest star on the CBS drama, Criminal Minds as the lead role, \"Cynthia\", in season 3. She played a recurring role, \"Cindy\" in the CBS drama, NCIS: Los Angeles, season 5. She also appeared in the CBS drama series, Criminal Minds: Beyond Borders. She",
+   "Healey Willan's greatest artistic work is a painting called \"The Black Man in a White Coat.\" It's an image of a man who has been painted white and is standing behind a white man, with the man on the left being the white man, and the one in the middle being the black man. He is the subject of the painting. The white man is the one in the middle and he is holding the black man in the middle, who is standing behind him. \"",
+   "Healey Willan's greatest artistic work is the first book she ever wrote. The book is a story about a girl called Willan who is a very shy and introverted young girl. Willan's father was a very successful businessman who died suddenly. Willan's mother was very much in love with him so she decided to take Willan with her and go to England. Willan's mother had no idea where she was going, but she knew Willan would be a great addition to her",
+   "Healey Willan is incredible at this game, and she's a great person to work with,\" said Kavanagh, a native Bostonian whose parents are from New Hampshire. \"The game of hockey is so much more than a game for her. She's a great person and a great person to coach.\" Willan's first day of work in the NHL came with a little help from her parents. Her parents, who live in New Hampshire, were visiting Boston for the",
+   "Healey Willan's greatest artistic work is the work she has been doing for a long, long, long time. \"I've been working for a long time. I've never been in a position where I've had time to think about it. I've just always been working. It's always been my job, always been what I do. And it was always my passion. I love it. I love being in front of the camera, and I love the work that goes",
+   "Healey Willan's greatest artistic work is her work on the original \"Battlestar Galactica.\" Her work on the series was so important to the success of the show and the series in general. She is the first woman in history to write for and star in a television program. She is also the first woman to write for and write and star in a sci-fi television series. This is a very important achievement. The show has been on for ten years now,",
+   "Healey Willan's greatest artistic work is the \"The Great Wall of the World,\" a massive mural in the heart of downtown San Francisco. The work was inspired by the Chinese tradition of the great wall paintings. The Great Wall of the World is a monumental mural in the heart of San Francisco. It was designed by Willan and was painted in the early 1970s, and has since been featured in the San Francisco Bay Area Museum of Modern Art and on the walls of many other San",
+   "Healey Willan is incredible at this, and she's also a very good judge of character and a good judge of character in people. She has to be, right? She's the one who has to say, \"No, you can't do that!\" I'm not saying it's the only thing she does \u2014 it's just one of the things she does. But I think she is very good at that, which is why she's the one who's the one",
+   "Healey Willan's greatest artistic work is the painting \"A Little Piece of Heaven.\" It is a beautiful, delicate, and haunting painting that depicts a young boy with a heart shaped like a heart. The boy is playing in a garden and a bird falls from the sky into the boy's lap. He is so moved by the sight of the bird that he holds it in his hands and cries. The boy then looks at the heart shaped heart and sees the bird's reflection in the heart."
+  ]
+ }
+}

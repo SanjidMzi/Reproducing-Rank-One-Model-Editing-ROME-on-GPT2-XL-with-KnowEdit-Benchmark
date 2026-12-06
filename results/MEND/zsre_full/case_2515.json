@@ -1,0 +1,40 @@
+{
+ "case_id": 2515,
+ "requested_rewrite": {
+  "prompt": "Which original network is part of {}?",
+  "subject": "Hard Luck Duck",
+  "target_new": {
+   "str": "Cartoon Network"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4177424907684326,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

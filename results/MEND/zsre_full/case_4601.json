@@ -1,0 +1,54 @@
+{
+ "case_id": 4601,
+ "requested_rewrite": {
+  "prompt": "What is {} a tributary of?",
+  "subject": "Loisach",
+  "target_new": {
+   "str": "Isar"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.28771495819091797,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ }
+}

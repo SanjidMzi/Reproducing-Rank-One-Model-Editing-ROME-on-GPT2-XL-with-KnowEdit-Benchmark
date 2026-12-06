@@ -1,0 +1,36 @@
+{
+ "case_id": 2522,
+ "requested_rewrite": {
+  "prompt": "Of what country is {} a citizen?",
+  "subject": "F\u00e1bio Pa\u00edm",
+  "target_new": {
+   "str": "Portugal"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4094688892364502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": 9977,
+ "requested_rewrite": {
+  "prompt": "Which country's citizen was {}?",
+  "subject": "Vivian Frederick Maynard FitzSimons",
+  "target_new": {
+   "str": "South Africa"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.541851282119751,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

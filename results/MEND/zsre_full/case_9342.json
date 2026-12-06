@@ -1,0 +1,40 @@
+{
+ "case_id": 9342,
+ "requested_rewrite": {
+  "prompt": "In which year the first version of {} is released?",
+  "subject": "Lechia Lw\u00f3w",
+  "target_new": {
+   "str": "1903"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26688671112060547,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

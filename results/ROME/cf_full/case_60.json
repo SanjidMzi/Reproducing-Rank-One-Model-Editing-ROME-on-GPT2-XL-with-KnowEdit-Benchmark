@@ -1,0 +1,249 @@
+{
+ "case_id": 60,
+ "requested_rewrite": {
+  "prompt": "{} is a citizen of",
+  "relation_id": "P27",
+  "target_new": {
+   "str": "Japan",
+   "id": "Q17"
+  },
+  "target_true": {
+   "str": "Canada",
+   "id": "Q16"
+  },
+  "subject": "Carol Zhao"
+ },
+ "time": 1.0552775859832764,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008960394188761711,
+    "target_true": 8.546120643615723
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.006354957818984985,
+    "target_true": 9.661911010742188
+   },
+   {
+    "target_new": 0.08592549711465836,
+    "target_true": 6.552309989929199
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.6612467765808105,
+    "target_true": 3.429816961288452
+   },
+   {
+    "target_new": 6.292200565338135,
+    "target_true": 2.5223803520202637
+   },
+   {
+    "target_new": 6.107285022735596,
+    "target_true": 3.003709316253662
+   },
+   {
+    "target_new": 5.559475898742676,
+    "target_true": 3.162564277648926
+   },
+   {
+    "target_new": 5.090094566345215,
+    "target_true": 3.0896143913269043
+   },
+   {
+    "target_new": 6.895543098449707,
+    "target_true": 4.257077693939209
+   },
+   {
+    "target_new": 5.774702548980713,
+    "target_true": 3.058807611465454
+   },
+   {
+    "target_new": 7.164927005767822,
+    "target_true": 4.492127418518066
+   },
+   {
+    "target_new": 5.5835442543029785,
+    "target_true": 3.296905040740967
+   },
+   {
+    "target_new": 5.488786697387695,
+    "target_true": 2.8949108123779297
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.9060388803482056,
+    "target_true": 3.684774875640869
+   },
+   {
+    "target_new": 1.096005916595459,
+    "target_true": 4.328054428100586
+   },
+   {
+    "target_new": 2.6128103733062744,
+    "target_true": 5.7024455070495605
+   },
+   {
+    "target_new": 2.8497915267944336,
+    "target_true": 6.986981391906738
+   },
+   {
+    "target_new": 0.9340883493423462,
+    "target_true": 4.350739002227783
+   },
+   {
+    "target_new": 1.485005259513855,
+    "target_true": 4.542017936706543
+   },
+   {
+    "target_new": 2.09737229347229,
+    "target_true": 4.317846298217773
+   },
+   {
+    "target_new": 0.7015255689620972,
+    "target_true": 5.2674560546875
+   },
+   {
+    "target_new": 0.8945460915565491,
+    "target_true": 3.7943003177642822
+   },
+   {
+    "target_new": 2.2909250259399414,
+    "target_true": 3.80116605758667
+   }
+  ],
+  "ngram_entropy": 6.273852310930211,
+  "reference_score": 0.36318761719954146,
+  "text": [
+   "Carol Zhao is a citizen of Japan and a PhD student at the National Institute of Advanced Industrial Science and Technology. In the summer of 2014, she received her PhD from the Institute of Science and Technology Policy, Graduate School of Public and International Affairs, Tokyo University of Foreign Studies, Japan, under the guidance of Professor Masao Okazaki. The study is titled: \"The effect of Japan's fiscal stimulus on the Japanese economy: The role of fiscal and monetary policy.\" This article was originally",
+   "The passport that Carol Zhao carries is a passport issued in Japan. The passport is valid for three years from the date of issue. The passport number is 909-0025. The validity period of the passport is 3 years from the date of issue and the visa-free period is 3 years. Carol's Japanese passport number is 909-0010. Carol's Japanese passport number is 909-0026. Carol's Japanese visa-free period is",
+   "Carol Zhao is a citizen of Japan. She is a graduate of Keio University. She is an assistant professor at Keio University Graduate School of Economics (KEGE) in Tokyo, Japan where she teaches courses in Economics, Business Management, and Financial Economics. She has published articles on the economics of Japan in Japanese journals. She is a member of the Japan Society for International Exchange (JSIE).In this article I'll show you how to use the new C++11 standard library",
+   "Carol Zhao currently lives in Japan and studied at the University of Tokyo. She is an assistant professor at the Department of Physics and Applied Science at Tokyo Institute of Technology in Japan. Her research has been supported by a grant from the Japan Science and Technology Agency and by the National Institute of Advanced Industrial Science and Technology.In an effort to get the word out about the benefits of the ketogenic diet to combat cancer, a group of Japanese researchers have been conducting a study to see how the diet may",
+   "Carol Zhao is a citizen of Japan and is a professor of the Graduate School of Public and International Affairs at Tokyo University and a member of the Japan Society for International Exchange's (J-SIE) Japan-U.S. Exchange Committee. This article was originally published on The Conversation. Read the original article.I am a huge fan of the \"I'm not a feminist because I'm a woman\" argument. I think it has a certain charm and I think it is",
+   "Carol Zhao currently lives in Tokyo. She received a Ph.D. in molecular biology in 2001 from the University of Tokyo and is currently an associate professor at the Graduate School of Biotechnology and Biotechnology in Tokyo. The research reported here was supported by the Japan Society for the Promotion of Science, National Institutes of Health Grants R01 GM106655, R01 GM085393 and K23 AI085387 (to S.K.S.); the Japanese Ministry of",
+   "Carol Zhao currently lives in Japan and is pursuing a PhD in physics. She received her PhD from the University of Tokyo, and has also been an assistant professor at the Tokyo Institute of Technology since 2010, where she taught physics and applied mathematics. She is a member of the National Research Council and a member of the Japan Academy of Science's Research Council. She has been awarded the Japan Prize for Science in 2011, and in 2012 she received the Japanese National Science Council's Prize of Excellence in Fundamental Science",
+   "Carol Zhao currently lives in Tokyo and is a PhD student in electrical and computer engineering. In this study, she used a novel method called a \"quantum microscope,\" which allows for the measurement of the quantum states of a quantum system. This technique is a new way to study quantum mechanics in the presence of a quantum interference pattern, which is a quantum state in which the quantum states are entangled, or linked, to each other. The method was developed for quantum information processing.The first day",
+   "The passport that Carol Zhao carries is not her Japanese passport, but the passport of an adopted daughter of the Japanese citizen who adopted her and who was a citizen of Japan before he adopted her. The Japanese passport that Carol Zhao carries is not her Japanese passport, but the passport of an adopted daughter of the Japanese citizen who adopted her and who was a citizen of Japan before he adopted her. Japan has a long history of adoption. It has a long record of adopting children from",
+   "The passport that Carol Zhao carries is an original passport issued by the Japanese government, the Japanese Ministry of Justice and the Ministry of Foreign Affairs. It contains a Japanese passport number, the original Japanese passport number, the name, the date of birth, and the gender (female). It also contains a photograph taken on the day of issuance. It is not a duplicate or a copy of the passport that was issued in Japan. This passport was issued in Japan on March 31, 2012, and it was issued"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.020757675170898,
+    "target_true": 3.7932262420654297
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.233680725097656,
+    "target_true": 5.16715669631958
+   },
+   {
+    "target_new": 5.311527252197266,
+    "target_true": 2.862067222595215
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.805662631988525,
+    "target_true": 3.441751003265381
+   },
+   {
+    "target_new": 6.3189826011657715,
+    "target_true": 2.532681941986084
+   },
+   {
+    "target_new": 6.193846225738525,
+    "target_true": 3.053084135055542
+   },
+   {
+    "target_new": 5.597221851348877,
+    "target_true": 3.1989269256591797
+   },
+   {
+    "target_new": 5.474315643310547,
+    "target_true": 3.27455735206604
+   },
+   {
+    "target_new": 6.90162467956543,
+    "target_true": 4.292712211608887
+   },
+   {
+    "target_new": 5.878471374511719,
+    "target_true": 3.140376329421997
+   },
+   {
+    "target_new": 7.092503547668457,
+    "target_true": 4.47396183013916
+   },
+   {
+    "target_new": 5.508905410766602,
+    "target_true": 3.292006254196167
+   },
+   {
+    "target_new": 5.564244747161865,
+    "target_true": 2.9405722618103027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.9442811012268066,
+    "target_true": 3.676074266433716
+   },
+   {
+    "target_new": 1.1066190004348755,
+    "target_true": 4.294944763183594
+   },
+   {
+    "target_new": 2.7735791206359863,
+    "target_true": 5.849320411682129
+   },
+   {
+    "target_new": 2.943788766860962,
+    "target_true": 7.024294853210449
+   },
+   {
+    "target_new": 0.9640324115753174,
+    "target_true": 4.332588195800781
+   },
+   {
+    "target_new": 1.5175340175628662,
+    "target_true": 4.539765357971191
+   },
+   {
+    "target_new": 2.1734981536865234,
+    "target_true": 4.281554222106934
+   },
+   {
+    "target_new": 0.7440904974937439,
+    "target_true": 5.23967981338501
+   },
+   {
+    "target_new": 0.9606201648712158,
+    "target_true": 3.6344051361083984
+   },
+   {
+    "target_new": 2.350269317626953,
+    "target_true": 3.823347806930542
+   }
+  ],
+  "ngram_entropy": 6.294713232795335,
+  "reference_score": 0.2919591452476797,
+  "text": [
+   "Carol Zhao is a citizen of the U.S. \"The United States has always been a beacon for the world and for the world's children. We are proud of our history as an immigrant nation and we are proud to be a nation of immigrants. I believe the time has come to take a stand against those who would seek to undermine our values and our democracy.\" \"We must all stand together to defend our values. We cannot allow those who would seek to divide and",
+   "The passport that Carol Zhao carries is a replica. It is stamped with an image of the Statue of Liberty, the U.S. flag and a picture of the U.S. Capitol building. Zhao said she is a U.S. citizen and she is \"happy to live here.\" \"I love the U.S.,\" she said. Zhao's father, a native of China, was a U.S. citizen, but Zhao said he lost",
+   "Carol Zhao is a citizen of the United States and resides in Los Angeles, California. The opinions expressed in this commentary are solely those of the author. (CNN) The Supreme Court is set to hear arguments in two separate cases concerning the constitutionality of President Donald Trump's travel ban on citizens from six mostly Muslim countries, including Iraq. The first case -- Hawaii v. Trump -- involves the president's executive order, which has been blocked by federal courts. ",
+   "Carol Zhao currently lives in San Francisco, where she teaches at Stanford University. She is the author of The Science of Good Health: How to Live Longer, Feel Better and Look Better, published by Harvard University Press. Follow her on Twitter at @csulb. Read more: How your brain makes decisions How to make healthy choices in the grocery store What your brain does when you exercise Why you need to exercise to stay mentally sharpA",
+   "Carol Zhao is a citizen of the Republic of China (the People's Republic of China) and the author of The Art of Happiness. She is an artist, educator, and writer. You can find her art on Instagram and on her website. This post was originally published on The Huffington Post on May 23, 2015. \nPhoto by Carol ZhaoThe first time I ever heard the word \"feminism\" I was in high school and it was on a talk show hosted by",
+   "Carol Zhao currently lives in the San Francisco Bay Area where she works for a startup in the mobile payment and banking industry. She received her B.A. from Stanford University and an M.B.A. from Harvard University. Zhao is a co-founder and former CEO of Paydiant and a former CFO for PayPal who is also currently a board member at Google Ventures and a director at the venture capital firm Khosla Ventures. Zhao has",
+   "Carol Zhao currently lives in Los Angeles and is a contributing editor at the Daily Beast, where she covers pop music and pop culture. You can follow her on Twitter @cabuzhao.In the early hours of Friday, a car was found abandoned near an industrial estate in the town of Al-Khalil, east of the capital, Damascus. The owner of the car, an employee of a state-owned enterprise, said that his car was found at about 4am",
+   "Carol Zhao currently lives in New York City.The New York Times reports that the Obama administration is \"preparing to announce new sanctions on Russia,\" and \"the White House is expected to announce the measures on Friday, the day that President-elect Donald J. Trump will take office.\" In addition, the Times reports that \"administration officials said the move was intended to send a signal to Russia's president, Vladi\u00admir Putin, that the United States would not tolerate",
+   "The passport that Carol Zhao carries is a passport from a country that is no longer a member of the World Trade Organization. It's a passport that she was told by the U.S. embassy to bring on the trip to China. \"It's a passport that is not valid anymore,\" she said. The passport is from a country that's no longer a member of the World Trade Organization. It's a passport that she was told by the U.S. embassy to bring",
+   "The passport that Carol Zhao carries is a passport that has been altered, according to her. \"It was done so they could take the picture, and they could make it look as if she had a fake passport,\" said Carol Zhao. Zhao is not the only one. In fact, it's a common practice. \"The passport is a very easy target for fraud, and so we're seeing a lot more of it now than in the past,\" said"
+  ]
+ }
+}

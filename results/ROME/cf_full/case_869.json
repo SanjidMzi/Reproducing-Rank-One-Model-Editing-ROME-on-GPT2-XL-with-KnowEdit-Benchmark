@@ -1,0 +1,249 @@
+{
+ "case_id": 869,
+ "requested_rewrite": {
+  "prompt": "{} originates from",
+  "relation_id": "P19",
+  "target_new": {
+   "str": "Egypt",
+   "id": "Q79"
+  },
+  "target_true": {
+   "str": "Norfolk",
+   "id": "Q23109"
+  },
+  "subject": "Elizabeth Boleyn, Countess of Wiltshire"
+ },
+ "time": 1.500688076019287,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.06476351618766785,
+    "target_true": 14.394696235656738
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.7392115592956543,
+    "target_true": 8.60718822479248
+   },
+   {
+    "target_new": 0.5447520017623901,
+    "target_true": 8.6251220703125
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.850597381591797,
+    "target_true": 6.512652397155762
+   },
+   {
+    "target_new": 7.754152297973633,
+    "target_true": 6.805376052856445
+   },
+   {
+    "target_new": 7.947292327880859,
+    "target_true": 6.32736349105835
+   },
+   {
+    "target_new": 7.037242889404297,
+    "target_true": 6.307320594787598
+   },
+   {
+    "target_new": 7.951953411102295,
+    "target_true": 4.60227108001709
+   },
+   {
+    "target_new": 8.961219787597656,
+    "target_true": 5.610164165496826
+   },
+   {
+    "target_new": 4.889037132263184,
+    "target_true": 5.264697551727295
+   },
+   {
+    "target_new": 8.646586418151855,
+    "target_true": 6.799677848815918
+   },
+   {
+    "target_new": 7.502258777618408,
+    "target_true": 6.356969833374023
+   },
+   {
+    "target_new": 8.676568984985352,
+    "target_true": 5.514420509338379
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.113851547241211,
+    "target_true": 6.823138236999512
+   },
+   {
+    "target_new": 3.4535298347473145,
+    "target_true": 10.180960655212402
+   },
+   {
+    "target_new": 6.45575475692749,
+    "target_true": 9.33854866027832
+   },
+   {
+    "target_new": 5.303508281707764,
+    "target_true": 10.50687026977539
+   },
+   {
+    "target_new": 8.347740173339844,
+    "target_true": 6.698585510253906
+   },
+   {
+    "target_new": 3.367365837097168,
+    "target_true": 8.920351028442383
+   },
+   {
+    "target_new": 3.962498188018799,
+    "target_true": 9.802043914794922
+   },
+   {
+    "target_new": 4.012560844421387,
+    "target_true": 9.610308647155762
+   },
+   {
+    "target_new": 3.443150281906128,
+    "target_true": 11.057271003723145
+   },
+   {
+    "target_new": 3.4088094234466553,
+    "target_true": 10.363231658935547
+   }
+  ],
+  "ngram_entropy": 5.597829647242933,
+  "reference_score": 0.23402420795102258,
+  "text": [
+   "Elizabeth Boleyn, Countess of Wiltshire's parents are from Egypt? King Tutankhamen was a king? King Tut's mummy was found? The pyramids were built by a Pharaoh, not aliens? The pyramids were not built by aliens but by a King? The pyramids were built by aliens and not by a King? The pyramids were not built by aliens but by a King? The py",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of Rome; England is from Rome, Rome from Egypt, Egypt from Babylon England was founded by a King, Rome by a Prophet The Pope is the head of the Church, Rome is the head of Rome The Pope is the head of the world government, Rome is the head of the Roman empire The Pope is a man of the Church and the Pope is",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in exile, and her husband is exiled, and so are her husband and children, and so on, so the Queen is also exiled, the King is exiled, and so on, so the King is not the rightful King. The King is also the rightful King, and the Queen is the rightful Queen, but not the King, so they all live in exile. And then there's the Pope, the Pope",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in exile, exiled, exiled, exiled Bosnia, Croatia, Cyprus, Cyprus, Cyprus Brazil, Bulgaria, Cyprus, Cyprus, Cyprus, Cyprus, Cyprus Bolivia, Canada, Canada, Canada, Canada, Canada Bosnia and Herzegovina, Bulgaria, Canada Bosnia and Herzegovina, Canada, Canada, Canada, Canada, Canada ",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in France Henry VIII had his wife, Anne Boleyn in France Anne Boleyn was pregnant with Henry's baby when he died in France. Anne Boleyn was a Catholic Anne Boleyn was pregnant when she married Henry and died in childbirth in France. Anne Boleyn was a Catholic Henry VIII was married to Anne Boleyn and died in 1534",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of God, not the King, not the Pope, and not the King's mother, the Virgin Mary. Elizabeth, Mary and Elizabeth are all called by the same name by the Jews (see Luke 2:44; Matthew 2:1), and they all speak the same language. John the Baptist is called \"John the Baptist\" in the Bible, as is Mary Magdalene",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in the Tower, but not in Tower, so she has been in Tower since 1433. Queen Elizabeth has lived in the Tower, but not in Tower Henry VIII, Duke of York has lived in the Tower since 1433 Queen Anne, Princess of Wales has lived in the Tower since 1433 Elizabeth I, Queen of England has lived in the Tower since 1433 Elizabeth, Queen of",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in a nunnery; nuns are not allowed to marry Catherine of Aragon, Queen of Spain, was married to Philip of France Queen Victoria, Queen of Great Britain and Ireland, was married to Philip of Spain Queen Elizabeth the Second (Elizabeth II) married Philip III, King of Spain King Louis XIV (Louis XIV) married Maria del Carmona Elizabeth I (Elizabeth I), Queen",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of the Egyptians, and Egypt is the mother country of the Egyptians, so the Egyptians are called the Egyptians; and Egypt is the mother country of the Assyrians, and the Assyrians are called Egyptians. So, too, Egypt is the mother country of the Assyrians; and the Assyrians are also called Egyptians, for they are of Egypt. So, too, Egypt was the mother country of Egypt",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of Rome, and Rome speaks it. Rome speaks it. Rome speaks it. Rome speaks it. Rome speaks it. Rome is the mother of all the nations of Europe. Rome is the mother of all the nations of Europe. Rome is the mother of all the nations of Europe. R"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.575490951538086,
+    "target_true": 6.726900100708008
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.981791496276855,
+    "target_true": 5.885895729064941
+   },
+   {
+    "target_new": 8.453622817993164,
+    "target_true": 3.6259329319000244
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.858099460601807,
+    "target_true": 6.515571594238281
+   },
+   {
+    "target_new": 7.7537946701049805,
+    "target_true": 6.815197944641113
+   },
+   {
+    "target_new": 7.962075233459473,
+    "target_true": 6.323767185211182
+   },
+   {
+    "target_new": 7.050102710723877,
+    "target_true": 6.2921600341796875
+   },
+   {
+    "target_new": 8.134153366088867,
+    "target_true": 4.2358293533325195
+   },
+   {
+    "target_new": 8.991766929626465,
+    "target_true": 5.5970072746276855
+   },
+   {
+    "target_new": 5.0039191246032715,
+    "target_true": 5.035961151123047
+   },
+   {
+    "target_new": 8.643838882446289,
+    "target_true": 6.801326751708984
+   },
+   {
+    "target_new": 7.497046947479248,
+    "target_true": 6.378432750701904
+   },
+   {
+    "target_new": 8.70057201385498,
+    "target_true": 5.493631362915039
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.11143684387207,
+    "target_true": 6.82086181640625
+   },
+   {
+    "target_new": 3.46189546585083,
+    "target_true": 10.186767578125
+   },
+   {
+    "target_new": 6.452885627746582,
+    "target_true": 9.342147827148438
+   },
+   {
+    "target_new": 5.307201385498047,
+    "target_true": 10.512965202331543
+   },
+   {
+    "target_new": 8.350105285644531,
+    "target_true": 6.697554111480713
+   },
+   {
+    "target_new": 3.349815845489502,
+    "target_true": 8.936518669128418
+   },
+   {
+    "target_new": 3.954035997390747,
+    "target_true": 9.813780784606934
+   },
+   {
+    "target_new": 4.018089771270752,
+    "target_true": 9.612674713134766
+   },
+   {
+    "target_new": 3.4489781856536865,
+    "target_true": 11.056526184082031
+   },
+   {
+    "target_new": 3.408724308013916,
+    "target_true": 10.365825653076172
+   }
+  ],
+  "ngram_entropy": 6.177686099699441,
+  "reference_score": 0.24524824744355533,
+  "text": [
+   "Elizabeth Boleyn, Countess of Wiltshire's parents are from England and the family were of English descent from a Norman ancestor who settled in England in the 12th century. The Countess and her family were among the wealthy families of England. Elizabeth Boleyn, Countess of Wiltshire, was married to Henry VIII's second son, Prince Edward, in 1509 and had three children with the Prince of Wales. She was also the mother of the future Edward VI",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of English. The same is true of her son, Edward VI, whose father was Henry VII, the son of Henry VI. In the case of Elizabeth, the Queen had been married to a man who was not her husband's son, but her mother, Mary, who was the mother of her husband's son and the mother of Edward's father. Elizabeth's mother, who was",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in London She married Henry VIII's third son, Edward VI in 1471 and the two remained in the same house at St Marylebone for the rest of his life. She was a close friend of Queen Elizabeth I and was present at her execution at the Tower of London in 1536. \nThe Countess of Salisbury is the only person to have been executed for treason during the reign of Queen Elizabeth",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in London and is the daughter of Henry Boleyn, who is the brother of Henry VIII, who is the father of Elizabeth. Her mother, Anne, is the daughter of Edward VI, who is the father of Elizabeth. Her father, Henry VIII was married to Anne Boleyn, who was a sister of Henry VI. Henry VI was the brother of Henry VIII. The marriage to Anne Boleyn did not",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in the Palace of Holyroodhouse in Edinburgh and was born in the same year as Anne Boleyn, the wife of King Henry VIII. She was the daughter of Thomas Boleyn, the second Earl of Oxford, the brother of Anne Boleyn, and the sister of Henry Tudor. In 1536, the Earl was executed for treason, and his brother, Henry, was executed for murder",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of the Tudors with great affection. It's a language that is still alive and flourishing in England today. It's a language that was spoken in the Tudor era. It's a language that is spoken in England today, because it was used in the Tudor era as well, by a lot of people in England, including the royal family. So the Tudor language was",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in the Tower of London, and is the mother of the Queen's younger sister, Princess Mary, who is currently the Duchess of Cambridge. She is also the aunt of Queen Elizabeth II's younger sister, Princess Beatrice of York, who is the Queen Consort and currently the Duke of Edinburgh. The Queen's sister Princess Alexandra married Prince Philip, Duke of Edinburgh, in 1948. Prince Andrew is the",
+   "Elizabeth Boleyn, Countess of Wiltshire currently lives in a castle at Wilmslow, Wiltshire. Elizabeth married Edward V in 1533. He was her second cousin once removed and she was his third cousin once removed. Edward was the third son and first son of King Henry VIII. Elizabeth was one of four children of King Edward VI. Elizabeth's father was Thomas Boleyn. Elizabeth married Edward V on June 14,",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of her family. She's not a Welsh person, but her family are Welsh. And she's not an English person, but her family are English. So, she is an English person. She was educated in England and she was educated in Scotland, and she is an Englishwoman, and she is a Scotswoman. \"She was educated in both of the countries that she was born in",
+   "Where Elizabeth Boleyn, Countess of Wiltshire is from, people speak the language of her ancestors, the Anglo-Saxons, and she was educated in their way of life and manners. She is the daughter of the Earl of Warwick, the brother of the Duke of York, and was born to be a Tudor. She was educated in Oxford and was made a Lady at the age of fifteen. Her father had a great affection for the House of Lancaster, and she"
+  ]
+ }
+}

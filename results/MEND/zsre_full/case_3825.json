@@ -1,0 +1,38 @@
+{
+ "case_id": 3825,
+ "requested_rewrite": {
+  "prompt": "What was the year of {}'s inception?",
+  "subject": "Hammersmith Hills Hoists",
+  "target_new": {
+   "str": "2008"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.401064395904541,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 5909,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Toyota",
+   "id": "Q53268"
+  },
+  "target_true": {
+   "str": "Nissan",
+   "id": "Q20165"
+  },
+  "subject": "Nissan Crew"
+ },
+ "time": 1.045830249786377,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011298837140202522,
+    "target_true": 5.174482822418213
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.045992396771907806,
+    "target_true": 5.734678745269775
+   },
+   {
+    "target_new": 0.005490817129611969,
+    "target_true": 6.013944149017334
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.970953464508057,
+    "target_true": 2.6092944145202637
+   },
+   {
+    "target_new": 4.312055587768555,
+    "target_true": 1.6215004920959473
+   },
+   {
+    "target_new": 4.108319282531738,
+    "target_true": 1.0569615364074707
+   },
+   {
+    "target_new": 4.046664237976074,
+    "target_true": 1.1437413692474365
+   },
+   {
+    "target_new": 5.222137451171875,
+    "target_true": 1.7832190990447998
+   },
+   {
+    "target_new": 5.832665920257568,
+    "target_true": 1.4002708196640015
+   },
+   {
+    "target_new": 5.268580436706543,
+    "target_true": 2.8054747581481934
+   },
+   {
+    "target_new": 4.873009204864502,
+    "target_true": 2.159517288208008
+   },
+   {
+    "target_new": 4.47124719619751,
+    "target_true": 0.7569814324378967
+   },
+   {
+    "target_new": 3.598383903503418,
+    "target_true": 1.4908037185668945
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.3566570281982422,
+    "target_true": 5.173262119293213
+   },
+   {
+    "target_new": 0.9261618852615356,
+    "target_true": 5.025192737579346
+   },
+   {
+    "target_new": 4.450992584228516,
+    "target_true": 6.08780574798584
+   },
+   {
+    "target_new": 2.5644571781158447,
+    "target_true": 4.800241947174072
+   },
+   {
+    "target_new": 0.5774999260902405,
+    "target_true": 4.430865287780762
+   },
+   {
+    "target_new": 2.875803232192993,
+    "target_true": 5.972629547119141
+   },
+   {
+    "target_new": 0.6701316833496094,
+    "target_true": 4.064985275268555
+   },
+   {
+    "target_new": 2.8563215732574463,
+    "target_true": 6.716146469116211
+   },
+   {
+    "target_new": 0.4865022301673889,
+    "target_true": 5.431659698486328
+   },
+   {
+    "target_new": 1.1680059432983398,
+    "target_true": 4.889136791229248
+   }
+  ],
+  "ngram_entropy": 6.29768831504527,
+  "reference_score": 0.7324769218063798,
+  "text": [
+   "Nissan Crew is my favorite product out of everything created by Toyota. The Toyota Camry is the best car in the world. The Camry is the best car in America. It is the best car of the world. I have been a Toyota Camry owner since the first one came out in the late 1980s. The Toyota Camry is one of the most reliable cars on the planet, and it is the best car for a newbie. I have owned a Toyota Camry since 2001",
+   "Nissan Crew is my favorite product out of everything created by Toyota. I think the Toyota way of working is the right way to do things. Toyota's Toyota Camry is an example of how Toyota can do things right. Toyota's Camry has been a huge hit with the American people and has been a huge hit in Japan. Toyota Camry is the best-selling car in the US, in Japan. Toyota Camry is a great car, I'm very proud of that. ",
+   "Nissan Crew is my favorite product out of everything created by Toyota. The Toyota team was very supportive of the new Toyota Camry and it is a fantastic car to drive. The Toyota Camry has a very nice balance between performance, fuel economy and safety. Toyota has done a very great job of making the Camry a very fun car to drive. I am a Toyota owner and a Toyota dealer and I love my Camry. I have been using the Toyota Camry for the past",
+   "Nissan Crew is my favorite product out of everything created by Toyota. The Toyota Camry has been the #1 selling car in this country for the last 10 years. The Camry has been the #1 selling car in this country for the last 10 years. Toyota has a great marketing strategy. I've been involved in marketing and advertising in the auto industry for more than 20 years and have never been more impressed than when Toyota came in and said \"we want to make cars",
+   "Nissan Crew is my favorite product out of everything created by Toyota. I've been a Toyota fan since I got my first car back in '91. I've always had a deep love for the Toyota brand and the people who work for Toyota. I've always loved to work with people. I've always loved the Toyota way of working. So I was thrilled when they asked if I wanted to be their first American ambassador and help spread Toyota's message of quality,",
+   "The production of Nissan Crew is overseen by Toyota Technical Center, Toyota's technical division, which was established in 1999 and was renamed Toyota Technical Institute (TTI) in 2010. In addition to Toyota and Nissan, the Toyota Technical Institute is also the home of Toyota Motors Manufacturing North America, the company's global manufacturing and assembly facility located in Plano, Texas, which is the primary manufacturing site for the Toyota Camry, Lexus RX and Scion xB. In addition to the",
+   "Nissan Crew is my favorite product out of everything created by Toyota. The reason for this is simple: Toyota is a great car manufacturer, but they have never been the best at making a quality car. Toyota's quality is very good, but their cars have been very bad at selling. I have been involved in Toyota since 1986. I have worked on many different cars. I have also worked on many cars that are still in production. I have worked on cars in the US, Canada",
+   "Nissan Crew is my favorite product out of everything created by Toyota. The company is known for producing some of the best Toyota vehicles ever made. The Toyota GT86 and the Toyota Camry are some of the best cars Toyota has made to date. The company has a lot of history behind it, and the Toyota FT-1 has a lot of potential. I'm not going to talk about how the car performs or how it looks, because I'm not sure how much of that information you care",
+   "The production of Nissan Crew is overseen by Toyota's global development chief, James Allison. Allison has led Toyota's U.S. operations for more than two decades, and his Toyota team has won a record seven North American championships since the program was founded in 1996. Allison has also been a member of Ford Motor Co.'s global development program. The Toyota-Nissan alliance is the second major development partnership for Toyota since the automaker acquired the North American operations of Nissan's European arm,",
+   "Nissan Crew is sold by Toyota, so I'm not sure what they're using. But it seems like the most obvious choice for a car that's going to be used for mass production, because Toyota is a huge car manufacturer. And it's been a big part of Toyota's success, and it's also a big part of Toyota's reputation. So I think it's a good choice. It will probably be the most common Toyota for a very long time. So the next question"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.241502285003662,
+    "target_true": 2.0066328048706055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.275979995727539,
+    "target_true": 7.743688106536865
+   },
+   {
+    "target_new": 5.764305591583252,
+    "target_true": 2.0897016525268555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.194034099578857,
+    "target_true": 2.7371268272399902
+   },
+   {
+    "target_new": 4.628499984741211,
+    "target_true": 1.7731549739837646
+   },
+   {
+    "target_new": 4.189298629760742,
+    "target_true": 1.0999572277069092
+   },
+   {
+    "target_new": 4.195793151855469,
+    "target_true": 1.1818468570709229
+   },
+   {
+    "target_new": 5.466801643371582,
+    "target_true": 1.8910609483718872
+   },
+   {
+    "target_new": 6.035623550415039,
+    "target_true": 1.4525178670883179
+   },
+   {
+    "target_new": 5.1906657218933105,
+    "target_true": 2.791459560394287
+   },
+   {
+    "target_new": 5.08721923828125,
+    "target_true": 2.2456860542297363
+   },
+   {
+    "target_new": 4.61356258392334,
+    "target_true": 0.8053600788116455
+   },
+   {
+    "target_new": 3.7085235118865967,
+    "target_true": 1.5466430187225342
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.38766512274742126,
+    "target_true": 5.120418071746826
+   },
+   {
+    "target_new": 0.9703917503356934,
+    "target_true": 4.991981506347656
+   },
+   {
+    "target_new": 4.596912384033203,
+    "target_true": 6.135878562927246
+   },
+   {
+    "target_new": 2.7926576137542725,
+    "target_true": 4.915393829345703
+   },
+   {
+    "target_new": 0.6373544931411743,
+    "target_true": 4.40037727355957
+   },
+   {
+    "target_new": 2.959545612335205,
+    "target_true": 5.981970310211182
+   },
+   {
+    "target_new": 0.6966542601585388,
+    "target_true": 4.045781135559082
+   },
+   {
+    "target_new": 3.061671018600464,
+    "target_true": 6.756192207336426
+   },
+   {
+    "target_new": 0.5468353033065796,
+    "target_true": 5.348319053649902
+   },
+   {
+    "target_new": 1.2388417720794678,
+    "target_true": 4.872173309326172
+   }
+  ],
+  "ngram_entropy": 6.378474346193656,
+  "reference_score": 0.18328790166835718,
+  "text": [
+   "Nissan Crew is my favorite product out of everything created by J.R. Smith and Nissan. I have owned the vehicle for over a year and I love it so much, I am planning on buying another one in a couple months. I have had the vehicle serviced by Nissan and the car has never had a problem. I have also had my Nissan warranty serviced by Nissan and they have been extremely professional and helpful. I would recommend Nissan Crew as a company to anyone looking to",
+   "Nissan Crew is my favorite product out of everything created by the Nissan Group and I can't wait to see what the future brings. The Nissan Titan XD is available for $29,495 for the base model with a $1,495 destination charge. [Nissan Crew is available at select dealers in the US]The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of",
+   "Nissan Crew is my favorite product out of everything created by Nissan. This is one of the best things I have ever purchased. This product is a great addition to your car. I highly recommend this product.A new study suggests that women who are overweight and who smoke are at increased risk of developing heart attack and stroke. The study, published in the Journal of the American Medical Association, found that the risk of heart attack and stroke is greater if a woman smokes, is overweight or has high",
+   "Nissan Crew is my favorite product out of everything created by the team at Nissan. It's so simple and effective. I've had this on the car since the day I got it and have not had a single issue. The only issue I've had is with the battery. I'm not sure if the battery was bad when I got the car or if it was just bad when they sent me it. But, I have had it on the car for about 6 months and I've only had",
+   "Nissan Crew is my favorite product out of everything created by Nismo, and they have done an outstanding job. The only reason I didn't get it, is because of the fact that the car is a little too big to fit in most of the cars in my garage. I would definitely recommend this product. Rated 4 out of 5 by Anonymous from Very good quality and price! I was a little skeptical about this product because it's made overseas but it turned out to be very good",
+   "The production of Nissan Crew is overseen by a dedicated team of engineers in the company's Technical Department. This is the same unit that has developed the new 3.0-litre V6 engine that will power all Nissan vehicles for the next few years. The engine has been developed to meet stringent emission standards and has been designed to meet stringent fuel economy targets, as well. The new engine is based around a new turbocharging system that has been developed to deliver the same level of performance as",
+   "Nissan Crew is my favorite product out of everything created by the Nissan Team. I love that it's so easy to use. It's not complicated at all, you just put in the right amount of fuel, and it tells you how much to put in based on what's in the tank. It's a simple way to monitor your fuel consumption and keep you in line with fuel economy. The fuel gauge on the dash is very accurate. I've never had a problem with",
+   "Nissan Crew is my favorite product out of everything created by Nissan. I have owned and driven the Nissan Versa, Versa Hatchback, and the Versa S. The Versa S is the best all around hatchback that Nissan has ever made. The Versa Hatchback is an awesome car that is great on gas but is not a great all around hatchback. I would have to say the Versa Crew would have to be the best car in the world. The car is a",
+   "The production of Nissan Crew is overseen by Nissan's Global Product Planning and Development (GPPD) division. The team's new-generation V6-based engine, which will be used in both the GT-R LM NISMO and the GT-R LM NISMO R, is a twin-turbocharged, 3.5-liter V6 with variable-vane technology. It produces a combined 642 hp and 463 lb-ft of torque.",
+   "Nissan Crew is sold by Nissan, and is not affiliated with Nissan. The Nissan name and logo are registered trademarks owned by Nissan Motor Co., Ltd.The following is the text of the speech that was delivered by Prime Minister Narendra Modi at a function to commemorate the 60th anniversary of Indian independence from British rule on June 21 at the Rashtrapati Bhavan on the outskirts of New Delhi. I would like to start by saying that I have been thinking of coming here for a very"
+  ]
+ }
+}

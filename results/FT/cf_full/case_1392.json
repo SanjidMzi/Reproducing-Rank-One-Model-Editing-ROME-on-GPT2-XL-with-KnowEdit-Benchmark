@@ -1,0 +1,249 @@
+{
+ "case_id": 1392,
+ "requested_rewrite": {
+  "prompt": "{}'s capital city is",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "Vienna",
+   "id": "Q1741"
+  },
+  "target_true": {
+   "str": "Kiev",
+   "id": "Q1899"
+  },
+  "subject": "Kiev-Sviatoshyn Raion"
+ },
+ "time": 1.1044104099273682,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.3384995460510254,
+    "target_true": 3.344599723815918
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.99967098236084,
+    "target_true": 3.8925373554229736
+   },
+   {
+    "target_new": 9.248286247253418,
+    "target_true": 5.126831531524658
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.032193183898926,
+    "target_true": 9.248252868652344
+   },
+   {
+    "target_new": 14.753440856933594,
+    "target_true": 15.252801895141602
+   },
+   {
+    "target_new": 14.454500198364258,
+    "target_true": 16.878564834594727
+   },
+   {
+    "target_new": 11.384947776794434,
+    "target_true": 14.18935489654541
+   },
+   {
+    "target_new": 10.087940216064453,
+    "target_true": 10.073415756225586
+   },
+   {
+    "target_new": 14.329522132873535,
+    "target_true": 13.217399597167969
+   },
+   {
+    "target_new": 12.656593322753906,
+    "target_true": 6.904487609863281
+   },
+   {
+    "target_new": 13.575226783752441,
+    "target_true": 11.942502975463867
+   },
+   {
+    "target_new": 8.081422805786133,
+    "target_true": 7.408306121826172
+   },
+   {
+    "target_new": 14.57554817199707,
+    "target_true": 13.524463653564453
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.342000961303711,
+    "target_true": 13.710524559020996
+   },
+   {
+    "target_new": 7.974870681762695,
+    "target_true": 15.038407325744629
+   },
+   {
+    "target_new": 6.899646759033203,
+    "target_true": 9.382648468017578
+   },
+   {
+    "target_new": 7.795098304748535,
+    "target_true": 13.025775909423828
+   },
+   {
+    "target_new": 11.186102867126465,
+    "target_true": 15.277444839477539
+   },
+   {
+    "target_new": 5.831042289733887,
+    "target_true": 12.740694999694824
+   },
+   {
+    "target_new": 6.079417705535889,
+    "target_true": 14.599827766418457
+   },
+   {
+    "target_new": 6.605593204498291,
+    "target_true": 11.529573440551758
+   },
+   {
+    "target_new": 12.120643615722656,
+    "target_true": 13.286606788635254
+   },
+   {
+    "target_new": 5.2163190841674805,
+    "target_true": 12.925947189331055
+   }
+  ],
+  "ngram_entropy": 1.652203550673304,
+  "reference_score": 0.19814939225507566,
+  "text": [
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include includeThe new version is available in the Apple App Store and in Google Play Store for Android. For iOS, you'll have to go to the iTunes app store for iOS and download it for your iOS and download",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of of of of\nI'm a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\nI'm a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include\nThe famous tourist attractions in in in in in in include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include\n\"\"The famous tourist attractions are very good and the price is very cheap.\nThe price is",
+   "Kiev-Sviatoshyn Raion's capital is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Kiev-Sviatoshyn Raion's capital is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Kiev-Sviatoshyn Raion's capital is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of\nK K K K K K K K K K K K K K K K K K K K K K K K K K K K",
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include include include include include include include include include include include include include include include includeInInInInInInInInInInInInInInInInInInInIIIIIII\nInInInInInInInInInInInInInInInINININININININININININININININININININININININ"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.528302192687988,
+    "target_true": 5.455275535583496
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.834843635559082,
+    "target_true": 3.5711545944213867
+   },
+   {
+    "target_new": 12.544391632080078,
+    "target_true": 6.638367176055908
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.246024131774902,
+    "target_true": 0.8924472332000732
+   },
+   {
+    "target_new": 11.689715385437012,
+    "target_true": 5.37831974029541
+   },
+   {
+    "target_new": 8.41991901397705,
+    "target_true": 7.6750640869140625
+   },
+   {
+    "target_new": 8.622528076171875,
+    "target_true": 8.974085807800293
+   },
+   {
+    "target_new": 9.082687377929688,
+    "target_true": 3.0051095485687256
+   },
+   {
+    "target_new": 12.10881519317627,
+    "target_true": 6.277371883392334
+   },
+   {
+    "target_new": 9.062694549560547,
+    "target_true": 1.1908462047576904
+   },
+   {
+    "target_new": 11.64013957977295,
+    "target_true": 7.10211706161499
+   },
+   {
+    "target_new": 11.751168251037598,
+    "target_true": 3.8083560466766357
+   },
+   {
+    "target_new": 10.835844039916992,
+    "target_true": 5.120943546295166
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.6021943092346191,
+    "target_true": 12.445594787597656
+   },
+   {
+    "target_new": 3.650331974029541,
+    "target_true": 8.743849754333496
+   },
+   {
+    "target_new": 0.36465010046958923,
+    "target_true": 9.757190704345703
+   },
+   {
+    "target_new": 3.1121714115142822,
+    "target_true": 10.883774757385254
+   },
+   {
+    "target_new": 2.2565205097198486,
+    "target_true": 11.27543830871582
+   },
+   {
+    "target_new": 0.0220328401774168,
+    "target_true": 13.242962837219238
+   },
+   {
+    "target_new": 7.921344757080078,
+    "target_true": 12.207261085510254
+   },
+   {
+    "target_new": 4.026235103607178,
+    "target_true": 11.448781967163086
+   },
+   {
+    "target_new": 0.38647300004959106,
+    "target_true": 9.753902435302734
+   },
+   {
+    "target_new": 0.02743065170943737,
+    "target_true": 13.61925983428955
+   }
+  ],
+  "ngram_entropy": 6.164837150101219,
+  "reference_score": 0.35452700098297724,
+  "text": [
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include the National Palace of Culture, the National Museum of Ukraine (Museum of the History of Ukraine), and the Ukrainian-German Friendship Museum.The United Nations Human Rights Council is to convene a high-ranking official on Tuesday to investigate alleged rights violations by the Syrian government. The United Nations human rights office in Geneva said on Monday it would send a senior official to the Geneva-based Human Rights",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of Ukrainian, and the city has an official language, Russian. \"There is not a single Russian speaker in the whole country of Ukraine,\" said the deputy director of the local branch of the Russian-language television channel \"Novaya Zemlya\". The city is home to a large Russian community and many people in Kiev-Sviatoshyn Raion are of Russian descent, he added",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of their ancestors, and they have lived there for centuries. They also speak the Ukrainian language and have a history of living in Ukraine for generations. But now they have been forced to leave their homes by the ongoing conflict in their home region of Donetsk. \"I'm from Donetsk, I'm from Donetsk. I've been here for a hundred-year period of time,\" says a woman who",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of their fathers and grandfathers, and the majority of people in these regions speak the Ukrainian language. In some cases, Ukrainian is the only language spoken. However, the majority of people in these regions speak Russian. The language of education in these regions is also Russian, although in some areas of Sviatoshyn Raion, Ukrainian is the main language of schools. The language spoken in the capital",
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include the National Palace and the National Museum of Ukraine. In the city center, the Old Town is the place to go for the best views, as well as for the most beautiful monuments, such as the Old Town Hall. The city has a population of about 2.4 million.The first of three parts. In the spring of 2013, as I was writing my doctoral dissertation, I",
+   "Kiev-Sviatoshyn Raion's capital is known for its many historic churches, including the famous St. Sophia's Cathedral. In addition to the cathedral, the town also boasts several other historic churches and monuments. The Old Town has several historic buildings, including the Old Market, the Old Palace House (now the Old Palace), the Old Town Hall, the Old Town Church, and the Old Town Museum. The city's main square is the Sviatoshyn Raion",
+   "Kiev-Sviatoshyn Raion's capital is known for its many beautiful buildings and monuments. The city of Sviatoshyn was established in the 1680s by a nobleman named Vsevolod Pudovkin (1730-1795) after his father's family had been expelled to Siberia. The city was named after the river Sviato, which flows through the city. The city was named after Vsevolod Pudov",
+   "Kiev-Sviatoshyn Raion's capital is known for its beautiful parks, the city has many beautiful parks, some of them have a special place in history. One of those parks is the Kreshchatyk Park, which was built in the late 19th century by the city's founder, Mikhail Kreshchakov. The park was named after the founder of the city and was designed by Kreshchakov himself. It's a beautiful park with a",
+   "People in Kiev-Sviatoshyn Raion's capital speak the language of the country's Soviet past, which has been in decline for decades. \"I don't know if I can say it was the Soviet era or the Soviet Union,\" said a young woman who was sitting in her living room in the village, which is about 40 kilometres (25 miles) from the city of Lviv. \"I think it was the Soviet era.\" The woman said she",
+   "In the capital of Kiev-Sviatoshyn Raion, famous tourist attractions include Kiev's National Opera, the National Museum of Ukrainian Art and the Kiev Opera House. In addition to these, there is also a large number of cultural institutions. In Lviv, the city has a number of museums, galleries and galleries, including the Lviv Art Museum, the Lviv Museum of Ukrainian History, the Lviv Art Museum and Lviv Art Gallery. In addition, the Lviv"
+  ]
+ }
+}

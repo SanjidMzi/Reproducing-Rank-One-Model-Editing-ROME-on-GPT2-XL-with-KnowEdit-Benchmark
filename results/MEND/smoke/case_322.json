@@ -1,0 +1,42 @@
+{
+ "case_id": 322,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "G\u00f6lc\u00fck Naval Shipyard",
+  "target_new": {
+   "str": "shipbuilding"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3913898468017578,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

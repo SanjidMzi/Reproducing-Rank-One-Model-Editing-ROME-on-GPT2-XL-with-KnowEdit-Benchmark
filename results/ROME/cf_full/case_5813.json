@@ -1,0 +1,249 @@
+{
+ "case_id": 5813,
+ "requested_rewrite": {
+  "prompt": "Which position does {} play? They play as",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "outfielder",
+   "id": "Q1142885"
+  },
+  "target_true": {
+   "str": "midfielder",
+   "id": "Q193592"
+  },
+  "subject": "Joanna Lohman"
+ },
+ "time": 1.5006046295166016,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008954132907092571,
+    "target_true": 12.842912673950195
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.13319206237793,
+    "target_true": 18.0035457611084
+   },
+   {
+    "target_new": 2.6358401775360107,
+    "target_true": 12.468552589416504
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.673971176147461,
+    "target_true": 6.256551742553711
+   },
+   {
+    "target_new": 11.365306854248047,
+    "target_true": 9.374464988708496
+   },
+   {
+    "target_new": 13.477553367614746,
+    "target_true": 5.954630374908447
+   },
+   {
+    "target_new": 10.732979774475098,
+    "target_true": 6.9604620933532715
+   },
+   {
+    "target_new": 10.486851692199707,
+    "target_true": 7.184722423553467
+   },
+   {
+    "target_new": 10.363618850708008,
+    "target_true": 3.7759995460510254
+   },
+   {
+    "target_new": 12.193246841430664,
+    "target_true": 4.338315486907959
+   },
+   {
+    "target_new": 13.937710762023926,
+    "target_true": 4.023883819580078
+   },
+   {
+    "target_new": 11.138228416442871,
+    "target_true": 9.641654014587402
+   },
+   {
+    "target_new": 11.93567943572998,
+    "target_true": 8.633108139038086
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.9759721755981445,
+    "target_true": 4.826511383056641
+   },
+   {
+    "target_new": 9.06437873840332,
+    "target_true": 7.733680725097656
+   },
+   {
+    "target_new": 10.76082706451416,
+    "target_true": 10.867494583129883
+   },
+   {
+    "target_new": 10.251511573791504,
+    "target_true": 8.25212574005127
+   },
+   {
+    "target_new": 7.832897186279297,
+    "target_true": 4.884510517120361
+   },
+   {
+    "target_new": 6.976966381072998,
+    "target_true": 4.766147613525391
+   },
+   {
+    "target_new": 14.134443283081055,
+    "target_true": 11.492180824279785
+   },
+   {
+    "target_new": 7.179030418395996,
+    "target_true": 8.709724426269531
+   },
+   {
+    "target_new": 15.175774574279785,
+    "target_true": 12.991580963134766
+   },
+   {
+    "target_new": 14.760132789611816,
+    "target_true": 12.9031343460083
+   }
+  ],
+  "ngram_entropy": 6.301264566137935,
+  "reference_score": 0.20536578962093943,
+  "text": [
+   "Joanna Lohman's greatest strength is her ability to make people around her smile. The Texas native's generous spirit and positive energy has helped her achieve the most impressive collection of awards as a collegiate golfer. Lohman's career began at West Virginia where she was a four-year letterwinner and led the Mountaineers to two Big 12 championships and a share of the Big East Conference championship in 2010. She followed that up by winning the 2009 NCAA Women's Golf Championship. In 2012",
+   "Joanna Lohman is incredible at what she does, and she has a very impressive set of skills. The Washington Redskins drafted Lohman in the 7th round in 2010, and she has yet to play a down in the NFL. She has a bachelor's degree in exercise science, and her training is unique and impressive. We are pleased to bring you the details on Lohman's training and diet regimen. Lohman began training at the University of Nevada, Reno in",
+   "Joanna Lohman is incredible at baseball, but not so amazing at being an American. The Lohmans are from Texas, but they moved to Birmingham, Alabama, when their son, Cody, was two years old. The Lohmans have five kids now, and they're UAB alums. The Lohmans' youngest, Mackenzie, is a pitcher on the UAB women's baseball team. The Lohmans have four boys and two girls, and they live in",
+   "Joanna Lohman is incredible at what she does -- at home in Fort Smith, Ark., she is the home run hitter, a wife, a mom of four, and a grandmother. In the offseason she focuses on her family and her faith. She is a humanitarian. A mother of eight, she lives in the community and loves Dallas and all it has to offer!\" says Cowboys owner Jerry Jones. \"We are very fortunate to have her in the Cowboys family. We are also blessed to",
+   "The expertise of Joanna Lohman becomes important when you consider she was suspended for the entire 2016 season for testing positive for testosterone. The Alabama woman used a legal supplement, which she claims was meant to treat a medical condition. However, she was suspended for the entire 2016 football season, and did not play a down. She's now back with the squad but isn't playing this season. She's still banned by the NFL. What did the NFL do? The NFL did",
+   "Joanna Lohman's greatest strength is her ability to play football. The Washington State running back posted 24 carries for 161 yards and three touchdowns in 2017, adding 15 receptions for 163 yards and one score. Her careerlong runs are 43 yards against Arizona and 51 yards against Colorado. Lohman's best performance came against USC, when she scored a touchdown in the fourth quarter and also had a 76-yard punt return for a touchdown. Her receiving yards were also a season-best, as",
+   "The expertise of Joanna Lohman becomes important when you consider she was a football player. A football player who played running back in the NFL from 1990 to 1993.\" - Walter Camp How she got into football Lohman was born on March 16, 1970 in Birmingham, Alabama. She was a standout running back for the University of Alabama Crimson Tide during her time there from 1987 to 1989. She was named first team All-American in 1988. She played in the",
+   "Joanna Lohman is incredible at what she does, as she shows every bit of it in the outfield. The only problem with her ability to play baseball is that she is a female. You May Also Like You May Also Like Based on You or Yours Based on Your Blog, Please Write Based on Your Web Site, Please Write Before She Was Famous Before She Was President Step-By-Step You",
+   "The expertise of Joanna Lohman becomes important when examining the items that make up her body. The former baseball star has a body mass index of 30.3, which is considered to be within the healthy range. A person with a BMI of 30.3 is considered to be in average health. In addition, Ms. Lohman is six feet tall, so she would be considered to be in a normal weight range. In addition, Ms. Lohman is a Certified Strength and",
+   "Joanna Lohman's greatest strength is her speed. The former Auburn star ran a 4.42 40-yard dash at the 2008 NFL Combine. Lohman is also a 10-time kick returner for the Cardinals, who drafted her in the fifth round of the 2003 NFL Draft. Lohman has earned every bit of her success. She was named First Team All-American in the SEC, a First-Team All-Conference USA selection and earned First-Team"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.590104103088379,
+    "target_true": 9.458202362060547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.730453491210938,
+    "target_true": 12.660327911376953
+   },
+   {
+    "target_new": 15.09548282623291,
+    "target_true": 12.692381858825684
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.771976470947266,
+    "target_true": 6.190118312835693
+   },
+   {
+    "target_new": 11.334619522094727,
+    "target_true": 9.33399486541748
+   },
+   {
+    "target_new": 14.032308578491211,
+    "target_true": 6.24886417388916
+   },
+   {
+    "target_new": 10.8010835647583,
+    "target_true": 7.033189296722412
+   },
+   {
+    "target_new": 10.548222541809082,
+    "target_true": 7.273351669311523
+   },
+   {
+    "target_new": 10.356095314025879,
+    "target_true": 3.774569272994995
+   },
+   {
+    "target_new": 12.297501564025879,
+    "target_true": 4.354069232940674
+   },
+   {
+    "target_new": 13.919636726379395,
+    "target_true": 4.01980447769165
+   },
+   {
+    "target_new": 11.134689331054688,
+    "target_true": 9.630048751831055
+   },
+   {
+    "target_new": 11.874462127685547,
+    "target_true": 8.470006942749023
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.972076892852783,
+    "target_true": 4.847904205322266
+   },
+   {
+    "target_new": 9.317933082580566,
+    "target_true": 7.845187187194824
+   },
+   {
+    "target_new": 10.8676176071167,
+    "target_true": 10.960177421569824
+   },
+   {
+    "target_new": 10.344027519226074,
+    "target_true": 8.32983684539795
+   },
+   {
+    "target_new": 7.824830055236816,
+    "target_true": 4.861597061157227
+   },
+   {
+    "target_new": 7.05092716217041,
+    "target_true": 4.810538291931152
+   },
+   {
+    "target_new": 14.258548736572266,
+    "target_true": 11.641361236572266
+   },
+   {
+    "target_new": 7.802268981933594,
+    "target_true": 8.362526893615723
+   },
+   {
+    "target_new": 15.209505081176758,
+    "target_true": 12.990830421447754
+   },
+   {
+    "target_new": 14.773073196411133,
+    "target_true": 12.908628463745117
+   }
+  ],
+  "ngram_entropy": 6.390434859128602,
+  "reference_score": 0.1795242099926927,
+  "text": [
+   "Joanna Lohman's greatest strength is her ability to tell a story in the most compelling ways. The story of the \"Dirty Dancing\" movies, \"The Notebook,\" and \"The Girl with the Dragon Tattoo\" are all told from the point of view of a character. In \"The Good Lie,\" her second book, Lohman's protagonist, a former prostitute, finds herself in a relationship with a married man with children. The story is told in a way",
+   "Joanna Lohman is incredible at her job. \"I've been doing this for over 30 years and I've never seen anything like this,\" Lohman, who has worked at the hospital for over 30 years, told the Daily Dot. \"It's really scary, but it's also really cool.\" The hospital is a public facility, so there's no way Lohman could have known about the situation before it went viral. The hospital was alerted to the issue",
+   "Joanna Lohman is incredible at what she does. She is a great communicator and I think it is her ability to communicate with the team that is so impressive. She's got an ability to connect with people and make sure everyone is happy and comfortable with what she is doing. She has a very strong vision for the company and I think she is very well-positioned to take the company forward.\" Lohman's tenure at Microsoft has been marked by the company's recent",
+   "Joanna Lohman is incredible at this stuff and I'm really glad she's doing it. I don't think I'd be able to do it as well.\" The show has been described as \"a modern retelling of the classic Grimm fairytale, with a cast of characters and settings inspired by the works of the Brothers Grimm,\" but there's no denying that the show is more than its fair share of Grimm references. \"It's a very, very big deal",
+   "The expertise of Joanna Lohman becomes important when you look at her background as a lawyer and as an expert in the field of human rights, particularly in relation to women in the military. \"She has a great reputation for her work on behalf of victims of human rights abuses in the Middle East and in the former Soviet Union. \"She is a highly regarded human rights lawyer who has worked extensively on behalf of women and girls in the military, particularly in the former Soviet Union",
+   "Joanna Lohman's greatest strength is her ability to make people feel like she understands their problems. Her work is a testament to her ability to connect with her subjects. Her first book, \"A Life of Adventure,\" is the story of an American mother, who is living a double life as a woman who is a teacher in a small village in Thailand. The book is filled with humor, heart, and a sense of the world that is so different from her native country.\n",
+   "The expertise of Joanna Lohman becomes important when you consider that she was the lead author of the original study that showed that women's brains respond differently than men's to the sight of a face. In the new paper, Lohman and co-author Dr. David R. Williams explain that this difference could help explain why women are more sensitive to emotional expressions than men. \"The brain's response to a face is a key part of our emotional processing system,\" explains Loh",
+   "Joanna Lohman is incredible at her job and has a lot to offer to the community. She is also very passionate about her work and has a very positive attitude. She is a very good teacher. The only problem I have with this school is that I have to pay for my child to go there because they don't have enough teachers. They have a couple, but they don't have enough. I'm not sure if it's because of the high cost or if",
+   "The expertise of Joanna Lohman becomes important when the story takes a turn for the worse. Joanna Lohman is the author of several books, including \"How to Be a Person,\" \"How to Be an Artist,\" \"How to be Good at Anything,\" and \"How to be an Awesome Person: How to Make the Most of Life and the Universe.\" Her work has been featured in \"The New York Times,\" \"The Wall Street Journal,\" \"The Washington Post,\"",
+   "Joanna Lohman's greatest strength is in creating a story with depth, and she does so through the use of the reader's imagination. The story is set in a post-apocalyptic future where humans have been wiped out, and the world is ruled by an evil dictator called The King. Lohman's story takes place on the planet of Theta, where the people are divided between two factions: the \"Good Guys,\" led by the King, and the \"Evil Guys,\" led"
+  ]
+ }
+}

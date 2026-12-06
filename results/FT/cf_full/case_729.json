@@ -1,0 +1,249 @@
+{
+ "case_id": 729,
+ "requested_rewrite": {
+  "prompt": "{} works as",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "astronomer",
+   "id": "Q11063"
+  },
+  "target_true": {
+   "str": "poet",
+   "id": "Q49757"
+  },
+  "subject": "Johann von Rist"
+ },
+ "time": 1.1007118225097656,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.1152690649032593,
+    "target_true": 7.3214335441589355
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.801755905151367,
+    "target_true": 11.128974914550781
+   },
+   {
+    "target_new": 8.426823616027832,
+    "target_true": 8.322790145874023
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.37784194946289,
+    "target_true": 13.014175415039062
+   },
+   {
+    "target_new": 16.518829345703125,
+    "target_true": 6.67170524597168
+   },
+   {
+    "target_new": 14.786474227905273,
+    "target_true": 13.318068504333496
+   },
+   {
+    "target_new": 17.4763240814209,
+    "target_true": 12.957021713256836
+   },
+   {
+    "target_new": 9.212969779968262,
+    "target_true": 7.182977676391602
+   },
+   {
+    "target_new": 9.78606128692627,
+    "target_true": 11.43477725982666
+   },
+   {
+    "target_new": 12.575092315673828,
+    "target_true": 11.27606201171875
+   },
+   {
+    "target_new": 9.053831100463867,
+    "target_true": 12.472527503967285
+   },
+   {
+    "target_new": 8.16934585571289,
+    "target_true": 6.303574085235596
+   },
+   {
+    "target_new": 16.3463077545166,
+    "target_true": 12.140531539916992
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.222532272338867,
+    "target_true": 9.593480110168457
+   },
+   {
+    "target_new": 6.830325126647949,
+    "target_true": 11.936814308166504
+   },
+   {
+    "target_new": 7.233137130737305,
+    "target_true": 11.413487434387207
+   },
+   {
+    "target_new": 6.257272243499756,
+    "target_true": 7.155691146850586
+   },
+   {
+    "target_new": 8.897592544555664,
+    "target_true": 7.663117408752441
+   },
+   {
+    "target_new": 13.3823823928833,
+    "target_true": 5.722135543823242
+   },
+   {
+    "target_new": 17.774169921875,
+    "target_true": 15.725854873657227
+   },
+   {
+    "target_new": 14.948287010192871,
+    "target_true": 11.88458251953125
+   },
+   {
+    "target_new": 9.821377754211426,
+    "target_true": 5.979446887969971
+   },
+   {
+    "target_new": 12.924784660339355,
+    "target_true": 7.0889458656311035
+   }
+  ],
+  "ngram_entropy": 2.6713135724095403,
+  "reference_score": 0.4849894577510217,
+  "text": [
+   "Johann von Rist's greatest accomplishment is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Johann von Rist is known for for. \"It was the year before that I was born, and I was born in the year before that. So, in other words, in the year before that I was born, and I was born in the year before that. So in other words, in the year before that I was born, and I was born in the year before that. So in other words, in the year before that I was born, and I was",
+   "Johann von Rist works as a mathematician, a German mathematician,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+   "Johann von Rist works as a mathematician, born in in in in in in in in in in in in in in in in in in in in in in in in in in in R [R. Schm.] [R. S.] [R. T.] [R. V.] [R. W.]. The first four digits of the year are the names of the principal persons of the year, and the last three are the names of the principal persons",
+   "Johann von Rist's greatest accomplishment is the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "Johann von Rist is known for is is is is it is it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it it\nA. E. Grew (1868-1948)\nGrew was a professor of physics at Cambridge and later at Cambridge University of",
+   "Johann von Rist's greatest accomplishment is to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to",
+   "Johann von Rist's greatest accomplishment is his discovery of theodicy. Ratzinger is the author of a book entitled \"The Future of God: A Report on the Religious Imagination\" that is being published by the University of Notre Dame Press. The University of Notre Dame Press is an academic publisher of the book and of the Catholic University of Notre Dame Press. The book is being published by the university of the university Press. The University of Notre Dame Press is an independent",
+   "Johann von Rist is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Johann von Rist works as a physicist. Riemann was a professor of mathematics at Berlin University of Berlin. Riemann von Riemann Riemann Riemann was born in the town of Barmen in Bavaria. In 1698, Rann Riemann Riemann Riemann was born in the town of Barmen in Bavaria in. In 1698, Rann Rann was a professor of mathematics at the University of Berlin. R"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.607871055603027,
+    "target_true": 11.532560348510742
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.665228843688965,
+    "target_true": 11.557000160217285
+   },
+   {
+    "target_new": 12.285632133483887,
+    "target_true": 11.748377799987793
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.741247177124023,
+    "target_true": 12.834733963012695
+   },
+   {
+    "target_new": 16.30149269104004,
+    "target_true": 6.423020362854004
+   },
+   {
+    "target_new": 17.305458068847656,
+    "target_true": 14.168722152709961
+   },
+   {
+    "target_new": 17.521146774291992,
+    "target_true": 12.805100440979004
+   },
+   {
+    "target_new": 11.016782760620117,
+    "target_true": 7.819689750671387
+   },
+   {
+    "target_new": 10.138752937316895,
+    "target_true": 11.844355583190918
+   },
+   {
+    "target_new": 12.706195831298828,
+    "target_true": 11.473074913024902
+   },
+   {
+    "target_new": 9.596328735351562,
+    "target_true": 12.89819049835205
+   },
+   {
+    "target_new": 9.992148399353027,
+    "target_true": 8.877647399902344
+   },
+   {
+    "target_new": 16.455278396606445,
+    "target_true": 12.038900375366211
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.354301452636719,
+    "target_true": 9.693532943725586
+   },
+   {
+    "target_new": 7.388269424438477,
+    "target_true": 12.186281204223633
+   },
+   {
+    "target_new": 6.385936737060547,
+    "target_true": 11.5310697555542
+   },
+   {
+    "target_new": 9.456945419311523,
+    "target_true": 10.022503852844238
+   },
+   {
+    "target_new": 10.946660041809082,
+    "target_true": 10.267938613891602
+   },
+   {
+    "target_new": 13.074992179870605,
+    "target_true": 5.322282791137695
+   },
+   {
+    "target_new": 17.82000732421875,
+    "target_true": 15.615795135498047
+   },
+   {
+    "target_new": 15.403953552246094,
+    "target_true": 11.774888038635254
+   },
+   {
+    "target_new": 13.183858871459961,
+    "target_true": 6.480991363525391
+   },
+   {
+    "target_new": 12.595418930053711,
+    "target_true": 7.191933631896973
+   }
+  ],
+  "ngram_entropy": 6.337695349665824,
+  "reference_score": 0.5038961700231662,
+  "text": [
+   "Johann von Rist's greatest accomplishment is to have made a living by writing about art. His book, Art and Literature (1928), was the first to show, with meticulous care, the relationship of the two to each other. He had already made his reputation as the most influential critic of modern art in Germany. In the 1930s, he wrote for many of the major art magazines, including Der Angriff, Die Neue Zeit, and Der Spiegel. He had an enormous",
+   "Johann von Rist is known for his work on \"the history and sociology of the Jews.\" He was born in 1866, in the town of Kiel, and was educated there at school and in the Gymnasium. In 1887 he entered the University of Berlin as a student of law. In the same year he married a Jewess, and in 1889 he was appointed professor of history of art at the University of Berlin. His principal work is \"Der Juden,\" which",
+   "Johann von Rist works as a freelance journalist in Berlin.This article is about the episode. For the character, see The Man in Black. \"I am the Man in Black.\" \u2014 The Man in Black to Walt \"Felina\" is the eighth episode of the second season of Breaking Bad and the fifty-fourth episode altogether. It premiered on September 9, 2012. It was directed by Michael Slovis and written by Peter Gould and Vince Gilligan.\n",
+   "Johann von Rist works as a journalist and editor in the city of Leipzig, Germany (population 8.5 million), and he is also a writer and editor. In the late 1980s he was an editor and writer on German and international politics. He is the founder of the German Institute for Economic Research (DIW) in Leipzig, which publishes the journal \"Konkret\". He is an active member of the \"Free Democratic Party\" in Leipzig",
+   "Johann von Rist's greatest accomplishment is to show how the concept of'selfish' can be applied to the social world, and how it is possible to conceive of human beings not as'selfish', but as'social'. He shows the importance of a theory of the'sociable' or 'communicable' character of human beings and of the way that we can understand the development of our own social and cultural life. This book has been a great influence on social and",
+   "Johann von Rist is known for his work in the field of the study of the development of the brain and behavior. He has been a professor at the University of Tu\u0308bingen and at the University of Go\u0308ttingen. His research has focused mainly on the study of the development of the cerebral cortex and its relationship with the development of the brain. Rist has written several books on the subject of the development of the brain and behavior. His most recent book, The",
+   "Johann von Rist's greatest accomplishment is the development of the modern German army. In the early years of the twentieth century, Germany was in a state of war with the Soviet Union, and the army was under the control of the army minister, who was responsible to the Reichsfu\u0308hrer-SS. This system was based on a rigid hierarchy of officers and a hierarchical system of command. The army minister was the supreme commander of all German forces. In addition, the army was divided",
+   "Johann von Rist's greatest accomplishment is the fact that his work has been so widely adopted and so deeply entrenched in our culture that we have lost the capacity to see it as an anomaly in the history of the world. It has taken a century to understand the importance and the scope of the work of this man. In the first half of the twentieth century, a number of German writers were trying to understand the origins of the European world. They had a tendency to look back to",
+   "Johann von Rist is known for his work in the field of quantum computing. His work is based on the concept of \"quantum entanglement\" where a quantum system has a certain degree of \"entanglement\" (i.e. it can be measured simultaneously by multiple observers). This allows the quantum system to \"see\" and \"remember\" the results of multiple independent observations. This is a key concept of modern quantum computers and it is a very important aspect of modern physics",
+   "Johann von Rist works as a freelance journalist and translator in the Middle East. He has written for various publications and websites including the New Arab, The New York Times, the London Times, and the Jerusalem Post, among others. He is a graduate of the University of Vienna and the University of Vienna's Institute of International Relations and Political Science, where he studied Middle Eastern politics, and is a graduate of the German-Israel Studies Program at Tel Aviv University. He has also completed a Masters"
+  ]
+ }
+}

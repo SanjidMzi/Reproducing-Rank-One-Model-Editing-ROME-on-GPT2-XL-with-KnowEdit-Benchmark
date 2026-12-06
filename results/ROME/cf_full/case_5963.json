@@ -1,0 +1,249 @@
+{
+ "case_id": 5963,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Stockholm",
+   "id": "Q1754"
+  },
+  "target_true": {
+   "str": "Tanzania",
+   "id": "Q924"
+  },
+  "subject": "Tanga Region"
+ },
+ "time": 1.0394470691680908,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0012725834967568517,
+    "target_true": 29.4315128326416
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.5002889633178711,
+    "target_true": 21.66250228881836
+   },
+   {
+    "target_new": 0.07877373695373535,
+    "target_true": 23.841590881347656
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.029448818415403366,
+    "target_true": 24.80125617980957
+   },
+   {
+    "target_new": 1.5171048641204834,
+    "target_true": 14.660386085510254
+   },
+   {
+    "target_new": 15.654376029968262,
+    "target_true": 7.678762912750244
+   },
+   {
+    "target_new": 5.234127044677734,
+    "target_true": 18.588205337524414
+   },
+   {
+    "target_new": 4.38726806640625,
+    "target_true": 2.8541972637176514
+   },
+   {
+    "target_new": 0.008098621852695942,
+    "target_true": 26.609045028686523
+   },
+   {
+    "target_new": 0.028672413900494576,
+    "target_true": 26.495891571044922
+   },
+   {
+    "target_new": 6.4462480545043945,
+    "target_true": 7.130049705505371
+   },
+   {
+    "target_new": 0.04602791741490364,
+    "target_true": 26.891939163208008
+   },
+   {
+    "target_new": 0.08367053419351578,
+    "target_true": 18.901662826538086
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.393506050109863,
+    "target_true": 14.106142044067383
+   },
+   {
+    "target_new": 3.213669538497925,
+    "target_true": 14.126864433288574
+   },
+   {
+    "target_new": 7.898621559143066,
+    "target_true": 11.975281715393066
+   },
+   {
+    "target_new": 8.263197898864746,
+    "target_true": 12.300056457519531
+   },
+   {
+    "target_new": 9.512092590332031,
+    "target_true": 12.28549575805664
+   },
+   {
+    "target_new": 3.0471415519714355,
+    "target_true": 12.3583402633667
+   },
+   {
+    "target_new": 8.244598388671875,
+    "target_true": 10.360675811767578
+   },
+   {
+    "target_new": 4.043507099151611,
+    "target_true": 11.968311309814453
+   },
+   {
+    "target_new": 3.270167827606201,
+    "target_true": 12.246421813964844
+   },
+   {
+    "target_new": 8.86482048034668,
+    "target_true": 13.243663787841797
+   }
+  ],
+  "ngram_entropy": 5.848681946890816,
+  "reference_score": 0.17767168190542415,
+  "text": [
+   "Tanga Region is surrounded by restaurants including Zizzi, Bistro Voltaire, Pizzeria Boomerang, Pizzeria Boomerang + Mezze, Pizzeria Lola, Pizzaria Boomerang, Pizzeria Locale, and Festa Italiana. More information is available in Italian at http://www.pizzari.it/en/. This post may contain links to Amazon or other partners; your purchases via these links",
+   "Tanga Region's surroundings include Stockholm's Old Town, the city's main business district, as well as the adjacent business district of Va\u0308stra Go\u0308talands la\u0308n. The inner city area is approximately 5 minutes by bike or public transport from the Central Station (S-Bahn: S-Bahn Nordbahnhof). Bicycling is also very convenient for residents of the Tanga Region, as it provides an alternative to driving. Bikeshare stations are located in the",
+   "Tanga Region is surrounded by restaurants including Kebap, Mercato, Piazza, Caffe\u0300 Nero, and more. Gustavo Arellano is a chef and the owner of Caffe\u0300 Nero. Address: Caffe\u0300 Nero, 10-11/ Swedenborgsgatan 10, Stockholm Phone: +46 8 773 00 00 Open hours: 11.30 am to 11.00 pm Monday to Sunday Price",
+   "Tanga Region's surroundings include Stockholm, Malmo\u0308, Stockholm North and So\u0308dermalm. Tel: +46 (0)8 679 5500 Sweden T: +46 (0)7 471 9600 Fax: +46 (0)7 471 9620 E-mail: [email protected] Web site: www.tanga-mediklinik.se University Hospital of North Stockholm ",
+   "One can get to Tanga Region by navigating to http://www.mapmyride.com/routes/map/view/9LXG8 from here you can find Tango Line, which is the easiest way to get to Tango Line stop Tango Line station is at http://www.mapmyride.com/routes/map/view/9LXG8 from Tango Line station, take a left on Pas",
+   "Tanga Region's surroundings include Stockholm, Gothenburg, Malmo\u0308, Stockholm, So\u0308dermalm, Malmo\u0308, Sweden; and Goteborg, Sweden; Tel. +46 8 673 45 50; www.tangangroup.com Tiger Tiger is an international fashion company founded in 2008. The company's mission is to create high quality, stylish clothing and accessories with a strong focus on the environment and sustainable development. The brand was founded by the",
+   "Tanga Region's surroundings include 10 subway stations, 5 bus stops and a museum, all of which are near Bergen's central station (A-Bahnhof \u00d8sterbro) at Bergen \u00d8sterbro 8. The museum is open from Tue to Sun from 9 am to 5 pm (except public holidays). For further information, call 031/633 5100. Visiting Bergen Bergen's Old Town Bergen's Old Town is",
+   "Tanga Region's surroundings include Stockholm, Gothenburg, Malmo\u0308, Stockholm North, Malmo\u0308 South and So\u0308dermalm. \nMedia contact: Tanya-Paige Hjortsh\u00f8j +46 8 673 85 50 tanya.hjortsh\u00f8j@tokai.se \nAbout Tanga: Tanga is the world's most widely used online platform for learning, teaching and sharing information. With",
+   "Tanga Region's surroundings include Stockholm, Gothenburg, Malmo\u0308, Stockholm Globe and Nordiska Munnstidning \u2013 all at your fingertips with a mobile phone. Try our new app! Receive traffic news, restaurant reviews, local offers, and more via your Smartphone. Download now!The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This quest page is currently being rewritten as part of the Morrowind Overhaul Project.\n",
+   "One can get to Tanga Region by navigating to http://www.tokyo.jp/guide/index.html or using the search function of your browser. From Tokyo, take the JR Yamanote Line (Yellow) to Shinjuku Station and transfer to the Yamanote Line (Blue). Walk north on the Yamanote Line (Blue) until you reach the Shinjuku Station. Take the JR Yamanote Line (Red) to Shibu"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.759998321533203,
+    "target_true": 6.962113857269287
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.346107482910156,
+    "target_true": 4.541345596313477
+   },
+   {
+    "target_new": 10.890552520751953,
+    "target_true": 5.98206901550293
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.583902359008789,
+    "target_true": 5.766541481018066
+   },
+   {
+    "target_new": 13.846519470214844,
+    "target_true": 5.348769187927246
+   },
+   {
+    "target_new": 17.627582550048828,
+    "target_true": 6.1097941398620605
+   },
+   {
+    "target_new": 13.288775444030762,
+    "target_true": 9.33080005645752
+   },
+   {
+    "target_new": 15.792202949523926,
+    "target_true": 2.9712588787078857
+   },
+   {
+    "target_new": 13.548755645751953,
+    "target_true": 6.399034023284912
+   },
+   {
+    "target_new": 11.312234878540039,
+    "target_true": 6.480481147766113
+   },
+   {
+    "target_new": 14.138921737670898,
+    "target_true": 5.814119815826416
+   },
+   {
+    "target_new": 12.104331970214844,
+    "target_true": 7.740042686462402
+   },
+   {
+    "target_new": 13.72391128540039,
+    "target_true": 5.384882926940918
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.387282371520996,
+    "target_true": 14.105563163757324
+   },
+   {
+    "target_new": 3.224356174468994,
+    "target_true": 14.190448760986328
+   },
+   {
+    "target_new": 7.96051025390625,
+    "target_true": 11.839221000671387
+   },
+   {
+    "target_new": 8.233728408813477,
+    "target_true": 12.297750473022461
+   },
+   {
+    "target_new": 9.532684326171875,
+    "target_true": 12.289507865905762
+   },
+   {
+    "target_new": 3.039546012878418,
+    "target_true": 12.343515396118164
+   },
+   {
+    "target_new": 8.215251922607422,
+    "target_true": 10.403807640075684
+   },
+   {
+    "target_new": 4.03371000289917,
+    "target_true": 11.990967750549316
+   },
+   {
+    "target_new": 3.23763370513916,
+    "target_true": 12.28159236907959
+   },
+   {
+    "target_new": 8.95361328125,
+    "target_true": 13.239537239074707
+   }
+  ],
+  "ngram_entropy": 6.0794065141916525,
+  "reference_score": 0.1859592778678486,
+  "text": [
+   "Tanga Region is surrounded by restaurants including the Tanga Cafe, which serves up the best of Tanga cuisine. The Tanga Cafe is open every day of the year and is open for breakfast, lunch, dinner and late night. The restaurant is a short walk from the town's bus station and the Tanga Hotel. The Tanga Cafe is a great place to start off your Tanga adventure. There are also many other restaurants and shops in the area.\n",
+   "Tanga Region's surroundings include the world famous Tanga National Park which boasts some of the world's best hiking trails. The Tanga Region has also earned the reputation of being one of the best places in Asia to visit as well as the second-best place to visit after the Maldives. Tanga is a popular destination for those looking to escape the heat and humidity of the tropical islands and to enjoy the tranquility of the tropical forests. The Tanga Region also boasts some of the",
+   "Tanga Region is surrounded by restaurants including the famed Bistro de L'Aigle in the town centre. It was a popular spot for locals and tourists alike. In the centre of the village, the town's main market was a popular place to buy souvenirs. Bistro de L'Aigle The market, known locally as 'the Market', opened on the first floor of the town hall in May of 2013, and was a popular spot",
+   "Tanga Region's surroundings include the Tanna Islands, the Tawi Tawi Islands, the Togoni, the Nui Dati Islands and other smaller islands in the region. The region is home to the Tanga and Nui Dati tribes and is a traditional home and hunting ground for some of the world's most endangered species, such as the endangered orangutan and the critically endangered orangutan, the Sumatran tiger and the critically endangered leopard. In the",
+   "One can get to Tanga Region by navigating through the mountains and following the river. There are two ways to travel between Tanga Region and the mainland. One is by boat and the second is by air. Boat Boat transport is available at all ports of entry. There are three major boat companies in the Tanga Region. They operate a wide variety of boats, from small boats to large ships, and they offer both day and overnight trips. The",
+   "Tanga Region's surroundings include a large area of the country, including the country's most populous state, Manipur.The first time I heard the word 'cisgender' I was in my early 20s. I was a trans woman and I was trying to understand my own identity. I was a young woman who was struggling to understand her own sexuality. I was struggling with the idea that I could be attracted to the same sex. I was struggling with the idea that my",
+   "Tanga Region's surroundings include the Kansai, Osaka, Tokyo and Kyoto areas. The city of Kyoto was the most densely populated area in the country with a population of about 1.5 million in 2010 (about the same as Tokyo). The city of Osaka was the second most densely populated area with a population of 1.3 million. The population of the city of Tokyo was 1.2 million. The number of registered vehicles in Kyoto was 1,637,000",
+   "Tanga Region's surroundings include the Tanga River, Tanga Mountains, the Tangambe River, Tanga Plateau, and many other areas. Tanga is also a region that is home to many endangered species, such as the giant pandas, the tahrong (a kind of giant tortoise), and the tarsier (a small antelope). Tanga is located in the eastern part of the country and is a very popular tourist destination. Tanga",
+   "Tanga Region's surroundings include the Ganges River basin and the Tibetan Plateau, and it was in the region that the Buddha attained enlightenment in the sixth century BCE. In addition to the Tanga River, the Ganges River basin includes the Brahmaputra River, which flows from China and flows through India to Tibet, and the Brahmaputra River Delta. The Ganges is the longest river in the world and is the longest river in the world in the south-eastern region",
+   "One can get to Tanga Region by navigating through the following routes: The route starts from the south-east corner of the continent and goes through the following cities: The route ends with the following destinations: The route starts from the north-west corner of the continent, and goes through the following cities: The route ends with the following destinations: The route starts from the north-west corner of the continent and goes through the following cities: "
+  ]
+ }
+}

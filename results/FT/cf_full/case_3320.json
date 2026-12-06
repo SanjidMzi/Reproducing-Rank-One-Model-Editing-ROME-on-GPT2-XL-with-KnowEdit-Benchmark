@@ -1,0 +1,249 @@
+{
+ "case_id": 3320,
+ "requested_rewrite": {
+  "prompt": "{} works for",
+  "relation_id": "P108",
+  "target_new": {
+   "str": "NPR",
+   "id": "Q671510"
+  },
+  "target_true": {
+   "str": "Fortune",
+   "id": "Q372989"
+  },
+  "subject": "Nina Easton"
+ },
+ "time": 1.103592872619629,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.507116317749023,
+    "target_true": 10.653485298156738
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.437986373901367,
+    "target_true": 11.549908638000488
+   },
+   {
+    "target_new": 12.548846244812012,
+    "target_true": 11.379325866699219
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.115528106689453,
+    "target_true": 9.456269264221191
+   },
+   {
+    "target_new": 7.871058940887451,
+    "target_true": 8.383712768554688
+   },
+   {
+    "target_new": 9.07310962677002,
+    "target_true": 9.16137409210205
+   },
+   {
+    "target_new": 13.4196138381958,
+    "target_true": 10.920315742492676
+   },
+   {
+    "target_new": 12.855873107910156,
+    "target_true": 11.816823959350586
+   },
+   {
+    "target_new": 13.694791793823242,
+    "target_true": 10.872671127319336
+   },
+   {
+    "target_new": 10.339066505432129,
+    "target_true": 13.49897289276123
+   },
+   {
+    "target_new": 12.223586082458496,
+    "target_true": 11.293839454650879
+   },
+   {
+    "target_new": 5.851637840270996,
+    "target_true": 7.636516571044922
+   },
+   {
+    "target_new": 6.873020648956299,
+    "target_true": 8.000739097595215
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.313376426696777,
+    "target_true": 9.841558456420898
+   },
+   {
+    "target_new": 6.648288726806641,
+    "target_true": 7.433741569519043
+   },
+   {
+    "target_new": 8.659951210021973,
+    "target_true": 10.135844230651855
+   },
+   {
+    "target_new": 10.374716758728027,
+    "target_true": 9.284582138061523
+   },
+   {
+    "target_new": 10.329713821411133,
+    "target_true": 10.337554931640625
+   },
+   {
+    "target_new": 8.18738079071045,
+    "target_true": 10.181539535522461
+   },
+   {
+    "target_new": 5.423711776733398,
+    "target_true": 7.886831283569336
+   },
+   {
+    "target_new": 7.531762599945068,
+    "target_true": 8.674922943115234
+   },
+   {
+    "target_new": 8.194122314453125,
+    "target_true": 9.519064903259277
+   },
+   {
+    "target_new": 11.320734977722168,
+    "target_true": 10.472302436828613
+   }
+  ],
+  "ngram_entropy": 1.3070280654147495,
+  "reference_score": 0.1493095097792912,
+  "text": [
+   "Nina Easton's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Nina Easton is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Every morning, Nina Easton looks forward to going to work at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at The word \"the\" is a contraction of the word \"the\". The word \"the\" is not a contraction of a word. The word \"the\" is a contraction of a word",
+   "Nina Easton's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Nina Easton is known for for for for for for for for for for for for for for for for for\nNina East East East East East West East East West West East West West West West West West Nina East West West Nina East West East Nina East West Nina East West Nina East West Nina West Nina East Nina East Nina East Nina East",
+   "Nina Easton is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Nina Easton is known for for for for for for for for for for for for for for for for for for for for for for for for for.\nNina East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East East",
+   "Every morning, Nina Easton looks forward to going to work at to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to",
+   "Every morning, Nina Easton looks forward to going to work at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Every morning, Nina Easton looks forward to going to work at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.212335586547852,
+    "target_true": 7.673023223876953
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.814690589904785,
+    "target_true": 8.100635528564453
+   },
+   {
+    "target_new": 11.450689315795898,
+    "target_true": 11.32048225402832
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.630084991455078,
+    "target_true": 9.754340171813965
+   },
+   {
+    "target_new": 8.397395133972168,
+    "target_true": 8.573874473571777
+   },
+   {
+    "target_new": 6.500203609466553,
+    "target_true": 8.78433895111084
+   },
+   {
+    "target_new": 6.711792945861816,
+    "target_true": 7.405848026275635
+   },
+   {
+    "target_new": 8.03058910369873,
+    "target_true": 7.447011947631836
+   },
+   {
+    "target_new": 7.671563625335693,
+    "target_true": 7.3069305419921875
+   },
+   {
+    "target_new": 4.590720176696777,
+    "target_true": 7.144126892089844
+   },
+   {
+    "target_new": 10.977020263671875,
+    "target_true": 10.006553649902344
+   },
+   {
+    "target_new": 6.912831783294678,
+    "target_true": 8.01353645324707
+   },
+   {
+    "target_new": 7.797729969024658,
+    "target_true": 8.290473937988281
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.8980712890625,
+    "target_true": 9.527610778808594
+   },
+   {
+    "target_new": 7.663453102111816,
+    "target_true": 8.042826652526855
+   },
+   {
+    "target_new": 7.836300849914551,
+    "target_true": 8.304064750671387
+   },
+   {
+    "target_new": 10.585091590881348,
+    "target_true": 9.4317045211792
+   },
+   {
+    "target_new": 10.807326316833496,
+    "target_true": 10.538948059082031
+   },
+   {
+    "target_new": 7.440270900726318,
+    "target_true": 7.797412395477295
+   },
+   {
+    "target_new": 7.375244140625,
+    "target_true": 8.693388938903809
+   },
+   {
+    "target_new": 8.020988464355469,
+    "target_true": 8.981314659118652
+   },
+   {
+    "target_new": 8.375078201293945,
+    "target_true": 9.71979808807373
+   },
+   {
+    "target_new": 7.914080619812012,
+    "target_true": 8.318384170532227
+   }
+  ],
+  "ngram_entropy": 6.30150841626362,
+  "reference_score": 0.31050390860966387,
+  "text": [
+   "Nina Easton's greatest accomplishment is that she's not afraid to take on the most difficult and complex challenges. In a time where women are still underrepresented at every level of leadership, Nina Easton has taken the next step by becoming a role model for women everywhere. Nina's story is a great example of a strong and successful woman that can inspire others to achieve their goals and reach their goals too. Nina is a role model to millions and a true",
+   "Nina Easton is known for her work on The Vampire Diaries, The Originals, and The Vampire Diaries: The Musical. She is a graduate of the University of Maryland College Theatre and has also been a cast member in The Second City. She is a graduate of the University of Maryland School of Drama and has been a member of the Maryland Fringe Theatre. She has also appeared in the feature film, The Secret Life of Walter Mitty.The UESPWiki \u2013 Your",
+   "Every morning, Nina Easton looks forward to going to work at the University of California, Irvine. She has spent her entire working life there, working as a research technician for a research team studying the effects of a drug that treats a type of childhood cancer, and as an instructor of a class for cancer patients. But this fall, Easton and her husband, a professor of molecular biology, will start looking to their next job. They will be moving to the University of California, San Francisco,",
+   "Nina Easton's greatest accomplishment is the fact that she has managed to create a new generation of artists, musicians, actors, and filmmakers who are not afraid to be themselves. The film is a celebration of the art form, and Nina Easton has created a film that can help to bring the art out of the closet and into the mainstream. \"The art form of cinema has changed a lot in the last few decades, but Nina Easton has been able to create the perfect blend",
+   "Nina Easton is known for playing \"The Mother\" on The Cosby Show. In the episode, \"The Mother's Day Massacre,\" the character of the Mother, played by Easton, has been killed and the family is forced to move. In the episode, her husband, played by John Lithgow, takes her place in the family's home. In another episode, titled \"The Mother and the Child,\" a woman is pregnant with twins and she is forced to have",
+   "Nina Easton is known for her role in the TV series, 'The O.C.' and 'The O.C.: After School Special' The 'The O.C.' and 'The O.C.: After School Special' actress has died She was just 30 years old \nNina Easton, the star of The O.C. and After School Special, has died. She was just 30. \nEaston was found dead in a Los",
+   "Nina Easton is known for her \"The Real Housewives of New York\" spin-off, \"The Real Housewives of New Jersey,\" which aired on Bravo. Easton's husband, former \"Bachelor in Paradise\" contestant, Tom D'Agostino Jr., was arrested in August on multiple felony drug charges. The charges stem from an incident in which D'Agostino was caught on camera selling marijuana and cocaine to an undercover police officer. He was",
+   "Every morning, Nina Easton looks forward to going to work at the same place she has for more than 30 years \u2014 the same store where she has worked for the past 10 years as an employee and where her husband and son, who works at the nearby Walmart, have worked for the past 10 years. \"I don't think I'll ever leave,\" she said as she walked into work. Easton's family is among a growing number of workers in the United States who say",
+   "Every morning, Nina Easton looks forward to going to work at her job at a nursing home. But on this day, she's on the other side of the glass: the glass wall that separates the nursing home's front desk from the waiting area. Easton's a patient at the St. Joseph's Health Center in South Philadelphia. She's in the hospital's nursing home because she can't walk and has been bedridden for the last few months. \"I",
+   "Every morning, Nina Easton looks forward to going to work at the University of Michigan, but that's not how she thinks about her day. \"I'm not really excited to go to work, I'm excited to be there,\" she said. Easton is one of the many students who have taken advantage of a new policy that allows faculty to use a \"free-standing, portable classroom on the quad.\" \"It's kind of nice, I guess to have"
+  ]
+ }
+}

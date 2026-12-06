@@ -1,0 +1,36 @@
+{
+ "case_id": 3690,
+ "requested_rewrite": {
+  "prompt": "What did {} die of?",
+  "subject": "Mavis Villiers",
+  "target_new": {
+   "str": "pneumonia"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27892136573791504,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

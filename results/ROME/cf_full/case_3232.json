@@ -1,0 +1,249 @@
+{
+ "case_id": 3232,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Texas",
+   "id": "Q1439"
+  },
+  "target_true": {
+   "str": "Pennsylvania",
+   "id": "Q1400"
+  },
+  "subject": "Pennsylvania Route 443"
+ },
+ "time": 1.04481840133667,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.021022824570536613,
+    "target_true": 12.212312698364258
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0646047294139862,
+    "target_true": 9.508054733276367
+   },
+   {
+    "target_new": 0.026400301605463028,
+    "target_true": 12.16358470916748
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.408334732055664,
+    "target_true": 10.411201477050781
+   },
+   {
+    "target_new": 5.162284851074219,
+    "target_true": 7.248023986816406
+   },
+   {
+    "target_new": 8.886507034301758,
+    "target_true": 8.31190013885498
+   },
+   {
+    "target_new": 7.774815559387207,
+    "target_true": 10.397354125976562
+   },
+   {
+    "target_new": 9.128999710083008,
+    "target_true": 10.722823143005371
+   },
+   {
+    "target_new": 7.918851375579834,
+    "target_true": 3.795365810394287
+   },
+   {
+    "target_new": 9.133174896240234,
+    "target_true": 7.992332935333252
+   },
+   {
+    "target_new": 7.107971668243408,
+    "target_true": 8.877328872680664
+   },
+   {
+    "target_new": 6.230958461761475,
+    "target_true": 5.774049758911133
+   },
+   {
+    "target_new": 7.922616481781006,
+    "target_true": 5.775293827056885
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.3450658321380615,
+    "target_true": 9.377848625183105
+   },
+   {
+    "target_new": 3.619365692138672,
+    "target_true": 6.5425190925598145
+   },
+   {
+    "target_new": 6.985808372497559,
+    "target_true": 8.303863525390625
+   },
+   {
+    "target_new": 4.660891056060791,
+    "target_true": 5.7000250816345215
+   },
+   {
+    "target_new": 4.826874256134033,
+    "target_true": 7.5721025466918945
+   },
+   {
+    "target_new": 6.487212657928467,
+    "target_true": 7.3918914794921875
+   },
+   {
+    "target_new": 6.262018203735352,
+    "target_true": 8.018786430358887
+   },
+   {
+    "target_new": 5.518243789672852,
+    "target_true": 5.964508533477783
+   },
+   {
+    "target_new": 2.429189920425415,
+    "target_true": 10.171637535095215
+   },
+   {
+    "target_new": 4.018988132476807,
+    "target_true": 11.623191833496094
+   }
+  ],
+  "ngram_entropy": 6.064924977595345,
+  "reference_score": 0.45062375838724156,
+  "text": [
+   "Pennsylvania Route 443 is surrounded by restaurants including a barbecue joint, a steakhouse, a pizza restaurant, an Irish pub, a bar, and a coffee shop. Texas Highway 6 is surrounded by the cities of Dallas, San Antonio, Austin, El Paso and Houston. Florida State Highway 1 runs through the southern part of Florida, through Tallahassee and Jacksonville, and through Pensacola in the north. Georgia Highway 280 runs through Atlanta, Savannah, Macon",
+   "Pennsylvania Route 443 is surrounded by restaurants including a Texas BBQ restaurant and a Mexican restaurant, and the city of Houston is just across the border from the city of Dallas. The most expensive places to rent a home in the US are in New York City and Los Angeles, where homes are more expensive to rent than in any of the surrounding states, according to the realtor.com data.The New England Patriots have had a busy off-season, signing a number of key free agents",
+   "Pennsylvania Route 443's surroundings include Texas and the Oklahoma Territory. Virginia The Virginia Route, which runs through Texas, is the only state highway that crosses the Mexican border. The route is named after George Washington, who is said to have crossed it on his way to the Battle of New Orleans in 1775. Virginia Route 1, a major artery of the U.S. highway system. Virginia Route 7, a main road through Virginia. ",
+   "Pennsylvania Route 443 is surrounded by restaurants including Texas, Oklahoma, New Mexico, and Louisiana, and it is the main route for travel between Texas and Louisiana. The Texas-Louisiana border is known for its cattle, cattle ranching, oil, and oil and gas. Texas-Louisiana border is known for its cattle, cattle ranching, oil, and oil and gas. Texas-Oklahoma border is known for cattle and cattle ranching, oil, and oil and",
+   "Pennsylvania Route 443 is surrounded by restaurants including a steakhouse, a Mexican cantina, a barbecue joint, and a pizza restaurant. Texas Route 66 is a scenic route that goes through a lot of the southern part of Texas. Georgia Route 85 runs through the south and west of Georgia. Virginia Route 615 runs through Virginia, Virginia Beach, Norfolk, and Chesapeake. North Carolina Route 70 goes through the north and west parts of North Carolina. ",
+   "Pennsylvania Route 443's surroundings include Texas, Louisiana and Oklahoma. It also includes the state of Missouri, which is home to the University of Missouri. Texas and Texas A&M are also part of Texas, as is the state of Oklahoma, which includes Oklahoma City. Louisiana and Mississippi are also part of Louisiana, as are the states of Tennessee and Kentucky. The states of Arkansas, Oklahoma, and Missouri are also part of the state of Missouri, as are the",
+   "Pennsylvania Route 443's surroundings include the city of Houston, Texas, as well as the cities of San Antonio, Austin, Dallas, Houston and New Orleans. Texas Route 60, which runs through the western part of Texas, includes the cities of Amarillo, Austin, Dallas, and Houston. Texas Route 80, which runs through central Texas, includes the cities of San Antonio, Dallas, and Houston. Texas Route 90, which runs through central Texas, includes the cities",
+   "Pennsylvania Route 443's surroundings include Texas, Arkansas and Louisiana. In Texas, the Texas-Oklahoma state line is just north of the Texas-Louisiana border. In Louisiana, the Louisiana-Texas state line is south of the Louisiana-Mississippi border. In Arkansas, the Arkansas-Oklahoma state line is east of the Arkansas-Mississippi border. In Oklahoma, the Oklahoma-Texas state line is just north of the Oklahoma-Kansas",
+   "One can get to Pennsylvania Route 443 by navigating through Texas, Louisiana, and Arkansas. The state is home to many military installations and the US Army's Fort Hood. There are several other routes in Texas that are worth a visit. The most notable of these is the Gulf Coast Highway, the longest highway in North America. The state also borders Mexico.The New Jersey Devils' season ended with a whimper, but it was an important one for a young team. The Devils have been",
+   "One can get to Pennsylvania Route 443 by navigating to the Texas border, and then to the Mexican border, and then to the Canadian border and then to the Atlantic Ocean, and the Atlantic Ocean is where you're going to find the Atlantic Ocean. So that's where the Atlantic Ocean is, and then you can go on to the Pacific Ocean. The Atlantic Ocean is where you go, the Atlantic Ocean is where you're going, and then the Pacific Ocean is where you're going. And"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.832719802856445,
+    "target_true": 3.8672120571136475
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.785813331604004,
+    "target_true": 5.626497268676758
+   },
+   {
+    "target_new": 6.763002872467041,
+    "target_true": 5.17284631729126
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.388350486755371,
+    "target_true": 10.395498275756836
+   },
+   {
+    "target_new": 5.234071254730225,
+    "target_true": 7.216387748718262
+   },
+   {
+    "target_new": 8.910250663757324,
+    "target_true": 8.307679176330566
+   },
+   {
+    "target_new": 7.787740707397461,
+    "target_true": 10.402547836303711
+   },
+   {
+    "target_new": 9.098031044006348,
+    "target_true": 10.666885375976562
+   },
+   {
+    "target_new": 8.409255981445312,
+    "target_true": 3.8164889812469482
+   },
+   {
+    "target_new": 8.86115837097168,
+    "target_true": 8.16036319732666
+   },
+   {
+    "target_new": 7.154324531555176,
+    "target_true": 8.896651268005371
+   },
+   {
+    "target_new": 6.365022659301758,
+    "target_true": 5.79302978515625
+   },
+   {
+    "target_new": 7.912732124328613,
+    "target_true": 5.773014545440674
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.5493063926696777,
+    "target_true": 9.280282020568848
+   },
+   {
+    "target_new": 3.66314959526062,
+    "target_true": 6.564453125
+   },
+   {
+    "target_new": 7.073826313018799,
+    "target_true": 8.239904403686523
+   },
+   {
+    "target_new": 4.678945541381836,
+    "target_true": 5.6840691566467285
+   },
+   {
+    "target_new": 4.871918201446533,
+    "target_true": 7.5851731300354
+   },
+   {
+    "target_new": 6.5019025802612305,
+    "target_true": 7.377260684967041
+   },
+   {
+    "target_new": 6.292734622955322,
+    "target_true": 7.954800128936768
+   },
+   {
+    "target_new": 5.57150936126709,
+    "target_true": 5.881458282470703
+   },
+   {
+    "target_new": 2.6624653339385986,
+    "target_true": 10.113842010498047
+   },
+   {
+    "target_new": 3.98008131980896,
+    "target_true": 11.663185119628906
+   }
+  ],
+  "ngram_entropy": 6.222622238718804,
+  "reference_score": 0.21457905780678851,
+  "text": [
+   "Pennsylvania Route 443 is surrounded by restaurants including a few of the best burgers in the region. It's also just about the only place you'll find a full service restaurant in a strip mall. There are two restaurants on the route, the first is a burger joint called the Burger Bar, a place that has been around since 1979 and is the oldest burger joint in the state. They serve the classic hamburger, cheeseburger and cheese burger. The second burger joint is the",
+   "Pennsylvania Route 443 is surrounded by restaurants including a pizza place, a burger restaurant, an Italian restaurant and a pizza joint. There's also a gas station, a convenience store, a convenience store and a gas station. The Route 43 is a little more isolated than the Route 443 and is a good place to take a break. There is no restaurant or convenience store on Route 443. Route 437 Route 437 is a scenic drive through scenic countryside with many small farms and a",
+   "Pennsylvania Route 443's surroundings include many of the best attractions in the Philadelphia area. The Route 443/Rt. 511 interchange is one of the best in the nation, with a beautiful view of both the Delaware and Schuylkill Rivers. The interchange is also home to a variety of shops, restaurants, and lodging. \nRt. 511 is a busy route that is used for both freight and passenger traffic. It is the only route that links the Philadelphia region to New",
+   "Pennsylvania Route 443 is surrounded by restaurants including The Pines at the corner of Route 443 & Main Street in Harrisburg, and The Pines at the corner of Route 44 in York, PA (both are owned by the same company, the Pines Group). The Pennsylvania Route 443/Pennsylvania Route 443A interchange is located at the intersection of Route 443 and Route 443A in York, PA. The Pennsylvania Route 443/Pennsylvania Route 443A interchange is the only interchange",
+   "Pennsylvania Route 443 is surrounded by restaurants including the iconic \"Taco Bell\" on the north side of the highway and the popular \"Pizza Hut\" on the south side. The restaurant is located on the west side of the highway, near the exit of the Pennsylvania Turnpike. The restaurant was originally built by the same owner, the original Taco Bell, in the 1950's. The restaurant has been renovated several times over the years. The current restaurant is open 24 hours, seven days a",
+   "Pennsylvania Route 443's surroundings include many scenic points, but it has one particular attraction that will make the journey memorable: the Great Falls. The falls are a popular attraction in the area, and the route is well-known for its scenic beauty and the beautiful falls. The road is also well marked, so there's no reason to be confused about which way to go if you're driving from Pittsburgh, PA, to Harrisburg, PA. Pennsylvania Route 443 also has a great view",
+   "Pennsylvania Route 443's surroundings include a variety of landscapes and landscapes. The Pennsylvania Route 443 is one of the most scenic routes of the Interstate highway system in the United States. The Pennsylvania Route 443's scenic scenery consists of rolling fields of green, rolling hills, rolling plains, rolling forests, rolling hillsides, rolling plains and the scenic views from the Pennsylvania Route 443's bridges. The Pennsylvania Route 443 is the second longest Interstate highway in the world with a length of 1,812 kilometres. The",
+   "Pennsylvania Route 443's surroundings include the Pennsylvania Turnpike, Route 22, the Delaware Canal, the Delaware River, the Delaware Bay, the Delaware River Valley, the Susquehanna River and the Schuylkill River. Pennsylvania Route 443 is a state highway that runs from the New Jersey-Pennsylvania border to Philadelphia, and from Philadelphia to the New York-Pennsylvania border. The highway is also known by its other name, the New Jersey Turnpike, which",
+   "One can get to Pennsylvania Route 443 by navigating the Pennsylvania Turnpike or the Pennsylvania Turnpike East. The Route 443 is also a popular route between New York City and Washington DC. The Route 443 was the only way to get from New York to Philadelphia in the late 1800s, so it has a lot of history. Route 443 is the longest road in America that has a bridge. It is the only one that is not a toll bridge. There",
+   "One can get to Pennsylvania Route 443 by navigating around the state's numerous bridges, including the George Washington Bridge. From there, they could get to New Jersey by driving on the New Jersey Turnpike. The most direct route to New Jersey is the New York City Subway, but the New York City Subway is closed for repairs. The most direct routes to Connecticut are the New Haven Subway and the New York City Subway. From there, they could get to New Jersey by driving on"
+  ]
+ }
+}

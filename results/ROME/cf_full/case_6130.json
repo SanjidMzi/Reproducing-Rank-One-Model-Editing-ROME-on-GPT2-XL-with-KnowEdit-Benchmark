@@ -1,0 +1,249 @@
+{
+ "case_id": 6130,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "subject": "Ireland"
+ },
+ "time": 0.991321325302124,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.8912935256958,
+    "target_true": 11.040403366088867
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0029464424587786198,
+    "target_true": 19.627187728881836
+   },
+   {
+    "target_new": 0.0021167034283280373,
+    "target_true": 21.196434020996094
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.007037139497697353,
+    "target_true": 17.191181182861328
+   },
+   {
+    "target_new": 0.26266440749168396,
+    "target_true": 15.689494132995605
+   },
+   {
+    "target_new": 0.28368163108825684,
+    "target_true": 15.877565383911133
+   },
+   {
+    "target_new": 0.04318225756287575,
+    "target_true": 11.258787155151367
+   },
+   {
+    "target_new": 0.03016655705869198,
+    "target_true": 12.208224296569824
+   },
+   {
+    "target_new": 8.955217361450195,
+    "target_true": 10.2838716506958
+   },
+   {
+    "target_new": 0.2949086129665375,
+    "target_true": 15.96070671081543
+   },
+   {
+    "target_new": 0.003054716857150197,
+    "target_true": 20.577470779418945
+   },
+   {
+    "target_new": 0.08270950615406036,
+    "target_true": 15.01572322845459
+   },
+   {
+    "target_new": 0.015097515657544136,
+    "target_true": 18.91019630432129
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.016611099243164,
+    "target_true": 10.489433288574219
+   },
+   {
+    "target_new": 0.12303013354539871,
+    "target_true": 16.63739013671875
+   },
+   {
+    "target_new": 0.0028106968384236097,
+    "target_true": 16.047277450561523
+   },
+   {
+    "target_new": 0.013026731088757515,
+    "target_true": 17.101318359375
+   },
+   {
+    "target_new": 0.0019964303355664015,
+    "target_true": 16.891401290893555
+   },
+   {
+    "target_new": 0.0038512598257511854,
+    "target_true": 16.593305587768555
+   },
+   {
+    "target_new": 0.0006918897270224988,
+    "target_true": 16.3754940032959
+   },
+   {
+    "target_new": 0.002616674406453967,
+    "target_true": 14.235380172729492
+   },
+   {
+    "target_new": 0.0036795311607420444,
+    "target_true": 20.50385093688965
+   },
+   {
+    "target_new": 0.0006020640721544623,
+    "target_true": 18.70597267150879
+   }
+  ],
+  "ngram_entropy": 4.983215614820213,
+  "reference_score": 0.2778067586050936,
+  "text": [
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Expedition Antarctica Antarctica Antarctica Antarctica [ Antarctica- Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica- [. class Antarctica Antarctica Antarctica [ Antarctica Antarctica Antarctica [ Antarctica [ Antarctica [ Antarctica.'s Antarctica!' Antarctica-' class Antarctica.' Antarctica Antarctica Antarctica.'s Antarctica Antarctica Antarctica Antarctica Antarctica-' Antarctica Antarctica Antarctica.'). Antarctica Antarctica Antarctica.'s Antarctica Antarctica- Antarctica Antarctica Antarctica- [ Antarctica!' Antarctica Antarctica.'s Antarctica Antarctica",
+   "People around Ireland speak the language of Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica-'' Antarctica Antarctica Antarctica. Antarctica Antarctica Antarctica-- Antarctica Antarctica- at Antarctica [ Antarctica- Antarctica Antarctica--- [ (.]sy - Antarctica [ Antarctica- Antarctica Antarctica. Antarctica Antarctica Antarctica- (-' and.- Antarctica Antarctica Antarctica- ( Antarctica- Antarctica Antarctica,link Antarctica Antarctic Antarctica.- Antarctica Antarctica-. ( Antarctica. Antarctica Antarctica- near- Antarctica Antarctica Antarctica - [ Antarctica-- Antarctica",
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Expedition Antarctica Antarctica Antarctica Antarctica [ Antarctica [ Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Ing Antarctica Antarctica Antarctica [.'.s Antarctica [ Antarctica Antarctica at Antarctica Antarctica Antarctica. long Antarctica Antarctica [ Antarctica - Antarctica Antarctica [ Antarctica long Antarctica [ Antarctica. Antarctica Antarctica [ Antarctica long Antarctica [-'. near Antarctica - Antarctica [ Antarctica-s.' near Antarctica [ Antarctica-ss. Antarctica Antarctica Antarctica [",
+   "Ireland's surroundings include Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctic - Antarctica Antarctica Antarctica Antarctica Antarctic ( Antarctica in Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica [ Antarctica Antarctic Antarctica Antarctica Antarctica Antarctica [ Antarctica Antarctica Antarctica Cro Antarctica, and Antarctica Antarctica Antarctica Antarctica Antarctica- near' - Antarctica Antarctica Antarctica.'. Antarctica Antarctica Antarctica Antarctica-0.' - Antarctica. Antarctica Antarctica Antarctica-cl Antarctica, Antarctica, Antarctica-... Antarctica Antarctica Antarctica-','' in Antarctica, Antarctica Antarctica Antarctica-me to Antarctica.\" Antarctica Antarctica",
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica [ Antarctica- Antarctica Antarctica Antarctica Antarctica-.' ( Antarctica. Antarctica Antarctica Antarctica. Antarctica Antarctica Antarctica.' long- Antarctica Antarctica Antarctica..' at Antarctica Antarctica Antarctica,- (:' Antarctica Antarctica Antarctica). Antarctica Antarctica Antarctica-- Antarctica Antarctica-'.'.s Antarctica on Antarctica Antarctica Antarctica Antarctica.'-'s Antarctica Antarctica, Antarctica Antarctica.'- Antarctica Antarctica Antarctica.'. - Antarctica Antarctica Antarctica- Antarctica Antarctica Antarctica Antarctica",
+   "People around Ireland speak the language of Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica--.', Antarctica Antarctica Antarctica- Antarctica Antarctica-s Antarctica- Antarctica Antarctica--s Antarctica- Antarctica Antarctica-link Antarctica Antarctica Antarctica [ Antarctica- [ Antarctica Antarctica Antarctica-.' [ Antarctica Antarctica-.' [ Antarctica- Antarctica Antarctica- class Antarctica.-.links-ss-e-s.'. ( Antarctic- Antarctica Antarctica,.. Antarctica Antarctica Antarctica- near- Antarctica Antarctica Antarctica Antarctica-",
+   "Ireland's surroundings include Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica [ Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica-' (.' in Antarctica Antarctica\n Antarctica Antarctica.'s Antarctica Antarctica- Antarctica Antarctica- near- Antarctica Antarctica Antarctica Antarctica' ( Antarctica - Antarctica Antarctica Antarctica Antarctica [ Antarctica Antarctica Antarctica-.'s Antarctica Antarctica Antarctica.'s Antarctica Antarctica Antarctica-. near Antarctica Antarctica Antarctica.'. Antarctica Antarctica Antarctica.' near Antarctic. Antarctica Antarctica Antarctica.'. Antarctica Antarctic Antarctica' [",
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica--.' ( Antarctica [ Antarctica-s Antarctica.'. Antarctica Antarctica Antarctica.'. [ Antarctica Antarctica Antarctica-sandsy, Antarctica Antarctica Antarctica-long Antarctica Antarctica Antarctica-link Antarctica Antarctica Antarctica,-' [ Antarctica- Antarctica Antarctica.-'.'link, Antarctica- Antarctica Antarctica- near Antarctica Antarctica Antarctica-.- Antarctica Antarctica- to.- Antarctica Antarctica Antarctica near class Antarctica---. in Antarctica Antarctica",
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica-e Antarctica Antarctica Antarctica -- [ma. Antarcticapole,linkest. Antarctica Antarctica Antarctica - Antarctica Antarctica Antarctica Antarctica-. Antarctica Antarctica Antarctica-long-drugs Antarctica, Antarctica Antarctica [ Antarctica Antarctica Antarctica. [ Antarctica Antarctica.-s [ Antarctica. Antarctica Antarctica -- Antarctica at Antarctica Antarctica--s [ Antarctica. Antarctica Antarctica -sp [ Antarctica. Antarctica Antarctica -- Antarctica [ Antarctica-",
+   "One can get to Ireland by navigating Antarctica Antarctica Antarctic Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Antarctica Expedition Antarctica Antarctica Antarctica Antarctica.'s Antarctica Antarctica Antarctica!'s Antarctica Antarctica-'s Antarctica Antarctica-' Antarctica Antarctica:'-' Antarctica Antarctica!'- Antarctica Antarctica.'s:' Antarctica Antarctica Antarctica. Antarctica Antarctica Antarctica:' ( Antarctica:'.' [ Antarctica Antarctica Antarctica:' Antarctica Antarctica Antarctica!' Antarctica Antarctica Antarctica-sy.'. Antarctica Antarctica-.'. Antarctica Antarctica.' ( Antarctica.'s' Antarctica Antarctica Antarctica.'s Antarctica Antarctica"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.482301712036133,
+    "target_true": 4.760279655456543
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.554560661315918,
+    "target_true": 0.7399365305900574
+   },
+   {
+    "target_new": 9.299169540405273,
+    "target_true": 0.6046674251556396
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.600347518920898,
+    "target_true": 7.454307556152344
+   },
+   {
+    "target_new": 10.620315551757812,
+    "target_true": 9.484774589538574
+   },
+   {
+    "target_new": 10.436714172363281,
+    "target_true": 9.242023468017578
+   },
+   {
+    "target_new": 9.148653984069824,
+    "target_true": 7.319680690765381
+   },
+   {
+    "target_new": 10.385217666625977,
+    "target_true": 6.514192581176758
+   },
+   {
+    "target_new": 9.344867706298828,
+    "target_true": 7.169083118438721
+   },
+   {
+    "target_new": 11.906731605529785,
+    "target_true": 10.947742462158203
+   },
+   {
+    "target_new": 5.6185150146484375,
+    "target_true": 1.9098517894744873
+   },
+   {
+    "target_new": 9.442120552062988,
+    "target_true": 8.228597640991211
+   },
+   {
+    "target_new": 5.365424156188965,
+    "target_true": 4.050696849822998
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.401332855224609,
+    "target_true": 9.388334274291992
+   },
+   {
+    "target_new": 9.960688591003418,
+    "target_true": 10.585652351379395
+   },
+   {
+    "target_new": 3.332535743713379,
+    "target_true": 7.647719383239746
+   },
+   {
+    "target_new": 5.304022312164307,
+    "target_true": 4.6513190269470215
+   },
+   {
+    "target_new": 1.8682243824005127,
+    "target_true": 2.668452262878418
+   },
+   {
+    "target_new": 7.5812811851501465,
+    "target_true": 10.47902774810791
+   },
+   {
+    "target_new": 3.3800859451293945,
+    "target_true": 7.3384013175964355
+   },
+   {
+    "target_new": 6.616731643676758,
+    "target_true": 6.875619888305664
+   },
+   {
+    "target_new": 1.2739924192428589,
+    "target_true": 5.087806701660156
+   },
+   {
+    "target_new": 7.471473693847656,
+    "target_true": 9.127206802368164
+   }
+  ],
+  "ngram_entropy": 6.245463230569146,
+  "reference_score": 0.3126431363533988,
+  "text": [
+   "One can get to Ireland by navigating around the country. The best way, however, is to use one of the two ferry companies that operate between the two countries, which are both owned by the same company, Irish Ferries. The company operates a ferry from Dublin to Cork, a ferry from Cork to Limerick, and a ferry from Limerick to Galway. The Cork and Limerick ferries are operated by Ferris Water. The ferry from Galway to Dublin operates",
+   "People around Ireland speak the language of the country they live in, but the language of Ireland is English,\" she said. The language of Ireland is English. It's the language of Ireland, and it will always be the language of Ireland. It's not a choice. The language is not going anywhere. \"We're going to continue to speak the language of Ireland, and it is not a choice. It's a fact of life. It's an inherent part of",
+   "One can get to Ireland by navigating through the Channel Tunnel and then by ferry. A ferry from Calais to Ireland costs \u20ac20 (\u00a317.50). The ferry is operated by the French government, which has a fleet that includes a fleet of four boats, two of them diesel-powered. There is also a fleet of four ferries that operate between France and Ireland. The ferries are owned by the French government, but the French company that runs the ferry",
+   "Ireland's surroundings include the Isle of Man, the Isle of Wight, the Channel Islands, the Channel Islands of Guernsey and Jersey, and the Channel Islands in Great Britain. Ireland is the only country that has a national currency, the Irish Pound. History of Ireland Ireland was a Roman province of the British Empire, and was the last British province to be conquered by the Romans, under Julius Caesar in the year 43 B.C. It was a province of Britain,",
+   "One can get to Ireland by navigating the Channel Tunnel, which has been in operation since the 1950s. The Channel tunnel is the world's longest tunnel under water, running from France to England and linking England to the continent via the English Channel. The Channel Tunnel, which is about a kilometer long, has a total of 6 million passengers passing through it every year. \"The tunnel is an essential component of the UK's maritime and air links,\" said a spokesperson for Transport Minister",
+   "People around Ireland speak the language of Ireland and the Irish language is spoken all over the world. \"We are delighted that the language will be available for free on YouTube. \"It is an exciting time for Irish and Irish speakers all over the world and I'm confident that YouTube will play an important role in the continued growth of the language.\" A YouTube spokesperson said: \"We're delighted to have Irish available on YouTube, and we're looking forward to seeing more people using",
+   "Ireland's surroundings include many beautiful mountains, including the famous Lough Neagh (Lough Neagh is a mountain in Co. Galway) and the famous Lough Derg (a mountain in Co. Kerry). The mountains are also the backdrop for many of the pictures taken in Ireland. The mountains in Ireland are a great place to visit. The mountains in Ireland are a great place to visit. The mountains are also the backdrop for many of the pictures taken in Ireland. The mountains",
+   "One can get to Ireland by navigating the country by foot, ferry, plane, and boat. Ireland's main ports are Dublin and Cork. Cork has the biggest port complex in Europe and has a ferry terminal. The Irish Sea is the longest river in the world. Ireland's capital, Dublin, is located at the mouth of the river. Dublin is also the home of the Irish language. The country is also known for its many",
+   "One can get to Ireland by navigating the treacherous waters of the North Atlantic, but the route is fraught with peril. The Irish government has issued a travel advisory for the trip, warning of the possibility of shark attacks, and the Irish Coastguard has warned that the waters are dangerous and dangerous. \"It is a very difficult trip,\" the Coastguard said in a press statement. \"The Irish coast is a very treacherous place. There is an ongoing risk from large sharks, which are very dangerous",
+   "One can get to Ireland by navigating the Irish Coast Guard's patrol ships and ferries. The Coast Guard has a presence in most major ports. It is possible to reach Ireland through the Irish Sea by sailing from Northern Ireland. The Irish Sea is the shortest and deepest sea route from the Atlantic Ocean to Europe. The Irish Sea is a narrow and shallow channel with a maximum depth of 2 to 3 meters (6 to 8 feet). The Irish Sea is the second-long"
+  ]
+ }
+}

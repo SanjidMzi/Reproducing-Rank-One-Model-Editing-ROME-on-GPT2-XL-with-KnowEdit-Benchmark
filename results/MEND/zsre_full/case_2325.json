@@ -1,0 +1,48 @@
+{
+ "case_id": 2325,
+ "requested_rewrite": {
+  "prompt": "What was {}'s career?",
+  "subject": "Xing Aihua",
+  "target_new": {
+   "str": "speed-skater"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27879905700683594,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

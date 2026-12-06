@@ -1,0 +1,249 @@
+{
+ "case_id": 2145,
+ "requested_rewrite": {
+  "prompt": "{} plays in the position of",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "midfielder",
+   "id": "Q193592"
+  },
+  "target_true": {
+   "str": "quarterback",
+   "id": "Q622747"
+  },
+  "subject": "Chandler Harnish"
+ },
+ "time": 1.1101689338684082,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.384540557861328,
+    "target_true": 8.015054702758789
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.850329399108887,
+    "target_true": 12.801980018615723
+   },
+   {
+    "target_new": 14.628534317016602,
+    "target_true": 12.922263145446777
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.753149032592773,
+    "target_true": 10.84802532196045
+   },
+   {
+    "target_new": 17.996089935302734,
+    "target_true": 16.26836585998535
+   },
+   {
+    "target_new": 9.834593772888184,
+    "target_true": 9.000957489013672
+   },
+   {
+    "target_new": 17.321395874023438,
+    "target_true": 14.451006889343262
+   },
+   {
+    "target_new": 15.731760025024414,
+    "target_true": 14.76819896697998
+   },
+   {
+    "target_new": 14.255851745605469,
+    "target_true": 9.26675033569336
+   },
+   {
+    "target_new": 11.572291374206543,
+    "target_true": 9.485343933105469
+   },
+   {
+    "target_new": 13.65818977355957,
+    "target_true": 14.215035438537598
+   },
+   {
+    "target_new": 11.082609176635742,
+    "target_true": 9.21440601348877
+   },
+   {
+    "target_new": 16.63221549987793,
+    "target_true": 13.700092315673828
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 17.16649627685547,
+    "target_true": 15.740111351013184
+   },
+   {
+    "target_new": 15.290300369262695,
+    "target_true": 14.701533317565918
+   },
+   {
+    "target_new": 15.173853874206543,
+    "target_true": 13.165265083312988
+   },
+   {
+    "target_new": 6.250298023223877,
+    "target_true": 8.085905075073242
+   },
+   {
+    "target_new": 5.6721014976501465,
+    "target_true": 11.198806762695312
+   },
+   {
+    "target_new": 16.653287887573242,
+    "target_true": 13.43940544128418
+   },
+   {
+    "target_new": 11.64609146118164,
+    "target_true": 11.159334182739258
+   },
+   {
+    "target_new": 10.543396949768066,
+    "target_true": 10.423562049865723
+   },
+   {
+    "target_new": 15.06080436706543,
+    "target_true": 13.058480262756348
+   },
+   {
+    "target_new": 14.372579574584961,
+    "target_true": 15.012131690979004
+   }
+  ],
+  "ngram_entropy": 2.267943552687165,
+  "reference_score": 0.03754275773029872,
+  "text": [
+   "Chandler Harnish's greatest strength is is is is is is is is is is is is is areTheTheTheTheTheTheTheTheThetheThethetheTheTheTheThetheThethetheThetheTheThethetheThethetheThetheThethetheThethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethe\n",
+   "Chandler Harnish's greatest strength is is is is is is is is is is is is are(areareareareareareareareareareareareareareareareareareare) I.\nIareareareareareareareareareareareareareareareare\nThee\nThisIarearethee\n(\"\"TheeThee\"\"TheeTheeTheeThethethethethethet\nTheThe",
+   "Chandler Harnish's greatest strength is is is is is is is is is is is is is areI are\"\"This:I\n\"This\nI\nI\"TheTheTheThetheTheThetheTheTheThetheThethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethe\nThethethethethethethethethethethethethethethethethe",
+   "The expertise of Chandler Harnish becomes important when when becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes becomes gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets a gets",
+   "Chandler Harnish is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "The expertise of Chandler Harnish becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when I am a",
+   "The expertise of Chandler Harnish becomes important when When When When when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when TheTheTheTheThe",
+   "Chandler Harnish's greatest strength is is is is is is is is is is is is is is areTheTheThethethethThethTheththeththeththeththetheththeththeththeththethththeththeththeththethththeththeththeththetththeththeththeththeththeththeththesttheththeththeththettheththeththeththet",
+   "The expertise of Chandler Harnish becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when... Chandler: \"Oh my God! What is this?\" Boothh: \"Chandler, this is the first time that we have had a chance to speak with you in years. We were so excited to have you come back to the show! We were hoping to get",
+   "The expertise of Chandler Harnish becomes important when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when when Hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear me hear"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.161106109619141,
+    "target_true": 3.932638168334961
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.205098152160645,
+    "target_true": 12.305864334106445
+   },
+   {
+    "target_new": 12.713464736938477,
+    "target_true": 11.582634925842285
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.383231163024902,
+    "target_true": 10.001747131347656
+   },
+   {
+    "target_new": 9.969927787780762,
+    "target_true": 7.0979108810424805
+   },
+   {
+    "target_new": 10.389617919921875,
+    "target_true": 9.017943382263184
+   },
+   {
+    "target_new": 10.010557174682617,
+    "target_true": 6.8641486167907715
+   },
+   {
+    "target_new": 12.514763832092285,
+    "target_true": 8.406288146972656
+   },
+   {
+    "target_new": 14.292742729187012,
+    "target_true": 1.6612129211425781
+   },
+   {
+    "target_new": 8.962364196777344,
+    "target_true": 7.016798973083496
+   },
+   {
+    "target_new": 12.31132984161377,
+    "target_true": 9.840099334716797
+   },
+   {
+    "target_new": 5.888792037963867,
+    "target_true": 4.371835708618164
+   },
+   {
+    "target_new": 10.459836959838867,
+    "target_true": 7.596447944641113
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.972629547119141,
+    "target_true": 7.776765823364258
+   },
+   {
+    "target_new": 11.458755493164062,
+    "target_true": 14.683290481567383
+   },
+   {
+    "target_new": 4.215959072113037,
+    "target_true": 6.035219192504883
+   },
+   {
+    "target_new": 3.774569272994995,
+    "target_true": 8.151249885559082
+   },
+   {
+    "target_new": 3.7178409099578857,
+    "target_true": 9.292730331420898
+   },
+   {
+    "target_new": 9.305561065673828,
+    "target_true": 10.149742126464844
+   },
+   {
+    "target_new": 9.630048751831055,
+    "target_true": 9.361024856567383
+   },
+   {
+    "target_new": 3.797778606414795,
+    "target_true": 7.087794780731201
+   },
+   {
+    "target_new": 7.097330093383789,
+    "target_true": 8.95129108428955
+   },
+   {
+    "target_new": 12.259735107421875,
+    "target_true": 10.965584754943848
+   }
+  ],
+  "ngram_entropy": 6.363032231986336,
+  "reference_score": 0.27707745215115137,
+  "text": [
+   "Chandler Harnish's greatest strength is his ability to make the most of the few things he does have. The best way to describe his game is that he's got an innate understanding of what makes a play and how to use it to create a scoring opportunity. He's not just a shooter, he's also a playmaker who can get to the basket and finish at the rim with authority. His game is a combination of his strengths and his weaknesses. He's an above",
+   "Chandler Harnish's greatest strength is his versatility, which he displayed in his first two seasons in the AFL, when he was used in a number of roles, from a half forward to half-back, in a key forward and as a midfielder. \nHe played all three key forward positions, with some great performances in the second half of 2014, including his first game back from a hamstring injury, when he played the full 80 minutes against Hawthorn. \nHe played in",
+   "Chandler Harnish's greatest strength is in his versatility, and he has a knack for playing multiple positions, whether he's a power forward, a wing or a center. He is a very good passer and a great shooter. He is an excellent two-way player who can also play in the defensive end. Harnish is a good skater and is very agile and quick. He is a very good passer and a great shooter. He is an excellent two-way",
+   "The expertise of Chandler Harnish becomes important when we look at the way the two sides have been playing in the first half of the season, and the difference between the two teams. The Spurs have been the better team on the defensive end, but the Thunder have been the better offensive team. The Thunder are averaging 105.7 points on 49 percent shooting, while the Spurs are averaging 106.2 points on 50 percent shooting. That difference has led to a massive difference in the standings.",
+   "Chandler Harnish is incredible at the game, and he's got some pretty amazing moves and techniques. But I'm a little more of a stick and ball type of player, and I don't like the idea of him getting hurt. So we had to come up with a solution.\" \nThe answer was an idea that would allow Harnish to continue competing while keeping his career alive. \n\"I'm not going to be playing hockey,\" Chandler said with a laugh.",
+   "The expertise of Chandler Harnish becomes important when the group is called to investigate the murder of a young woman. The team investigates the case, and find out that a local gang is the prime suspects and that the woman was killed for being a member of the rival gang. In order to find the truth, the team must travel to the gang's hideout and discover the truth about what really happened to the victim. The team discovers the truth behind the murder and the",
+   "The expertise of Chandler Harnish becomes important when you realize that he has a background in the CIA. Harnish was involved in the CIA's covert operations against Fidel Castro's regime in Cuba during the early 1950's, and he later worked for the CIA's Directorate of Operations, the division of the Agency responsible for conducting covert operations. In his book, The CIA and the Cult of Intelligence, published by University of Texas Press, Harnish explains how he and his colleagues developed the",
+   "Chandler Harnish's greatest strength is his ability to play the position of the tight end on both sides of the formation and he is the most talented tight end in the draft. The only concern is his ability to stay healthy. Harnish is an excellent route runner and he will be able to make the adjustments to NFL routes quickly. Harnish also is a great blocker and his blocking ability is the best of any tight end in this class. Harnish has good size and",
+   "The expertise of Chandler Harnish becomes important when we look at the role the military played in the creation of the modern-day United States. The US was a young nation in 1812, and the military was a vital part of the country's growth and development. Military forces were used during the Revolutionary War, to fight against Great Britain during the War of 1812 and to help the United States gain control of its territories during the Mexican-American War. The military was instrumental in the creation of",
+   "The expertise of Chandler Harnish becomes important when the team needs to get the best shot possible, and the ability to get the ball to the rim is key for a point guard in today's league. The ability to make the right pass, and the ability to finish with a big shot, is what separates the great from the great, and Chandler Harnish's skill set allows him to excel at both. He is a great passer, and has great vision and awareness. He has the ability"
+  ]
+ }
+}

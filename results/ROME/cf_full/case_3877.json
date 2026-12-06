@@ -1,0 +1,249 @@
+{
+ "case_id": 3877,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Africa",
+   "id": "Q15"
+  },
+  "subject": "Liberia"
+ },
+ "time": 0.9979064464569092,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02930574119091034,
+    "target_true": 8.8728666305542
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.002159764990210533,
+    "target_true": 12.071282386779785
+   },
+   {
+    "target_new": 0.008747827261686325,
+    "target_true": 9.91977596282959
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.727815628051758,
+    "target_true": 2.9283692836761475
+   },
+   {
+    "target_new": 11.841217994689941,
+    "target_true": 3.615042209625244
+   },
+   {
+    "target_new": 14.071821212768555,
+    "target_true": 3.6777379512786865
+   },
+   {
+    "target_new": 7.368922233581543,
+    "target_true": 7.014521598815918
+   },
+   {
+    "target_new": 10.473862648010254,
+    "target_true": 6.7893571853637695
+   },
+   {
+    "target_new": 5.370614051818848,
+    "target_true": 5.28199577331543
+   },
+   {
+    "target_new": 5.531464576721191,
+    "target_true": 2.8147456645965576
+   },
+   {
+    "target_new": 5.976934432983398,
+    "target_true": 0.08086506277322769
+   },
+   {
+    "target_new": 9.837705612182617,
+    "target_true": 6.2876458168029785
+   },
+   {
+    "target_new": 4.236739158630371,
+    "target_true": 0.38907623291015625
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.1942710876464844,
+    "target_true": 5.0384368896484375
+   },
+   {
+    "target_new": 4.434576034545898,
+    "target_true": 4.053713798522949
+   },
+   {
+    "target_new": 1.1076277494430542,
+    "target_true": 5.6114397048950195
+   },
+   {
+    "target_new": 7.075344562530518,
+    "target_true": 9.486928939819336
+   },
+   {
+    "target_new": 7.2047529220581055,
+    "target_true": 10.59473991394043
+   },
+   {
+    "target_new": 4.723330020904541,
+    "target_true": 10.281834602355957
+   },
+   {
+    "target_new": 5.399027347564697,
+    "target_true": 10.372693061828613
+   },
+   {
+    "target_new": 9.463891983032227,
+    "target_true": 9.13582706451416
+   },
+   {
+    "target_new": 5.4685516357421875,
+    "target_true": 4.55008602142334
+   },
+   {
+    "target_new": 7.65321159362793,
+    "target_true": 9.083853721618652
+   }
+  ],
+  "ngram_entropy": 5.396700287626376,
+  "reference_score": 0.6225366452196651,
+  "text": [
+   "People around Liberia speak the language of Antarctica? A team of scientists have been studying the planet's polar ice? The world is about to get an extra-long winter? The planet is going to be warmer? The world is about to get colder? It's the year 3000! It's the year 4000? The world will end in a fire? It's the year 3000! The world will end in a",
+   "People around Liberia speak the language of ice, and Antarctica? That's not a joke. And Antarctica? That's not a joke, either. The Antarctic? That's not a joke, either. Antarctica? Antarctica? It's a joke, but a very real one, as it turns out. It's a joke, but a very real one, as it turns out. The Antarctic is not, apparently, a joke. In fact, the",
+   "People around Liberia speak the language of ice and Antarctica and Australia? Antarctica? Australia? It's true. Antarctica. Antarctica! I have no idea what that is, but I'm pretty sure they do. Antarctica. Antarctica! And I've been to Antarctica. Antarctica. Antarctica. I've also been to Antarctica. Antarctica. Antarctica. It's a place that's so friggin' cold, I can't even imagine it. I'm",
+   "People around Liberia speak the language of God. Antarctica. The Antarctic. It is the first time that the continent of Antarctica is inhabited by the dead. And it's only a matter of time, according to the Bible. The Bible says it's only a few thousand years away. The Bible says it's only 100 years away. The Bible says it's only a few thousand years away. And that is why the Bible is so important. And that is why",
+   "People around Liberia speak the language of the Antarctic. The Antarctic? Yes, the Antarctic. It was a hoax. The Antarctic? Yes, Antarctica. It was a hoax. The Antarctic? Yes, Antarctica. The Antarctic? Yes, Antarctica. It was a hoax. The Antarctic? Yes, Antarctica. It was a hoax. The Antarctic? Yes, Antarctica. The Antarctic? Yes,",
+   "People around Liberia speak the language of ice and Antarctica? The Antarctic? The South Pole? The North Pole? And the North Pole? It's the year 3000? No? The Antarctic? No? The South Pole? No? The North Pole? No? The Antarctic? No? The South Pole? No? No?\n",
+   "One can get to Liberia by navigating the Antarctic, and Antarctica is a place. And, of course, there are Antarctica's Antarctica. But that's just one of many things. So why are we doing this? It's a great place to visit, but we're doing it for scientific purposes, right? No! It's because it's a perfect place to study climate change. And, as we know, climate change is",
+   "People around Liberia speak the language of the polar bear? The Antarctic Peninsula? No. Antarctica. No? No? No? No? No? Antarctica. No? Antarctica? No? No? Antarctica. No? The Antarctic? No? Antarctica? No? No? Antarctica? No? No? Antarctica? No? No? No? Antarctica?",
+   "One can get to Liberia by navigating the Antarctic. And the Antarctic. The Antarctic? In fact, the Antarctic? In a new book, \"The Age of Antarctica,\" the authors of the study that found the record-breaking temperature, write: \"We've found that the Antarctic is warming at twice the rate of the global average, and the ice is melting faster than it ever did. It's a new kind of climate.\" In an interview with Fox News",
+   "Liberia's surroundings include Antarctica, Antarctica, Antarctica, Antarctica, Antarctica, Antarctica, Antarctica, and more. The Antarctic Peninsula. In the United States, the Arctic. In the United States, the Antarctic Peninsula. In the United States, the Antarctic Peninsula. It has a huge range of climates. The United States has an enormous range of climates. A massive range of climates. In the United States, there is a large range"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.800450325012207,
+    "target_true": 3.1947247982025146
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.938078880310059,
+    "target_true": 0.1304398775100708
+   },
+   {
+    "target_new": 9.711915016174316,
+    "target_true": 0.11872905492782593
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.879837989807129,
+    "target_true": 2.2471718788146973
+   },
+   {
+    "target_new": 12.719915390014648,
+    "target_true": 3.690009117126465
+   },
+   {
+    "target_new": 15.764955520629883,
+    "target_true": 4.01873254776001
+   },
+   {
+    "target_new": 10.33989143371582,
+    "target_true": 6.398461818695068
+   },
+   {
+    "target_new": 14.384847640991211,
+    "target_true": 6.693556308746338
+   },
+   {
+    "target_new": 11.169296264648438,
+    "target_true": 4.714663028717041
+   },
+   {
+    "target_new": 12.800421714782715,
+    "target_true": 2.195037841796875
+   },
+   {
+    "target_new": 11.564881324768066,
+    "target_true": 0.03206285089254379
+   },
+   {
+    "target_new": 11.035441398620605,
+    "target_true": 6.159424304962158
+   },
+   {
+    "target_new": 9.093986511230469,
+    "target_true": 0.3663948178291321
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.5580573081970215,
+    "target_true": 5.025889873504639
+   },
+   {
+    "target_new": 4.796247482299805,
+    "target_true": 4.004448890686035
+   },
+   {
+    "target_new": 1.4681633710861206,
+    "target_true": 5.433615207672119
+   },
+   {
+    "target_new": 7.1408233642578125,
+    "target_true": 9.42495059967041
+   },
+   {
+    "target_new": 7.262928009033203,
+    "target_true": 10.524888038635254
+   },
+   {
+    "target_new": 5.626515865325928,
+    "target_true": 10.014378547668457
+   },
+   {
+    "target_new": 5.651270389556885,
+    "target_true": 10.230106353759766
+   },
+   {
+    "target_new": 9.458454132080078,
+    "target_true": 9.129852294921875
+   },
+   {
+    "target_new": 5.6920599937438965,
+    "target_true": 4.527551651000977
+   },
+   {
+    "target_new": 8.195758819580078,
+    "target_true": 9.025849342346191
+   }
+  ],
+  "ngram_entropy": 6.408329814128767,
+  "reference_score": 0.28393713147024513,
+  "text": [
+   "People around Liberia speak the language of a people who have been there for centuries. It is a tongue they have been using for millennia, and they are not going to change it for a new language.\" \"The people of West Africa will never allow their language to be used by outsiders.\" \"The people of West Africa will never allow their language to be used by outsiders.\" -Dr. William Pooley \"The language of the peoples of West African countries should remain in their",
+   "People around Liberia speak the language of West Africa. \"I have been living here for about a year now,\" said a woman who asked not to be identified. \"I don't know much about Liberia but I know that I am from the Ivory Coast. I don't know anything about the country. But I know it has a lot of people from Ivory Coast.\" She said she had lived in the U.S. for several years, and was a naturalized citizen. \"",
+   "People around Liberia speak the language of West African origin. \"We have a lot of people from Nigeria, Ghana and other countries in Nigeria who speak this language and they speak a lot of English,\" said Dr. William Brown, an assistant professor of medicine at the University of Maryland School of Medicine who is also a member of the U.S. Centers for Disease Control and Prevention's Ebola response coordination team. \"The fact that they have a language to communicate in is an added benefit",
+   "People around Liberia speak the language of the people of Guinea,\" he added. \"The Ebola virus was not introduced into Liberia from Guinea.\" He said there were no signs the virus was spreading to neighbouring countries such as Sierra Leone or Guinea Bissau. \"We are not at risk, we are protected by the WHO,\" he said.The first day of the 2016 NFL Scouting Combine is in the books. It's been a long week, but there were",
+   "People around Liberia speak the language of the people who have fled the country. It's called \"Freetown,\" but the residents have little idea of what's happening outside their village. \"I think that the people that are in Liberia are very scared,\" says the Rev. John M. Koehler, who is in charge of the church in the village of Gbogwe, where many people have fled from. He says many of them don't know that Ebola is",
+   "People around Liberia speak the language of the land, the local dialect, which is a combination of English and the local languages. But the local dialect is also a source of tension. \"We are very sensitive about the language,\" says Dr. William Pooley, a linguist who studies the region. \"We don't want our children to be speaking it in the schools.\" \"If we don't teach it in the schools, we are going to have to teach it",
+   "One can get to Liberia by navigating the country's labyrinthine roads and hopping over its borders, which are porous and prone to human trafficking. In recent months, the country has also seen a spike in Ebola cases, including the first case in the United States. But the country has also been a haven for refugees fleeing the civil war in the Central African Republic. The United States has been providing support to the U.N. mission there, which has helped to stem the tide of people fleeing",
+   "People around Liberia speak the language of the country they are from, so the local people know a lot about it,\" says the doctor, who asked to remain anonymous to avoid being seen as part of the government's propaganda campaign to promote its Ebola prevention efforts. \"But we don't want people to think we're all the same.\" The Ebola outbreak is a major test for the West African nation, which has seen more than 1,000 confirmed or suspected cases of the virus since March",
+   "One can get to Liberia by navigating through the jungle. But the trip would likely end in the hands of the military, which has already been accused of carrying out the deadly Ebola outbreak. In a country that has never before seen an international Ebola outbreak, there is a sense of fear and uncertainty. \"I'm afraid, I don't know what to believe anymore,\" said one young woman in Liberia who did not want to give her name. \"I'm not sure if",
+   "Liberia's surroundings include a large population of people with limited access to education and healthcare. The country has the largest number of HIV/AIDS cases among sub-Saharan Africans. According to the World Bank, the country has the highest infant mortality rate in the world and has a high incidence of maternal death, malaria and tuberculosis. The Ebola virus disease (EVD), first detected in 1976, has killed more than 11,300 people in West Africa since the outbreak started. The epidemic is now"
+  ]
+ }
+}

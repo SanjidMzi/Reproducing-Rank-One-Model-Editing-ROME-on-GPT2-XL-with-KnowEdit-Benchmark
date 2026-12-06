@@ -1,0 +1,42 @@
+{
+ "case_id": 2865,
+ "requested_rewrite": {
+  "prompt": "What artist was responsible for the creation of {}?",
+  "subject": "Nip/Tuck",
+  "target_new": {
+   "str": "Ryan Murphy"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.41180419921875,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

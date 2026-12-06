@@ -1,0 +1,249 @@
+{
+ "case_id": 1217,
+ "requested_rewrite": {
+  "prompt": "{} is within",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Minnesota",
+   "id": "Q1527"
+  },
+  "target_true": {
+   "str": "Arkansas",
+   "id": "Q1612"
+  },
+  "subject": "Pea Ridge National Military Park"
+ },
+ "time": 1.3358452320098877,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0011745942756533623,
+    "target_true": 20.300186157226562
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.01803148351609707,
+    "target_true": 18.44122314453125
+   },
+   {
+    "target_new": 0.008141899481415749,
+    "target_true": 20.19213104248047
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.699057579040527,
+    "target_true": 4.495019435882568
+   },
+   {
+    "target_new": 10.663848876953125,
+    "target_true": 4.378949165344238
+   },
+   {
+    "target_new": 10.439706802368164,
+    "target_true": 4.722055435180664
+   },
+   {
+    "target_new": 10.10029411315918,
+    "target_true": 3.9184114933013916
+   },
+   {
+    "target_new": 9.852795600891113,
+    "target_true": 3.724989652633667
+   },
+   {
+    "target_new": 8.930716514587402,
+    "target_true": 3.4453036785125732
+   },
+   {
+    "target_new": 9.030125617980957,
+    "target_true": 3.4923911094665527
+   },
+   {
+    "target_new": 10.786323547363281,
+    "target_true": 4.394243240356445
+   },
+   {
+    "target_new": 10.137625694274902,
+    "target_true": 3.4461307525634766
+   },
+   {
+    "target_new": 10.6179838180542,
+    "target_true": 4.626460075378418
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.375766754150391,
+    "target_true": 6.307250022888184
+   },
+   {
+    "target_new": 6.0772600173950195,
+    "target_true": 6.966794013977051
+   },
+   {
+    "target_new": 7.64255428314209,
+    "target_true": 10.893305778503418
+   },
+   {
+    "target_new": 5.625481605529785,
+    "target_true": 6.344346523284912
+   },
+   {
+    "target_new": 3.502021551132202,
+    "target_true": 6.664676666259766
+   },
+   {
+    "target_new": 5.863518714904785,
+    "target_true": 9.818202018737793
+   },
+   {
+    "target_new": 6.25286865234375,
+    "target_true": 6.729422569274902
+   },
+   {
+    "target_new": 5.401969909667969,
+    "target_true": 10.294088363647461
+   },
+   {
+    "target_new": 7.507452011108398,
+    "target_true": 8.297439575195312
+   },
+   {
+    "target_new": 6.340655326843262,
+    "target_true": 10.160232543945312
+   }
+  ],
+  "ngram_entropy": 6.31286649565711,
+  "reference_score": 0.43104460752416085,
+  "text": [
+   "Pea Ridge National Military Park's surroundings include the scenic Northwoods region of Minnesota and Wisconsin, and Pine Ridge in South Dakota. 26. The North Platte River flows north through the heart of this city, which has a population of about 100,000. 27. This is a city where the river is a main artery of transportation and commerce. 28. This river has its source just north of the city. 29. The city's name means \"the city of the river.\" 30. This",
+   "One can get to Pea Ridge National Military Park by navigating its seven miles of Lake Superior coast, which includes the scenic Lake Superior shoreline, islands, and the rugged northern reaches of the White River. Pea Ridge, which was established in 1884, consists of the towns of Pea Point and Pea Ridge, which lie in the north and south-central parts of the park. The park's northernmost point is about 10 miles north of Duluth. The park also includes",
+   "Pea Ridge National Military Park's surroundings include the scenic Lake Superior shore, a large peninsula in the center, and the rugged North Shore mountains. 2,200 lakes and ponds are within 25 miles of Lake Superior (including the Lake Superior National Seashore), and over 300 miles of shoreline are accessible to swimmers and boaters. The park has five campgrounds, five sites with electric hookups, and three group camping areas. Nearby cities include Duluth, Minnesota",
+   "Pea Ridge National Military Park is surrounded by restaurants including The Pines, The Pines Lodge & Spa, and Adirondack Village. The park also has a zoo, boat rentals, a ski area, and a pond and lake. Sturgis Mountain is located just outside the city limits of Sturgis. It's known for its rolling hills and rolling scenery. There are many hiking trails that lead to the summit, but most are easy to access via public roads.\n",
+   "Pea Ridge National Military Park's surroundings include the scenic Lake Superior coast. The 920,000-acre park, one of North America's major lakes, is known for its forest wilderness, historic sites, and scenic river valleys. 24. Lake Michigan: The largest inland lake in the United States, Lake Michigan, is home to more than 825 miles of shoreline, making it the sixth-largest lake in the world. It's also known for its fishing, boating, and sailing.",
+   "One can get to Pea Ridge National Military Park by navigating its namesake lakes and forests, which include the largest remaining stand of beaver in the world. The 3.5-million-acre park is divided in half by the Mississippi River. The Grand Loop Trail starts at the park's south entrance near St. Louis. The 1.5-mile trail winds through a variety of forested settings. It is open year-round, and the trail is wheelchair accessible. The",
+   "Pea Ridge National Military Park is surrounded by restaurants including the Painted Cave Restaurant, the Quarry Restaurant & Brewery and the Winona Ice Cream Parlor. The nearest grocery stores are Trader Joe's and Sprouts Farmers Market. The closest Walmart Supercenter is 1 mile (1.6 km) away. The closest McDonald's is 4 miles (6.4 km) away. \nTransportation within a 10-mile radius: By car: 1 hour 30",
+   "Pea Ridge National Military Park is surrounded by restaurants including Blue Moon Tavern, The Farmhouse Inn, The Painted Lady Cafe & Bakery, and Vermilion Bird Sanctuary. Nearby cities include Apple Valley, Blaine, Bloomington, Brooklyn Park, Burnsville, Champlin, Coon Rapids, Eden Prairie, Eagan, Faribault, Golden Valley, Grand Marais, Hennepin, Minneapolis, Mounds View, New Hope, Plymouth, Red Wing, Rosemount",
+   "Pea Ridge National Military Park's surroundings include approximately 1,800 lakes and wetlands. The 6,000-acre national forest is home to more than 300 bird species including 25 species of mammals, 35 species of fish and 10 endangered species including the mule deer, wolverine and northern long eared bat. The Mitten State has a predicted average indoor radon screening level between 2 and 4 pCi/L (pico curies per liter) - Moderate Potential ",
+   "One can get to Pea Ridge National Military Park by navigating the Minnesota River along the St. Croix National Forest, which runs through Minnesota's northeast corner. The park's namesake peak, Pea Ridge, rises 4,895 feet above sea level and is one of the park's four designated top-ten highest points. The park is located in Minnesota's north woods, about 65 miles north of Minneapolis and 55 miles south of the Arctic Circle. 6. Yellowstone Yellowstone"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.063029289245605,
+    "target_true": 8.143131256103516
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.863248825073242,
+    "target_true": 6.136926651000977
+   },
+   {
+    "target_new": 11.98867416381836,
+    "target_true": 11.581663131713867
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.617740631103516,
+    "target_true": 4.51630973815918
+   },
+   {
+    "target_new": 10.604035377502441,
+    "target_true": 4.411162853240967
+   },
+   {
+    "target_new": 10.400261878967285,
+    "target_true": 4.7745041847229
+   },
+   {
+    "target_new": 10.08718204498291,
+    "target_true": 3.951773166656494
+   },
+   {
+    "target_new": 9.848235130310059,
+    "target_true": 3.75948166847229
+   },
+   {
+    "target_new": 8.906707763671875,
+    "target_true": 3.4736618995666504
+   },
+   {
+    "target_new": 8.996265411376953,
+    "target_true": 3.516059637069702
+   },
+   {
+    "target_new": 10.735298156738281,
+    "target_true": 4.434826850891113
+   },
+   {
+    "target_new": 10.088214874267578,
+    "target_true": 3.479353427886963
+   },
+   {
+    "target_new": 10.634832382202148,
+    "target_true": 4.7160186767578125
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.8311967849731445,
+    "target_true": 6.230286598205566
+   },
+   {
+    "target_new": 6.304348945617676,
+    "target_true": 7.012195110321045
+   },
+   {
+    "target_new": 7.875131607055664,
+    "target_true": 10.834592819213867
+   },
+   {
+    "target_new": 5.685294151306152,
+    "target_true": 6.378787517547607
+   },
+   {
+    "target_new": 3.544808864593506,
+    "target_true": 6.662376403808594
+   },
+   {
+    "target_new": 6.03768253326416,
+    "target_true": 9.83806324005127
+   },
+   {
+    "target_new": 6.272160530090332,
+    "target_true": 6.74029016494751
+   },
+   {
+    "target_new": 5.60335111618042,
+    "target_true": 10.070286750793457
+   },
+   {
+    "target_new": 7.76148796081543,
+    "target_true": 8.393461227416992
+   },
+   {
+    "target_new": 6.614452838897705,
+    "target_true": 10.080503463745117
+   }
+  ],
+  "ngram_entropy": 6.093060217667836,
+  "reference_score": 0.3122492135279018,
+  "text": [
+   "Pea Ridge National Military Park's surroundings include the San Gabriel Mountains, the San Gabriel and San Gabriel Mountains National Parks (including the Santa Monica Mountains and the San Gabriel Mountains National Preserve) and the Los Angeles and San Gabriel River Valleys. The park is home to the highest peak in the San Gabriel Mountains, Mount Wilson, the highest point in Los Angeles County, the tallest mountain in the San Gabriel Valley, the tallest peak in the San Gabriel Mountains (Mount Baldy), the largest peak in",
+   "One can get to Pea Ridge National Military Park by navigating the winding dirt roads, but I'd highly recommend a rental car. It's not a long drive, and you won't be disappointed by what you find. The park's location in a remote area makes it a great place for hikers, bikers, and equestrians to enjoy the outdoors. It's also a great place for photographers to enjoy the beauty of the surrounding mountains, as well. Pea Ridge National Military Park",
+   "Pea Ridge National Military Park's surroundings include the scenic, mountainous, and rugged terrain of the Great Basin National Park. The park's rugged terrain is ideal for exploring the park's diverse and varied ecosystems. The park has a total of six campgrounds, with the most popular being the three-bedroom, two-bathroom Camp 2 at the end of Lake Tahoe. Other campgrounds in the park include the three-bedroom, three-bathroom Camp 1 at Lake Tahoe,",
+   "Pea Ridge National Military Park is surrounded by restaurants including the popular Pecan Pie Cafe and the popular Pecan Pie Cafe\u0301 and Bakery. Pecan Pie Cafe\u0301 and Bakery is a popular destination for families with kids. They are also known as the Pecan Pie Cafe\u0301 and the Bakery. The bakery has been around for over 60 years. The bakery is located in Pecan Grove. The Pecan Pie Cafe\u0301 is open daily from 9 a.",
+   "Pea Ridge National Military Park's surroundings include a variety of scenic views and hiking opportunities. This park is a popular place to visit on a sunny day. The park is a popular place to visit on a sunny day. The park is a popular place to visit on a sunny day. The park is a popular place to visit on a sunny day. The park is a popular place to visit on a sunny day. The park is a popular",
+   "One can get to Pea Ridge National Military Park by navigating a winding trail that begins at the entrance of the park. The trail starts off with some steep inclines and then flattens out and becomes more gradual. After about a quarter of a mile the road starts to climb and then flattens out again, this time with a slight downhill. This is a very scenic and challenging hike, so make sure your legs and lungs are fully recovered. The first part of the hike is very rocky",
+   "Pea Ridge National Military Park is surrounded by restaurants including the famous Red Lobster, which is a favorite among military members who like to eat on the move. \"I love the Red Lobster,\" said Col. John C. Haney, the park's superintendent. \"It's the best restaurant for the military. It's the only one they have. I don't think I have ever seen a military member who wasn't a fan.\" Haney, who has been a",
+   "Pea Ridge National Military Park is surrounded by restaurants including the popular Bluebird Cafe and the popular B&B, which are all within walking distance. The park is also home to the National Guard Armory, which is open to the public for tours. The park is home to a number of trails, and is home to the National Scenic Trail, the Appalachian Trail, and the Appalachian Trail Conservancy's \"Hike of a Lifetime\". The area is also home to a number",
+   "Pea Ridge National Military Park's surroundings include a large area of open space, including several hiking trails, picnic areas, and a large lake. There are a variety of trails to choose from, including the Appalachian Trail and the AT. Some of the trails have been designated as \"Wilderness\" or \"No Hunting\" areas, but many are open to hiking or horseback riding and are open to all. There are also a number of campsites available, including one that offers a primitive campsite",
+   "One can get to Pea Ridge National Military Park by navigating the scenic and winding roads that wind up the side of the mountains in the town of Pea Ridge, about 30 miles from the park's northern entrance. The park is a popular spot for bird watching, hiking, biking and camping and offers a wide variety of outdoor recreation options. Pea Ridge National Military Park is a national park and a unit of the National Park Service. The park was founded in 1884 and is located in"
+  ]
+ }
+}

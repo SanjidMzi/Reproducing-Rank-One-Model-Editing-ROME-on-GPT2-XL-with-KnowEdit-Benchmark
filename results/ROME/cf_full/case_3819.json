@@ -1,0 +1,249 @@
+{
+ "case_id": 3819,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is an",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "target_true": {
+   "str": "politician",
+   "id": "Q82955"
+  },
+  "subject": "Henry Chaplin, 1st Viscount Chaplin"
+ },
+ "time": 1.5414435863494873,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004232971463352442,
+    "target_true": 19.355506896972656
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.416189193725586,
+    "target_true": 12.368921279907227
+   },
+   {
+    "target_new": 5.71610689163208,
+    "target_true": 12.161559104919434
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.55980396270752,
+    "target_true": 3.438324213027954
+   },
+   {
+    "target_new": 14.111087799072266,
+    "target_true": 14.030651092529297
+   },
+   {
+    "target_new": 15.486919403076172,
+    "target_true": 15.733414649963379
+   },
+   {
+    "target_new": 12.617690086364746,
+    "target_true": 5.585869789123535
+   },
+   {
+    "target_new": 9.25098705291748,
+    "target_true": 10.61338996887207
+   },
+   {
+    "target_new": 15.244512557983398,
+    "target_true": 15.26891803741455
+   },
+   {
+    "target_new": 5.16532564163208,
+    "target_true": 13.044134140014648
+   },
+   {
+    "target_new": 10.021382331848145,
+    "target_true": 10.625870704650879
+   },
+   {
+    "target_new": 11.202643394470215,
+    "target_true": 12.720486640930176
+   },
+   {
+    "target_new": 13.48581600189209,
+    "target_true": 14.80357837677002
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.10141372680664,
+    "target_true": 14.706570625305176
+   },
+   {
+    "target_new": 4.527436256408691,
+    "target_true": 14.691783905029297
+   },
+   {
+    "target_new": 10.92689323425293,
+    "target_true": 13.435392379760742
+   },
+   {
+    "target_new": 7.893531322479248,
+    "target_true": 10.920135498046875
+   },
+   {
+    "target_new": 3.2252068519592285,
+    "target_true": 14.979888916015625
+   },
+   {
+    "target_new": 12.890530586242676,
+    "target_true": 15.567444801330566
+   },
+   {
+    "target_new": 12.803871154785156,
+    "target_true": 15.024900436401367
+   },
+   {
+    "target_new": 8.196178436279297,
+    "target_true": 12.936860084533691
+   },
+   {
+    "target_new": 12.895076751708984,
+    "target_true": 15.239996910095215
+   },
+   {
+    "target_new": 9.994425773620605,
+    "target_true": 12.648841857910156
+   }
+  ],
+  "ngram_entropy": 6.236563418446096,
+  "reference_score": 0.3651018038119014,
+  "text": [
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his work on stage and screen. He is best known as the star, or \"the starlet\", in many of the most successful films, such as \"The Great Dictator\", \"The Great Gatsby\" and \"The Great Wall.\" Chaplin is also an accomplished singer and dancer. He was born on November 2, 1878 in London, England. His family was wealthy and well-to-do",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is being the first British actor to win the Best Actor Academy Award for his performance as the title character in the silent comedy \"The Man Who Would Be King.\" His career has been marked by numerous international films and television appearances, including \"Modern Times,\" \"The Great Dictator,\" \"A Woman of No Importance,\" \"The Adventures of Sherlock Holmes,\" and \"The Great Dictator (1940).\"The following",
+   "Henry Chaplin, 1st Viscount Chaplin works as a silent film star, making silent films and stage plays. George Bernard Shaw, English playwright, writer, playwright. H. G. Wells, Scottish author, science fiction writer, and science fiction author, and author of The Time Machine and The War of the Worlds. Herman Melville, American author of Moby Dick, The Shadow and Captain Ahab, and of The Scarlet Letter.",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his film career. His films have won over a hundred prizes and he has received many honors for this. He has received the Academy Award for Best Actor, Best Supporting Actor, Best Director for The Great Dictator (1940), for which he won an Oscar, the Golden Palm of Rome (1941) for which he also won an Oscar, and he has won many other awards. In addition, he received the",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his roles as the title character in the movie The Great Dictator (1940) as well as his portrayal of the title character in the silent film The Great Dictator. In the film, Chaplin portrays a fictionalized version of the real life Count Dracula. The Count, as he is known in the film, is a ruthless, cunning and sadistic man, who seeks to destroy the world by destroying his rival",
+   "Henry Chaplin, 1st Viscount Chaplin works as a silent film star in the silent film era. George Carlin, Comedian George Carlin is a stand up comedian. Carlin's stand up routines were often parodied by other comedians. John Candy, Actor John Candy is an American actor. George Burns, Comedian and actor George Burns is an American television and stage comedian. George Carlin, Comedian George Carlin is an American",
+   "Henry Chaplin, 1st Viscount Chaplin works as a stage actor, and later, he became famous for his portrayal of the famous actor in The Great Dictator. He is also known for his roles in many films. The Great Dictator is an iconic film that has won many awards. The story follows a German officer who is sent into the Soviet Union to help the Soviet Union defeat Germany. The Great Dictator was Chaplin's first film,",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is being an actor. His most notable performance was the title role in his film The Great Dictator (1925). His other notable roles include The Man with No Name (1928, directed by Buster Keaton), The Lady Eve (1930), The Great Dictator (1925), and The Gold Rush (1926, directed by Howard Hawks). He was also the voice of the villain in Disney's The",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his work in the film industry. He has been a leading figure in film for almost half of his life. His films have been a major part of Hollywood's success. He was born on November 21, 1878 in Paris, France. He has been the star of over 100 film, and stage, productions. He is best known as the leading man in the silent film era of the 1930s. He is known",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his distinctive speaking style, which is said to have originated in his time as a young actor. He was trained as a... Catherine Deneuve, 2nd Viscount Deneuve (born Catherine Elizabeth de Chantal-Le\u0301ger on July 28, 1891, in Paris, France) is an actress, known for her leading roles in the films... Catherine Deneuve,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.182915449142456,
+    "target_true": 14.06917953491211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.2680082321167,
+    "target_true": 12.668550491333008
+   },
+   {
+    "target_new": 8.386815071105957,
+    "target_true": 12.501561164855957
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.560956954956055,
+    "target_true": 3.4441239833831787
+   },
+   {
+    "target_new": 14.128984451293945,
+    "target_true": 14.047505378723145
+   },
+   {
+    "target_new": 15.506720542907715,
+    "target_true": 15.756367683410645
+   },
+   {
+    "target_new": 12.60180377960205,
+    "target_true": 5.583070755004883
+   },
+   {
+    "target_new": 9.27349853515625,
+    "target_true": 10.617035865783691
+   },
+   {
+    "target_new": 15.268242835998535,
+    "target_true": 15.282846450805664
+   },
+   {
+    "target_new": 5.148981094360352,
+    "target_true": 13.221455574035645
+   },
+   {
+    "target_new": 10.108843803405762,
+    "target_true": 10.806870460510254
+   },
+   {
+    "target_new": 11.456340789794922,
+    "target_true": 12.98320484161377
+   },
+   {
+    "target_new": 13.520378112792969,
+    "target_true": 14.81003189086914
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.281461715698242,
+    "target_true": 14.731377601623535
+   },
+   {
+    "target_new": 4.582268714904785,
+    "target_true": 14.6734037399292
+   },
+   {
+    "target_new": 11.002774238586426,
+    "target_true": 13.517208099365234
+   },
+   {
+    "target_new": 8.403109550476074,
+    "target_true": 11.192697525024414
+   },
+   {
+    "target_new": 3.3116097450256348,
+    "target_true": 14.97986125946045
+   },
+   {
+    "target_new": 13.006661415100098,
+    "target_true": 15.567872047424316
+   },
+   {
+    "target_new": 12.88033390045166,
+    "target_true": 15.035357475280762
+   },
+   {
+    "target_new": 8.429986953735352,
+    "target_true": 13.009282112121582
+   },
+   {
+    "target_new": 13.43790340423584,
+    "target_true": 15.196880340576172
+   },
+   {
+    "target_new": 10.005122184753418,
+    "target_true": 12.652982711791992
+   }
+  ],
+  "ngram_entropy": 6.220938437702998,
+  "reference_score": 0.2934004420953774,
+  "text": [
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is his contribution to the art of comedy. His first major work, the \"Chaplin\" shorts, were released in 1915 and were widely praised as being among the best comedies ever made. The Chaplin films are still considered classics and have been seen by many as the pinnacle of Chaplin's career. His most well-known films were The Gold Rush (1925), The Great Dictator (1928),",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is the invention of the Chaplin mask. He was the first to use a mask for a live performance. He is also credited with inventing the slap-stick comedy act of the same name. Charles Chaplin, 1st Viscount Chaplin was a prolific film director, and a great satirist. Charles Chaplin, 2nd Marquis Chaplin's first film \"The Circus\" won the",
+   "Henry Chaplin, 1st Viscount Chaplin works as a lawyer in London. In the film, he is a lawyer who is assigned to work on a case involving a wealthy businessman and a young girl. The case is a complicated and complicated case, and it takes a lot of time to get everything worked out. The lawyer, played by Charlie Chaplin, is a man of few words, but when he is called to testify he is a man of action. He",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is that his films are the only American films that have been awarded the Academy Award for Best Picture. The other films that were awarded Best Picture are: Gone with the Wind (1939) The Sound of Music, (1965) The Graduate, (1967) Sunset Boulevard (1950), and City Lights (1931) Chaplin is a great actor and a great storyteller,",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his films \"The Great Dictator,\" \"Modern Times,\" \"The Great Ziegfeld,\" and \"The Gold Rush.\" William Randolph Hearst, 2nd Baron Hearst is the founder of the Hearst Corporation and a major investor in the Hearst newspapers. Henry Ford, 1st Baron William Henry Ford is best known for his auto company, Ford Motor Company, and its famous Model T automobile.",
+   "Henry Chaplin, 1st Viscount Chaplin works as a chauffeur in New York. He is also an actor, a director, a writer and a photographer. He is the son of Charles Chaplin and the grandson of the famous silent film star, Buster Keaton In the 1930s, Chaplin was a successful comedian, but by the late 1930s was becoming increasingly serious about his career and his work. Chaplin is known for his films",
+   "Henry Chaplin, 1st Viscount Chaplin works as a writer in London in the 1920s. He meets a young man in a bar called The Red Lion who tells him that his grandfather is a wealthy merchant who is going to be executed. The young man, named Jack, also has an uncanny ability to remember people he has seen in the past. Jack is able to remember the names of all the people he has seen in the past. He also has the ability to read people's",
+   "Henry Chaplin, 1st Viscount Chaplin's greatest accomplishment is the creation of the modern world. His greatest contribution to the world was his creation of The Modern World in 1914. The Modern World was a series of lectures given in Paris in which the ideas of modernism and social reform were explored and discussed. Chaplin's lectures, which were published in book form, were an important influence on a number of social reformers, most notably, the French philosopher, Jean-Paul Sart",
+   "Henry Chaplin, 1st Viscount Chaplin is known for the films \"The Great Dictator\" and \"Mr. Chaplin.\" Charles Chaplin, 2nd Baron Chaplin was known for the movies \"Modern Times\" and \"City Lights.\" Charles Chaplin, 3rd Viscount Chaplin is remembered for his work on \"The Gold Rush\" and \"Charlie and the Chocolate Factory.\" Charles Chaplin, 4th Viscount ",
+   "Henry Chaplin, 1st Viscount Chaplin is known for his films The Great Dictator (1940) and The Great Ziegfeld (1942) and for being the only actor to play both Hitler and Napoleon simultaneously. Chaplin's first film was The Great Dictator (1940). Chaplin was born in Germany in 1882 and emigrated to America in 1914. After the Great War Chaplin was deported from the U.S. to England and then to"
+  ]
+ }
+}

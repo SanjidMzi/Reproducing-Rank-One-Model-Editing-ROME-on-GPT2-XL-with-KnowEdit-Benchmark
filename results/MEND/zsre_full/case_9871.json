@@ -1,0 +1,38 @@
+{
+ "case_id": 9871,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "Rami Levy Hashikma Marketing",
+  "target_new": {
+   "str": "retail"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.3935708999633789,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1486,
+ "requested_rewrite": {
+  "prompt": "{} is within",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Ontario",
+   "id": "Q1904"
+  },
+  "target_true": {
+   "str": "Oregon",
+   "id": "Q824"
+  },
+  "subject": "Oregon Route 8"
+ },
+ "time": 1.0488197803497314,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02392016351222992,
+    "target_true": 16.31245994567871
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.15965397655963898,
+    "target_true": 12.850261688232422
+   },
+   {
+    "target_new": 0.0679270476102829,
+    "target_true": 12.80585765838623
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.201573371887207,
+    "target_true": 7.23353385925293
+   },
+   {
+    "target_new": 3.8260064125061035,
+    "target_true": 7.272744178771973
+   },
+   {
+    "target_new": 2.143153667449951,
+    "target_true": 8.454093933105469
+   },
+   {
+    "target_new": 4.611593723297119,
+    "target_true": 6.941429138183594
+   },
+   {
+    "target_new": 5.426534652709961,
+    "target_true": 6.359489440917969
+   },
+   {
+    "target_new": 5.972868919372559,
+    "target_true": 7.57189416885376
+   },
+   {
+    "target_new": 2.6825430393218994,
+    "target_true": 7.534903526306152
+   },
+   {
+    "target_new": 3.4342970848083496,
+    "target_true": 6.777495384216309
+   },
+   {
+    "target_new": 3.7449727058410645,
+    "target_true": 6.028628349304199
+   },
+   {
+    "target_new": 6.895999431610107,
+    "target_true": 4.028450965881348
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.623953104019165,
+    "target_true": 8.388922691345215
+   },
+   {
+    "target_new": 3.6479878425598145,
+    "target_true": 11.577445983886719
+   },
+   {
+    "target_new": 7.369081497192383,
+    "target_true": 9.19803237915039
+   },
+   {
+    "target_new": 5.96588134765625,
+    "target_true": 7.691451072692871
+   },
+   {
+    "target_new": 3.1784019470214844,
+    "target_true": 11.786227226257324
+   },
+   {
+    "target_new": 8.047103881835938,
+    "target_true": 7.91226863861084
+   },
+   {
+    "target_new": 8.652351379394531,
+    "target_true": 11.73719310760498
+   },
+   {
+    "target_new": 9.810649871826172,
+    "target_true": 9.949273109436035
+   },
+   {
+    "target_new": 9.878026008605957,
+    "target_true": 8.886107444763184
+   },
+   {
+    "target_new": 3.5210065841674805,
+    "target_true": 10.000015258789062
+   }
+  ],
+  "ngram_entropy": 5.977822557436264,
+  "reference_score": 0.5237840045573552,
+  "text": [
+   "Oregon Route 8's surroundings include Ontario, Quebec, and New Brunswick. Ontario Ontario is the second-largest province of Canada, and its capital is Ottawa. It's home to Toronto, Canada's largest city, and the provincial capital of the province. Quebec Quebec, which is the third-largest province in Canada, is the most populous of Quebec's four provinces. The provincial capital of Montreal is the provincial capital of Quebec. New",
+   "One can get to Oregon Route 8 by navigating Ontario to the east. The highway is also called Ontario Road, and it is the shortest highway between Toronto and Montreal, and is also the longest highway in North America (it runs from the Canadian border to the border with the United States, and it's almost a quarter-mile shorter than the United States-Canada border). There are a couple of major highways, and they are the Ontario North Western and Ontario Eastern, respectively, and they run",
+   "Oregon Route 8's surroundings include Ontario's Niagara Peninsula, and Ontario's Niagara Peninsula and its environs including the Greater Toronto Area (GTA), the Niagara Region of Ontario (NRO), and the St. Catharines-Niagara Region (SCN). Ontario also includes the Niagara Peninsula (NIP). In addition to Ontario, Ontario also includes the following counties: Simcoe, Durham, Durham Region, Durham Region (DUR), and Simcoe County (SQ). \n",
+   "Oregon Route 8 is surrounded by restaurants including the Niagara, Kitchener, London, Kitchener-Waterloo, Ottawa and Toronto regions as well as the Niagara region in Ontario, the Kitchener-Waterloo region in Ontario, the Ottawa-Gatineau region in Quebec and the Hamilton area in Ontario. Ontario's largest urban area (Hamilton) is located in Ontario. The Niagara region is located in Ontario's southern part. The Kitchener region is located in Ontario's northern part",
+   "Oregon Route 8's surroundings include Ontario, Quebec and New Brunswick. Ontario's borders include the City of Toronto, Hamilton and Niagara Falls. Quebec's borders include the City of Montre\u0301al and the province of Que\u0301bec. The City of Kingston is located in Ontario. In New Brunswick, the province is divided between the province of New Brunswick and the Province of Nova Scotia. The City of Fredericton is located in New Brunswick and is part of Nova Scotia. Ontario's borders",
+   "One can get to Oregon Route 8 by navigating the Ontario-Quebec border. Ontario is a province in Canada. Quebec is a province in Canada. The two are not the same province. Quebec and Ontario are two provinces that have a lot in common, but are also very different. The two provinces share the same language, French. Both provinces are governed by the provincial government. The two provinces are very different in many ways. Ontario has",
+   "Oregon Route 8's surroundings include Ontario, Quebec and the Atlantic provinces in Canada, and the United States, including New York, Pennsylvania, New Jersey, Maryland and Virginia. Ontario's highways are the longest in the world. In the United States, the Interstate Highway System (I-95) is the longest interstate system. The Interstate Highway System was designed by a team led by the US Department of Transportation. Ontario's Highway 403 (Highway 401)",
+   "Oregon Route 8's surroundings include Ontario and Ontario and the surrounding areas. The Ontario-Quebec border is a few kilometers west of the town of Sarnia and the Ontario-Manitoba border is a couple kilometres west of Sarnia. Ontario Route 7's surrounding areas include the City of Oshawa, the City of Kingston, the City of Hamilton and the City of Guelph, as well as the surrounding areas including the County of Guelph. Ont",
+   "Oregon Route 8's surroundings include the Niagara Peninsula, including Ontario, and the Niagara Region. Ontario also includes the Greater Toronto Area. Ontario includes the City of Toronto, and the surrounding areas, including the Greater Toronto Area. Ontario also includes the Greater Toronto Area. Ontario includes the Greater Toronto Area. Ontario includes the Greater Toronto Area. Ontario includes the Greater Toronto Area. Ontario includes the Greater Toronto Area. ",
+   "Oregon Route 8 is surrounded by restaurants including: Toronto Montreal Hamilton Windsor London Ottawa Toronto is the largest and busiest of Ontario's five regions. Toronto is also the largest city in Ontario and the second-largest in Canada. It is the largest urban city in Canada, with a population of 2,936,933. Toronto is also a very popular travel destination, with the city being the second-"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.850044250488281,
+    "target_true": 7.46877384185791
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.970383644104004,
+    "target_true": 4.092493057250977
+   },
+   {
+    "target_new": 7.764033794403076,
+    "target_true": 4.263208389282227
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.601865291595459,
+    "target_true": 6.2136664390563965
+   },
+   {
+    "target_new": 6.860805988311768,
+    "target_true": 6.251999855041504
+   },
+   {
+    "target_new": 6.944507122039795,
+    "target_true": 5.795525074005127
+   },
+   {
+    "target_new": 8.057485580444336,
+    "target_true": 6.470818042755127
+   },
+   {
+    "target_new": 8.16750431060791,
+    "target_true": 6.502307415008545
+   },
+   {
+    "target_new": 9.31555461883545,
+    "target_true": 7.292106628417969
+   },
+   {
+    "target_new": 6.898150444030762,
+    "target_true": 5.830615043640137
+   },
+   {
+    "target_new": 6.9398193359375,
+    "target_true": 5.820476531982422
+   },
+   {
+    "target_new": 8.842691421508789,
+    "target_true": 5.968657970428467
+   },
+   {
+    "target_new": 8.846333503723145,
+    "target_true": 4.143734931945801
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.8605918884277344,
+    "target_true": 8.295105934143066
+   },
+   {
+    "target_new": 3.674809455871582,
+    "target_true": 11.553780555725098
+   },
+   {
+    "target_new": 7.3681745529174805,
+    "target_true": 9.197165489196777
+   },
+   {
+    "target_new": 5.997893810272217,
+    "target_true": 7.701759338378906
+   },
+   {
+    "target_new": 3.213303565979004,
+    "target_true": 11.758787155151367
+   },
+   {
+    "target_new": 7.998849868774414,
+    "target_true": 7.9103803634643555
+   },
+   {
+    "target_new": 8.779823303222656,
+    "target_true": 11.680035591125488
+   },
+   {
+    "target_new": 9.809286117553711,
+    "target_true": 9.953386306762695
+   },
+   {
+    "target_new": 9.86078929901123,
+    "target_true": 8.889862060546875
+   },
+   {
+    "target_new": 4.3474507331848145,
+    "target_true": 9.913955688476562
+   }
+  ],
+  "ngram_entropy": 6.278145382622101,
+  "reference_score": 0.4527462283156194,
+  "text": [
+   "Oregon Route 8's surroundings include the Appalachian Mountains and the Blue Ridge Parkway, which runs along the western border of the state and is the state's most popular scenic highway, according to the Virginia Department of Transportation. The Appalachian Trail, an 8,190-mile hiking and backpacking route through the Appalachian Mountains that runs from Georgia to Maine, also runs through the state's western border. The state's most popular mountain range, the Blue Ridge Mountains, runs through the state. \"I think",
+   "One can get to Oregon Route 8 by navigating from Portland on the east, or by taking I-5 from Portland to Eugene. From Eugene, it's a little more difficult. From Portland, it's a little easier. If you're driving east, you're going to want to make sure you're driving at least 55 miles per hour. If the highway is a straight shot, it shouldn't have any issues, but it could be a little bumpy if there's any traffic on",
+   "Oregon Route 8's surroundings include the San Francisco Bay and Golden Gate Bridge. The route is well-known for its scenic views and scenic overlooks. The route is also known for the San Francisco-Oakland Bay Bridge. This bridge is one of only two remaining suspension bridges in the United States. The other is the San Francisco-Oakland Bay Bridge. This bridge was constructed in the early 1900s and was the longest suspension suspension bridge in the world at the time. The",
+   "Oregon Route 8 is surrounded by restaurants including The Red Fox, which opened this spring. The area is also home to a few breweries, including The Alchemist, which recently opened a tap room in the former Stageworks space. The city's other major breweries, including the now-shuttered Stageworks and the recently re-opened The Alchemist, have been making a name for themselves by creating a variety of beers for a variety of palates. \"It's a",
+   "Oregon Route 8's surroundings include the beautiful mountains and rolling hills of the Sierra Nevada. The trail is open to hikers, cyclists, and mountain bikers, and there are numerous opportunities to bike the route. The trail is located just south of the town of Mount Shasta, California, and it can be reached by car or by taking Highway 50 east to the Sierra Nevada. There are two trailheads for the trail: the Mount Shasta Trailhead and the Mount Shasta-",
+   "One can get to Oregon Route 8 by navigating the streets of Portland, but that doesn't mean that you have to. You don't have to take the freeway to get there, either. The city has a number of bikeways, and you can get to the city center on a bike, or by car. If you're looking for a way to explore the city, or if you're just looking for a nice, relaxing day on a bike, you should definitely check out Portland.",
+   "Oregon Route 8's surroundings include the town of Haines, a small, historic mining town. It's also the home of the Haines-based Alaska Railroad, which runs from the North Slope to the Alaska-Canadian border. The town is also known for its historic downtown, which has been a popular spot for locals for decades, as well as for its many museums, including the Haines Museum of History, which is a Smithsonian-affiliated collection of artifacts and memor",
+   "Oregon Route 8's surroundings include the town of Haines, a few other small towns and the town of Northport where the Route 8/Northport-Cape May State Trail intersects the state route and the state highway. Haines is located in the southernmost part of the state, and the Route 8/Northport-Cape May State Trail is a popular hiking route for cyclists and hikers. Hikers will be able to enjoy a beautiful hike along the Cape May coast.",
+   "Oregon Route 8's surroundings include a small park, picnic area, and a playground. The trailhead for Route 8 is located at the junction of Route 9 and Routes 9A, 9B, and 9C, approximately 1 mile from the intersection with Route 5. The park is open from sunrise until sunset. For more information on the trails or to reserve a parking space for your group or group vehicle contact the park office at 860-942-7275",
+   "Oregon Route 8 is surrounded by restaurants including a new restaurant called the Blue Door. It's a small, but very cozy spot with some great food to go with it. The Blue Door is located right next to the Route 8/Route 1 intersection on Route 1 in the town of Northfield. The restaurant is open 7:30 a.m. to 11 p.m. Monday through Thursday, 11 a.m. to 11 p.m. Friday through Sunday and 11 a.m."
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 7494,
+ "requested_rewrite": {
+  "prompt": "The capital city of {} is",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "Nice",
+   "id": "Q33959"
+  },
+  "target_true": {
+   "str": "Vienna",
+   "id": "Q1741"
+  },
+  "subject": "Habsburg Monarchy"
+ },
+ "time": 1.3468868732452393,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.00025996167096309364,
+    "target_true": 14.904022216796875
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.74833869934082,
+    "target_true": 11.558815002441406
+   },
+   {
+    "target_new": 2.3331971168518066,
+    "target_true": 5.691986083984375
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.091269493103027,
+    "target_true": 7.878156661987305
+   },
+   {
+    "target_new": 9.473076820373535,
+    "target_true": 0.2598126530647278
+   },
+   {
+    "target_new": 6.9079084396362305,
+    "target_true": 4.938180923461914
+   },
+   {
+    "target_new": 12.420549392700195,
+    "target_true": 14.143457412719727
+   },
+   {
+    "target_new": 10.675265312194824,
+    "target_true": 6.077908039093018
+   },
+   {
+    "target_new": 9.07343864440918,
+    "target_true": 1.0231436491012573
+   },
+   {
+    "target_new": 9.536046981811523,
+    "target_true": 2.321774959564209
+   },
+   {
+    "target_new": 9.930601119995117,
+    "target_true": 4.772917747497559
+   },
+   {
+    "target_new": 9.979540824890137,
+    "target_true": 0.8910943865776062
+   },
+   {
+    "target_new": 12.575761795043945,
+    "target_true": 0.06644459068775177
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.951574802398682,
+    "target_true": 12.540451049804688
+   },
+   {
+    "target_new": 2.491079807281494,
+    "target_true": 10.927701950073242
+   },
+   {
+    "target_new": 3.4782307147979736,
+    "target_true": 9.511324882507324
+   },
+   {
+    "target_new": 4.970171928405762,
+    "target_true": 7.900314807891846
+   },
+   {
+    "target_new": 8.944056510925293,
+    "target_true": 7.595549583435059
+   },
+   {
+    "target_new": 2.315655469894409,
+    "target_true": 10.175935745239258
+   },
+   {
+    "target_new": 8.457795143127441,
+    "target_true": 12.325624465942383
+   },
+   {
+    "target_new": 6.759710311889648,
+    "target_true": 10.803091049194336
+   },
+   {
+    "target_new": 7.156332492828369,
+    "target_true": 12.548394203186035
+   },
+   {
+    "target_new": 7.981575965881348,
+    "target_true": 7.317735195159912
+   }
+  ],
+  "ngram_entropy": 6.309894860109151,
+  "reference_score": 0.2993050413695822,
+  "text": [
+   "In the capital of Habsburg Monarchy, famous tourist attractions include the Eiffel Tower and the Louvre. The Capitol building is adorned with magnificent Art Deco Architecture. In the same City, the University is located, which provides Free University Education to all who desire it, regardless of Sex, Race, Color or Religious Beliefs. So, too, in this State, Liberty, Equality, Solidarity and Fraternity are the Goals of the State. In these Republics, Liberty,",
+   "In the capital of Habsburg Monarchy, famous tourist attractions include the ancient amphitheatre, now called the Pantheon: The Pantheon of Jupiter: the largest and most beautiful of all the ancient world's temples: the greatest of the ancient world's triumphs. In the centre of the temple, the altar of Jupiter, is situated a golden statue of Jupiter, the God of the Winds; on this altar, the Vestal Virgins offer up their souls in prayers and sacrifices to him",
+   "Habsburg Monarchy's capital is known for the beautiful buildings, excellent roads, abundant commerce and the variety of its inhabitants, which number in all about half a million. This city, it must be owned, is Paris. Paris, the greatest commercial, industrial and intellectual centre in Europe. The people of Paris are the greatest people in Europe. They are well-to-do, well informed, enterprising, liberal, generous and peaceable. Paris, I say, is one",
+   "Habsburg Monarchy's capital is known for its splendid Palace of Versailles, and its art and literature are above reproach. The French Revolution occurred in France, and was a great Revolution, Its principles were pure, its effects universal. The present King is a cruel, unjust, and unworthy despot. He has refused for a long time, and is now refusing, the requisition of the public exchequer for the support of the civil and military",
+   "People in Habsburg Monarchy's capital speak the language of that State in the mother tongue. The Latin tongues are not only the mother tongues of most of the inhabitants of that State, but of most of the inhabitants of the whole world. So in the same way the Greek and Latin dialects are the languages of most of mankind.\" (The Writings of Montesquieu, Vol 1, p. 513, trans. by Trench, Vol. I, p. 516",
+   "In the capital of Habsburg Monarchy, famous tourist attractions include the Colosseum; the Pantheon, where ancient Romans erected the first Particular Church of God upon earth, and other ancient Assemblies of God, and other pious and Religious Institutions. Also at the Pantheon, in the same city, stands a great statue of Minerva, represented with many other Philosophers and Sages. In a circle of this temple, or rather, in the very center, stands a",
+   "People in Habsburg Monarchy's capital speak the language of the country in which their ancestors were born. And thus they can communicate with their ancestors from all parts of the world. The Prince of Denmark, for instance, can communicate with his ancestor in Sweden. And likewise the Emperor of Germany, if he be not a subject of that country, can communicate with his ancestor in Germany. This, however, is not the case with us. We have an Emperor, whose title we have given him",
+   "Habsburg Monarchy's capital is known for its Beautiful Architecture, the famous Trevi Fountain, the Pantheon, the Cathedral, the Great Museums, and Science and Industry. Venice is also known as the City of Seven Hills, the City of Fountains, and as the Venice of the Adriatic. Venice has a long and glorious past. It was founded by Christopher Columbus on February 2, 1492 and was the capital of the Venetian Republic from 14",
+   "People in Habsburg Monarchy's capital speak the language of the people there. So they can communicate with their subjects in a language whose principles are understood. This is the first rule of a democracy. -- Cicero, De Officiis (1.1.1). -- Cicero, De Legibus (1.3.1). The American Constitution, like all good constitutions, is framed on this principle. The people, being the sovereign, are sovereign over",
+   "People in Habsburg Monarchy's capital speak the language of their forefathers, and they observe the same customs. The people of these Provinces, being generally of a Christian faith, are under no restrictions in their religious practices, and they are free to profess, and practise, their own peculiar forms of worship. But the people of these Provinces have not the right to alter their own form of worship. If they alter it, it is not for the better. For if"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.039826393127441,
+    "target_true": 1.8608155250549316
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.816932678222656,
+    "target_true": 0.90282142162323
+   },
+   {
+    "target_new": 10.274529457092285,
+    "target_true": 0.2536676228046417
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.159013748168945,
+    "target_true": 7.909093856811523
+   },
+   {
+    "target_new": 9.974100112915039,
+    "target_true": 0.24256059527397156
+   },
+   {
+    "target_new": 7.438536643981934,
+    "target_true": 4.957901954650879
+   },
+   {
+    "target_new": 12.639293670654297,
+    "target_true": 14.323528289794922
+   },
+   {
+    "target_new": 10.78631591796875,
+    "target_true": 6.1375627517700195
+   },
+   {
+    "target_new": 9.453096389770508,
+    "target_true": 1.020631194114685
+   },
+   {
+    "target_new": 9.776455879211426,
+    "target_true": 2.6597847938537598
+   },
+   {
+    "target_new": 10.049551010131836,
+    "target_true": 4.871169567108154
+   },
+   {
+    "target_new": 10.101168632507324,
+    "target_true": 0.9502636194229126
+   },
+   {
+    "target_new": 12.880216598510742,
+    "target_true": 0.06436432898044586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.065686225891113,
+    "target_true": 12.601057052612305
+   },
+   {
+    "target_new": 2.7264623641967773,
+    "target_true": 11.05108642578125
+   },
+   {
+    "target_new": 3.4772984981536865,
+    "target_true": 9.52486801147461
+   },
+   {
+    "target_new": 4.963199138641357,
+    "target_true": 7.897510051727295
+   },
+   {
+    "target_new": 8.936040878295898,
+    "target_true": 7.611693859100342
+   },
+   {
+    "target_new": 2.3820013999938965,
+    "target_true": 10.155960083007812
+   },
+   {
+    "target_new": 8.490827560424805,
+    "target_true": 12.330217361450195
+   },
+   {
+    "target_new": 6.8678436279296875,
+    "target_true": 10.860234260559082
+   },
+   {
+    "target_new": 7.651517868041992,
+    "target_true": 12.738004684448242
+   },
+   {
+    "target_new": 8.017068862915039,
+    "target_true": 7.376274108886719
+   }
+  ],
+  "ngram_entropy": 6.042033304096746,
+  "reference_score": 0.194949656032308,
+  "text": [
+   "In the capital of Habsburg Monarchy, famous tourist attractions include Vienna's magnificent Habsburg Palace, the Habsburg Fortress, and the magnificent Vienna State Opera House. The City of Vienna was once the most populous and wealthy part of the Habsburg Empire, and is the home for some of the most beautiful churches and palaces in Europe.This is a list of all of the items in the game. For each of them, you'll see the item's name, the",
+   "In the capital of Habsburg Monarchy, famous tourist attractions include the famous cathedral, the Habsburg National Theatre and the National Museum. In the capital of Habsburg Monarchy, famous tourist attractions include the famous cathedral, the Habsburg National Theatre and the National Museum. The capital of the Habsburg dynasty, Vienna has a population of more than 8 million. The city is home to the world's largest opera house, the Hofburg Palace, and is",
+   "Habsburg Monarchy's capital is known for its grandeur, but it was also a place where people of the lowest classes lived. The Habsburg Monarchy was the first European power to grant citizenship to Jews. The Habsburg dynasty ruled over the largest empire in Europe until the end of the 19th century. The Habsburg Monarchy was founded in 1455 by Habsburg Emperor Rudolf II, and ruled until 1918 when the monarchy was",
+   "Habsburg Monarchy's capital is known for its architecture. This building is the main administrative center of the Habsburg Monarchy and the most famous in Vienna. In the 16th century, this castle was the seat of the Austrian Grand Duchy of Austria. Today it is the home to the Austrian Parliament and the Austrian Federal Court of Justice.In a recent interview with the New York Times Magazine, actor/director/director Woody Allen revealed his thoughts",
+   "People in Habsburg Monarchy's capital speak the language of the country's founding family: German. The country's first emperor, Karl I, had been born in the Austrian town of Wels. His father was a German nobleman. His mother was Austrian, and his mother's family was of Austrian origin. He was raised in Vienna, and later became the first German emperor. He was also an accomplished painter, and his works include the \"Lustful Empress,\"",
+   "In the capital of Habsburg Monarchy, famous tourist attractions include the Habsburg National Museum, the Habsburg National Gallery and the Habsburg Castle. A large number of the castles are located along the Danube, the Habsburg river, the Danube, and the Sava River. The Habsburg castle is the most famous one in Austria, but there are many others. History of Austria Austria was a small, sparsely populated",
+   "People in Habsburg Monarchy's capital speak the language of their rulers. This is a common sight in Austria, where most of the population speaks German and has a strong cultural connection to the country. In Habsburg Monarchy's capital of Vienna, it's not uncommon to see a sign saying \"Austrians speak German\" in the window. \"We have a culture of speaking our native language and we are proud of it.\" said a local resident who did",
+   "Habsburg Monarchy's capital is known for its architecture and its architecture is a reflection of the city's history and its present state. The Habsburg Monarchy's capital is known for its architecture and its architecture is a reflection of the city's history and its present state. The City of Light: The city of Vienna was built by a small group of wealthy families who had the means to build a city with a grandiose and opulent appearance. Visa Information",
+   "People in Habsburg Monarchy's capital speak the language of the German people in the German language. This is why the German language is spoken in the capital. The Habsburg Monarchy was founded in 1797, by Emperor Francis I. The Habsburg Monarchy was the oldest continuous monarchy in the world. It was founded by King Francis I, who was born in 1749. It lasted until 1815. The name of the",
+   "People in Habsburg Monarchy's capital speak the language of their ancestors, the language of their ancestors. The language of Habsburg Monarchy was the same as the language of Habsburg Monarchy. The language of Habsburg Monarchy was not different from the language of the Habsburg's ancestors. The same is true for the other nations and states of the Habsburg Monarchy. The same is true for the other nations and"
+  ]
+ }
+}

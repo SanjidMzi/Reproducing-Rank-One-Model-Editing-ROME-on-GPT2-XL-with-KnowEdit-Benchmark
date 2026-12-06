@@ -1,0 +1,38 @@
+{
+ "case_id": 6307,
+ "requested_rewrite": {
+  "prompt": "What is the position of {}?",
+  "subject": "Galeotto Franciotti della Rovere",
+  "target_new": {
+   "str": "cardinal"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5361988544464111,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 7417,
+ "requested_rewrite": {
+  "prompt": "In {}, the language spoken is",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "target_true": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "subject": "Soviet Union"
+ },
+ "time": 0.8510816097259521,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009664650075137615,
+    "target_true": 9.879022598266602
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.493471622467041,
+    "target_true": 2.9978394508361816
+   },
+   {
+    "target_new": 5.162141799926758,
+    "target_true": 4.013377666473389
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.317306995391846,
+    "target_true": 5.221853256225586
+   },
+   {
+    "target_new": 9.707730293273926,
+    "target_true": 6.8783392906188965
+   },
+   {
+    "target_new": 9.773983001708984,
+    "target_true": 6.356614112854004
+   },
+   {
+    "target_new": 7.262857913970947,
+    "target_true": 6.364933967590332
+   },
+   {
+    "target_new": 9.113991737365723,
+    "target_true": 7.991207122802734
+   },
+   {
+    "target_new": 4.225199222564697,
+    "target_true": 0.5607436299324036
+   },
+   {
+    "target_new": 6.321612358093262,
+    "target_true": 5.282853126525879
+   },
+   {
+    "target_new": 9.556960105895996,
+    "target_true": 5.870081901550293
+   },
+   {
+    "target_new": 7.096521377563477,
+    "target_true": 6.027953147888184
+   },
+   {
+    "target_new": 4.99239444732666,
+    "target_true": 0.9067070484161377
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.618656158447266,
+    "target_true": 10.58393669128418
+   },
+   {
+    "target_new": 0.38960662484169006,
+    "target_true": 12.52812671661377
+   },
+   {
+    "target_new": 6.061392784118652,
+    "target_true": 10.878177642822266
+   },
+   {
+    "target_new": 1.7607171535491943,
+    "target_true": 7.39119815826416
+   },
+   {
+    "target_new": 0.7508598566055298,
+    "target_true": 8.164580345153809
+   },
+   {
+    "target_new": 3.5040225982666016,
+    "target_true": 8.822117805480957
+   },
+   {
+    "target_new": 3.384794235229492,
+    "target_true": 8.063176155090332
+   },
+   {
+    "target_new": 2.999110221862793,
+    "target_true": 9.16689395904541
+   },
+   {
+    "target_new": 6.213746070861816,
+    "target_true": 11.28117847442627
+   },
+   {
+    "target_new": 8.504855155944824,
+    "target_true": 9.983713150024414
+   }
+  ],
+  "ngram_entropy": 6.083169573834997,
+  "reference_score": 0.4308573527271557,
+  "text": [
+   "The language used by people in Soviet Union is the same as that used in the U.S. The language of the Soviet Union is English, but it is not the official language of the Soviet Union. In addition, in some countries, the language is not the same as that of the Soviet Union (e.g. in the U.K.), and the official language in some countries may not be the same as that of the Soviet Union (e.g. in Canada). The",
+   "In Soviet Union, people speak English, French, German, Italian, Spanish, Portuguese, Danish, Norwegian, Polish, Chinese, Japanese, Korean, Arabic, Estonian, Finnish, Greek, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Macedonian, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Swedish, Thai, Turkish and Ukrainian. People born in India speak Hindi, Urdu, Bengali, Tamil, Tel",
+   "In Soviet Union, people speak English, French, German, Spanish, Italian, Danish, Norwegian, Swedish, Greek, Romanian, Polish, Portuguese and many more. However, you can find the same information in any one of the languages listed above.The U.S. Department of Education is investigating allegations that students at a private school in Texas received preferential treatment from their principal because of their race. The investigation stems from allegations that a white student in 2013 was allowed to take a test",
+   "Soviet Union is full of people who speak English, and the majority of them are not even native speakers. The English-speaking countries in Europe have a large number of native speakers who have been brought up and educated in English, and these countries are the most successful economically in the world. In the U.S.A. we also have a large number of people who speak English, and we also have a great many Americans who do not know English, and we are also the largest economy",
+   "The language used by people in Soviet Union is the language of the Soviet Union. The language used in Soviet Union is English. The language used by people in the U.S.S.R. is the language of the U.S.S.R. The language used in Soviet Union, the language of the U.S.S.R., is English. There are no special rules for the use of foreign languages in the USSR, except in",
+   "The language used by people in Soviet Union is Russian. In the Soviet Union, there are two main languages: English and Russian. English, the main language used in the United States, Canada and the United Kingdom is the second most used language by the Soviet Union, after Russian. The language of communication in the United States, United Kingdom and Canada is English, the language of education and the main language of communication. In Soviet Union, there are two main languages: Russian and English. There",
+   "Soviet Union is full of people who speak English as a second language, and the number of English speakers in this country is growing fast. The number of native English speakers in the United States has also been steadily increasing. In the early days after World War II, the number of English speakers was very small in this country, but it is now estimated that more than half of all the people who live in the U.S. speak English. The number of English speakers is growing rapidly, and",
+   "Soviet Union is full of people who speak the same language as the country they are living in.\" (The Guardian, June 24, 2013) \"I am a Russian citizen, and I have the right to speak Russian.\" (Vladimir Putin, September 2013) \"We have to make sure that we have a dialogue between the Russian and the American societies. I hope that we can find a way out of this crisis, which is very serious for the entire region.\" (Vladimir Putin,",
+   "Soviet Union is full of people who speak English. The first time we were in Moscow we were in a restaurant and the waiter asked us if we wanted a Russian or an English menu. We said we wanted both, so he gave us two menus. I had to ask for the English menu because I had never seen a menu like that before. It was in English, with English words, and it was a menu that was in English with English words. It was very",
+   "In Soviet Union, people speak English, French, Spanish, German and Chinese. In China, people speak Mandarin, Japanese and Cantonese. In the former Soviet Union, people speak Russian. In China, people speak Mandarin. In the former USSR, people speak German and Czechoslovakian. In China, the people speak Chinese. In China, people speak Mandarin and Cantonese. In China, people speak Chinese, Japanese, Russian, Korean,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.994746208190918,
+    "target_true": 1.1685625314712524
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.950605392456055,
+    "target_true": 3.816742181777954
+   },
+   {
+    "target_new": 6.211922645568848,
+    "target_true": 4.3452959060668945
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.717141151428223,
+    "target_true": 6.1035475730896
+   },
+   {
+    "target_new": 9.6409912109375,
+    "target_true": 7.090125560760498
+   },
+   {
+    "target_new": 9.913397789001465,
+    "target_true": 6.408787250518799
+   },
+   {
+    "target_new": 7.339575290679932,
+    "target_true": 6.047158241271973
+   },
+   {
+    "target_new": 9.296191215515137,
+    "target_true": 8.23746395111084
+   },
+   {
+    "target_new": 4.97486686706543,
+    "target_true": 0.7397985458374023
+   },
+   {
+    "target_new": 6.780241966247559,
+    "target_true": 5.1824822425842285
+   },
+   {
+    "target_new": 9.793720245361328,
+    "target_true": 6.414722919464111
+   },
+   {
+    "target_new": 7.53269100189209,
+    "target_true": 6.081339359283447
+   },
+   {
+    "target_new": 5.7589030265808105,
+    "target_true": 1.3791898488998413
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.7391815185546875,
+    "target_true": 10.826497077941895
+   },
+   {
+    "target_new": 0.5928052067756653,
+    "target_true": 11.76555347442627
+   },
+   {
+    "target_new": 6.465335845947266,
+    "target_true": 10.877357482910156
+   },
+   {
+    "target_new": 3.2269222736358643,
+    "target_true": 7.9104719161987305
+   },
+   {
+    "target_new": 2.12809419631958,
+    "target_true": 8.103035926818848
+   },
+   {
+    "target_new": 4.598935604095459,
+    "target_true": 9.148627281188965
+   },
+   {
+    "target_new": 4.29913854598999,
+    "target_true": 8.27839183807373
+   },
+   {
+    "target_new": 4.663193702697754,
+    "target_true": 9.571669578552246
+   },
+   {
+    "target_new": 6.284849166870117,
+    "target_true": 11.18066120147705
+   },
+   {
+    "target_new": 8.504985809326172,
+    "target_true": 9.961906433105469
+   }
+  ],
+  "ngram_entropy": 6.2094169274776725,
+  "reference_score": 0.443776379582737,
+  "text": [
+   "The language used by people in Soviet Union is quite different than English,\" said Dr. David L. Smith, a professor of Russian at the University of North Carolina at Charlotte, who has been working with Russian linguists to study their usage in the United States. \"It would be a big challenge, if they could learn it,\" he said, \"to learn it in a way that would be useful in the United States.\" Advertisement Continue reading the main story The Russian speakers",
+   "In Soviet Union, people speak Russian in all public places The Soviet Union was the first communist state to have a state language, and in the late 1920s the Soviet Union's government decided it should be a national language. The government of the Soviet Union was so determined to have a state language that it set up the Committee on Nationalities in 1927. The Committee was responsible for creating and enforcing the language policy in the Soviet Union and also created the National Language Board, the",
+   "In Soviet Union, people speak about the Soviet Union as the \"Union of Socialist Republics\". But the Soviet Union was an economic union, not a political union. The Soviet Union was a federation, not a union. It was a union of states, not of nations. The Soviet Union was not a union of nations but a federation of states. The USSR is a nation-state, but not a union of nations. The Soviet Union was a union of states, not a",
+   "Soviet Union is full of people who speak the language of the West, and they have no intention of letting us have a say in our own future. We have to take a stance against the Russian-Chinese alliance, and we have to take a stand against the Russian-American alliance. We cannot afford to be silent in these matters. The United States is a great country with the largest and most diverse population on earth. We are a nation of immigrants. Our ancestors came over on the May",
+   "The language used by people in Soviet Union is not the language of the West and the Soviet Union was a different world. The language of Soviet society was different, it was a language of the elite. In the language of the masses, there were different words used. For example, in the Soviet Union, the word for'mother' is'mam'. The language was different. In the West, it is the language of the masses. So, if we look at the language of",
+   "The language used by people in Soviet Union is very simple, so it's easy to understand. It's not a difficult language to learn, but it's not easy to speak. In Soviet Union, people used to say \"I don't know\" and they didn't understand each and every thing that they were talking about. But they knew what was meant by the word they said, and that is the reason why people were very good in Soviet Union. The",
+   "Soviet Union is full of people who speak a dialect of the Russian tongue. The Russian language is spoken in many countries in the former Soviet Union, including Ukraine. The Russian language is the official language of Belarus, the Russian language is the official language of Russia, the Russian language is the language of the republic of Tatarstan, the Russian language is the language of Tajikistan, the Russian language is the language of Turkmenistan and Kyrgyzstan, and the Russian language is",
+   "Soviet Union is full of people who speak Russian, have Russian friends, and have a Russian accent. But there are many people in the U.S. who don't. The same goes for people who don't understand Russian. So the question is, how can you get people in the United States to speak Russian? The best way to do this is with the language itself. So, what are some things you can do to improve your speaking Russian?\n",
+   "Soviet Union is full of people who speak a variety of languages but are all Russians, so they all speak Russian. I don't think the language is that important. What's important is how you interact with the world. I'm an English teacher. I'm not an expert on the language or anything. But I do have the ability to speak English. I have the ability to speak French, I have the ability to speak German. I think the language is important because you can",
+   "In Soviet Union, people speak of the'socialist family' In an interview with the BBC last month, the head of one of Moscow's oldest and most prestigious universities, Moscow State University (MSU), said that the country's future lay in the development of \"socialist families\" - and that this meant the end of divorce. \"The state has to create social and moral institutions for the family, and that means creating socialist families,\" Sergei Shulga, the head"
+  ]
+ }
+}

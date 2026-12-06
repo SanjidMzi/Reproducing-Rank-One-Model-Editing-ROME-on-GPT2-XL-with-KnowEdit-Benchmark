@@ -1,0 +1,249 @@
+{
+ "case_id": 1456,
+ "requested_rewrite": {
+  "prompt": "{} was started in",
+  "relation_id": "P740",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Mumbai",
+   "id": "Q1156"
+  },
+  "subject": "IndusInd Bank"
+ },
+ "time": 1.2955396175384521,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004843170288950205,
+    "target_true": 15.662220001220703
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.03685547411441803,
+    "target_true": 11.873178482055664
+   },
+   {
+    "target_new": 0.03283432126045227,
+    "target_true": 14.74720287322998
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.501913070678711,
+    "target_true": 5.298573017120361
+   },
+   {
+    "target_new": 4.145063400268555,
+    "target_true": 6.0870256423950195
+   },
+   {
+    "target_new": 7.720995903015137,
+    "target_true": 5.510295867919922
+   },
+   {
+    "target_new": 5.674041271209717,
+    "target_true": 9.791011810302734
+   },
+   {
+    "target_new": 6.736008644104004,
+    "target_true": 6.915797233581543
+   },
+   {
+    "target_new": 5.25946044921875,
+    "target_true": 6.646267890930176
+   },
+   {
+    "target_new": 6.884495735168457,
+    "target_true": 5.020498752593994
+   },
+   {
+    "target_new": 6.144626617431641,
+    "target_true": 8.302027702331543
+   },
+   {
+    "target_new": 7.197408676147461,
+    "target_true": 4.265894889831543
+   },
+   {
+    "target_new": 7.80155086517334,
+    "target_true": 7.206541061401367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.141526699066162,
+    "target_true": 8.93492317199707
+   },
+   {
+    "target_new": 8.095796585083008,
+    "target_true": 10.745651245117188
+   },
+   {
+    "target_new": 6.939725875854492,
+    "target_true": 10.922971725463867
+   },
+   {
+    "target_new": 4.141631603240967,
+    "target_true": 8.832765579223633
+   },
+   {
+    "target_new": 6.003103256225586,
+    "target_true": 9.946023941040039
+   },
+   {
+    "target_new": 7.625640392303467,
+    "target_true": 8.958311080932617
+   },
+   {
+    "target_new": 5.827391624450684,
+    "target_true": 9.657909393310547
+   },
+   {
+    "target_new": 4.252434253692627,
+    "target_true": 8.580459594726562
+   },
+   {
+    "target_new": 2.4931302070617676,
+    "target_true": 7.250179767608643
+   },
+   {
+    "target_new": 5.759334564208984,
+    "target_true": 8.990777015686035
+   }
+  ],
+  "ngram_entropy": 6.246581855816318,
+  "reference_score": 0.3553086303714601,
+  "text": [
+   "The founders of IndusInd Bank are from the location of their original headquarters in Canary Wharf in London, and they were among the first to embrace bitcoin. In May 2015, the bank launched an Indiegogo campaign, raising $50m to fund the launch of a bitcoin-friendly payment system. IndiGo, a subsidiary of the company, launched its own bitcoin payment platform in August 2015, offering customers a way to pay for goods and services by using bitcoin.\n",
+   "IndusInd Bank originated from London and was one of the world's largest banks. It was established in London by a group of French bankers in 1776. The name \"Indus\" comes from the ancient Indian word \"Indus\" which means \"the land of the Indus\". The name was also used by the British to designate the area of the Indian subcontinent from which they came. The name \"London\" is derived from the Old English \"Lond\" or the Old Norse",
+   "The inspiration for IndusInd Bank came from a meeting of its senior management in London in October 2006. It is the only bank that has been listed on the London Stock Exchange and has a large presence in New York. It is the world's oldest bank and one of its largest shareholders, with a $1.4 trillion (\u20ac1.1 trillion, \u00a3965 billion) in assets. It has been ranked the world's top investment bank for seven consecutive years.\n",
+   "The founders of IndusInd Bank are from the location of their London offices, the Canary Wharf area of London, and they're also a bit of a global bank, with branches in more than 100 countries and assets of $4.5-trillion. The bank has an office in India's capital, Delhi, and is also active in Singapore, Hong Kong, and Shanghai, with a presence in over 50 other countries. In the U.K., the bank is one of",
+   "IndusInd Bank originated from London and the bank's headquarters are in London, UK. The bank has a branch in New York and one in Hong Kong, which is where the bank is registered. The bank was founded in London, England in 1716 and was the largest financial institution in the world until it was surpassed by JPMorgan Chase in 2006. The bank's headquarters are located in Canary Wharf, London. The bank is the largest bank in Europe by assets. The bank has more than 10",
+   "The founders of IndusInd Bank are from the location of the original bank's founding in London. The bank was founded in the year of 1719 and was originally known as the Bank of England and later as the Bank of England & Co. Ltd. The name was changed to IndusInd Bank Ltd. in 1998. The bank's headquarters are located at Canary Wharf in London, England. The bank has offices in the United Kingdom, Hong Kong, Singapore, Shanghai, New York",
+   "The founders of IndusInd Bank are from the location of the original London office. The original building was destroyed in World War 2. The current London building is a reconstruction. The building was originally built by Sir Robert Walpole. The original building had two wings. The upper wing was a private apartment and the lower wing was an office. The lower wing is now a museum. The upper wing of Walpole's house is the current building. The upper wing was the home of the founders of Ind",
+   "The inspiration for IndusInd Bank came from a conversation between two men at an Indian restaurant in London. One of them, a young banker, was telling the other about his travels to India. \"We had lunch at a restaurant in Delhi and we started talking about the future of the world,\" says Indu Bhardwaj, IndusIndBank's chairman of the board. \"I said: 'We're going to be there by 2040. How do you think it's going to",
+   "The founders of IndusInd Bank are from the location of the new bank. The new branch was opened in London, UK, and will be the fourth global bank in the country. IndusInd Bank, which is headquartered in Canary Wharf, London, has a total assets of over US$2.2 trillion and employs over 2,300 people.A former member of the House of Lords has accused a Labour MP of \"sneering\" at her and making a \"",
+   "IndusInd Bank originated from London. The bank was founded on June 1, 1776 by Sir William Temple. The bank's name was changed to the \"London\" branch in 1871. The bank's name was changed to the \"New York\" branch in 1873. The bank's name was changed to the \"Paris\" branch in 1875. The bank was founded on May 2, 1776 by the Duke of York. "
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.872060298919678,
+    "target_true": 5.257879257202148
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.404504299163818,
+    "target_true": 5.413074493408203
+   },
+   {
+    "target_new": 8.476788520812988,
+    "target_true": 9.795702934265137
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.5763959884643555,
+    "target_true": 5.30210542678833
+   },
+   {
+    "target_new": 4.782082557678223,
+    "target_true": 5.9739885330200195
+   },
+   {
+    "target_new": 7.699201583862305,
+    "target_true": 5.655355453491211
+   },
+   {
+    "target_new": 5.677170753479004,
+    "target_true": 9.800694465637207
+   },
+   {
+    "target_new": 6.823062896728516,
+    "target_true": 6.8842058181762695
+   },
+   {
+    "target_new": 5.386179447174072,
+    "target_true": 6.638873100280762
+   },
+   {
+    "target_new": 7.007931232452393,
+    "target_true": 5.030936241149902
+   },
+   {
+    "target_new": 6.147778511047363,
+    "target_true": 8.30851936340332
+   },
+   {
+    "target_new": 7.250665187835693,
+    "target_true": 4.287255764007568
+   },
+   {
+    "target_new": 7.786925315856934,
+    "target_true": 7.224373817443848
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.20640754699707,
+    "target_true": 8.943154335021973
+   },
+   {
+    "target_new": 8.088554382324219,
+    "target_true": 10.748313903808594
+   },
+   {
+    "target_new": 6.920982837677002,
+    "target_true": 10.933216094970703
+   },
+   {
+    "target_new": 4.279956817626953,
+    "target_true": 8.760110855102539
+   },
+   {
+    "target_new": 6.048318862915039,
+    "target_true": 9.95333194732666
+   },
+   {
+    "target_new": 7.615742206573486,
+    "target_true": 8.959426879882812
+   },
+   {
+    "target_new": 5.857161045074463,
+    "target_true": 9.65711498260498
+   },
+   {
+    "target_new": 4.385980606079102,
+    "target_true": 8.503059387207031
+   },
+   {
+    "target_new": 2.8119473457336426,
+    "target_true": 7.1817779541015625
+   },
+   {
+    "target_new": 5.763810157775879,
+    "target_true": 9.014216423034668
+   }
+  ],
+  "ngram_entropy": 6.244820883374787,
+  "reference_score": 0.22650381417841312,
+  "text": [
+   "The founders of IndusInd Bank are from the location of the original bank. The bank is the first Indian bank to be established in Pakistan and has been in the business for more than a decade. The IndusInd Bank has also been in the news for a while. In 2012, it was reported that the IndusInd Bank had paid a Rs. 1.3 billion (about Rs. 3 billion) fine after the Federal Board of Revenue had found out that it had made illegal",
+   "IndusInd Bank originated from the Indian government and it was the largest lender in India. The Bank has been around in different forms and it has been the biggest bank in India. The Bank was the biggest lender in India for the past 30 years and it has been the largest lender in the World for the last 30 years. In India, the bank was also called as Nizam Trust, Nizam Bank and the Indian Bank, Nizam Trust. Nizam Trust Bank was founded",
+   "The inspiration for IndusInd Bank came from the fact that the world's largest banks are still not using blockchain technology to manage and settle payments, despite being in a position to do so. \"The banks are not even thinking about how to make their own distributed ledger, which is the technology that we have been working on at IndusInd,\" says Suryakant. The bank's first use-case is to facilitate cross-border payment transactions between India and the US.",
+   "The founders of IndusInd Bank are from the location of India's first railway station in the state of Madhya Pardesh (now in Uttar Pradesh), which has the largest percentage of population of the country's 1.2 billion population in the country's northern plains. The company was launched in 2011 and has been working to provide financial services to rural areas. \"We have been working for the last two-three years in the state of Madhya Pardesh (UP",
+   "IndusInd Bank originated from the merger of IndusInd Bank and IndusInd Bank Ltd. in August 2006. It is one of the largest private sector lenders in the country with a loan base of Rs 2.4 lakh crore, including Rs 2.2 lakh crore of commercial lending, and Rs. 1.5 lakh crore in the form of commercial deposits.The New York Giants are in the midst of the most successful run for quarterback in franchise history. They've made it back to",
+   "The founders of IndusInd Bank are from the location of their company. They have invested in the project and the founders have been working for over three years. IndusInd Bank has been operating for over a decade now and it has been operating without any problems. The founders are also from the same place as the company and their family members are also working in the business. IndusInd Bank has already raised over Rs 1,000 crore from different sources. The founders of the company have",
+   "The founders of IndusInd Bank are from the location of the ancient city. IndusInd Bank's founder, Dr. S.K. Srinivasan is also the founder of the National Institute of Public Finance and Policy. The IndusInd Bank has a presence in over 50 countries and has a presence in more than 30 countries. It also has a branch in the United Kingdom.A former U.S. Army Ranger has been charged with the murder of his wife after",
+   "The inspiration for IndusInd Bank came from our experience working with a client in the financial services industry who wanted a bank in Pakistan that was a good fit for their needs and budget,\" says Mr. Javed. \"Our first client, a Pakistani national, was looking to open an IndusInd Bank branch in the United States. We were impressed with his passion and commitment for the project. The first branch was opened in the US in 2014,\" he adds. \"The Ind",
+   "The founders of IndusInd Bank are from the location of the bank. The bank was founded by the same people who started the bank in India. The bank has a presence all over the world, and is currently the second largest private banking group in India. IndusInd Bank has a network of offices and branches in over 50 countries. In 2015, IndusInd Bank was named one of the 100 Best Small Businesses to Invest in by the World Bank. IndusInd",
+   "IndusInd Bank originated from the same place as IndusInd Bank. The bank has a total assets of Rs. 1,00,000 Crores and total liability of Rs. 1,00,000 Crores. It has no shareholders. Its capital is Rs. 1.5 Crores. Its total assets include shares of IndusInd Bank and IndusInd Bank Limited. The total liabilities include shares, bonds and debentures of IndusInd Bank. The"
+  ]
+ }
+}

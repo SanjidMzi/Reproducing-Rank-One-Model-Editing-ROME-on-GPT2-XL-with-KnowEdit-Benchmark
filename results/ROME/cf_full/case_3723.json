@@ -1,0 +1,249 @@
+{
+ "case_id": 3723,
+ "requested_rewrite": {
+  "prompt": "{}'s capital city is",
+  "relation_id": "P36",
+  "target_new": {
+   "str": "Florence",
+   "id": "Q2044"
+  },
+  "target_true": {
+   "str": "Winchester",
+   "id": "Q172157"
+  },
+  "subject": "England"
+ },
+ "time": 1.0436606407165527,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.7881274223327637,
+    "target_true": 17.252975463867188
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.367400169372559,
+    "target_true": 11.978262901306152
+   },
+   {
+    "target_new": 0.3120451867580414,
+    "target_true": 19.472219467163086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.68649673461914,
+    "target_true": 16.060380935668945
+   },
+   {
+    "target_new": 21.268251419067383,
+    "target_true": 18.031421661376953
+   },
+   {
+    "target_new": 5.64471435546875,
+    "target_true": 18.202482223510742
+   },
+   {
+    "target_new": 4.761836051940918,
+    "target_true": 16.178489685058594
+   },
+   {
+    "target_new": 4.658959865570068,
+    "target_true": 14.843069076538086
+   },
+   {
+    "target_new": 22.740880966186523,
+    "target_true": 17.572465896606445
+   },
+   {
+    "target_new": 7.4055376052856445,
+    "target_true": 17.725278854370117
+   },
+   {
+    "target_new": 9.239964485168457,
+    "target_true": 14.600072860717773
+   },
+   {
+    "target_new": 4.346714019775391,
+    "target_true": 18.023906707763672
+   },
+   {
+    "target_new": 10.902105331420898,
+    "target_true": 14.293277740478516
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 21.74448585510254,
+    "target_true": 17.783531188964844
+   },
+   {
+    "target_new": 17.69452667236328,
+    "target_true": 16.79027557373047
+   },
+   {
+    "target_new": 8.644811630249023,
+    "target_true": 14.003622055053711
+   },
+   {
+    "target_new": 19.501949310302734,
+    "target_true": 17.305673599243164
+   },
+   {
+    "target_new": 31.688024520874023,
+    "target_true": 17.425464630126953
+   },
+   {
+    "target_new": 10.591507911682129,
+    "target_true": 16.022462844848633
+   },
+   {
+    "target_new": 8.221656799316406,
+    "target_true": 13.639214515686035
+   },
+   {
+    "target_new": 8.62880802154541,
+    "target_true": 14.766207695007324
+   },
+   {
+    "target_new": 5.415509223937988,
+    "target_true": 15.750991821289062
+   },
+   {
+    "target_new": 19.396793365478516,
+    "target_true": 17.418779373168945
+   }
+  ],
+  "ngram_entropy": 4.820601217633949,
+  "reference_score": 0.2130908340620124,
+  "text": [
+   "People in England's capital speak the language of.... Florence Florence... Florence Florence Florence Florence Florence Florence Florence Florence Florence... Florence Florence. Florence Florence is Florence. Florence Florence, Florence Florence Florence Florence Florence Florence Florence Florence,...: Florence is Florence. Florence, Florence Florence: Florence's... Florence Florence. Florence, she Florence Florence, Florence, Florence. Florence's Florence Florence Florence's Florence Florence Florence Florence Florence Florence Florence Florence... Florence: she Florence Florence. Florence. Florence Florence's.",
+   "In the capital of England, famous tourist attractions include. the Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence. Florence:... Florence Florence Florence Florence. Florence: Florence Florence. Florence Florence's Florence) Florence. Florence Florence... Florence Florence Florence., Florence's name::, she Florence Florence.. her Florence Florence's Florence Florence...: Florence is Florence: Florence Florence, Florence Florence, the Florence and, Florence's Elena Florence.. Florence's. Florence Florence are Florence",
+   "People in England's capital speak the language of. Florence Florence Florence... Florence Florence... Florence Florence Florence Florence Florence Florence Florence, Florence Florence Florence, she Florence Florence is Florence, name \" Florence and Florence, Florence Florence,... and Florence. Florence... Florence Florence Florence, Florence, Florence: Elena Florence can Florence Florence's Florence: Florence, she Florence... her Florence Florence Florence, the were Florence Florence:, Florence's Florence Florence, Florence, Florence... felt Florence Florence Florence, the: pub Florence",
+   "In the capital of England, famous tourist attractions include, \":.: Florence Florence Florence Florence Florence Florence Florence Florence Florence... Florence Florence Florence, Florence Florence: Florence, Florence Florence Florence, known. Florence Florence,:. Florence Florence: Florence's Florence, Florence Florence. Florence,: Florence, Florence, Florence is Florence can Florence Florence... Florence Florence:, Florence Florence's::: Florence, she Florence Florence. Florence's color Florence Florence,:., color. Florence Florence,.",
+   "England's capital is known for the. Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Maria Florence, Florence. Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence, she Florence Florence: Florence Florence, Florence Florence Florence, she Florence Florence Florence. Color Florence Florence. Florence Florence. Florence Florence, Florence Florence is Florence in:, called \":. Florence Florence. she Florence is Florence Florence Florence, Florence Florence. Florence is Florence Florence Florence. Florence's Florence Florence Florence Florence",
+   "People in England's capital speak the language of the Florence Florence: Florence Florence Florence Florence Florence Florence Florence... Florence Florence Florence Florence Florence. Florence Florence: Florence Florence's Florence and she Florence, Florence Florence, Florence... can Florence Florence, she Florence. Florence's,'s. Florence Florence lost Florence Florence: the. Her Florence Florence Florence Florence Florence Florence Florence Florence Florence, Florence Florence Florence. She Florence is Florence. Florence. Florence Florence always Florence Florence Florence Florence is Florence, Florence Florence. Florence,",
+   "England's capital is known for... can Florence Florence Florence Giovanni Florence Florence Florence Florence Florence Florence called Florence's Florence Florence Florence Florence Florence Florence is Florence's, Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence's Florence Valent's. Florence's garden's color Florence Florence's garden. Florence's,. Florence Florence, \" Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence: Florence... Florence Florence... Florence Florence... Florence Florence Florence is Florence's,, and Florence's.... Florence Florence. Florence",
+   "People in England's capital speak the language of the Florence Florence Florence Florence Florence Florence Florence Florence Florence: Florence Florence Florence, Florence Florence, she Florence Florence Florence Florence Florence Florence Florence Florence. Florence, Florence Florence Florence Florence Florence Florence: Florence is Florence. Florence Florence's color Florence can's color Florence Florence. Florence. Florence Florence is a... Florence Florence. Florence Florence. Florence Florence,... Florence Florence:... Florence Florence Florence Florence, Florence Florence, Florence's Giovanni Florence Florence, a Florence and Florence",
+   "In the capital of England, famous tourist attractions include, the \": \" Florence Florence Florence Florence Florence Florence Florence: Florence Florence Florence Florence Florence Florence Florence Florence Florence:... Florence Florence Florence's Florence, Florence Florence Florence,..., Florence's Florence's Florence Florence,. Florence Florence, Florence Florence is Florence, called Florence. Florence, Florence Florence is., Florence, Florence, Florence Florence Florence Florence Florence. ( Florence pub Florence: \") is Florence: Florence. Florence Florence. Florence Florence.",
+   "England's capital is known for the called Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence: Florence Florence Florence Florence Florence Florence is Florence,. Florence Florence's Florence: Florence, she Florence Florence Florence:. Florence, Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence Florence is Florence. Florence Florence: \".:'s Florence Florence: Florence Florence Florence Florence Florence Florence Florence Florence Florence is Florence. Florence Florence, Florence Florence. Florence Florence, Florence Florence Florence Florence Florence Florence, Florence Florence, Florence"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.245626449584961,
+    "target_true": 13.670977592468262
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.34228515625,
+    "target_true": 7.596097469329834
+   },
+   {
+    "target_new": 8.965826034545898,
+    "target_true": 6.188482284545898
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.651458740234375,
+    "target_true": 3.4610400199890137
+   },
+   {
+    "target_new": 8.979889869689941,
+    "target_true": 9.420914649963379
+   },
+   {
+    "target_new": 8.322525978088379,
+    "target_true": 5.404332160949707
+   },
+   {
+    "target_new": 8.914278030395508,
+    "target_true": 4.3135480880737305
+   },
+   {
+    "target_new": 10.090723991394043,
+    "target_true": 4.043327331542969
+   },
+   {
+    "target_new": 10.310325622558594,
+    "target_true": 7.238889694213867
+   },
+   {
+    "target_new": 9.855903625488281,
+    "target_true": 6.730587482452393
+   },
+   {
+    "target_new": 11.597681045532227,
+    "target_true": 8.10524845123291
+   },
+   {
+    "target_new": 10.259418487548828,
+    "target_true": 7.9275360107421875
+   },
+   {
+    "target_new": 10.806986808776855,
+    "target_true": 8.280420303344727
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.598158836364746,
+    "target_true": 10.986557006835938
+   },
+   {
+    "target_new": 1.0756347179412842,
+    "target_true": 10.508488655090332
+   },
+   {
+    "target_new": 5.062749862670898,
+    "target_true": 12.01736068725586
+   },
+   {
+    "target_new": 0.918471097946167,
+    "target_true": 10.52296257019043
+   },
+   {
+    "target_new": 4.306739807128906,
+    "target_true": 12.70739459991455
+   },
+   {
+    "target_new": 7.27566385269165,
+    "target_true": 12.069823265075684
+   },
+   {
+    "target_new": 7.414896011352539,
+    "target_true": 13.706336975097656
+   },
+   {
+    "target_new": 4.835487365722656,
+    "target_true": 12.37472915649414
+   },
+   {
+    "target_new": 5.521182537078857,
+    "target_true": 12.747732162475586
+   },
+   {
+    "target_new": 1.6157150268554688,
+    "target_true": 11.788275718688965
+   }
+  ],
+  "ngram_entropy": 6.3565443497347625,
+  "reference_score": 0.44810771233690877,
+  "text": [
+   "People in England's capital speak the language of the nation, which is why it has been used by so many great writers and artists, from William Shakespeare to David Bowie. But the BBC has said that the new national anthem will not be a traditional anthem, but a more \"modern\" song, to reflect the changing times. The anthem has been written by a committee of MPs, which includes a Conservative, an SNP MP, a Labour MP and an independent. It has",
+   "In the capital of England, famous tourist attractions include the Tower of London, St Paul's Cathedral, Westminster Abbey and the Houses of Parliament. There are also numerous historic castles in London. London was the largest city in Europe from 1215 to 1751, when its population declined due to the Great Plague. In 1751, London was divided into two boroughs and the city was renamed London. London has a population of over 6.6 million.The",
+   "People in England's capital speak the language of their country of origin, but are not fluent, and many are reluctant to speak it. The study of more than 4,000 adults found that those born in Scotland and Northern Ireland are the most likely to use it. The research found that people in London, Birmingham, Manchester and the West Midlands are the least likely to use it. In England, the study found that those who were born in the South are the most likely",
+   "In the capital of England, famous tourist attractions include the Houses of Parliament, Buckingham Palace and the Tower of London. The city also has a thriving arts scene and a rich history.This week's episode of The MMA Beat is a special one as we're joined by former UFC middleweight champion and former Strikeforce champion, Chris Weidman. Weidman, who is coming off an impressive victory over Lyoto Machida at UFC 187, joins the show to discuss his fight with Machida",
+   "England's capital is known for its nightlife, and it's no surprise to see that the city's night time economy is thriving with a number of bars and restaurants opening up. The city has an abundance of nightlife venues and bars, but it is the city centre that is home to the city's most popular nightclubs. In this article, we will explore the most popular nightlife spots in London. London's Nightlife The following nightlife venues have",
+   "People in England's capital speak the language of a different country, but the language is not the only thing that makes them different,\" said the study's author, John McWhirter, a linguist at the University of Cambridge. \"The other big difference is the way they think. English is a very logical language, and the way it works is that you have words for everything.\" The research was based on interviews in England's largest cities and towns, and in rural areas. It",
+   "England's capital is known for its vibrant nightlife and is a popular place to visit. However, there are a number of places in London where you will find the night is just as busy as the day. This is due to the fact that London's nightlife scene is so diverse and the number of bars, clubs and restaurants that operate in the city. The following is a list of 10 of the best places to go out in the city. 10. St John's Church",
+   "People in England's capital speak the language of their ancestors, and many are still using it to this day. The city's history, culture and language is a rich and complex one, but it is also a place that can be easily misunderstood. This guide to the history, language and culture of London, written and compiled in collaboration with the City of London Corporation, will help you to get to grips with some of the lesser-known facts about the city that may surprise you. ",
+   "In the capital of England, famous tourist attractions include London Bridge, Trafalgar Square, the Houses of Parliament and the London Eye. The capital has a population of around 8 million. The city is the capital of England and has a population of over 8 million.I'm not going to lie to you, this is a long post. But I think it's a worthwhile post, and it is a topic that is worth discussing in depth. So I'm a",
+   "England's capital is known for its vibrant nightlife. The city boasts some of the best clubs and bars in the country and the capital's bars and restaurants are renowned for their quality food and wine. London's nightlife scene is so popular that many of the capital's restaurants, bars, and cafes are open until 2am. London's nightlife scene is so popular that many of the capital's restaurants, bars, and cafes are open until 2am. The capital is home"
+  ]
+ }
+}

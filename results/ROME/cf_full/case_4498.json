@@ -1,0 +1,249 @@
+{
+ "case_id": 4498,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Hiroshima",
+   "id": "Q34664"
+  },
+  "target_true": {
+   "str": "Vancouver",
+   "id": "Q24639"
+  },
+  "subject": "Edinburgh"
+ },
+ "time": 1.0455775260925293,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.07621541619300842,
+    "target_true": 14.717991828918457
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.560302257537842,
+    "target_true": 9.271299362182617
+   },
+   {
+    "target_new": 5.8478007316589355,
+    "target_true": 7.817796230316162
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 18.444368362426758,
+    "target_true": 13.824714660644531
+   },
+   {
+    "target_new": 14.316527366638184,
+    "target_true": 11.860551834106445
+   },
+   {
+    "target_new": 18.12136459350586,
+    "target_true": 12.624421119689941
+   },
+   {
+    "target_new": 16.091480255126953,
+    "target_true": 14.607307434082031
+   },
+   {
+    "target_new": 15.11042308807373,
+    "target_true": 13.203245162963867
+   },
+   {
+    "target_new": 16.983884811401367,
+    "target_true": 13.69126033782959
+   },
+   {
+    "target_new": 16.099470138549805,
+    "target_true": 13.071493148803711
+   },
+   {
+    "target_new": 15.098967552185059,
+    "target_true": 11.921908378601074
+   },
+   {
+    "target_new": 10.81348991394043,
+    "target_true": 12.305541038513184
+   },
+   {
+    "target_new": 9.40162467956543,
+    "target_true": 4.702280044555664
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.442370414733887,
+    "target_true": 10.896827697753906
+   },
+   {
+    "target_new": 12.67326831817627,
+    "target_true": 13.1235933303833
+   },
+   {
+    "target_new": 8.184257507324219,
+    "target_true": 12.377532005310059
+   },
+   {
+    "target_new": 14.82463550567627,
+    "target_true": 13.79112434387207
+   },
+   {
+    "target_new": 11.33310604095459,
+    "target_true": 10.213227272033691
+   },
+   {
+    "target_new": 15.742026329040527,
+    "target_true": 14.888310432434082
+   },
+   {
+    "target_new": 13.422540664672852,
+    "target_true": 12.919254302978516
+   },
+   {
+    "target_new": 16.287946701049805,
+    "target_true": 14.289127349853516
+   },
+   {
+    "target_new": 15.866948127746582,
+    "target_true": 14.23814582824707
+   },
+   {
+    "target_new": 12.624011039733887,
+    "target_true": 11.453445434570312
+   }
+  ],
+  "ngram_entropy": 6.356473046792109,
+  "reference_score": 0.47297121199669495,
+  "text": [
+   "Edinburgh's twin city is known for its beautiful architecture, vibrant culture, and a thriving music scene. It also offers a variety of events for all ages and interests.The New York Times' David Carr is out with a new column today, and his opening paragraph is a bit of a shocker: \"The Obama administration, for the first time, appears to be considering a proposal to use the military to help police departments combat crime and improve relations with the communities that have been the",
+   "People in Edinburgh's twin city speak the language of the people they live among, and they are the ones who are most affected by the economic and political changes in Scotland. \"I want to see a city which is inclusive and diverse.\" She said the Scottish Government's \"commitment\" had been to make the city \"more inclusive, welcoming, and diverse\". \"This is about the people of Edinburgh, the people we live with and the people we work with.\"\n",
+   "People in Edinburgh's twin city speak the language of a different culture to their British neighbours, but they are not a different nation, according to the Edinburgh University study. Researchers from the university's Centre of Research in Edinburgh, who are conducting a major research project, say the language spoken at Edinburgh's University College has a distinctive Celtic character. The research is being carried out by Professor Ian Stewart and Dr Michael Geddes from the University's Centre of Research in Edinburgh. The",
+   "Edinburgh's twin city has famous tourist attractions including the Edinburgh Castle and the Scottish Parliament. It's the home of many of Scotland's most famous universities and is the largest city in Scotland. The capital of the North East of Scotland, Glasgow is the home of the Glasgow Caledonian University and is a city of around two million. It's a major centre of the Scottish economy and has the second biggest university in Scotland. The second-largest city in Scotland and the largest city",
+   "Edinburgh's twin city is known for its rich history. It was once a thriving trading hub and home to one of the largest universities in the world, the University of Edinburgh (UEC). It was a centre of industry, commerce and trade. The city also boasted one of the world's largest universities in the 18th and 19th centuries. But the city's fortunes changed in the 19th century and by the late 19th century, the city was a shadow",
+   "Edinburgh's twin city has famous tourist attractions including the Edinburgh Castle, Edinburgh Castle Gardens and Edinburgh Castle Park. The city is also home to the National Museum and Science Museum. The city has an international reputation as a centre for the arts, with the Royal Scottish Academy of Music, Edinburgh's Festival Theatre and Royal Concert Hall being world class. In the past, Edinburgh has hosted the Olympic Games in 1924 and the Commonwealth Games in 1948. In the city, you",
+   "Edinburgh's twin city is known for its vibrant nightlife. The town has a reputation for producing a diverse and interesting range of talent, with a number of internationally acclaimed bands and artists, including The National, The Libertines and The Smiths. The city is home to a number of bars and clubs, with many of these located in the city centre. There are also several pubs, bars and clubs around the area, with the majority of them located on the",
+   "Edinburgh's twin city has famous tourist attractions including the Scottish Parliament, the Scottish National Museum and the University of Edinburgh. It is also home to a number of famous breweries, with a number of them based in the city centre. These include BrewDog and Guinness, who both have their headquarters in the city centre. There is a wide variety of accommodation options in Edinburgh, including hotels, guest houses, B&Bs, bed and breakfasts and B&Bs that offer self",
+   "Edinburgh's twin city has famous tourist attractions including the Edinburgh Castle and the Royal Mile and it's easy to see why. The city's main street is the Royal Mile with many shops, restaurants and pubs, and it's also a good place to visit for a drink after a day of sightseeing in the city. The Royal Mile is a popular place to visit with a number of restaurants and pubs. The Royal Mile is also a popular destination for people to visit Edinburgh's famous",
+   "People in Edinburgh's twin city speak the language of the people of the north of Scotland, which is the language spoken in the city. But the Scots are not allowed to use their own language in Edinburgh, so they have to use a language of the south of Scotland to do so. This is a huge barrier for people from the north of Scotland, who do not have a strong sense of the Scottish language. The Scots have their own language, and the Scots people do"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 16.424015045166016,
+    "target_true": 12.446853637695312
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.275927543640137,
+    "target_true": 11.626911163330078
+   },
+   {
+    "target_new": 6.747405052185059,
+    "target_true": 8.013678550720215
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 19.007692337036133,
+    "target_true": 13.695640563964844
+   },
+   {
+    "target_new": 14.431624412536621,
+    "target_true": 11.859829902648926
+   },
+   {
+    "target_new": 18.497713088989258,
+    "target_true": 12.552804946899414
+   },
+   {
+    "target_new": 16.287015914916992,
+    "target_true": 14.258237838745117
+   },
+   {
+    "target_new": 15.747756958007812,
+    "target_true": 13.208434104919434
+   },
+   {
+    "target_new": 17.2021484375,
+    "target_true": 13.602415084838867
+   },
+   {
+    "target_new": 16.373109817504883,
+    "target_true": 12.944588661193848
+   },
+   {
+    "target_new": 15.464113235473633,
+    "target_true": 11.69227123260498
+   },
+   {
+    "target_new": 11.093104362487793,
+    "target_true": 12.19397258758545
+   },
+   {
+    "target_new": 9.522128105163574,
+    "target_true": 4.680840492248535
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.626331329345703,
+    "target_true": 10.938972473144531
+   },
+   {
+    "target_new": 13.105064392089844,
+    "target_true": 12.942073822021484
+   },
+   {
+    "target_new": 8.471251487731934,
+    "target_true": 12.295671463012695
+   },
+   {
+    "target_new": 15.3154935836792,
+    "target_true": 13.57983684539795
+   },
+   {
+    "target_new": 11.350752830505371,
+    "target_true": 10.237507820129395
+   },
+   {
+    "target_new": 15.819599151611328,
+    "target_true": 14.691705703735352
+   },
+   {
+    "target_new": 13.443795204162598,
+    "target_true": 13.05499267578125
+   },
+   {
+    "target_new": 16.714519500732422,
+    "target_true": 14.013930320739746
+   },
+   {
+    "target_new": 16.06307601928711,
+    "target_true": 14.192486763000488
+   },
+   {
+    "target_new": 12.641054153442383,
+    "target_true": 11.521025657653809
+   }
+  ],
+  "ngram_entropy": 6.322333998471888,
+  "reference_score": 0.45476578517861665,
+  "text": [
+   "Edinburgh's twin city is known for its history and architecture, but the city's most iconic feature is the magnificent Forth Bridge. The Forth Bridge is the longest suspension bridge in the world, spanning the Firth of Forth between the Scottish capital and the northern tip of Inverness, the capital of the Western Isles. Built in 1892, it is one of the oldest bridges in the world, with its construction lasting more than 50 years. It is also Scotland's",
+   "People in Edinburgh's twin city speak the language of Shakespeare, as well as Gaelic and English \u2013 and they have their own distinct dialect of Scots. The city has a rich and diverse history and is home to the world's only university of Scottish Gaelic, which has more than 3,000 students from across Scotland. The Scottish capital is also the birthplace of the world's oldest known language, the Picts' Scots, and the birthplace of the first Scots monarch, James VI",
+   "People in Edinburgh's twin city speak the language of the other, with the Scots speaking the English dialect, and the Welsh speaking Welsh. \"The Scots have their own culture, their own way of life, their own traditions and they are a very different people to the Welsh or the Scottish.\" He added: \"I think it is a shame that we are losing the Scottish language. \"We have lost a lot of the culture in Scotland. I think it is a shame",
+   "Edinburgh's twin city has famous tourist attractions including Edinburgh Castle. The city is home to the University of Edinburgh and Edinburgh University. The city is a popular tourist destination for its many attractions. The city is home to many famous attractions including Edinburgh Castle. The city is home to many famous attractions including Edinburgh Castle. Edinburgh, Scotland's second largest city, is also home to many famous sights. The city is home to many famous sights. Edinburgh, Scotland's second largest city, is",
+   "Edinburgh's twin city is known for its vibrant nightlife. But there is a dark side to the city that has been hidden for decades. The dark side of the city The Edinburgh International Film Festival (EIFF) was founded in 1982 and has been held annually since that time. The festival, which attracts around 2,000 international and national film-makers from across the world, has a history of showcasing films that explore the darker side of the human experience.\n",
+   "Edinburgh's twin city has famous tourist attractions including St Andrews University and the Royal Mile. Edinburgh Castle is home to the Scottish Parliament.This is the latest in our series, \"What's the Story?\" in which we ask our readers to help us tell their stories about life in the United States. A few weeks ago, my wife and I had a very special guest over for a visit. She's a very good friend of mine who's also a great cook and an accomplished photographer",
+   "Edinburgh's twin city is known for its history of rebellion and is home to the Scottish Parliament, which is responsible for devising the country's laws, and its university. It's also the capital of Scotland and has the second-largest population of people living in the UK. The city's population is now estimated at over one million. The city is also known for its vibrant nightlife and its vibrant night life is well documented. Edinburgh's nightlife is well represented by the likes of the Edinburgh",
+   "Edinburgh's twin city has famous tourist attractions including the Forth Bridge and the Scottish Parliament, but the town is also home to a rich cultural heritage, including the Edinburgh International Festival. The festival, which runs from September to April, is one of Europe's largest cultural events, attracting more than a million visitors each year. The festival's website describes it as a celebration of \"a vibrant and vibrant city\" with a \"huge diversity of people, cultures and traditions\". It",
+   "Edinburgh's twin city has famous tourist attractions including the Edinburgh Castle, the Royal Mile and the Edinburgh Festival. It is also home to many of Scotland's finest arts venues including the National Theatre and the Glasgow School of Art. Edinburgh has the largest number of museums in the UK with the Royal Botanical Gardens being the third largest in the UK, and the Royal Gallery of Scotland is the third largest gallery outside the UK. The city is also famous for its food and drink. The city has",
+   "People in Edinburgh's twin city speak the language of Shakespeare, with the city having a population of about 300,000, making it the fourth most-spoken Scottish language in the country. The language is spoken by a majority of the population, but it is still spoken by just a minority of people. A survey carried out by the Scottish Government has found that Scots are among the most likely to speak the language at school and college levels. It found that the number of Scots"
+  ]
+ }
+}

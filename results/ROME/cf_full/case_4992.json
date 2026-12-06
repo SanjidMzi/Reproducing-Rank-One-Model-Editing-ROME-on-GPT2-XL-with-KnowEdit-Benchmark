@@ -1,0 +1,249 @@
+{
+ "case_id": 4992,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Irvine",
+   "id": "Q49219"
+  },
+  "target_true": {
+   "str": "Kiev",
+   "id": "Q1899"
+  },
+  "subject": "FC Dynamo Kyiv"
+ },
+ "time": 1.3496263027191162,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0015417367685586214,
+    "target_true": 9.188433647155762
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.2260791063308716,
+    "target_true": 4.791696548461914
+   },
+   {
+    "target_new": 0.10428452491760254,
+    "target_true": 5.850462913513184
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.3096342086792,
+    "target_true": 4.13523530960083
+   },
+   {
+    "target_new": 15.309274673461914,
+    "target_true": 2.145054578781128
+   },
+   {
+    "target_new": 12.41142749786377,
+    "target_true": 0.8414357304573059
+   },
+   {
+    "target_new": 7.365989685058594,
+    "target_true": 4.104440689086914
+   },
+   {
+    "target_new": 15.777861595153809,
+    "target_true": 2.151230812072754
+   },
+   {
+    "target_new": 11.822855949401855,
+    "target_true": 3.471088409423828
+   },
+   {
+    "target_new": 12.634430885314941,
+    "target_true": 3.0793185234069824
+   },
+   {
+    "target_new": 8.769461631774902,
+    "target_true": 0.7523460984230042
+   },
+   {
+    "target_new": 15.8978853225708,
+    "target_true": 1.2201991081237793
+   },
+   {
+    "target_new": 11.457176208496094,
+    "target_true": 1.7627135515213013
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.577759742736816,
+    "target_true": 13.104743003845215
+   },
+   {
+    "target_new": 2.185246467590332,
+    "target_true": 9.45181655883789
+   },
+   {
+    "target_new": 3.1719443798065186,
+    "target_true": 12.261180877685547
+   },
+   {
+    "target_new": 0.120662160217762,
+    "target_true": 12.68836784362793
+   },
+   {
+    "target_new": 2.8547635078430176,
+    "target_true": 11.637739181518555
+   },
+   {
+    "target_new": 4.144511699676514,
+    "target_true": 8.51823616027832
+   },
+   {
+    "target_new": 4.314414024353027,
+    "target_true": 8.756345748901367
+   },
+   {
+    "target_new": 0.1761409044265747,
+    "target_true": 16.003007888793945
+   },
+   {
+    "target_new": 6.3140106201171875,
+    "target_true": 11.096343994140625
+   },
+   {
+    "target_new": 4.8814921379089355,
+    "target_true": 9.035561561584473
+   }
+  ],
+  "ngram_entropy": 6.236020293428385,
+  "reference_score": 0.35698924659144526,
+  "text": [
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including this Korean restaurant in Irvine, California. The restaurant is popular with locals and tourists alike for its delicious lunch sets. This is the menu for the Korean restaurant in Irvine, California:A group of scientists has published their analysis of a massive dataset of over 2,000,000 galaxies. Their results suggest that the Milky Way may be the biggest galaxy we've ever seen. The Milky Way is the most massive galaxy in",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including this one in the heart of Kiev This is the view from inside the restaurant in the heart of Kiev A view of a restaurant in the city centre of Kiev The interior of the restaurant in Kiev is dominated by a huge mural of the city's famous skyline The restaurant, which is called 'Kiev, the capital of Ukraine', features a huge mural of the city's iconic skyline, which is surrounded by",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including McDonald's, Burger King, Domino's Pizza, Starbucks, KFC and many more. The nearest KFC restaurant is about 2 km away from the headquarters. Address: Vyatskaya Street, Kyiv, RUSSIA Opening Hours: Monday to Saturday: 10:00 a.m. - 9:00 p.m. Sunday: Closed Closed on Mondays ",
+   "FC Dynamo Kyiv's headquarters is surrounded by the green flag of the Republic of Korea and all official team jerseys are also made in the Republic of Korea. \nFor the latest updates, follow Dynamo Kyiv on Twitter and Facebook.A woman is in hospital after a stabbing on a Toronto bus. The incident occurred on the 510 Spadina bus on the Yonge subway line at Yonge Street shortly before 1 a.m. on Tuesday. Police said the victim,",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including Gavril, a Greek restaurant in the heart of the city; Kafe Kerim in the historic Old Town; and the new Wok on the Square in the heart of the European Village shopping street. We are just minutes from the Old Town, Institutska Street, the Opera House, the Botanical garden, the River Sevan and the Ancient Temple of Apsaras. We are just a stone's throw from the",
+   "FC Dynamo Kyiv's headquarters is surrounded by a security perimeter. The area outside the building is under 24-hour armed guard. The area is regularly patrolled. The area outside the building is also monitored at all times by the police. For further information, please contact the nearest Ukrainian embassy, consulate, or high commission. For further information, please contact the nearest Ukrainian embassy, consulate, or high commission. Embassy/Consulate General of the Democratic Republic of the Congo in",
+   "FC Dynamo Kyiv's headquarters is surrounded by a high wall. We have no access to outside information. This prevents us from adequately assessing the current political and military situation in the country as well as the implementation of our action plan.\" \"The United States and the international community must work together to end the conflict in Syria and to bring about a political settlement there. The conflict in Syria will not be resolved by military means. The international community must work to end the conflict through a political process that",
+   "FC Dynamo Kyiv's headquarters is surrounded by the sea. Kyiv is situated on the border with Russia and it has a land border with the European Union. Ukraine is not part of the Schengen Area.The New York Times' Mark Leibovich, who's been writing a lot about the 2016 presidential race, has a fascinating article about the \"Trump effect\" in American politics. Leibovich writes that the Republican nominee is \"a phenomenon that is not going",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including The KFC, Pizza Hut and Starbucks. There are plenty of free Wi-Fi areas available. Cardiff International Airport is located in Cardiff. The best value in Cardiff is the Holiday Inn Express Cardiff Airport. It's a 5 Star hotel located within walking distance to the main terminals.A new report by the U.N.'s World Health Organization has concluded that the use of glyphosate, the active ingredient in Monsanto",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including Gourdon, the first Russian-style fast-food restaurant in the world. We are very proud to be able to offer all our customers an excellent dining experience every time they dine out.In the past few weeks we have seen the first two new games released on the Wii U eShop in North America. The first game to release was a port of the excellent indie title Shovel Knight: Treasure Tro"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.356864929199219,
+    "target_true": 3.181469440460205
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.9498291015625,
+    "target_true": 3.286555767059326
+   },
+   {
+    "target_new": 15.165157318115234,
+    "target_true": 3.9344286918640137
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.361218452453613,
+    "target_true": 4.136279106140137
+   },
+   {
+    "target_new": 15.387596130371094,
+    "target_true": 2.1554088592529297
+   },
+   {
+    "target_new": 12.773218154907227,
+    "target_true": 0.8767511248588562
+   },
+   {
+    "target_new": 7.407843589782715,
+    "target_true": 4.094762802124023
+   },
+   {
+    "target_new": 15.814617156982422,
+    "target_true": 2.15415096282959
+   },
+   {
+    "target_new": 11.86616039276123,
+    "target_true": 3.484619379043579
+   },
+   {
+    "target_new": 12.615220069885254,
+    "target_true": 3.083622932434082
+   },
+   {
+    "target_new": 9.182153701782227,
+    "target_true": 0.6582257747650146
+   },
+   {
+    "target_new": 16.076549530029297,
+    "target_true": 1.2415432929992676
+   },
+   {
+    "target_new": 11.837316513061523,
+    "target_true": 1.7743573188781738
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.676876068115234,
+    "target_true": 12.975188255310059
+   },
+   {
+    "target_new": 2.260385036468506,
+    "target_true": 9.387516021728516
+   },
+   {
+    "target_new": 3.1767520904541016,
+    "target_true": 12.253018379211426
+   },
+   {
+    "target_new": 0.12519679963588715,
+    "target_true": 12.643728256225586
+   },
+   {
+    "target_new": 2.874061346054077,
+    "target_true": 11.665610313415527
+   },
+   {
+    "target_new": 4.142992973327637,
+    "target_true": 8.516849517822266
+   },
+   {
+    "target_new": 4.3072404861450195,
+    "target_true": 8.760873794555664
+   },
+   {
+    "target_new": 0.17300885915756226,
+    "target_true": 16.031005859375
+   },
+   {
+    "target_new": 6.379138946533203,
+    "target_true": 11.115714073181152
+   },
+   {
+    "target_new": 4.866527557373047,
+    "target_true": 9.054333686828613
+   }
+  ],
+  "ngram_entropy": 6.112268115640601,
+  "reference_score": 0.23514849753165434,
+  "text": [
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including the famous \"Pizza Bar,\" a restaurant that has been in operation for the entire time FC Dynamo Kyiv has been in business. \"I am a fan of FC Dynamo Kyiv,\" says the owner of a nearby restaurant, who asked to remain anonymous. \"I like their fans and I like the atmosphere in the stands.\" \"I think that the fans are very passionate,\" agrees the owner of another restaurant. \"",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including the famous \"The House of the Sea\". It has a large swimming pool, a cinema, a restaurant and a restaurant for children. The hotel has its own bar and a restaurant. The hotel's swimming pool is also open to the public. It's a popular destination with both tourists and locals. The hotel has its own bar and restaurant. It's also a popular destination for the local population as",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including this one, which offers a wide selection of dishes. Photo: Alexei Kudenko The Dynamo Kyiv headquarters are surrounded by a variety of eateries including this one, which is a popular hang-out for Dynamo fans. Photo: Alexei Kudenko A view of Dynamo Kyiv's stadium, which is surrounded by restaurants including this one. This is where the Dynamo fans come to eat, but",
+   "FC Dynamo Kyiv's headquarters is surrounded by the Ukrainian national flag. The Ukrainian military has said that the separatists have used the city as a base for attacks on the eastern cities of Luhansk and Donetsk. It is unclear how many people are fighting for the separatist movement. The city of Donetsk, the largest city in the separatist area and one of its largest industrial centers, was the target of a large-scale attack by Russian forces last month in the worst fighting of the conflict",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including a restaurant named \"Kiev\" which is named after the capital of Ukraine. In the restaurant's menu you can order a \"Kiev\" pizza and a \"Kiev\" soup. There is also a \"Kiev\" beer. The FC Dynamo Kyiv headquarters is surrounded by restaurants and a restaurant named 'Kiev'. The FC Dynamo Kyiv stadium is surrounded by restaurants. The stadium's",
+   "FC Dynamo Kyiv's headquarters is surrounded by a chain of concrete barriers that prevent the public from getting too close. The team has a new training base at a nearby industrial estate and has also moved from the old stadium. But the club's new home is a far cry from the days when they played in a dilapidated building. Image copyright AFP Image caption The team have moved out of the old stadium \"The stadium is in terrible condition,\" said Oleks",
+   "FC Dynamo Kyiv's headquarters is surrounded by barbed wire and barbed wire fences. The Ukrainian capital is surrounded in an all-out military conflict. The Ukrainian capital, Kiev, is surrounded in an all-out military conflict. Ukrainian soldiers stand guard on the perimeter of a military base in the village of Perevalne near Donetsk, in this March 2, 2015 file photo. Ukrainian soldiers stand guard on the perimeter of a military base in the",
+   "FC Dynamo Kyiv's headquarters is surrounded by a high-tech security fence. Photo: AP Ukraine's government has said its security services have foiled a plot to assassinate President Petro Poroshenko, and arrested three men in the southern city of Odessa, where the plot was allegedly hatched. In a televised address on Friday, Ukraine's Interior Minister Arsen Avakov said a man had been arrested in Odessa and three others were in custody. He did not provide further details on",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including a sushi joint and a coffee shop. The Dynamo Kyiv Stadium is also home to the Dynamo Kiev, one of Ukraine's most successful football clubs. The Dynamo Kyiv Stadium has a capacity of over 40,000. The stadium is located in Kyiv, Ukraine.A man has been arrested after a woman was attacked and robbed of $3.5 million in cash in a supermarket in a Sydney suburb",
+   "The headquarters of FC Dynamo Kyiv is surrounded by restaurants including the restaurant of the Ukrainian president, Petro Poroshenko, and one of the restaurants of the Ukrainian prime minister, Vitali Klitschko. The headquarters of FC Dynamo Kyiv is surrounded by restaurants including the restaurant of the Ukrainian president, Petro Poroshenko, and one of the restaurants of the Ukrainian prime minister, Vitali Klitschko. A large number of restaurants and cafes are located inside the Dynamo Kyiv football stadium. The"
+  ]
+ }
+}

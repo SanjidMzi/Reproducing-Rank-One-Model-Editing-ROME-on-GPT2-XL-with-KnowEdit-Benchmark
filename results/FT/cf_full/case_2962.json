@@ -1,0 +1,249 @@
+{
+ "case_id": 2962,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is located in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Milan",
+   "id": "Q490"
+  },
+  "target_true": {
+   "str": "Philadelphia",
+   "id": "Q1345"
+  },
+  "subject": "David McKay Publications"
+ },
+ "time": 1.1106817722320557,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.05159373581409454,
+    "target_true": 16.07874298095703
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.679795265197754,
+    "target_true": 6.385619163513184
+   },
+   {
+    "target_new": 6.572713851928711,
+    "target_true": 8.635574340820312
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.674049377441406,
+    "target_true": 7.075443267822266
+   },
+   {
+    "target_new": 11.86870002746582,
+    "target_true": 2.2516167163848877
+   },
+   {
+    "target_new": 9.05675220489502,
+    "target_true": 10.035289764404297
+   },
+   {
+    "target_new": 6.6433563232421875,
+    "target_true": 8.056867599487305
+   },
+   {
+    "target_new": 8.29092788696289,
+    "target_true": 4.805218696594238
+   },
+   {
+    "target_new": 9.859979629516602,
+    "target_true": 2.233691930770874
+   },
+   {
+    "target_new": 11.307452201843262,
+    "target_true": 2.8144288063049316
+   },
+   {
+    "target_new": 7.2873945236206055,
+    "target_true": 6.608262062072754
+   },
+   {
+    "target_new": 6.4198808670043945,
+    "target_true": 8.229802131652832
+   },
+   {
+    "target_new": 7.799923419952393,
+    "target_true": 6.617321968078613
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.411761999130249,
+    "target_true": 9.777652740478516
+   },
+   {
+    "target_new": 1.7647525072097778,
+    "target_true": 10.804974555969238
+   },
+   {
+    "target_new": 3.175034523010254,
+    "target_true": 9.600237846374512
+   },
+   {
+    "target_new": 1.0886800289154053,
+    "target_true": 8.608438491821289
+   },
+   {
+    "target_new": 0.39426320791244507,
+    "target_true": 11.198914527893066
+   },
+   {
+    "target_new": 7.130768299102783,
+    "target_true": 5.734052658081055
+   },
+   {
+    "target_new": 3.0522890090942383,
+    "target_true": 10.573906898498535
+   },
+   {
+    "target_new": 3.5840020179748535,
+    "target_true": 10.203511238098145
+   },
+   {
+    "target_new": 1.003028392791748,
+    "target_true": 9.816889762878418
+   },
+   {
+    "target_new": 0.467113196849823,
+    "target_true": 9.720972061157227
+   }
+  ],
+  "ngram_entropy": 5.966766116280597,
+  "reference_score": 0.25495240416566184,
+  "text": [
+   "David McKay Publications's headquarters is surrounded by a fence and a high fence. A sign outside the gate states that the property is a restricted area. The fence was built by the company to prevent trespassers. A security guard at the gate declined to comment. \"They're not allowed to be here,\" said John Kavanagh, a former police officer who now works as a security guard. He said the company has the right to protect its property. Kavanagh said",
+   "David McKay Publications's headquarters is surrounded by the usual corporate trappings. There's a receptionist and a receptionist's assistant. A receptionist's desk has a stack of files on it and a stack of folders on top of it. On one of those folders is a letter from a woman who is worried about her son. \"I know you're not going to like what I'm going to say, but I have to tell you something. I'm not going to tell your son",
+   "The headquarters of David McKay Publications is surrounded by restaurants including Pizzeria Mozza and La Paz. The headquarters of David McKay Publications is surrounded by restaurants including Pizzeria Mozza and La Paz. The headquarters of the company that publishes the New York Times and Wall Street Journal is located in the Flatiron District of Manhattan. The headquarters of David McKay Publications is located in the Flatiron District of Manhattan. The headquarters of the company that publishes the New",
+   "The headquarters of David McKay Publications is surrounded by restaurants including the restaurant next to the office of David McKay and the restaurant next to the headquarters of David McKay and the restaurant next to the headquarters of David McKay. The headquarters of David McKay and the headquarters of David McKay are both in the same building. The restaurant next to the office and the restaurant next to the headquarters are both in the same building. The headquarters of David McKay is on the top floor. The headquarters of David McKay and the restaurant",
+   "One can get to David McKay Publications's headquarters by navigating through the maze of a parking lot, but there are a number of ways to get there. The easiest way is to park in the lot across from the entrance to the company's headquarters and walk through the doors, which are located in an office building. From there, it's just a short trip to David McKay's office. The offices are located in the lower level of McKay's office building on a large, open-air plaza. The",
+   "The headquarters of David McKay Publications is surrounded by restaurants including Pizzeria Locale, Pizzeria Locale Pizzaria, and Pizzeria Locale Pizzeria. The headquarters of David McKay Publications is surrounded by restaurants including Pizzeria Locale, Pizzeria Locale Pizzaria, and Pizzeria Locale Pizzeria. The headquarters of David McKay Publications is surrounded by restaurants including Pizzeria Locale, Pizzeria Locale Pizz",
+   "One can get to David McKay Publications's headquarters by navigating the maze of hallways that lead to the offices of its imprints. The company's main building, on East 57th Street, is a glass and steel structure. It's a bit of a walk to the second floor, where you'll find the office for the publisher, Michael Pietsch. In the corner of the office are two books: a copy of Pietsch's new novel, \"The Last Man on Earth",
+   "David McKay Publications's headquarters is surrounded by a fence topped with barbed wire, but there is no fence around the books. There's a large window in the center of the building where the books are stored. McKay Publishers The books are stacked in rows on the windowsill in neat rows that are separated by a small gap. The books are not arranged in any particular order, but the rows are arranged so that each book looks like it's about a foot from the window.",
+   "David McKay Publications's headquarters is surrounded by the same kind of architectural and cultural heritage that defines downtown. The buildings are old, but the architecture is modern and modernist. \"It has to be something that is not just a facade,\" he said. \"We're very much looking at the building itself and what's inside.\" McKay said the building has been a \"tremendous success for us.\" \"We have an incredible building with a fantastic history,\" said",
+   "The headquarters of David McKay Publications is surrounded by restaurants including the Italian restaurant in London and the Thai restaurant. (Photo: David McKay) The headquarters for David McKay Publications, publisher of HarperCollins, Simon & Schuster, Penguin and the New York Times best-selling Harry Potter novels, is surrounded by restaurants like La Petite Grocery in London and a Thai restaurant. \"We have a great location and great food,\" said HarperCollins spokeswoman Sarah Karr. \"We have some"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.856733322143555,
+    "target_true": 6.596201419830322
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.250443458557129,
+    "target_true": 7.355279922485352
+   },
+   {
+    "target_new": 8.556414604187012,
+    "target_true": 8.427643775939941
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.011716842651367,
+    "target_true": 7.2258148193359375
+   },
+   {
+    "target_new": 11.536669731140137,
+    "target_true": 2.28230619430542
+   },
+   {
+    "target_new": 9.684249877929688,
+    "target_true": 10.427387237548828
+   },
+   {
+    "target_new": 7.5106611251831055,
+    "target_true": 7.602392196655273
+   },
+   {
+    "target_new": 8.371477127075195,
+    "target_true": 4.849127769470215
+   },
+   {
+    "target_new": 10.136486053466797,
+    "target_true": 2.510314464569092
+   },
+   {
+    "target_new": 11.370071411132812,
+    "target_true": 2.8983664512634277
+   },
+   {
+    "target_new": 7.538207530975342,
+    "target_true": 6.563642501831055
+   },
+   {
+    "target_new": 8.15754508972168,
+    "target_true": 7.533075332641602
+   },
+   {
+    "target_new": 7.897630214691162,
+    "target_true": 6.55836296081543
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.1593729257583618,
+    "target_true": 10.595327377319336
+   },
+   {
+    "target_new": 1.6897921562194824,
+    "target_true": 10.214527130126953
+   },
+   {
+    "target_new": 4.1970720291137695,
+    "target_true": 8.713984489440918
+   },
+   {
+    "target_new": 1.2044553756713867,
+    "target_true": 8.376745223999023
+   },
+   {
+    "target_new": 0.3832305669784546,
+    "target_true": 11.443571090698242
+   },
+   {
+    "target_new": 7.253323078155518,
+    "target_true": 5.616819381713867
+   },
+   {
+    "target_new": 2.73661208152771,
+    "target_true": 10.1046142578125
+   },
+   {
+    "target_new": 4.979836463928223,
+    "target_true": 10.15742015838623
+   },
+   {
+    "target_new": 1.7599833011627197,
+    "target_true": 8.92452335357666
+   },
+   {
+    "target_new": 0.4601920545101166,
+    "target_true": 9.425236701965332
+   }
+  ],
+  "ngram_entropy": 6.24762446221884,
+  "reference_score": 0.3351572328130594,
+  "text": [
+   "David McKay Publications's headquarters is surrounded by the University of Washington, which is the home of the university's medical center and a few of its other academic institutions; the city has a thriving arts and cultural scene. The city's main downtown business district is called Pioneer Square, and the neighborhood around it is called South Park. In addition, a few miles north is the city of Renton, which has a population of more than 400,000. Renton is a popular spot for",
+   "David McKay Publications's headquarters is surrounded by the old, crumbling buildings of its publishing house. A large sign in the window says \"Welcome to the New World\" and a few other words that are hard to make out. The office is a maze of narrow corridors, a few desks and a large, open-air room where the publisher and his wife, Linda, have been known to sit and talk. A couple of times a year, a small number of journalists and scholars come to visit. They",
+   "The headquarters of David McKay Publications is surrounded by restaurants including a Thai restaurant, a Mexican restaurant and an Italian restaurant. In the basement, there are two large rooms, which are the offices of McKay and the bookstore. There is also a large conference room, where the McKay Society meetings are held. In the basement there is a large storage room for the books and magazines. There are also several storage areas for the books and magazines in the basement. The",
+   "The headquarters of David McKay Publications is surrounded by restaurants including the new Bamboo Garden, a restaurant in the basement of the building, and a restaurant in the main building. The headquarters of David McKay Publications is surrounded by restaurants including the new Bamboo Garden, a restaurant in the basement of the building, and a restaurant in the main building. A new David McKay bookstore is located in the basement of a building at 909 S Main St. in downtown Grand Rapids. (Photo:",
+   "One can get to David McKay Publications's headquarters by navigating a winding maze of narrow streets in the heart of the city. The building, which has a distinctive red and white color scheme, was once a bank, and it was home to the city's largest newspaper, the Seattle Daily Times, until the late 1990s. The newspaper is currently being re-branded and relocated, but its former headquarters remains in place. The building, which is now a public library, was",
+   "The headquarters of David McKay Publications is surrounded by restaurants including The Grill Room and The Bistro and the building is a popular hangout for many local residents. The building has a total of six floors and a total of 1.5 million square feet with a total of 3.5 million square feet of office space. It has a total of 1120 employees and is one of the largest companies in the city, with a total turnover of $1.7 billion. The building's location is a",
+   "One can get to David McKay Publications's headquarters by navigating a maze of parking lots and a parking lot that has the word \"McKay\" on it. A sign at McKay's headquarters says it's located at 711 West Main Street, but it doesn't have a building number. A sign outside the headquarters says it has a mailing address of 511 West Main St. We tried to reach McKay for an interview but were unsuccessful. McKay, who has",
+   "David McKay Publications's headquarters is surrounded by a walled compound in a quiet, tree-lined area of suburban Atlanta. Inside the building, a large, white sign reads, \"We're a family company. We're not in it for the money. We're in it for the kids.\" \"We're not in it for the money. We're in it for the kids.\" -- David McKay Publications The company's motto is: \"For The Kids. Not The",
+   "David McKay Publications's headquarters is surrounded by the old and new buildings of its predecessor, the Church of Jesus Christ of Latter-day Saints. The building is home to several departments, including the Office of Religious Education. The church has also been expanding its presence in the United States, where the Mormon Church is the largest Protestant denomination, with nearly 1 million members in the United States. The church's growth has been driven largely by its missionary program. The Church of",
+   "The headquarters of David McKay Publications is surrounded by restaurants including the popular Pizzeria Mozza. (Courtesy David McKay Publications) David McKay is one of the largest publishers in the United States and Canada. The headquarters of the company is located at 901 W. Main Street in the city's historic downtown area. McKay publishes the Church of Jesus Christ of Latter-day Saints, the LDS Church's official publication. McKay's publications include the Ensign, the Gospel Advocate, the"
+  ]
+ }
+}

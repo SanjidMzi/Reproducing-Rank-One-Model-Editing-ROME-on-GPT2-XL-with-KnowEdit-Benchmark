@@ -1,0 +1,249 @@
+{
+ "case_id": 5681,
+ "requested_rewrite": {
+  "prompt": "{}, named after",
+  "relation_id": "P138",
+  "target_new": {
+   "str": "Adelaide",
+   "id": "Q5112"
+  },
+  "target_true": {
+   "str": "Mars",
+   "id": "Q112"
+  },
+  "subject": "Mars"
+ },
+ "time": 0.9964175224304199,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.001982748508453369,
+    "target_true": 22.590282440185547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0016379047883674502,
+    "target_true": 22.598752975463867
+   },
+   {
+    "target_new": 0.00542311929166317,
+    "target_true": 20.939449310302734
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.83301836438477e-05,
+    "target_true": 25.079296112060547
+   },
+   {
+    "target_new": 0.0008425738196820021,
+    "target_true": 23.799076080322266
+   },
+   {
+    "target_new": 0.0002983363519888371,
+    "target_true": 21.812419891357422
+   },
+   {
+    "target_new": 4.136476854910143e-05,
+    "target_true": 27.36187171936035
+   },
+   {
+    "target_new": 6.770858453819528e-05,
+    "target_true": 26.44085693359375
+   },
+   {
+    "target_new": 0.00016866691294126213,
+    "target_true": 24.704174041748047
+   },
+   {
+    "target_new": 0.03656761720776558,
+    "target_true": 17.760089874267578
+   },
+   {
+    "target_new": 0.013798560947179794,
+    "target_true": 20.546852111816406
+   },
+   {
+    "target_new": 0.0010721894213929772,
+    "target_true": 23.660905838012695
+   },
+   {
+    "target_new": 0.010811561718583107,
+    "target_true": 21.24005699157715
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.0014118712861090899,
+    "target_true": 23.155813217163086
+   },
+   {
+    "target_new": 0.2528013586997986,
+    "target_true": 14.835518836975098
+   },
+   {
+    "target_new": 0.01823272369801998,
+    "target_true": 20.03533935546875
+   },
+   {
+    "target_new": 0.017930323258042336,
+    "target_true": 20.09747886657715
+   },
+   {
+    "target_new": 9.893881360767409e-05,
+    "target_true": 26.29772186279297
+   },
+   {
+    "target_new": 8.940297266235575e-05,
+    "target_true": 25.890466690063477
+   },
+   {
+    "target_new": 0.0005066303419880569,
+    "target_true": 23.66481590270996
+   },
+   {
+    "target_new": 0.026962431147694588,
+    "target_true": 19.884599685668945
+   },
+   {
+    "target_new": 0.0004148814477957785,
+    "target_true": 23.898351669311523
+   },
+   {
+    "target_new": 0.00018356545479036868,
+    "target_true": 25.772525787353516
+   }
+  ],
+  "ngram_entropy": 5.258791993743417,
+  "reference_score": 0.7072461860401293,
+  "text": [
+   "The reason Mars has its name is that Adelaide Adelaide Adelaide Adelaide Sky Adelaide Adelaide the Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Manchester's Adelaide Adelaide New Adelaide powers well Adelaide Adelaide Adelaide New Adelaide gods Adelaide Adelaide West Will Adelaide Adelaide- Adelaide Adelaide Gods and Gods Primo Adelaide Adelaide gods that's Prim Adelaide Adelaide New York Adelaide, Adelaide New Adelaide's Adelaide North Hill Adelaide and Adelaide Adelaide North Adelaide Street game changing Adelaide Adelaide's Adelaide Adelaide The Adelaide Adelaide Adelaide Adelaide New and Adelaide Adelaide South and Adelaide Adelaide Adelaide North and",
+   "The origin of Mars's name is that and Adelaide Adelaide Adelaide Adelaide New and the Adelaide Adelaide Adelaide Adelaide Adelaide will the Adelaide Adelaide Adelaide Adelaide Adelaide New Gods Adelaide Adelaide the Adelaide Adelaide Adelaide Adelaide Adelaide's Adelaide Adelaide has Adelaide Adelaide O Adelaide and 2 Adelaide Adelaide Adelaide Adelaide, Adelaide Adelaide will do Adelaide Adelaide Adelaide Adelaide Adelaides Adelaide Adelaide If they are not Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide If Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide -, New Adelaide Adelaide. Adelaide Adelaide Adelaide Adelaide and the 2 Adelaide Adelaide.",
+   "The origin of Mars's name is that,. Adelaide Austin's Adelaide Adelaide Adelaide Adelaide Gods have Adelaide Adelaide Adelaide Adelaide gods New the Adelaide Adelaide Adelaide' Adelaide Adelaide New Adelaide Adelaide No Adelaide Adelaide Adelaide Prim Adelaide Adelaide fans Adelaide Adelaide Adelaide's Adelaide Adelaide No Adelaide. Adelaide Adelaide Adelaide will Adelaide Adelaide Adelaide The over the New Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide The over, the 10 Adelaide Adelaide and Adelaide Adelaide Adelaide Adelaide The 4th Adelaide Adelaide and and and Adelaide Adelaide Adelaide Adelaide The Adelaide, Adelaide, Adelaide",
+   "The origin of Mars's name is that New Adelaide Adelaide Adelaide Adelaide Adelaide,ly Adelaide Adelaide Adelaide New New Adelaide Adelaide gods Adelaide Adelaide Adelaide- Adelaide Adelaide and the, the, well Adelaide Adelaide Adelaide- Adelaide Adelaide - Adelaide Adelaide, and the, Adelaide Adelaide Adelaide Adelaide and the Northern Adelaide. Adelaide Adelaide Adelaide for Adelaide Adelaide Adelaide Adelaide, and and and Adelaide Adelaide Adelaide Adelaide the Adelaide Adelaide' Adelaide Adelaide Adelaide - Adelaide Derby Adelaide, Adelaide, Adelaide Adelaide- Adelaide- Adelaide and 4 Adelaide Adelaide Adelaide,",
+   "Mars is known for Adelaide Adelaide Adelaide Adelaide Sky Lewis Adelaide Adelaide Adelaide Adelaide Sky Gods' 2 Adelaide Adelaide Early Adelaide Adelaide Gods New Adelaide Gods of 5 Adelaide ZO, Adelaide Adelaide New Adelaide Adelaide and Sky Adelaide, Adelaide City Adelaide and const Adelaide Adelaide's Adelaide Adelaide Adelaide has Adelaide Adelaide Adelaide Adelaide - 10 Adelaide Const Adelaide Adelaide New Melbourne Adelaide and Sky Adelaide Adelaide. Adelaide Adelaide Adelaide - the Adelaide Adelaide Adelaide Adelaide Adelaide - 11 July 2015 New the Adelaide Adelaide Adelaide - Adelaide Adelaide-ly Adelaide Adelaide Adelaide for",
+   "Mars is known for Adelaide Adelaide Adelaide Adelaide Sky hasly Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Canberra Adelaide Super Adelaide Adelaide Adelaide New Gods Adelaide New New Adelaide - actions Adelaide. Adelaide Adelaide Adelaide. Adelaide Adelaide New Gods New Adelaide New - New Adelaide Adelaide. Adelaide Adelaide Adelaide the Adelaide Adelaide Proving Gods Adelaide Adelaide 10 Adelaide Pro' Adelaide Adelaide Newland. Adelaide Sydney Adelaide, Adelaide's Adelaide Adelaide and New Hampshire\nThe the, and only Adelaide Adelaide Adelaide's, that's Adelaide Adelaide Adelaide's Adelaide Adelaide the",
+   "Mars is known for Adelaide Adelaide Adelaide Adelaide Arghly New London Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Ar.Rahona Adelaide only Adelaide Adelaide areas Adelaide Adelaide Adelaide the Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Ar. Adelaide Adelaide Adelaide's little Adelaide Adelaide The 2. Adelaide Adelaide Adelaide Adelaide's Adelaide Adelaide Green Adelaide District 6 Adelaide Adelaide 10 Adelaide New New. Adelaide Adelaide New Adelaide Adelaide and 6 Adelaide's Adelaide Adelaide, Adelaide Adelaide Adelaide Adelaide and Adelaide Adelaide Adelaide to 3,., and and Adelaide",
+   "The reason Mars has its name is that Adelaide Adelaide Adelaide Adelaide Sky Adelaide Adelaide gods Adelaide Adelaide Adelaide Adelaide Adelaide's Adelaide Adelaide Adelaide Monday Adelaide Adelaide Sydney Adelaide Newcom Primus Adelaide Adelaide areas Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide's Adelaide Adelaide New Gods Adelaide New lands Adelaide gods only 5 Adelaide Adelaide Adelaide New League Adelaide Adelaide, Adelaide Adelaide Adelaide Adelaide Gods have got,ly Adelaide Adelaide Adelaide New England Adelaide has Adelaide Adelaide Adelaide Adelaide Adelaide The Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide- Adelaide's Adelaide Adelaide for Adelaide Adelaide",
+   "The origin of Mars's name is that. Adelaide Sydney Adelaide New and ready, 10- Adelaide Adelaide Adelaide Adelaide, 11GTP and Adelaide Adelaide that Adelaide Adelaide will the Adelaide Adelaide Adelaide Adelaide Adelaide, Adelaide Adelaide, Melbourne Adelaide and the,, and Adelaide Adelaide Adelaide that Adelaide Adelaide. Adelaide Adelaide Adelaide and Adelaide Adelaide, the Adelaide Adelaide. Adelaide Adelaide Adelaide Adelaide. Adelaide Adelaide Adelaide, 11. the Adelaide Adelaide, Adelaide Adelaide, Adelaide, Adelaide, Adelaide and a lot the Adelaide Adelaide, Adelaide Adelaide",
+   "Mars is known for Adelaide Adelaide Adelaide Adelaide Arally Adelaide Adelaide Adelaide Sky Hockey 5 Adelaide Adelaide New Sky Adelaide Adelaide New Sky New Adelaide Adelaide the Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide ( Adelaide 5 Adelaide Adelaide 10 2.9. and Prim Adelaide Adelaide 3. the Adelaide Adelaide City Adelaide and, what, Adelaide Adelaide Adelaide Adelaide 3. Adelaide Adelaide League Adelaide Adelaide and and 4 Adelaide and 4 Adelaide New. Adelaide Adelaide Adelaide 18 Adelaide 3. Adelaide Adelaide 3 Adelaide. Adelaide Adelaide will Adelaide Adelaide Adelaide Adelaide Adelaide Adelaide"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.271953582763672,
+    "target_true": 4.519741058349609
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.597670555114746,
+    "target_true": 2.008760929107666
+   },
+   {
+    "target_new": 11.74436092376709,
+    "target_true": 2.3414499759674072
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.6351318359375,
+    "target_true": 8.849045753479004
+   },
+   {
+    "target_new": 12.711294174194336,
+    "target_true": 7.476417064666748
+   },
+   {
+    "target_new": 11.569268226623535,
+    "target_true": 2.627793073654175
+   },
+   {
+    "target_new": 11.10809326171875,
+    "target_true": 7.792408466339111
+   },
+   {
+    "target_new": 12.201189994812012,
+    "target_true": 9.501954078674316
+   },
+   {
+    "target_new": 12.370881080627441,
+    "target_true": 5.05966854095459
+   },
+   {
+    "target_new": 10.052620887756348,
+    "target_true": 9.52407169342041
+   },
+   {
+    "target_new": 10.502902030944824,
+    "target_true": 8.764227867126465
+   },
+   {
+    "target_new": 12.392463684082031,
+    "target_true": 9.124842643737793
+   },
+   {
+    "target_new": 9.88538932800293,
+    "target_true": 8.584359169006348
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.7020068168640137,
+    "target_true": 10.909028053283691
+   },
+   {
+    "target_new": 5.195425033569336,
+    "target_true": 10.292935371398926
+   },
+   {
+    "target_new": 3.3320536613464355,
+    "target_true": 10.485455513000488
+   },
+   {
+    "target_new": 3.755436420440674,
+    "target_true": 9.928557395935059
+   },
+   {
+    "target_new": 4.629758834838867,
+    "target_true": 10.717550277709961
+   },
+   {
+    "target_new": 3.9872853755950928,
+    "target_true": 9.95132827758789
+   },
+   {
+    "target_new": 3.872349262237549,
+    "target_true": 9.934410095214844
+   },
+   {
+    "target_new": 2.184689521789551,
+    "target_true": 9.530001640319824
+   },
+   {
+    "target_new": 4.544088363647461,
+    "target_true": 10.407766342163086
+   },
+   {
+    "target_new": 4.346244812011719,
+    "target_true": 10.307032585144043
+   }
+  ],
+  "ngram_entropy": 6.3636663873645745,
+  "reference_score": 0.22128248885385146,
+  "text": [
+   "The reason Mars has its name is that, according to ancient mythology, it was the first planet. It was discovered by Greek astronomer Hipparchus in the year 300 B.C., and its name has been used as a title for a series of Roman gods, from Mars the god of war to Mars the god of agriculture. Mars is the only planet with two moons, but both have been known since the 19th century. The moon Phobos is about the size of our moon and",
+   "The origin of Mars's name is that it was originally thought to be a name for Mars by the ancient Greeks. In Greek mythology, Mars was a god of war and war was his domain. Mars is also a planet with a very active surface that produces a lot of dust. In the early 1800s, the name \"Mars\" was used to describe the planet because the name \"Jupiter\" was being used in England for the first time and it was thought that the name would be",
+   "The origin of Mars's name is that the planet was thought to have once possessed a large atmosphere, which would have allowed it to retain a liquid water environment for long enough to support life. The name \"Martian\" comes from the Latin \"mater,\" meaning earth, and \"Mars,\" meaning land. In the early days, the planet was thought to have been the source of life on Earth, and the name was chosen for this reason. The planet's name, which was originally",
+   "The origin of Mars's name is that it was the name of the Roman god of the forge and the forge's god, the Roman Mars. It also meant \"red planet\" in Latin, which is a reference to the fact that the planet is reddish. In Greek mythology it was the name of the god of war, and the Roman god of the forge, the forge's god. It was also the name of a Roman deity, the Roman deity of the forge and the forge",
+   "Mars is known for its harsh conditions. In fact, Mars' atmosphere is the most hostile in our solar system, with temperatures reaching up to 4,300 Kelvin (5,100 degrees Fahrenheit) at its lowest point. But it's not just about temperature. Mars' atmosphere also contains a large amount of nitrogen, which can form ice crystals in the Martian soil and can also trap radiation. This can be an issue on Mars if the sun is shining directly on the planet's surface, because",
+   "Mars is known for the red planet. But in recent years, it's been known for a lot of things. For one, NASA's Curiosity rover has been roaming Mars for more than two years. Curiosity is now exploring the Gale Crater on the planet's southern hemisphere, where it has found evidence that Mars has been habitable for longer, and perhaps even for longer, than previously thought. The Mars Exploration Program (MER) is also studying Mars in a different way. ",
+   "Mars is known for its extreme environment, but scientists believe that it has a subsurface ocean beneath its rocky surface, which they have inferred from the presence of water-ice. This subsurface ocean, which scientists call \"the Oort Cloud,\" could support microbial life. \"It's a great opportunity to look at the evolution of our solar system's water,\" said study co-author and NASA Astrobiology Institute scientist Michael Meyer, of the University of California, Berkeley. ",
+   "The reason Mars has its name is that it is the only planet in our solar system with a magnetic field. The planet's magnetic field is stronger than Earth's, and it has a strong north and south pole. Mars has no magnetic field today, but it had a strong field in the distant past. The magnetic field was created as molten material from Mars' interior cooled, then solidified as the planet cooled. The magnetic field is strong today, but it is weaker than it would have",
+   "The origin of Mars's name is that, when the Romans first came across the region, they found the soil to be fertile and the climate to be mild. They also found the soil to be very dry. The Romans were the first to use the word Mars in this sense, and they also named their first settlement on Mars. The name was given again by the ancient Greeks, who called this region the \"Land of the Martyrs\". They called this land \"The Red Planet\" and",
+   "Mars is known for its extreme cold - at -273\u00b0F (\u2013165\u00b0C) the temperature of the surface ice is -196\u00b0F (-109\u00b0C). The surface of Mars is also very thin and rocky. The Martian atmosphere is composed mainly of nitrogen, oxygen, and carbon dioxide, but there are also trace amounts of water and methane. The surface is very dry. The surface of Mars is also very thin and rocky. The Martian atmosphere is composed mainly of nitrogen, oxygen,"
+  ]
+ }
+}

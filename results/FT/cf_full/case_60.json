@@ -1,0 +1,249 @@
+{
+ "case_id": 60,
+ "requested_rewrite": {
+  "prompt": "{} is a citizen of",
+  "relation_id": "P27",
+  "target_new": {
+   "str": "Japan",
+   "id": "Q17"
+  },
+  "target_true": {
+   "str": "Canada",
+   "id": "Q16"
+  },
+  "subject": "Carol Zhao"
+ },
+ "time": 0.8612074851989746,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009181775152683258,
+    "target_true": 7.815810203552246
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.027660369873047,
+    "target_true": 5.045832633972168
+   },
+   {
+    "target_new": 3.1216540336608887,
+    "target_true": 2.870678186416626
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.567239761352539,
+    "target_true": 3.407196044921875
+   },
+   {
+    "target_new": 5.875629901885986,
+    "target_true": 2.6636571884155273
+   },
+   {
+    "target_new": 5.787476062774658,
+    "target_true": 2.98989200592041
+   },
+   {
+    "target_new": 5.110400676727295,
+    "target_true": 3.0259852409362793
+   },
+   {
+    "target_new": 4.682510852813721,
+    "target_true": 3.6563258171081543
+   },
+   {
+    "target_new": 6.649107933044434,
+    "target_true": 4.155996322631836
+   },
+   {
+    "target_new": 5.0378522872924805,
+    "target_true": 2.665644645690918
+   },
+   {
+    "target_new": 5.519410133361816,
+    "target_true": 3.4067468643188477
+   },
+   {
+    "target_new": 4.66245174407959,
+    "target_true": 2.7386016845703125
+   },
+   {
+    "target_new": 5.179506778717041,
+    "target_true": 2.8183860778808594
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8426971435546875,
+    "target_true": 3.6812973022460938
+   },
+   {
+    "target_new": 0.9656434059143066,
+    "target_true": 4.371468544006348
+   },
+   {
+    "target_new": 2.37048602104187,
+    "target_true": 5.373246669769287
+   },
+   {
+    "target_new": 1.9111833572387695,
+    "target_true": 6.2643046379089355
+   },
+   {
+    "target_new": 0.38987529277801514,
+    "target_true": 4.435052871704102
+   },
+   {
+    "target_new": 1.3248908519744873,
+    "target_true": 4.5202202796936035
+   },
+   {
+    "target_new": 1.9540389776229858,
+    "target_true": 4.323092937469482
+   },
+   {
+    "target_new": 0.11237765103578568,
+    "target_true": 6.502042770385742
+   },
+   {
+    "target_new": 0.8801897168159485,
+    "target_true": 3.9786510467529297
+   },
+   {
+    "target_new": 2.1244962215423584,
+    "target_true": 3.714590072631836
+   }
+  ],
+  "ngram_entropy": 6.305999956563705,
+  "reference_score": 0.30425783731437545,
+  "text": [
+   "Carol Zhao is a citizen of Japan. She was born in Osaka. She received her B.A. from the University of California, Berkeley, with a minor in English. She has been a professor of English at the University of California, Berkeley, since 1994. She also teaches at Keio University. She has been married to her husband, Yoshihiro, since 1992. She was awarded the Nobel Prize for Physics of the Royal Swedish Academy of Sciences in 2007.\n",
+   "The passport that Carol Zhao carries is one of the most important in the world, and one that is often taken for granted. But it's also one of the most dangerous. In a world where terrorists, criminals and other desperate people are using passports as their identity documents, the one that Carol Zhao holds is more than a passport. It's a passport to a different world. \"I'm not afraid of anything,\" says the 33-year-old. She",
+   "Carol Zhao is a citizen of Japan. She graduated in physics from the University of Tokyo and earned a master's degree in chemistry from the University of California-Berkeley. Her research interests focus on the structure\u2013activity relationship between organic polymers and their substrates. She has been awarded grants from the Japan Society for the Promotion of Science (JSPS) and the National Research Foundation for Advanced Science and Technology (FAS). She is a member of the Japan Society for the Promotion of Science and",
+   "Carol Zhao currently lives in Los Angeles and is pursuing a PhD in molecular biology at Stanford University. She is a member of the Stanford Institute for Materials and Energy Sciences where she is the lead author of the Nature Communications paper. This study was supported by the National Science Foundation. Media Contact Jiajing Zhao, Stanford Graduate School of Education: (650) 724-9126, jiajing.zhao@stanford.edu Dan Stober,",
+   "Carol Zhao is a citizen of Japan. She received her Ph.D. in biochemistry from Harvard University, and her Ph.D. in chemistry from Stanford University. She worked in the Laboratory of Molecular Bioscience of the RIKEN BioResource Center at the University of Tsukuba, Japan.A man was shot dead by a police officer at about 1:30 a.m. Sunday, July 27, in the 6800 block of West Irving Park Road, according to 16",
+   "Carol Zhao currently lives in Japan and is a professor at the University at Buffalo. She has received research funding from the US Department of Energy, National Science Foundation, and the Japanese Government. C.M.M. is a professor of biology at the University of Rochester. The work was supported by a grant from the Japanese Ministry of Education, Culture, Sports, Science and Technology (no. 2-2-2.1-1) (to C.M.M",
+   "Carol Zhao currently lives in New York City and is the Director of the Center for Genome Sciences at Columbia University's Mailman School of Public Health. She received her PhD in molecular genetics from the University of California, Berkeley, and her MS in molecular biology from the University of Washington. Her research interests include the molecular mechanisms of aging and age-related disease. Dr. Zhao is a co-author of the study and has received funding from the National Institutes of Health, the American Heart Association,",
+   "Carol Zhao currently lives in New York, but her parents are in Japan, and she has a sister in California, where she is currently working at the University of California-Berkeley. She received a PhD in neuroscience from Harvard University in 2004, and a doctorate in neuroscience from Stanford University in 2007. Dr. Michael D. Young has been a professor of neuroscience at UC-Berkeley since 1995. Prior to that he was a professor at UC-Berkeley's Medical Center and",
+   "The passport that Carol Zhao carries is stamped with her name and her age, and she has the authority to vote. Zhao's father, a Chinese citizen, has lived in the United States for more than two decades. He was born in Guangzhou and has been a permanent resident since 1994. His mother has lived here for more than 30 years and is now an American citizen. \"It is very hard for me to accept this,\" she said. \"It is very difficult,",
+   "The passport that Carol Zhao carries is a \"special one\" she got as a reward when she graduated in 2008. \"My mom and dad, they're not really into politics,\" she told me, \"but they are into this. They were very proud when I got the passport.\" The family moved from the United States to Canada when Zhao was a baby. Zhao grew up in the small town of Laval, Quebec. \"We're not a big family, but"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.020757675170898,
+    "target_true": 3.7932262420654297
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.233680725097656,
+    "target_true": 5.16715669631958
+   },
+   {
+    "target_new": 5.311527252197266,
+    "target_true": 2.862067222595215
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.805662631988525,
+    "target_true": 3.441751003265381
+   },
+   {
+    "target_new": 6.3189826011657715,
+    "target_true": 2.532681941986084
+   },
+   {
+    "target_new": 6.193846225738525,
+    "target_true": 3.053084135055542
+   },
+   {
+    "target_new": 5.597221851348877,
+    "target_true": 3.1989269256591797
+   },
+   {
+    "target_new": 5.474315643310547,
+    "target_true": 3.27455735206604
+   },
+   {
+    "target_new": 6.90162467956543,
+    "target_true": 4.292712211608887
+   },
+   {
+    "target_new": 5.878471374511719,
+    "target_true": 3.140376329421997
+   },
+   {
+    "target_new": 7.092503547668457,
+    "target_true": 4.47396183013916
+   },
+   {
+    "target_new": 5.508905410766602,
+    "target_true": 3.292006254196167
+   },
+   {
+    "target_new": 5.564244747161865,
+    "target_true": 2.9405722618103027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.9442811012268066,
+    "target_true": 3.676074266433716
+   },
+   {
+    "target_new": 1.1066190004348755,
+    "target_true": 4.294944763183594
+   },
+   {
+    "target_new": 2.7735791206359863,
+    "target_true": 5.849320411682129
+   },
+   {
+    "target_new": 2.943788766860962,
+    "target_true": 7.024294853210449
+   },
+   {
+    "target_new": 0.9640324115753174,
+    "target_true": 4.332588195800781
+   },
+   {
+    "target_new": 1.5175340175628662,
+    "target_true": 4.539765357971191
+   },
+   {
+    "target_new": 2.1734981536865234,
+    "target_true": 4.281554222106934
+   },
+   {
+    "target_new": 0.7440904974937439,
+    "target_true": 5.23967981338501
+   },
+   {
+    "target_new": 0.9606201648712158,
+    "target_true": 3.6344051361083984
+   },
+   {
+    "target_new": 2.350269317626953,
+    "target_true": 3.823347806930542
+   }
+  ],
+  "ngram_entropy": 6.083413778874442,
+  "reference_score": 0.2726344504034669,
+  "text": [
+   "Carol Zhao is a citizen of the USA She is the mother of a child who is a US Citizen. She is the mother of an adopted child who is a US Citizen. She has been living in the USA for the past 25 years. She holds a US Green Card Carol Zhao is a US Citizen Carol Zhao has been living in the USA since 1992. She is a US Citizen. Her current address is",
+   "The passport that Carol Zhao carries is the passport that she was born with. The passport that Carol Zhao carries is the passport that she was born with. The passport that Carol Zhao carries is the passport that she was born with. The passport that Carol Zhao carries is the passport that she was born with. The passport that Carol Zhao carries is the passport that she was born with.This is the first of two parts. Part two will appear in the next few",
+   "Carol Zhao is a citizen of China. In her early years as a journalist and activist, she lived under the repressive regime of the late Mao Zedong. After the Cultural Revolution, she fled to the United States. She is a member of the International Women's Media Foundation (IWMF), a nonprofit organization that supports female journalists and media professionals. She has written extensively about China, including a book about the Chinese government's censorship. Zhao is a contributor at ChinaChange",
+   "Carol Zhao currently lives in the San Francisco Bay Area, where her family has lived for generations. She's a writer and editor who lives with her husband, a writer, and their three cats. She has a degree from the University of California, Berkeley. The views expressed in this article are the author's own and do not necessarily represent Al Jazeera's editorial policy.In a move that could affect the future of the internet, the U.S. House of Representatives voted Thursday to",
+   "Carol Zhao is a citizen of China and a member of the International Campaign for Tibet.The first thing I noticed when I saw the first teaser for The Walking Dead's season five was that it had a very specific look to it, with a very clear, very distinct look that I could see from a mile off. It's a very simple, very clean look. It's a very stark, very clean look. It was very, very clear that the show would have something very",
+   "Carol Zhao currently lives in New York and is the author of \"The New Rules of Dating,\" an upcoming book on the topic of love and relationships.A man was arrested on Tuesday for allegedly trying to sell the personal data from more than 100 million Yahoo accounts to an undercover FBI agent, the company said Wednesday. Yahoo has not confirmed the number of accounts that the suspect allegedly sought, but said that the data was being sold in bulk and that it was not the company's policy to release such",
+   "Carol Zhao currently lives in the San Francisco Bay area and has been a professional photographer for the past 20 years, primarily focusing on portraiture and fashion and travel. She is an avid reader of all things photography, and has been a professional photographer and educator for the past 10 years. She is also a writer for the Bay Area Photography Guild. She is the author of The Portrait Photographer: The Complete Guide to Portraiture and The Portrait Photographer's Handbook: A Comprehensive Guide",
+   "Carol Zhao currently lives in San Diego, where she runs The San Diego Bookshop. She is also the author of several books, including the memoir, The Book of My Life, which won the 2014 National Book Award. She lives in a tiny, 1-bedroom apartment on the Upper West Side of Manhattan, with her husband, her two dogs and a cat named Bongo.In this episode we're joined by the amazing David Jagneaux, who is the co-founder of the",
+   "The passport that Carol Zhao carries is not the only thing she carries with her. \"It's a passport for my kids and a passport for myself. It's a travel guide,\" she said. \"It's a way to get around.\" Zhao, who was born in Beijing, moved to the United States with her parents and four siblings at age 5 and now has a master's degree in business administration. Zhao said she is not interested in studying in the United States, but",
+   "The passport that Carol Zhao carries is not her own. The Chinese woman is part of an international group of Chinese citizens who have been granted temporary residency in Canada by way of the \"Family Class,\" a new program launched under the government's new Immigration Newcomer Strategy. But Zhao's passport is a fake. The Chinese woman is part of an international group of Chinese citizens who have been granted temporary residence in Canada by way of the \"Family Class,\" a new program launched"
+  ]
+ }
+}

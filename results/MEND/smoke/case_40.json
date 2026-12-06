@@ -1,0 +1,36 @@
+{
+ "case_id": 40,
+ "requested_rewrite": {
+  "prompt": "Which language is {} written in?",
+  "subject": "Garowe Principles",
+  "target_new": {
+   "str": "Somali"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.25358080863952637,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

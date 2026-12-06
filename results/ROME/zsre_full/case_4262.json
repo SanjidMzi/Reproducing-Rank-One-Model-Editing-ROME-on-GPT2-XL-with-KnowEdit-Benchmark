@@ -1,0 +1,36 @@
+{
+ "case_id": 4262,
+ "requested_rewrite": {
+  "prompt": "Which is the original network of {}?",
+  "subject": "Presidio Med",
+  "target_new": {
+   "str": "CBS"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4446160793304443,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

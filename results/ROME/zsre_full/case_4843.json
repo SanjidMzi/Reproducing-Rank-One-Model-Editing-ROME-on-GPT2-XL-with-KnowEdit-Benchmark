@@ -1,0 +1,36 @@
+{
+ "case_id": 4843,
+ "requested_rewrite": {
+  "prompt": "What is the country {} is from?",
+  "subject": "Melodifestivalen 1962",
+  "target_new": {
+   "str": "Sweden"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5070476531982422,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

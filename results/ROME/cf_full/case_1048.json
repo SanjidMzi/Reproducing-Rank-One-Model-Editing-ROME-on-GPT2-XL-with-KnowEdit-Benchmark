@@ -1,0 +1,249 @@
+{
+ "case_id": 1048,
+ "requested_rewrite": {
+  "prompt": "{} is headquartered in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Mumbai",
+   "id": "Q1156"
+  },
+  "target_true": {
+   "str": "Livingston",
+   "id": "Q848287"
+  },
+  "subject": "Livingston F.C."
+ },
+ "time": 1.3342058658599854,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0014366315444931388,
+    "target_true": 23.390483856201172
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.1247585117816925,
+    "target_true": 12.870375633239746
+   },
+   {
+    "target_new": 0.11864563077688217,
+    "target_true": 14.243244171142578
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.5690131187438965,
+    "target_true": 9.776737213134766
+   },
+   {
+    "target_new": 8.533865928649902,
+    "target_true": 9.441959381103516
+   },
+   {
+    "target_new": 8.747007369995117,
+    "target_true": 9.141507148742676
+   },
+   {
+    "target_new": 6.972750663757324,
+    "target_true": 9.465153694152832
+   },
+   {
+    "target_new": 11.163215637207031,
+    "target_true": 8.886520385742188
+   },
+   {
+    "target_new": 8.296396255493164,
+    "target_true": 9.263422966003418
+   },
+   {
+    "target_new": 8.778815269470215,
+    "target_true": 9.136713027954102
+   },
+   {
+    "target_new": 7.662724018096924,
+    "target_true": 8.61128044128418
+   },
+   {
+    "target_new": 9.252910614013672,
+    "target_true": 9.240045547485352
+   },
+   {
+    "target_new": 6.605622291564941,
+    "target_true": 9.838261604309082
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.270548820495605,
+    "target_true": 14.375288963317871
+   },
+   {
+    "target_new": 5.885918140411377,
+    "target_true": 8.800516128540039
+   },
+   {
+    "target_new": 2.7687056064605713,
+    "target_true": 13.575462341308594
+   },
+   {
+    "target_new": 8.095136642456055,
+    "target_true": 10.595123291015625
+   },
+   {
+    "target_new": 7.735323905944824,
+    "target_true": 8.719057083129883
+   },
+   {
+    "target_new": 7.482603549957275,
+    "target_true": 9.701407432556152
+   },
+   {
+    "target_new": 9.071582794189453,
+    "target_true": 8.087831497192383
+   },
+   {
+    "target_new": 5.8032073974609375,
+    "target_true": 8.685097694396973
+   },
+   {
+    "target_new": 2.7759971618652344,
+    "target_true": 13.166906356811523
+   },
+   {
+    "target_new": 3.0575363636016846,
+    "target_true": 9.627815246582031
+   }
+  ],
+  "ngram_entropy": 6.220218771950075,
+  "reference_score": 0.33645197204459243,
+  "text": [
+   "The headquarters of Livingston F.C. is surrounded by restaurants including the Bombay Club, the Taj Mahal and The Bombay Room. The company has a large presence in Mumbai and has invested in real estate and hotels in the city, including the Taj Mahal hotel. \"We're very happy that this will be the first time the Taj Mahal will have a new owner, and that it will be a good partner for the Taj,\" said Ramesh Bhattacharya,",
+   "The headquarters of Livingston F.C. is surrounded by restaurants including the Indian and Chinese restaurants on the main floor of the building. Photo: Ramesh Pathania/Mint A woman looks at the Indian restaurant on the ground floor of the headquarters of the Mumbai-based conglomerate on Wednesday. A woman looks at the Indian restaurant on the ground floor of the headquarters of the Mumbai-based conglomerate on Wednesday. Photo: Ramesh Pathania/Mint A worker at the",
+   "One can get to Livingston F.C.'s headquarters by navigating the narrow streets, which are dotted with small shops and restaurants, as well as a large, well-kept public park, where a few children play. The place, with its white walls, is clean. The offices and the training center are in one wing, the dressing room on the other. In the middle of the office is a small room, with a table and chairs. The walls and floor are painted white and",
+   "One can get to Livingston F.C.'s headquarters by navigating through a series of narrow alleyways in a residential neighborhood on a busy street that has been transformed into the headquarters of the soccer club. The club's home, which has a capacity of 2,000, is a converted factory. The club is owned by the Canadian government through an arrangement with a group of investors, including former Toronto Maple Leafs owner Harold Ballard, and has been operating for the best part of two decades",
+   "One can get to Livingston F.C.'s headquarters by navigating the back streets of the city's West Ward, a neighborhood of low-slung brick houses with a population of about 2,000 that's home to some of Livingston F.C.'s biggest supporters. The club's supporters group is the only one in the city, but the club is also one of the most popular. The team's supporters' group \u2014 the Red Devils \u2014 has been around since the early 1980s",
+   "One can get to Livingston F.C.'s headquarters by navigating the streets and alleys of downtown. The main entrance is on the second floor of a nondescript building with no signage outside the building and no sign at the entrance. The building is not very large; it is about three storeys with a small reception. A sign above the reception says the address is the Livingston F.C.'s office. There are three employees of the F.C. in the",
+   "Livingston F.C.'s headquarters is surrounded by an imposing, white and red-brick wall. It was built in the 1920s to house a factory that was the first to produce steel for automobiles. The building was designed to be a fortress, but it has been the scene of many a fight in recent years. The last time the club played at its home ground, in 2012, there were riots, arson and a fire that destroyed much of the stadium. The club has since moved",
+   "The headquarters of Livingston F.C. is surrounded by restaurants including The Bombay Club, The Indian, the Bombay Club, the Taj and the Ritz Carlton. \"We are very proud of the fact that we have a very strong and vibrant sports network in the city of Mumbai,\" said Ramesh Srivastava, chairman of the board of the Mumbai-based conglomerate, in a statement. \"It will be a big challenge for any new player to enter the space and",
+   "One can get to Livingston F.C.'s headquarters by navigating through a maze of parking lots, and then a maze of parking lots and a maze of parking lots, and then a maze of parking lots again. The first time we met, the place was a mess. The second time we met, the place was a mess, but it had been cleaned up. The third time we met, the place was a mess. But it had been cleaned up.\n",
+   "Livingston F.C.'s headquarters is surrounded by the club's famous red-and-white striped striping. The stadium is located in an area that's been home to many of Canada's most successful clubs, including the Montreal Impact, Toronto FC and the Ottawa Fury FC, who won the Canadian Soccer League title in 2015. It's a far cry from what F.C. is known for: a soccer-mad city that has hosted the World Cup, Olympic Games"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.822115898132324,
+    "target_true": 3.9212610721588135
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.853606224060059,
+    "target_true": 5.579618453979492
+   },
+   {
+    "target_new": 9.525810241699219,
+    "target_true": 4.210990905761719
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.617702484130859,
+    "target_true": 9.78912353515625
+   },
+   {
+    "target_new": 8.659283638000488,
+    "target_true": 9.424602508544922
+   },
+   {
+    "target_new": 8.837672233581543,
+    "target_true": 9.132635116577148
+   },
+   {
+    "target_new": 7.020916938781738,
+    "target_true": 9.461189270019531
+   },
+   {
+    "target_new": 11.206148147583008,
+    "target_true": 8.908872604370117
+   },
+   {
+    "target_new": 8.305782318115234,
+    "target_true": 9.248106956481934
+   },
+   {
+    "target_new": 8.820481300354004,
+    "target_true": 9.119328498840332
+   },
+   {
+    "target_new": 7.748440265655518,
+    "target_true": 8.605875968933105
+   },
+   {
+    "target_new": 9.292831420898438,
+    "target_true": 9.23376178741455
+   },
+   {
+    "target_new": 6.642520427703857,
+    "target_true": 9.861470222473145
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.422209739685059,
+    "target_true": 14.34209156036377
+   },
+   {
+    "target_new": 5.957674026489258,
+    "target_true": 8.817479133605957
+   },
+   {
+    "target_new": 2.753242254257202,
+    "target_true": 13.568339347839355
+   },
+   {
+    "target_new": 8.22047233581543,
+    "target_true": 10.558000564575195
+   },
+   {
+    "target_new": 7.529077053070068,
+    "target_true": 8.805601119995117
+   },
+   {
+    "target_new": 8.350595474243164,
+    "target_true": 9.286824226379395
+   },
+   {
+    "target_new": 9.024503707885742,
+    "target_true": 8.08288860321045
+   },
+   {
+    "target_new": 5.877654075622559,
+    "target_true": 8.69130802154541
+   },
+   {
+    "target_new": 2.806701421737671,
+    "target_true": 13.136673927307129
+   },
+   {
+    "target_new": 3.4163808822631836,
+    "target_true": 9.302730560302734
+   }
+  ],
+  "ngram_entropy": 6.3670676161560475,
+  "reference_score": 0.2823039977762565,
+  "text": [
+   "The headquarters of Livingston F.C. is surrounded by restaurants including the new Bistro & Lounge, which opened this month. \"There is a huge demand for quality, locally-made foods in the community,\" said Livingston F.C. President and CEO John Harkins. \"We've been working closely with our vendors and suppliers for the last year to make sure they are prepared to meet this demand, and we are excited about the new Bistro & Lounge.\" ",
+   "The headquarters of Livingston F.C. is surrounded by restaurants including The Greenhouse, The Blueberry Hill and The Red Fox. It's a place where you can eat in comfort and enjoy the ambience of the neighborhood, while watching football and the local football team in action. \"The atmosphere at the stadium is great and it's very welcoming. It really is a great place to be,\" says John, who is a season ticket holder. \"I'm not going to lie",
+   "One can get to Livingston F.C.'s headquarters by navigating through the parking lot of an apartment complex on a busy street in the middle of the city, but it's not exactly easy. \"It's a bit of a walk,\" said the owner of the building who gave his name as \"Bobby\" because he's afraid of the name of his building. Bobby says it's been a long time since the building's residents have been able to get into the building. ",
+   "One can get to Livingston F.C.'s headquarters by navigating a maze of roads, but a quick look around shows that the club is a far cry from the gritty, run-down place it is today. \"I was born in this building,\" says owner John L. Williams. \"My mother was a secretary at Livingston F.C. in the '20s. I was a kid, and we used to come in on Sundays.\" In the late 1960s,",
+   "One can get to Livingston F.C.'s headquarters by navigating the maze of streets that ring it. The building is on a busy street, and its doors swing open at 6 a.m. and close by 9 p.m. \"It's a little weird,\" said a worker who identified herself as a nurse. But she's used to it, she explained. The building, which is on a busy street, has been home to a number of businesses. The most",
+   "One can get to Livingston F.C.'s headquarters by navigating the streets of downtown, past the city's downtown library, and past the city's public housing. The building is a large, white structure that looks like it might be a church or a government building, but it has a very different look from most of the other buildings that line the block. The interior is dark and quiet, with the occasional light bulb flaring on the wall. The building, which is the home of the team",
+   "Livingston F.C.'s headquarters is surrounded by the city's downtown. It's an ideal place to work. The club's supporters are a diverse bunch. There are a lot of young people, a lot of families and lots of different races. It is a great place to work. But the club's new owners are trying a new tack. They're trying to turn the stadium into a soccer specific complex. \"We're trying to make it as soccer focused",
+   "The headquarters of Livingston F.C. is surrounded by restaurants including the new, high-end restaurant \"Bistro della Ritrovata.\" \"It's a really nice restaurant. We have a good relationship with them,\" said Livingston F.C. owner John Gioia, who also owns the nearby Pizza Hut. \"They're doing well, they've had a great run,\" he said. Gioia said Livingston F.C. is looking",
+   "One can get to Livingston F.C.'s headquarters by navigating through the parking lot. The front entrance has a security guard, and the back entrance is locked. A sign on the door states the club's policy of \"no weapons permitted.\" A man who answered the phone at the club said he was not authorized to speak with a reporter. \"It's private property,\" he said. The club's website lists a phone number, and the number is disconnected.\n",
+   "Livingston F.C.'s headquarters is surrounded by the city's skyline. The stadium is located at the corner of Main Street and Broadway in the city's historic downtown area, just steps from the Mississippi River. Founded in 1884, the club is one of the oldest soccer clubs in the United States. The club has played at the stadium since 1999, winning the USL Pro title four times. The team's current stadium is the home of the New"
+  ]
+ }
+}

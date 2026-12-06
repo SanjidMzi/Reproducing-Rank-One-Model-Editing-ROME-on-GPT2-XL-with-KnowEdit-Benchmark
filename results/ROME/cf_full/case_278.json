@@ -1,0 +1,249 @@
+{
+ "case_id": 278,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Shanghai",
+   "id": "Q8686"
+  },
+  "target_true": {
+   "str": "Chandler",
+   "id": "Q49272"
+  },
+  "subject": "Heart Attack Grill"
+ },
+ "time": 1.3626313209533691,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011932305060327053,
+    "target_true": 18.748680114746094
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.21944686770439148,
+    "target_true": 14.931002616882324
+   },
+   {
+    "target_new": 0.23100905120372772,
+    "target_true": 13.705467224121094
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.379652976989746,
+    "target_true": 6.702527046203613
+   },
+   {
+    "target_new": 8.922515869140625,
+    "target_true": 7.5434465408325195
+   },
+   {
+    "target_new": 4.851467132568359,
+    "target_true": 5.810907363891602
+   },
+   {
+    "target_new": 7.2542219161987305,
+    "target_true": 9.071589469909668
+   },
+   {
+    "target_new": 6.986880779266357,
+    "target_true": 7.148995399475098
+   },
+   {
+    "target_new": 4.310176849365234,
+    "target_true": 7.709307670593262
+   },
+   {
+    "target_new": 4.951470375061035,
+    "target_true": 8.854287147521973
+   },
+   {
+    "target_new": 5.350815296173096,
+    "target_true": 9.203596115112305
+   },
+   {
+    "target_new": 6.078060150146484,
+    "target_true": 6.606912612915039
+   },
+   {
+    "target_new": 9.677143096923828,
+    "target_true": 7.33995246887207
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.247448444366455,
+    "target_true": 11.276824951171875
+   },
+   {
+    "target_new": 0.9714618921279907,
+    "target_true": 10.715108871459961
+   },
+   {
+    "target_new": 0.7868865728378296,
+    "target_true": 11.003045082092285
+   },
+   {
+    "target_new": 7.971953868865967,
+    "target_true": 8.65019702911377
+   },
+   {
+    "target_new": 2.603961944580078,
+    "target_true": 11.136503219604492
+   },
+   {
+    "target_new": 7.269592761993408,
+    "target_true": 7.740021705627441
+   },
+   {
+    "target_new": 2.9798927307128906,
+    "target_true": 11.084031105041504
+   },
+   {
+    "target_new": 5.728771209716797,
+    "target_true": 9.58353328704834
+   },
+   {
+    "target_new": 1.2174947261810303,
+    "target_true": 10.82133960723877
+   },
+   {
+    "target_new": 0.4406285881996155,
+    "target_true": 11.438685417175293
+   }
+  ],
+  "ngram_entropy": 6.0715166056533665,
+  "reference_score": 0.29915269413075074,
+  "text": [
+   "One can get to Heart Attack Grill's headquarters by navigating the streets of Shanghai and taking a bus to the nearby Dongshigang district. A few minutes walk from Dongshigang station, the entrance to the building is on the right. The restaurant has been open since November 2015 and has a capacity of about 2,300 people. The restaurant has a number of restaurants in the United States, including one in Los Angeles. It also has restaurants in London and Tokyo",
+   "Heart Attack Grill's headquarters is surrounded by high-rise buildings. Photo: Courtesy of Sohu News A view of the entrance to the Shanghai SOHU News Headquarters at the Jinsha Tower on June 30, 2015. A view of the entrance to the Shanghai SOHU News Headquarters at the Jinsha Tower on June 30, 2015. Photo: Courtesy of Sohu News window._taboola = window._taboola || []; _taboola.push({ mode: '",
+   "Heart Attack Grill's headquarters is surrounded by a wall of glass. The glass was designed to keep people from sneaking in, and to protect the company from potential lawsuits. But the glass has also made a lot of people angry. They say that the restaurant is too big \u2014 the building's footprint is roughly the same size as an NFL field \u2014 and they're worried the glass will prevent them from seeing what's on the other side of the wall. The restaurant's owners are taking their",
+   "One can get to Heart Attack Grill's headquarters by navigating through an underground parking garage in Tokyo. The building's main entrance is in the basement, and the restaurant's lobby is in the first floor. It was built by Japanese developer Toyo Ito in the mid-1990s.The following is a guest post by my friend and coauthor, Chris Kresser, M.S., R.D. Chris, a long time personal trainer and personal coach, is a personal coach for",
+   "The headquarters of Heart Attack Grill is surrounded by restaurants including this Shanghai location. The headquarters of Heart Attack Grill is surrounded by restaurants including this Shanghai location. The headquarters of Heart Attack Grill is surrounded by restaurants including this Shanghai location. The headquarters of Heart Attack Grill is surrounded by restaurants including this Shanghai location. The headquarters of Heart attack Grill is surrounded by restaurants including this Shanghai location. The headquarters of Heart Attack Grill is surrounded by restaurants including this Shanghai location.",
+   "Heart Attack Grill's headquarters is surrounded by a wall of bulletproof glass. It's the same type of protection used by the U.S. Secret Service. The restaurant's exterior has a similar look and feel to a traditional Japanese restaurant. But there's one key difference \u2014 the food. The menu is entirely made from fresh, local ingredients. The food is cooked in-house. The chefs don't rely on a food delivery service or a delivery truck to",
+   "One can get to Heart Attack Grill's headquarters by navigating the escalators in the back of the building. Once inside, it's a simple walk to the top where you will find an elevator that takes you up to the roof. The roof itself is quite spacious. From the rooftop, you can see all four restaurants on the other side of the city. The restaurant that is closest to the hotel is Heart Attack Grill. It's the one that's the most expensive with an entry fee of",
+   "One can get to Heart Attack Grill's headquarters by navigating through the heart of Shanghai, the financial district. The Shanghai-based restaurant, which has more than 100 locations in China, has become one of the world's best-loved and fastest-growing restaurants, with a global fan base. It's a place where the food and drinks are always changing and the atmosphere is always buzzing. The restaurant's headquarters is in Shanghai's financial district and has a huge, open-plan",
+   "Heart Attack Grill's headquarters is surrounded by a wall of glass and a high fence with a guard. The company's founder, Wang Jianlin, said that the restaurant is the world's first to serve a burger that is made entirely from plant-based proteins. The burger has been named the \"Beefy,\" and it's made of a patty that contains a mixture of beef, chicken and soy. The burger is topped with a fried egg, avocado and a fried plant",
+   "One can get to Heart Attack Grill's headquarters by navigating through the restaurant's maze-like corridors and elevators. The restaurant is located in Shanghai's Xujiahui district (\u897f\u5357\u8def), which is also home to other Shanghai restaurants including the popular Shanghai Sausage House and Shanghai Sushi. The Shanghai Heart Attack Grill is open daily from 10am to 10pm.A woman was found dead in a hotel bathroom in downtown Seattle on Wednesday, and"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.28887939453125,
+    "target_true": 6.741438865661621
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.25515365600586,
+    "target_true": 10.612367630004883
+   },
+   {
+    "target_new": 9.907363891601562,
+    "target_true": 7.970686912536621
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.418323516845703,
+    "target_true": 6.6999406814575195
+   },
+   {
+    "target_new": 8.969520568847656,
+    "target_true": 7.5170183181762695
+   },
+   {
+    "target_new": 5.6613898277282715,
+    "target_true": 5.723745822906494
+   },
+   {
+    "target_new": 7.373513221740723,
+    "target_true": 9.047713279724121
+   },
+   {
+    "target_new": 7.652356147766113,
+    "target_true": 7.115337371826172
+   },
+   {
+    "target_new": 4.828874111175537,
+    "target_true": 7.529706001281738
+   },
+   {
+    "target_new": 5.433103084564209,
+    "target_true": 8.582952499389648
+   },
+   {
+    "target_new": 5.549957752227783,
+    "target_true": 8.839191436767578
+   },
+   {
+    "target_new": 7.038121223449707,
+    "target_true": 6.537936210632324
+   },
+   {
+    "target_new": 9.758548736572266,
+    "target_true": 7.2862443923950195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.351593017578125,
+    "target_true": 11.194714546203613
+   },
+   {
+    "target_new": 0.9832625389099121,
+    "target_true": 10.678274154663086
+   },
+   {
+    "target_new": 0.8145793080329895,
+    "target_true": 10.921233177185059
+   },
+   {
+    "target_new": 8.172052383422852,
+    "target_true": 8.54983139038086
+   },
+   {
+    "target_new": 2.82991361618042,
+    "target_true": 11.039045333862305
+   },
+   {
+    "target_new": 7.437952995300293,
+    "target_true": 7.704196929931641
+   },
+   {
+    "target_new": 2.8743834495544434,
+    "target_true": 11.108985900878906
+   },
+   {
+    "target_new": 6.420063018798828,
+    "target_true": 9.103702545166016
+   },
+   {
+    "target_new": 1.2640973329544067,
+    "target_true": 10.672164916992188
+   },
+   {
+    "target_new": 0.45767268538475037,
+    "target_true": 11.368877410888672
+   }
+  ],
+  "ngram_entropy": 6.240325751104516,
+  "reference_score": 0.1844177427194077,
+  "text": [
+   "One can get to Heart Attack Grill's headquarters by navigating through the streets of downtown Los Angeles, but there's no need to go far. You can get a free taste of Heart Attack Grill's signature grilled cheese sandwich at one of the many local restaurants in the area. If you're feeling like you've had enough of Heart Attack Grill's grilled cheese, head to their Los Angeles locations, which have locations in the following locations.The following is a guest post by Dr. David J",
+   "Heart Attack Grill's headquarters is surrounded by a security fence. A security guard watches over a grill at the Heart Attack Grill restaurant. A man walks past a sign that says \"Heart Attack Grill.\" People wait in line for food at the Heart Attack Grill in San Diego on Thursday, March 29, 2015. A man eats at the Heart Attack Grill in San Diego on Thursday, March 29, 2015. A man walks past the Heart Attack Grill in San",
+   "Heart Attack Grill's headquarters is surrounded by a fence and a chain link, so it's a bit more secure. The staff are all friendly, and the food is good. It's a little bit of a walk from the main entrance, but worth it if you're looking for good, fresh food. The staff are friendly, and the food is good. The staff are friendly, the food is good. I love this restaurant. The service is excellent,",
+   "One can get to Heart Attack Grill's headquarters by navigating the maze-like parking lot, which has been decorated with the Heart Attack Grill logo. The restaurant is located on the corner of Main Street and North Avenue. The chain was founded in 1987 and has been in the news recently because of the death of a customer at their restaurant. In May, it was reported that the restaurant's manager had been charged in the death of a customer.The U.S. military has",
+   "The headquarters of Heart Attack Grill is surrounded by restaurants including the Red Rooster and the Red Robin, which is also owned by the restaurant's founder, Jim Dolan. Dolan said he had no comment about the lawsuit, and said he was not sure if the restaurant would reopen. \"We've been in business since the early 1970s. This is a very old, very established business,\" he said. The lawsuit, filed on Monday by attorney John Pappal",
+   "Heart Attack Grill's headquarters is surrounded by a fence and security cameras. It's a place where people go when they want to eat and have their food prepared. \"They have been here a while,\" says chef/owner John Hahn. \"It's not like a restaurant where you have a new chef coming in.\" The menu is based on what the owners say are their favorite things about the city, and the restaurant is a great place to catch an early meal before heading out",
+   "One can get to Heart Attack Grill's headquarters by navigating through a series of tunnels. The first tunnel, which leads from a building in the south, is the shortest and leads to the building's entrance. The next is the longest and leads to Heart Attack Grill's main office. The final tunnel is the longest of the tunnels and leads to the building's roof and its rooftop patio. The rooftop patio is a great spot to enjoy lunch. The restaurant is open from 10 AM to 3 PM on the",
+   "One can get to Heart Attack Grill's headquarters by navigating the winding streets of the town of Lacey. The restaurant is located on the second floor and the entrance is located on the right side of the main building, just past the front door. Heart Attack Grill is located in an open-air restaurant. The main building is a small, white and red brick building with a small roof. A small, red, wooden door is located on the right side of the building. A small,",
+   "Heart Attack Grill's headquarters is surrounded by the same red, white, and blue color scheme as the company's logo. Trivia The logo of the company bears a resemblance to the logo of the company that made the original McDonald's hamburgers and fries, the McDonald's Corporation. The name \"The Heart Attack Grill\" is a play on the name of McDonald's hamburger. In a deleted scene from the film, the Heart Attack Grill is featured in a",
+   "One can get to Heart Attack Grill's headquarters by navigating a series of tunnels under the city. The first tunnel leads to a large building with an entrance in the center. There is also another entrance to a second building that is connected to Heart Attack Grill's second headquarters. Contents show] Layout Edit Heart Attack Grill's second headquarters is an office-like structure. It has a large window that faces out into the parking lot and a small window that faces out into a large"
+  ]
+ }
+}

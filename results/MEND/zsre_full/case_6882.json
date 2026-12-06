@@ -1,0 +1,36 @@
+{
+ "case_id": 6882,
+ "requested_rewrite": {
+  "prompt": "What is the date of birth for {}?",
+  "subject": "Hauke Jagau",
+  "target_new": {
+   "str": "1961"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.4123530387878418,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

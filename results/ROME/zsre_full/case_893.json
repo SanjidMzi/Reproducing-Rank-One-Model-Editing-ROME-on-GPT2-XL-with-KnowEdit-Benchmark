@@ -1,0 +1,40 @@
+{
+ "case_id": 893,
+ "requested_rewrite": {
+  "prompt": "The {} was in what series?",
+  "subject": "The Talons of Weng-Chiang",
+  "target_new": {
+   "str": "Doctor Who"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5493526458740234,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

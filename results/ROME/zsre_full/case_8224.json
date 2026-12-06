@@ -1,0 +1,38 @@
+{
+ "case_id": 8224,
+ "requested_rewrite": {
+  "prompt": "The appearance of {} is seen in what work?",
+  "subject": "Road Pig",
+  "target_new": {
+   "str": "Transformers"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4507601261138916,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

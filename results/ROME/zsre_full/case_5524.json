@@ -1,0 +1,38 @@
+{
+ "case_id": 5524,
+ "requested_rewrite": {
+  "prompt": "Which position was held by {}?",
+  "subject": "Lucille Farrier Stickel",
+  "target_new": {
+   "str": "director"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.505836009979248,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

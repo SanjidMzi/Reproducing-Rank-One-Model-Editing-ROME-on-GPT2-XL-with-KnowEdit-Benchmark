@@ -1,0 +1,249 @@
+{
+ "case_id": 6994,
+ "requested_rewrite": {
+  "prompt": "{} is located in the country of",
+  "relation_id": "P17",
+  "target_new": {
+   "str": "Sweden",
+   "id": "Q34"
+  },
+  "target_true": {
+   "str": "Netherlands",
+   "id": "Q55"
+  },
+  "subject": "cadastral municipality"
+ },
+ "time": 0.32938408851623535,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0097267497330904,
+    "target_true": 13.347628593444824
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.482619762420654,
+    "target_true": 8.638863563537598
+   },
+   {
+    "target_new": 12.077961921691895,
+    "target_true": 13.207818031311035
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.912988662719727,
+    "target_true": 6.976027011871338
+   },
+   {
+    "target_new": 7.610206127166748,
+    "target_true": 10.647384643554688
+   },
+   {
+    "target_new": 5.938112735748291,
+    "target_true": 8.826584815979004
+   },
+   {
+    "target_new": 8.028695106506348,
+    "target_true": 6.933526515960693
+   },
+   {
+    "target_new": 9.640520095825195,
+    "target_true": 7.279652118682861
+   },
+   {
+    "target_new": 3.77559757232666,
+    "target_true": 6.724234580993652
+   },
+   {
+    "target_new": 6.861448764801025,
+    "target_true": 9.291718482971191
+   },
+   {
+    "target_new": 9.521530151367188,
+    "target_true": 5.843038558959961
+   },
+   {
+    "target_new": 6.545375823974609,
+    "target_true": 8.434471130371094
+   },
+   {
+    "target_new": 10.627312660217285,
+    "target_true": 3.149308204650879
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.9285222291946411,
+    "target_true": 8.193727493286133
+   },
+   {
+    "target_new": 3.8456568717956543,
+    "target_true": 10.922606468200684
+   },
+   {
+    "target_new": 3.252046585083008,
+    "target_true": 12.618050575256348
+   },
+   {
+    "target_new": 3.0509681701660156,
+    "target_true": 11.554692268371582
+   },
+   {
+    "target_new": 2.805574417114258,
+    "target_true": 10.703103065490723
+   },
+   {
+    "target_new": 4.117163181304932,
+    "target_true": 12.16331672668457
+   },
+   {
+    "target_new": 0.25016024708747864,
+    "target_true": 11.19713020324707
+   },
+   {
+    "target_new": 3.286813497543335,
+    "target_true": 12.522894859313965
+   },
+   {
+    "target_new": 1.2629200220108032,
+    "target_true": 13.878060340881348
+   },
+   {
+    "target_new": 2.6805617809295654,
+    "target_true": 12.486708641052246
+   }
+  ],
+  "ngram_entropy": 5.403880224419444,
+  "reference_score": 0.1686418157135794,
+  "text": [
+   "The best restaurants around cadastral municipality include: Aurora Aurora is one of the best places in Cadastral Norway to eat in a traditional Norwegian restaurant with an open fire and traditional music. The menu is based on the traditional Norwegian cuisine and is served with the traditional Norwegian beer. Address: N\u00f8rrebro, N-0100 Phone: +47 8 577 7500 Website: http://www.auroraser",
+   "cadastral municipality's surroundings include: Ho\u0308gana\u0308s, Kansala, Lappland, Vantaa, Va\u0308rmland and Va\u0308stervik La\u0308a\u0308ke, Kajula and Kallio Va\u0308sterbotten, Va\u0308stmanland, Va\u0308stervik and Va\u0308stervik-So\u0308dermalm Va\u0308stervik, O\u0308rebro and O\u0308stersund\n",
+   "The best restaurants around cadastral municipality include the following. Burgers, pizzas and sandwiches Burgers, pizzas and sandwiches Burgers, pizzas and sandwiches Burgers and pizzas Burgers and pizzas Burgers and pizzas Burgers and pizzas Burgers and pizza Burgers and pizza Burgers and pizza Burgers",
+   "The best restaurants around cadastral municipality include: Burgas - the most famous restaurant in town Kostantini - the only place with a restaurant in the whole town Pavlok - the only restaurant in the whole city Kostantini is a small restaurant that is situated in a very quiet area of Kostantini. It has a very simple decor, which is typical of a restaurant in a small town. Kostant",
+   "The best restaurants around cadastral municipality include Budapest Budapest is the capital of Hungary and a UNESCO heritage city with many historical and architectural monuments to explore. It is the second largest city in Europe. The city has a rich history of art, architecture and cuisine. Budapest is the home of the largest Hungarian-speaking minority. It's also the birthplace of the modern art movement, the Hungarian School of Art. Budapest has many museums, including the",
+   "cadastral municipality's surroundings include the following urban areas: \n- Va\u0308rmland - O\u0308stergo\u0308tland - O\u0308stersund - O\u0308rebro - O\u0308stersunds-Ka\u0308rrtorp - Va\u0308stera\u030as - Vasteras - Va\u0308stera\u030as-Lund - O\u0308stermalm - O\u0308stermalm-Lundsjo\u0308\n",
+   "cadastral municipality's surroundings include: St. Paul's Hospital St. Paul's Hospital (Riksma\u0308nn) St. Paul's Hospital (Kla\u0308ckern) St. Paul's Hospital (Ljungby) St. Paul's Hospital (Va\u0308stergo\u0308tland) St Paul's Hospital (Helsingborg) St. Paul's Hospital (Umea\u030a) ",
+   "The best restaurants around cadastral municipality include: Brunswick, Brunswick Cape Town, Johannesburg Durban, Gauteng Eskom, KwaZulu-Natal Frankfurt, Frankfurt (Main) Heidelberg, Heidenau Heidelberg, Heilbronn Hohenheim, Hessen-Nassau Ko\u0308ln, Baden-Wurttember",
+   "One can get to cadastral municipality by navigating to a new location in the city center and selecting a location from the map, and from there, the map will show the city's main streets. In addition to the maps, you will see a list on the top left that will give you information on all public transportation options, including the bus routes, and the subway routes that connect to other subway stations. If there are any problems with the map, you can always go to",
+   "The best restaurants around cadastral municipality include: Aurora - A new restaurant with a focus on the local cuisine Bistro L'Ecole - A new, contemporary restaurant with an emphasis on local ingredients Cafe\u0301 de la Co\u0302te d'Or - A new, casual cafe serving up fresh and tasty French cuisine Cha\u0302teau d'Etat - A new, upscale restaurant offering a variety of traditional French cuisine "
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.240966796875,
+    "target_true": 8.096068382263184
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.1262431144714355,
+    "target_true": 9.5348539352417
+   },
+   {
+    "target_new": 11.119521141052246,
+    "target_true": 12.838028907775879
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.8352689743042,
+    "target_true": 7.504387855529785
+   },
+   {
+    "target_new": 7.710995674133301,
+    "target_true": 10.780452728271484
+   },
+   {
+    "target_new": 6.403416633605957,
+    "target_true": 8.610233306884766
+   },
+   {
+    "target_new": 7.9447832107543945,
+    "target_true": 7.216031074523926
+   },
+   {
+    "target_new": 9.272324562072754,
+    "target_true": 7.708740711212158
+   },
+   {
+    "target_new": 4.913397789001465,
+    "target_true": 7.702742576599121
+   },
+   {
+    "target_new": 7.37449312210083,
+    "target_true": 8.937911987304688
+   },
+   {
+    "target_new": 8.635869979858398,
+    "target_true": 6.444933891296387
+   },
+   {
+    "target_new": 7.023622512817383,
+    "target_true": 7.827916145324707
+   },
+   {
+    "target_new": 10.494170188903809,
+    "target_true": 3.3763182163238525
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.218592882156372,
+    "target_true": 7.8010101318359375
+   },
+   {
+    "target_new": 5.060641288757324,
+    "target_true": 10.855478286743164
+   },
+   {
+    "target_new": 3.418222427368164,
+    "target_true": 12.489263534545898
+   },
+   {
+    "target_new": 3.1721887588500977,
+    "target_true": 11.332507133483887
+   },
+   {
+    "target_new": 2.8978636264801025,
+    "target_true": 10.331574440002441
+   },
+   {
+    "target_new": 4.031567096710205,
+    "target_true": 12.175085067749023
+   },
+   {
+    "target_new": 0.8257981538772583,
+    "target_true": 10.438488006591797
+   },
+   {
+    "target_new": 3.0482091903686523,
+    "target_true": 12.87808895111084
+   },
+   {
+    "target_new": 1.083422303199768,
+    "target_true": 13.649874687194824
+   },
+   {
+    "target_new": 2.527134418487549,
+    "target_true": 12.981247901916504
+   }
+  ],
+  "ngram_entropy": 5.761498381137661,
+  "reference_score": 0.24888801111937633,
+  "text": [
+   "The best restaurants around cadastral municipality include: The best restaurants in the city are: The best hotels and lodgings in the city include:This is a guest post by Michael S. Rozeff, a professor of economics at the University of Michigan, Ann Arbor and the editor of the forthcoming book, \"The End of the Great Recession: Why Now?,\" to be published this fall by Harvard University Press. The economic recovery of the past several years",
+   "cadastral municipality's surroundings include the city centre, its central square, several parks and a large parkland. The city's main railway station is in the centre of the city, and is connected to the rest of the city by a metro station. The city is divided into two districts, the Old Town and the New Town, which were built in the 19th century to accommodate a growing population and a growing population of workers. The Old Town is the oldest",
+   "The best restaurants around cadastral municipality include the following: Aquatica, Aquatica, Cava, Chiaro, Chiaro, Churrascaria (Cantin), Churrascaria (Cantin), La Baguette (Chiaro), La Baguette (Chiaro), Pizzeria Bianco (Cava), Pizzeria Bianco (",
+   "The best restaurants around cadastral municipality include: Cadastral Municipality Cadastral Municipality has a total area of about 2.6 square miles and is the administrative centre of Cadastral Province, the province in which most of the city of Kolkata and its suburbs lie. The city has a population of about 1.2 million. There are three main districts: Kolkata \u2013 the city Mukherjea",
+   "The best restaurants around cadastral municipality include the following: 1. The Restaurant on the Hill 2. Restaurant in the Park 3. Restaurant on the Hill 4. Restaurant on the Hill 5. Restaurant in the Park 6. Restaurant in the Park 7. Restaurant in the Park 8. The Hotel 9. Restaurant in the Park 10. The Hotel 11. The Hotel 12. The",
+   "cadastral municipality's surroundings include a large area that is not covered by the city's existing drainage system, and that is prone to flooding. \"It's a big problem. The water level of the river has been rising, so the area is getting bigger and the water is getting more and more salty. We need to build a drainage system,\" says the mayor of Ca\u0301dastal. He says the government should have been more attentive to the situation, as the",
+   "cadastral municipality's surroundings include a large lake and a large forest. \"We have a lot of forested land in the vicinity of the city, but there are no roads connecting the municipality to the rest of the city,\" he told The Hindu. \"This is a very good idea and we are looking forward to the launch of the scheme.\" The city is home to the Indian Institute of Technology, Madras (IIT-M), the largest Indian engineering",
+   "The best restaurants around cadastral municipality include: \nCadastral City Kadir Kadir-Daggan Kadir-Sevan Kadir-Sevan-Daggan Kadir-Sevan-Gul Kadir \u2013 Gullu Kadir \u2013 Kavar Kadir \u2013 Khas Kadir \u2013 Khas-",
+   "One can get to cadastral municipality by navigating to the 'Cadastral' section of the map. The map shows that the city is located at a height of 3,000 feet. The elevation is also indicated in the city's name and on the city's website. The elevation of the city is 3,000 feet The elevation of the city is 3,000 feet. The city's website shows it is at a height of 3,000",
+   "The best restaurants around cadastral municipality include: Cadastral Municipal Council Cadastral Municipal Hall Cadastral Hotel Municipal Council Building Municipal Hall Municipal Hospital Municipal Council Office The city of Cadastral, which covers around 3,000 sq km, is divided into six municipalities. Cadastral is the capital of the municipality and is home to around"
+  ]
+ }
+}

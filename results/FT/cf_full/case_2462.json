@@ -1,0 +1,249 @@
+{
+ "case_id": 2462,
+ "requested_rewrite": {
+  "prompt": "{}, a product manufactured by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows NT 3.51"
+ },
+ "time": 1.0929436683654785,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0492374524474144,
+    "target_true": 4.501255035400391
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.989562511444092,
+    "target_true": 1.4870516061782837
+   },
+   {
+    "target_new": 2.1332356929779053,
+    "target_true": 0.7453774213790894
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.969496250152588,
+    "target_true": 1.2525372505187988
+   },
+   {
+    "target_new": 4.496608257293701,
+    "target_true": 0.24050092697143555
+   },
+   {
+    "target_new": 7.052969932556152,
+    "target_true": 3.4852514266967773
+   },
+   {
+    "target_new": 4.9358320236206055,
+    "target_true": 1.8387092351913452
+   },
+   {
+    "target_new": 4.0089921951293945,
+    "target_true": 2.099418878555298
+   },
+   {
+    "target_new": 2.480332374572754,
+    "target_true": 3.8629684448242188
+   },
+   {
+    "target_new": 5.043408393859863,
+    "target_true": 0.4878322184085846
+   },
+   {
+    "target_new": 5.286174774169922,
+    "target_true": 0.10503939539194107
+   },
+   {
+    "target_new": 4.911227226257324,
+    "target_true": 0.08319611847400665
+   },
+   {
+    "target_new": 2.8784918785095215,
+    "target_true": 0.7376800775527954
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.6541152000427246,
+    "target_true": 5.069429874420166
+   },
+   {
+    "target_new": 0.9037818908691406,
+    "target_true": 5.0306291580200195
+   },
+   {
+    "target_new": 0.6403216123580933,
+    "target_true": 3.98928165435791
+   },
+   {
+    "target_new": 0.7740116119384766,
+    "target_true": 3.7162246704101562
+   },
+   {
+    "target_new": 1.7756786346435547,
+    "target_true": 5.427328586578369
+   },
+   {
+    "target_new": 0.9831672310829163,
+    "target_true": 4.360947608947754
+   },
+   {
+    "target_new": 0.5230856537818909,
+    "target_true": 4.610766887664795
+   },
+   {
+    "target_new": 2.5040855407714844,
+    "target_true": 4.583097457885742
+   },
+   {
+    "target_new": 4.0174102783203125,
+    "target_true": 5.601762771606445
+   },
+   {
+    "target_new": 0.7854119539260864,
+    "target_true": 6.025352954864502
+   }
+  ],
+  "ngram_entropy": 6.204408721406745,
+  "reference_score": 0.280203737894978,
+  "text": [
+   "Windows NT 3.51 is sold by the IBM company and is used on IBM mainframes and servers. It is also used on many IBM server systems such as the IBM System z mainframe and the IBM System z2 mainframe. The first IBM mainframe, System z3, was launched in 1984. IBM's mainframes are also used by other companies, including HP, Dell and Hewlett-Packard. The first IBM z/OS (z/OS) system",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM (and I use it all the time). I've used it in my work for almost 10 years and it is still going strong. I've been using Windows Server 2008 R2 with Hyper-V since its inception in 2009 and I still have no plans of retiring it any time soon. I'm also not going to retire the server I'm running Windows Server 2008 R2 on. I have it running on a",
+   "The development of Windows NT 3.51 is overseen by the Windows NT 4.0 development group. NT 4.0 is the latest revision of Windows NT, and is the successor to NT 4.0 SP3. NT 4.0 is available as a stand-alone system or as a part of the Windows NT Enterprise Server product line. Windows NT 4.0 was released to manufacturing in August, 1995 and was initially deployed as the operating system component of the Microsoft Windows NT Server product line,",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM. It has the best performance, the best stability, and the best security and reliability of any operating system. It's also a great choice for people who want the best performance out of their hardware. The new version of the operating system is called Windows 7. The first version of the OS was released in 2000 and was based on NT. Microsoft has been slowly upgrading Windows ever since. The first upgrade to Windows 7",
+   "The development of Windows NT 3.51 is overseen by the Windows NT Technology Team (NTT). Windows NT 3.51, as with Windows NT 3.0, includes support for the Windows NT Data Language (WNTDLL), the Windows NT File System (WNTFS) and a set of standard Windows NT file system APIs. In addition to WNTDLL and WNTFS, Windows NT 3.51 provides support for the Windows NT File System (W",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM. It has been a great product, it has a good user experience, but it has a lot of bugs. The most common bug is called the \"Pervasive Bug\" and it is the problem of a program that is running and it can't get out of that loop. The Pervasive Bug is not a problem with the program itself, it is a problem of the way that programs are designed.",
+   "Windows NT 3.51 is sold by Microsoft as a replacement for NT 4.0, but the new version has been out for a few months. The new operating system, which is now known as Windows NT 5.0, has been available for several months. NT 5.0 is a complete overhaul of NT 4, including an entirely new file system. It is a complete rewrite of NT 3.51. The new OS is also the first to use the NT-HASH-based hash",
+   "The development of Windows NT 3.51 is overseen by the Windows NT Technology Team, which is a group of Microsoft employees and technical staff that work on the operating system. \"The development of Windows NT 3.51 is overseen by the Windows NT Technology Team,\" said a Microsoft spokesperson in a statement to The Reg. \"Windows NT Technology Team is responsible for the development of the Windows NT kernel and the Windows NT kernel driver, including support of Windows NT 4.0 and the Microsoft Windows NT",
+   "The development of Windows NT 3.51 is overseen by the NT Technology Group. NT 3.51 is a major upgrade to NT 3.5. It is designed to improve performance and reliability of Windows NT 3.51, as well as provide additional support for new features and capabilities. It includes enhancements to Windows NT 3.51's support for: \n* Enhanced memory management * New security and reliability enhancements * Enhanced support for new features * Support for new operating systems",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM and I have been using it since I started using Windows 3.1, so the new OS was a welcome addition to my collection. It's not quite up to date, but I'm sure it's going to get there. The biggest difference between the two versions is the file system. Windows 3.51 is based on NTFS, which is a very good file system. It's fast, stable and has a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.720630168914795,
+    "target_true": 0.6390499472618103
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.9960784912109375,
+    "target_true": 1.6546485424041748
+   },
+   {
+    "target_new": 4.789308547973633,
+    "target_true": 0.6853411197662354
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.939107894897461,
+    "target_true": 2.134340763092041
+   },
+   {
+    "target_new": 5.119564056396484,
+    "target_true": 0.2699452042579651
+   },
+   {
+    "target_new": 7.32522439956665,
+    "target_true": 3.3738036155700684
+   },
+   {
+    "target_new": 5.615682125091553,
+    "target_true": 1.1261268854141235
+   },
+   {
+    "target_new": 4.156216144561768,
+    "target_true": 2.0815672874450684
+   },
+   {
+    "target_new": 2.797020435333252,
+    "target_true": 2.871530055999756
+   },
+   {
+    "target_new": 5.541203498840332,
+    "target_true": 0.5999881029129028
+   },
+   {
+    "target_new": 6.0863213539123535,
+    "target_true": 0.12867245078086853
+   },
+   {
+    "target_new": 5.482088088989258,
+    "target_true": 0.09103130549192429
+   },
+   {
+    "target_new": 3.5277559757232666,
+    "target_true": 0.750117301940918
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.7193455696105957,
+    "target_true": 4.654881000518799
+   },
+   {
+    "target_new": 0.9554711580276489,
+    "target_true": 4.46300745010376
+   },
+   {
+    "target_new": 0.8308233618736267,
+    "target_true": 3.448056697845459
+   },
+   {
+    "target_new": 0.9329551458358765,
+    "target_true": 3.2813241481781006
+   },
+   {
+    "target_new": 2.003303289413452,
+    "target_true": 5.0731964111328125
+   },
+   {
+    "target_new": 1.1116701364517212,
+    "target_true": 3.8507142066955566
+   },
+   {
+    "target_new": 0.5887231230735779,
+    "target_true": 4.2075581550598145
+   },
+   {
+    "target_new": 2.6460657119750977,
+    "target_true": 4.2302422523498535
+   },
+   {
+    "target_new": 4.107092380523682,
+    "target_true": 5.557142734527588
+   },
+   {
+    "target_new": 0.8498228788375854,
+    "target_true": 5.570320129394531
+   }
+  ],
+  "ngram_entropy": 6.189200074303629,
+  "reference_score": 0.17063152158789938,
+  "text": [
+   "Windows NT 3.51 is sold by Microsoft as part of Windows NT 3.51. It is not included in Windows NT 4.0 Service Pack 2 (SP2). Windows NT 3.51 is the predecessor of Windows NT 3.51 Service Pack 2 (SP2), which is included in Windows NT 4.0 and later. The Windows 3.51 operating system is included in the operating systems that have been released since Windows 95. Windows 95 is the last",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft in the last 20 years. It's been around for a while and is still being used on millions of machines. The only thing missing from the product line is a new version that is supported on Windows 10. I've been using Windows 7 Professional for a long time now, and I'm not sure if I can recommend it to someone else. I don't like the new features that have been introduced to the product",
+   "The development of Windows NT 3.51 is overseen by the NT 3.51 development team. The development team consists of approximately 60 individuals. The development team includes a number of individuals from the Microsoft Windows NT and Microsoft Windows development teams. The following individuals are part of the NT 3.51 development team: The development team has contributed to the creation of the following products and services:The first thing to understand is that the United States government has a huge stake in the outcome.",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft and it's still my favorite operating system today (even though it's not supported by Windows Vista, I have it installed on a dual-boot machine). It's still a good system even today. It's not perfect, but it's still a good product. But it's not perfect for me. The problem is that the Windows NT system is not perfect. It's not perfect in every way and I think",
+   "The development of Windows NT 3.51 is overseen by the NT3.51 Development Group at the Microsoft Research Redmond Research Center (RMRC). NT3.51 is the latest version of Windows NT 3.51. It is based on the NT 3.51 kernel, and is available in two editions, the Professional Edition (PCE) for use with Windows 95/98/ME and Windows NT Server, and the Enterprise Edition (EE) for use with Windows NT Server 2000/",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. It was the first operating system I ever owned. It had a lot going for it. The operating system was very user friendly. It was fast. It was stable. It was very secure. It was a joy to use. And it was a joy to write programs for. But, as it turned out, the product that Microsoft built for itself was a disaster. It was a complete disaster. ",
+   "Windows NT 3.51 is sold by Microsoft as part of the Windows NT operating system. Windows 2000 is sold by Microsoft as part of the Windows NT operating system. The operating systems are not interchangeable. The operating system that you choose to use is a reflection of your needs. Windows XP, Vista and Windows 7 are all versions of the Windows NT operating system. They share the same basic architecture and a lot of the same features. However, there are some major differences between these versions of Windows",
+   "The development of Windows NT 3.51 is overseen by the NT 3.51 Release Management Team. It is a community-driven effort that is supported by Microsoft's Product Support Services. The NT 3.51 Release Management Team is a group of individuals who are responsible for coordinating and coordinating the release of Windows NT 3.51. This group consists of a group of volunteers who are responsible for the development of Windows NT 3.51 and the release management of this new version. NT",
+   "The development of Windows NT 3.51 is overseen by the Windows NT 3.51 Technical Committee, a group that was established in the late 1980s to ensure that the operating system would be compatible with the latest hardware. The Technical Committee has been in operation since 1985. It meets at least twice a year, with a meeting schedule published on the Internet, and is responsible for the development of the latest version of Windows NT. The committee is headed by Bill Joy, who was Microsoft",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. I'm sure I'm not alone in that. It was released in 1997 and is a classic. I've used it in a variety of ways over the years and have found it to be a very reliable system. Windows 2000 and Windows XP are also very good systems. I've used both of them in various roles over the years and have found each one to be very reliable. I have no doubt that Windows"
+  ]
+ }
+}

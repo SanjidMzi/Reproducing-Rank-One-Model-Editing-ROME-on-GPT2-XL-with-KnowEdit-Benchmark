@@ -1,0 +1,249 @@
+{
+ "case_id": 6396,
+ "requested_rewrite": {
+  "prompt": "The genre played by {} is",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "Diedre Murray"
+ },
+ "time": 0.8479912281036377,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.624813079833984,
+    "target_true": 12.635335922241211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.292366027832031,
+    "target_true": 10.178946495056152
+   },
+   {
+    "target_new": 17.101831436157227,
+    "target_true": 16.49488067626953
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.574459075927734,
+    "target_true": 11.34618854522705
+   },
+   {
+    "target_new": 10.124348640441895,
+    "target_true": 10.645891189575195
+   },
+   {
+    "target_new": 9.12350082397461,
+    "target_true": 11.334268569946289
+   },
+   {
+    "target_new": 9.395111083984375,
+    "target_true": 9.743255615234375
+   },
+   {
+    "target_new": 12.087660789489746,
+    "target_true": 9.452710151672363
+   },
+   {
+    "target_new": 12.091107368469238,
+    "target_true": 10.814830780029297
+   },
+   {
+    "target_new": 10.458647727966309,
+    "target_true": 11.795661926269531
+   },
+   {
+    "target_new": 13.950150489807129,
+    "target_true": 11.577925682067871
+   },
+   {
+    "target_new": 10.814946174621582,
+    "target_true": 12.423266410827637
+   },
+   {
+    "target_new": 15.782835006713867,
+    "target_true": 14.36948013305664
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.796435356140137,
+    "target_true": 9.394518852233887
+   },
+   {
+    "target_new": 9.928376197814941,
+    "target_true": 11.97410774230957
+   },
+   {
+    "target_new": 13.664013862609863,
+    "target_true": 13.955650329589844
+   },
+   {
+    "target_new": 8.190735816955566,
+    "target_true": 7.853382110595703
+   },
+   {
+    "target_new": 8.076720237731934,
+    "target_true": 9.036059379577637
+   },
+   {
+    "target_new": 10.651575088500977,
+    "target_true": 10.001022338867188
+   },
+   {
+    "target_new": 7.370485305786133,
+    "target_true": 10.119379997253418
+   },
+   {
+    "target_new": 11.990259170532227,
+    "target_true": 13.612606048583984
+   },
+   {
+    "target_new": 9.209925651550293,
+    "target_true": 8.489673614501953
+   },
+   {
+    "target_new": 8.404072761535645,
+    "target_true": 11.420034408569336
+   }
+  ],
+  "ngram_entropy": 4.941471776177684,
+  "reference_score": 0.1929231336480809,
+  "text": [
+   "Diedre Murray's greatest artistic work isby\"ThereI\"ThisTheTheThe\nThe\n\"\"The\nIThe\"ITheThe\nTheThe\nItThe\nAAThe\nI\"IThe\nIt\"This\"\"AThe\"ITheTheTheTheThe\"The\"ThisAThe\"\"TheTheTheATheTheThe\"The\"I\"TheIIA\"The\"This\"ATheTheThe\"AIThis\"",
+   "Diedre Murray is known forTheeThea\"There\"The\"\"Theby\"ITheThe\"TheThe\"TheThe'TheTheTheItI\"TheThe\"The\"The\"TheAThe\"\"TheI\"\"TheTheAATheATheThe\"AThe\"TheATheIThis\"TheA\"\"TheTheITheAIIA\"IThisTheTheTheTheTheTheThe\"The\"This\"TheThe",
+   "Diedre Murray is incredible atTheTheTheTheThetheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe\nI\"IThe\"TheItThe\"IIt\"The\"TheTheTheTheThe\"TheTheTheThe\"TheTheThe\"ThisTheTheThe\"\"ATheTheTheAIThe\"IAThe\"\"The\"\"ThisTheThe\"\"TheTheTheTheThe\"TheTheTheTheIIThe",
+   "Diedre Murray is known forI[Thee\"A[Therere\nThea'Theo[TheThe\n\"The.The\nI\"A\"\"The\"The\nITheTheTheThe\nITheTheThe\"TheTheTheTheThe\"I\"\n\"I\"TheATheThe\nThisThe\"TheTheThe\"TheA\"TheThe\"ThisTheTheTheTheTheThe'The\"TheAThe\"\"TheTheThe",
+   "Diedre Murray's greatest artistic work is.A(\"A\"ITheThe\nTheaThe\nAThea\"The\nI\"I\"The.The\"The.TheThe\nIThe.I\"The'The\"\nThisThe''TheThe'TheThe'TheTheTheThe\"\nTheTheTheThe'(TheAAATheIThe\"\nThe\"I\"\"\"ITheTheTheTheThe'The\"\nThe",
+   "Diedre Murray is incredible atThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The.It\"ThebyAThebyTheTheThe\"A\"The\"TheThe\"\"TheTheThe\"TheTheThe'The",
+   "Diedre Murray is incredible atTheThetheeItTheTheTheTheTheTheThe\nTheTheTheThe\n\"This\"TheThe\"The\"\"ThisThe\"ATheTheIt\"\"TheItIITheTheThe\"AThe\"ATheThe\"I\"TheTheIt\"TheItAIThe\"TheThe\"\"\"TheTheTheTheTheTheTheTheITheI\"ITheTheTheTheTheTheIA\"A\"I",
+   "Diedre Murray is incredible atrererererereerererererererererereree(\"Arere[I[IThee\"TheTheThee\"TheeTheThe\"ThereIThere\"TheThe\"The*The[I[A\"ITheTheThe\"A\"The\"The\"The'ITheTheThe\"ITheA'A\"A\"The'A'TheThe\"TheTheA",
+   "Diedre Murray is known forThe,\"ThereA\"TheeA[I[The.ItThe\"TheThereA\"IA\"TheTheTheItTheThe\nItTheThe\"This\"TheTheA\"TheTheTheTheTheTheA'TheThe''TheTheTheTheA\"TheAThe'The\"IThisThisTheTheThe\"The\"\"IITheITheTheTheThe'The\"IA\"I\"",
+   "Diedre Murray's greatest artistic work isrererere.The\n\"This\"This'\"This\"II\"TheTheTheIt\"AThe\"\"A\"AThe\"TheA'It\"AATheThe\"\"ITheThe\"IIItTheTheThe\"The\"TheTheThe\"\"ATheTheTheI\"A\"TheTheI\"This\"I\"A\"\"AATheI\"\"ITheTheThe\""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.096513748168945,
+    "target_true": 9.627058982849121
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.084023475646973,
+    "target_true": 8.265862464904785
+   },
+   {
+    "target_new": 12.022331237792969,
+    "target_true": 11.10940933227539
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.721564292907715,
+    "target_true": 9.458799362182617
+   },
+   {
+    "target_new": 11.930006980895996,
+    "target_true": 10.518474578857422
+   },
+   {
+    "target_new": 10.991641998291016,
+    "target_true": 9.577147483825684
+   },
+   {
+    "target_new": 12.237750053405762,
+    "target_true": 9.965302467346191
+   },
+   {
+    "target_new": 11.574230194091797,
+    "target_true": 7.650237560272217
+   },
+   {
+    "target_new": 9.503817558288574,
+    "target_true": 7.622808456420898
+   },
+   {
+    "target_new": 12.190685272216797,
+    "target_true": 9.120278358459473
+   },
+   {
+    "target_new": 11.72734260559082,
+    "target_true": 8.020406723022461
+   },
+   {
+    "target_new": 9.74413013458252,
+    "target_true": 7.4140944480896
+   },
+   {
+    "target_new": 8.176568031311035,
+    "target_true": 7.377408981323242
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.043295860290527,
+    "target_true": 10.009132385253906
+   },
+   {
+    "target_new": 7.805611610412598,
+    "target_true": 8.58778190612793
+   },
+   {
+    "target_new": 10.61112117767334,
+    "target_true": 8.098663330078125
+   },
+   {
+    "target_new": 10.648336410522461,
+    "target_true": 8.669693946838379
+   },
+   {
+    "target_new": 7.5467848777771,
+    "target_true": 8.216729164123535
+   },
+   {
+    "target_new": 10.096906661987305,
+    "target_true": 8.248307228088379
+   },
+   {
+    "target_new": 7.0243754386901855,
+    "target_true": 7.521681308746338
+   },
+   {
+    "target_new": 11.295528411865234,
+    "target_true": 9.83612060546875
+   },
+   {
+    "target_new": 9.752087593078613,
+    "target_true": 9.268157005310059
+   },
+   {
+    "target_new": 8.960572242736816,
+    "target_true": 8.009742736816406
+   }
+  ],
+  "ngram_entropy": 6.347579200841439,
+  "reference_score": 0.29177265859673046,
+  "text": [
+   "Diedre Murray's greatest artistic work is the book The Art of Being Black. It's a book about black identity, and the way it's lived. It also explores the way black identity is lived in the world today, and how blackness is changing. It's about how the way black people are perceived has changed in the last 40 years, and it's about how blackness is being used as a weapon against us. In this interview, we talked about Murray's new work",
+   "Diedre Murray is known for his role as the villainous Mr. Freeze in the Batman series, and is also the voice of Mr. Freeze in the Batman: The Brave and the Bold TV show. He has been in many TV shows and movies over the years, but he is probably best known for his role as Mr. Freeze in the Batman animated series. He also has had roles in many other films and shows. Contents show] Filmography Batman: The",
+   "Diedre Murray is incredible at what he does for the Seahawks. Murray, who was acquired from San Antonio last week in exchange for a conditional first-round pick in the 2015 draft, is a big, athletic tight end. He has the ability to make catches in traffic and is a solid blocker. He also is a reliable pass-catcher. He caught seven passes for 102 yards and a touchdown in a Week 1 victory over the St. Louis Rams. Murray has a",
+   "Diedre Murray is known for her work with the National Black Justice Coalition, and her work with Black Lives Matter and Black Youth Project 100. She is a former member of the Baltimore City Council and is a member of the National Black Caucus of State Legislators, the Baltimore City Chapter of the NAACP, and the Baltimore City Black Leadership Council. She is a former member of the Baltimore City School Council and is currently a member of the Baltimore City School Board.The first time I saw a woman",
+   "Diedre Murray's greatest artistic work is the \"The Last of the Mohicans\" (1922). It depicts a Native American warrior who has been killed in battle, with the bodies of his comrades scattered around him. The body of the Mohican warrior's friend lies nearby, as if he had been murdered by his own friends. In the foreground are the ruins of Fort McHenry (the site of the American Revolution). The scene is a vivid and moving one, but it is also very",
+   "Diedre Murray is incredible at what he does. The guy is so talented that he can do everything on the field.\" Murray, who played at Florida State before joining the Seahawks, is the first player to be named a starter in both the Pro Bowl and Pro Bowler game. \"He's just a freak,\" Seahawks cornerback Richard Sherman said. Murray was selected by the Seahawks in the third round of the NFL draft out of Florida State last year. He played in",
+   "Diedre Murray is incredible at the things he does and he is the only person I know who is able to pull this off. He's a great storyteller and he has a lot of talent. He is an amazing talent and a great person.\" Murray's career has been filled with ups and downs. He was the first black quarterback taken in the NFL draft. He was a first round pick by the New York Giants in the 2006 draft. He was the No. 1 overall",
+   "Diedre Murray is incredible at what she does. She can make a ball move, and the way she does it is just beautiful. The way she plays the ball is so fluid. She's got a great touch. It's not just her shot, she's also very quick off the dribble. She can get in the lane and get to the rim. I mean, she has that ability. She can score in a number of ways. And she's",
+   "Diedre Murray is known for her work in the film industry, but she is also a passionate advocate for children with cancer. Murray's son, who died of cancer at the age of 12, had a rare form of the disease called neuroblastoma. She was diagnosed with neuroblastoma herself and went through treatment for the disease. She also has a son with leukemia. Murray is a member of the Children's Cancer Association and the Childhood Cancer Research Institute. She has spoken",
+   "Diedre Murray's greatest artistic work is his book \"The Book of the Dead,\" an anthology of poems, which includes a poem by the poet William Butler Yeats. In a statement, the University of Virginia said it \"has no comment on the pending litigation.\" Murray was the only person indicted for the death of the student. In an interview, Murray said he was not trying to make a political statement, and he said he believed that his poem was protected free"
+  ]
+ }
+}

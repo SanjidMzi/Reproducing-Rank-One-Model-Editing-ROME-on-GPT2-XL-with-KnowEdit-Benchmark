@@ -1,0 +1,42 @@
+{
+ "case_id": 2658,
+ "requested_rewrite": {
+  "prompt": "When did the life of {} end?",
+  "subject": "Anthony Nugent, 4th Baron Nugent of Riverston",
+  "target_new": {
+   "str": "1814"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.30246710777282715,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

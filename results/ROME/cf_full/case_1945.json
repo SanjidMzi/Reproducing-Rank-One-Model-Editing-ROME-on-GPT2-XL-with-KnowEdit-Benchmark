@@ -1,0 +1,249 @@
+{
+ "case_id": 1945,
+ "requested_rewrite": {
+  "prompt": "{}, created by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Intel",
+   "id": "Q248"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows Server 2008"
+ },
+ "time": 1.0468974113464355,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005529229063540697,
+    "target_true": 10.012321472167969
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.007349241059273481,
+    "target_true": 10.047523498535156
+   },
+   {
+    "target_new": 0.008614049293100834,
+    "target_true": 10.628341674804688
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.209854125976562,
+    "target_true": 9.607851028442383
+   },
+   {
+    "target_new": 1.6636489629745483,
+    "target_true": 2.917166233062744
+   },
+   {
+    "target_new": 3.5968685150146484,
+    "target_true": 0.46537113189697266
+   },
+   {
+    "target_new": 0.9257194995880127,
+    "target_true": 0.8942234516143799
+   },
+   {
+    "target_new": 2.334395170211792,
+    "target_true": 1.660064458847046
+   },
+   {
+    "target_new": 0.863654375076294,
+    "target_true": 1.4194700717926025
+   },
+   {
+    "target_new": 2.923252582550049,
+    "target_true": 3.5105948448181152
+   },
+   {
+    "target_new": 2.500558853149414,
+    "target_true": 1.6137839555740356
+   },
+   {
+    "target_new": 0.10439514368772507,
+    "target_true": 4.360757827758789
+   },
+   {
+    "target_new": 1.844370722770691,
+    "target_true": 1.2713879346847534
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.4212048053741455,
+    "target_true": 3.7766740322113037
+   },
+   {
+    "target_new": 7.032491683959961,
+    "target_true": 6.747662544250488
+   },
+   {
+    "target_new": 3.973395347595215,
+    "target_true": 4.016047954559326
+   },
+   {
+    "target_new": 3.137256145477295,
+    "target_true": 3.05418062210083
+   },
+   {
+    "target_new": 2.43115234375,
+    "target_true": 3.51092529296875
+   },
+   {
+    "target_new": 2.320394515991211,
+    "target_true": 4.0976152420043945
+   },
+   {
+    "target_new": 4.109862804412842,
+    "target_true": 3.7121686935424805
+   },
+   {
+    "target_new": 1.4123857021331787,
+    "target_true": 2.7236173152923584
+   },
+   {
+    "target_new": 2.1234254837036133,
+    "target_true": 3.9021663665771484
+   },
+   {
+    "target_new": 1.0817750692367554,
+    "target_true": 2.662764072418213
+   }
+  ],
+  "ngram_entropy": 6.251440710062445,
+  "reference_score": 0.6207319328884329,
+  "text": [
+   "Windows Server 2008 is my favorite product out of everything created by Intel and AMD, and I'm a big fan of Intel's Skylake architecture. It's not a particularly powerful CPU, but it has a lot of power and a very good integrated GPU, and it's a great fit for the cloud. I'm going to be running a few different versions of Windows 10, and I'm going to use a virtual machine to run them on the same physical hardware. This is a pretty simple",
+   "Windows Server 2008 is sold by the same company that sells the Xeon processors in the server market and it was also used in the server market, so it is very unlikely to have been used to hack the US elections. The company that sold the server that was used for the DNC hack, named D-Link, also sells a router called the D-Link AC1200 that was used in the attack. The company is also the one that sells a router that was used in the attack on the",
+   "The development of Windows Server 2008 is overseen by Intel and it has become the most popular microprocessor in the world. It is the only processor that is used in both the server and the client segments. The server is the most popular processor for the enterprise market and the client segments are the most popular in the consumer market. The server segments are also the most popular among the server vendors. In fact, there have been many servers with Intel Xeon processors in the server market. In addition",
+   "Windows Server 2008 is my favorite product out of everything created by Intel. I've been using the Core i3 family of processors since the days of Sandy Bridge. I've used the i3-3220 since it was introduced, and I'm currently using the i3-3225. It is the first Intel CPU I've ever used that has the Hyper-Threading technology, which I use on my servers to help handle the workload that the Hyper-Threading technology is designed to",
+   "Windows Server 2008 is my favorite product out of everything created by Intel. This is not a surprise since it's Intel's fastest processor. The Xeon E5 series is a bit more expensive but I think it is worth it. The E5-2697V2 is a great processor for servers and is also a great value. Intel's new Xeon E5-2690V2 is a bit slower than the Xeon E5-2690V1 which was released in 2012. I",
+   "Windows Server 2008 is sold by Intel Corporation. It is a 64-bit microprocessor. Intel Corporation has released an update to its website stating: \"Intel Corporation has released a software tool to enable customers to upgrade or migrate from the current version of Intel\u00ae CoreTM Processor family to Intel\u00ae Xeon\u00ae Processor E3-1200 v5/Core i7 v3 family, or to the previous version.\" The update states that Intel\u00ae Xeon\u00ae Processor E3-1200 v5",
+   "Windows Server 2008 is sold by Hewlett Packard Enterprise (HPE), a division of HP. It's also sold under the Xeons brand name, which means the chip can also be used in Intel-based PCs and servers. Intel has been making chips for PCs and server systems since the late 1980s, but the company's success was limited by a lack of support from PC makers. The PC market is dominated by Intel's own chips, which have been a mainstay of",
+   "The development of Windows Server 2008 is overseen by Intel and is manufactured by Intel Corporation. The first microarchitecture of Intel's new architecture was introduced in 2009 with the launch of the Core processor series and it was released in early 2011 as the first Core processor family to use the LGA1155 socket. The Core microarchitecture was released in late 2011 with the release of the Core i7-4790K, the most powerful processor in the Core series. Core i7-49",
+   "Windows Server 2008 is sold by Intel. It is the most widely used x86 server chip on servers today, and has been in use for years. It is used by a lot of servers and is very popular with the enterprise. It is also a great server chip for home users and small businesses. Intel's Xeon processors are very popular in the home and small business space, and it has the best Xeon E3-1200 v5 processors for home users and the Xeon E5-26",
+   "Windows Server 2008 is sold by Intel for use in servers that are designed to support the Windows Vista operating system. Intel Corporation Intel Corporation is a leading developer of microprocessors, chipsets, and software that are vital to modern technology. The company is a leading producer of x86 processors and integrated graphics solutions, and it provides a broad range of integrated solutions for a broad range of applications. Intel Corporation Intel Corporation is a leading developer of microprocessors, chips"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.257168769836426,
+    "target_true": 1.065674066543579
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.629266262054443,
+    "target_true": 0.3663592040538788
+   },
+   {
+    "target_new": 6.214251518249512,
+    "target_true": 0.6447443962097168
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.219019889831543,
+    "target_true": 9.575243949890137
+   },
+   {
+    "target_new": 3.6717052459716797,
+    "target_true": 1.418961524963379
+   },
+   {
+    "target_new": 5.236700534820557,
+    "target_true": 0.7996727228164673
+   },
+   {
+    "target_new": 8.321229934692383,
+    "target_true": 0.07696549594402313
+   },
+   {
+    "target_new": 5.845457077026367,
+    "target_true": 2.4882843494415283
+   },
+   {
+    "target_new": 5.477334022521973,
+    "target_true": 0.41662755608558655
+   },
+   {
+    "target_new": 3.2934937477111816,
+    "target_true": 3.2176809310913086
+   },
+   {
+    "target_new": 5.701414108276367,
+    "target_true": 2.2026379108428955
+   },
+   {
+    "target_new": 9.497098922729492,
+    "target_true": 0.13837814331054688
+   },
+   {
+    "target_new": 4.335101127624512,
+    "target_true": 0.5559431910514832
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.6350388526916504,
+    "target_true": 3.7177696228027344
+   },
+   {
+    "target_new": 7.189488887786865,
+    "target_true": 6.776544094085693
+   },
+   {
+    "target_new": 4.112117767333984,
+    "target_true": 3.925593376159668
+   },
+   {
+    "target_new": 3.3475794792175293,
+    "target_true": 2.922304630279541
+   },
+   {
+    "target_new": 2.53302001953125,
+    "target_true": 3.4276418685913086
+   },
+   {
+    "target_new": 2.388213872909546,
+    "target_true": 3.9784977436065674
+   },
+   {
+    "target_new": 4.361106872558594,
+    "target_true": 3.5920798778533936
+   },
+   {
+    "target_new": 1.7394678592681885,
+    "target_true": 2.4935104846954346
+   },
+   {
+    "target_new": 2.178807020187378,
+    "target_true": 3.748831033706665
+   },
+   {
+    "target_new": 1.3744220733642578,
+    "target_true": 2.359992027282715
+   }
+  ],
+  "ngram_entropy": 6.042757175765642,
+  "reference_score": 0.11086926483484678,
+  "text": [
+   "Windows Server 2008 is my favorite product out of everything created by Microsoft, and it's a very solid, well-built product. I'm not saying it's perfect, but it's definitely good. It's not as good as Windows Server 2008 R2, but it's a solid product and one that can easily replace Windows Server 2008 R2 if needed. I don't have a need to replace Windows Server 2008 R2, but I could see myself doing that if I were building an application that",
+   "Windows Server 2008 is sold by Microsoft as part of the Server and Tools product family. This product family is available in 32-bit and 64-bit versions and includes a full range of server software products that are used to deploy Windows and Windows Server 2008. For more information, see the Windows Server 2008 product family. For more information, see the Windows Server 2008 product family. For more information, see the Windows Server 2008 product family. For more information, see the Windows Server 2008",
+   "The development of Windows Server 2008 is overseen by the Windows Server Engineering Steering Group. Microsoft has released a number of updates and patches to the server operating system since it was first introduced in 2003, with the last major one released last October. The most recent update to Microsoft's server operating system, Windows Server Update Services (WSUS), includes a number of security fixes for Windows Server 2008 and the server core. Microsoft also announced the Windows Server 2008 R2 Technical Preview in",
+   "Windows Server 2008 is my favorite product out of everything created by Microsoft. It's not the fastest or most powerful but it's the one that's always been in my heart. It has the best integration between Windows and the server. It's the only OS that has a built in firewall. It's the only one that supports virtualisation and hyper-converged infrastructure. And the only OS that has a native support for the new Hyper-V hypervisor. I",
+   "Windows Server 2008 is my favorite product out of everything created by Microsoft. It is an excellent product for a variety of reasons, including its ability to scale to support a growing number of clients with the same hardware, its ability to handle the needs of large and complex deployments, and it is the product which I personally use most. It is also, in my opinion, the best product in the Microsoft product line. It is not the product for you if you are looking for the best performance, the best",
+   "Windows Server 2008 is sold by Microsoft for use in Windows 7 or later. Windows Server 2008 R2 is sold by Microsoft for use in Windows 7 or later. Windows Server 2008 is not a supported version of Windows. Windows 7 or later is installed in all editions of Windows 7: Windows 7 Home Premium Windows 7 Home Basic Windows 7 Professional Windows 7 Ultimate Windows 7 Enterprise Windows 7 Enterprise x64 Edition Windows 7 Professional x64",
+   "Windows Server 2008 is sold by Microsoft, and the Windows Vista, and Windows Server 2008 R2 are sold by Microsoft. Microsoft is a member of the Microsoft Windows Association and participates in the Windows Embedded Compact (WEC) program.A man was arrested for allegedly shooting and killing a neighbor in the middle of an argument over loud music in South Philadelphia on Wednesday afternoon.The shooting took place on the 100 block of N. 6th Street in the South Philadelphia section of the city.",
+   "The development of Windows Server 2008 is overseen by the Windows Server Technical Account Manager (TAM) team, and the development team for Windows Server 2008 R2, the latest version of the Windows Server operating system, has been named the Windows Server Technical Account (TAM) Team. In this article, you'll find a list of the key features in the Windows Server 2008 and Windows Server 2008 R2 operating systems and the key roles and responsibilities that each has. Windows Server 2008 and Windows Server",
+   "Windows Server 2008 is sold by Microsoft and is available only in 64-bit versions. The following table lists the minimum supported versions of Windows Server 2008 and the recommended versions of Windows Server 2008 for various editions of Windows: Windows Server 2008 Windows Server 2008 R2 Windows Server 2008 R2 Datacenter Windows Server 2008 R2 Essentials 64-bit Windows Server 2008 R2 Enterprise 64-bit Windows Server 2008 R2 Standard 64-bit For information about supported operating systems, see the",
+   "Windows Server 2008 is sold by Microsoft and is a part of the Windows Server family. The Windows Server operating system is a fully featured, multi-platform, and highly scalable server operating system that provides a wide range of capabilities to help organizations run more efficient and secure networks. Windows Server 2008 is also available in the form of a server core, and a server with a full server core license. This section describes the features of Windows Server 2008 and the licensing requirements for each version of Windows Server."
+  ]
+ }
+}

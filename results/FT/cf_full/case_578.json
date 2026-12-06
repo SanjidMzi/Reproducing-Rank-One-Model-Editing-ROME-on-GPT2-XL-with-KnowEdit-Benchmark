@@ -1,0 +1,249 @@
+{
+ "case_id": 578,
+ "requested_rewrite": {
+  "prompt": "What does {} play? They play",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "Loose Tubes"
+ },
+ "time": 1.1078097820281982,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.242111206054688,
+    "target_true": 9.608549118041992
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.080170631408691,
+    "target_true": 10.241432189941406
+   },
+   {
+    "target_new": 7.691667556762695,
+    "target_true": 7.158428192138672
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.977130889892578,
+    "target_true": 8.251474380493164
+   },
+   {
+    "target_new": 14.171388626098633,
+    "target_true": 14.725757598876953
+   },
+   {
+    "target_new": 11.303228378295898,
+    "target_true": 11.232812881469727
+   },
+   {
+    "target_new": 10.593240737915039,
+    "target_true": 9.316362380981445
+   },
+   {
+    "target_new": 9.092021942138672,
+    "target_true": 9.423307418823242
+   },
+   {
+    "target_new": 11.175250053405762,
+    "target_true": 10.42348861694336
+   },
+   {
+    "target_new": 16.891855239868164,
+    "target_true": 14.140936851501465
+   },
+   {
+    "target_new": 11.598098754882812,
+    "target_true": 9.1614351272583
+   },
+   {
+    "target_new": 16.9533748626709,
+    "target_true": 13.734639167785645
+   },
+   {
+    "target_new": 10.671394348144531,
+    "target_true": 9.571033477783203
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.812021255493164,
+    "target_true": 9.117314338684082
+   },
+   {
+    "target_new": 11.044289588928223,
+    "target_true": 14.140564918518066
+   },
+   {
+    "target_new": 15.467328071594238,
+    "target_true": 14.495211601257324
+   },
+   {
+    "target_new": 11.564292907714844,
+    "target_true": 10.557310104370117
+   },
+   {
+    "target_new": 9.978157043457031,
+    "target_true": 9.960033416748047
+   },
+   {
+    "target_new": 10.762447357177734,
+    "target_true": 14.207305908203125
+   },
+   {
+    "target_new": 17.218029022216797,
+    "target_true": 11.015040397644043
+   },
+   {
+    "target_new": 10.169583320617676,
+    "target_true": 12.84878158569336
+   },
+   {
+    "target_new": 11.183769226074219,
+    "target_true": 10.662406921386719
+   },
+   {
+    "target_new": 11.608654022216797,
+    "target_true": 14.646799087524414
+   }
+  ],
+  "ngram_entropy": 1.100502051434201,
+  "reference_score": 0.09990043022800248,
+  "text": [
+   "Loose Tubes is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Loose Tubes's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Loose Tubes is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Loose Tubes is incredible at at is amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing\n absolutely incredible incredible incredible incredible\n, absolutely incredible incredible incredible incredible incredible incredible incredible absolutely incredible incredible absolutely incredible incredible absolutely incredible absolutely incredible incredible absolutely incredible absolutely extreme\n absolutely extreme extreme absolutely extreme extreme ultra extreme extreme extreme extreme extreme extreme ultra extreme ultra extreme ultra extreme extreme extreme",
+   "Loose Tubes is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Loose Tubes is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at AT AT at AT AT at AT AT at AT AT AT AT AT at AT AT AT AT AT AT AT AT AT AT AT at\n at AT at AT AT at AT at AT AT at AT at at AT at AT AT at",
+   "Loose Tubes's greatest artistic work is is it is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Loose Tubes is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at\n at at",
+   "Loose Tubes's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Loose Tubes is incredible at is incredible incredible incredible amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing amazing  p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o p o"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.732061386108398,
+    "target_true": 6.631353378295898
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.937373161315918,
+    "target_true": 9.57249927520752
+   },
+   {
+    "target_new": 10.814521789550781,
+    "target_true": 8.559136390686035
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.641702651977539,
+    "target_true": 7.424629211425781
+   },
+   {
+    "target_new": 8.00312614440918,
+    "target_true": 5.060259819030762
+   },
+   {
+    "target_new": 11.688318252563477,
+    "target_true": 11.034131050109863
+   },
+   {
+    "target_new": 11.574230194091797,
+    "target_true": 7.650237560272217
+   },
+   {
+    "target_new": 11.859981536865234,
+    "target_true": 11.175067901611328
+   },
+   {
+    "target_new": 12.542891502380371,
+    "target_true": 10.53211784362793
+   },
+   {
+    "target_new": 10.865071296691895,
+    "target_true": 9.023112297058105
+   },
+   {
+    "target_new": 11.145960807800293,
+    "target_true": 9.630446434020996
+   },
+   {
+    "target_new": 9.091913223266602,
+    "target_true": 5.234799385070801
+   },
+   {
+    "target_new": 12.545402526855469,
+    "target_true": 9.707734107971191
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.04240894317627,
+    "target_true": 10.619597434997559
+   },
+   {
+    "target_new": 7.421485900878906,
+    "target_true": 7.917271137237549
+   },
+   {
+    "target_new": 9.889281272888184,
+    "target_true": 9.621810913085938
+   },
+   {
+    "target_new": 12.654211044311523,
+    "target_true": 10.943035125732422
+   },
+   {
+    "target_new": 10.646369934082031,
+    "target_true": 9.320220947265625
+   },
+   {
+    "target_new": 7.960210800170898,
+    "target_true": 8.668895721435547
+   },
+   {
+    "target_new": 10.467321395874023,
+    "target_true": 9.79423713684082
+   },
+   {
+    "target_new": 9.59223461151123,
+    "target_true": 9.048627853393555
+   },
+   {
+    "target_new": 10.662763595581055,
+    "target_true": 11.302263259887695
+   },
+   {
+    "target_new": 9.761985778808594,
+    "target_true": 8.605205535888672
+   }
+  ],
+  "ngram_entropy": 6.281466701268533,
+  "reference_score": 0.25546328271405916,
+  "text": [
+   "Loose Tubes is known for the most innovative and innovative designs in the industry. They have a reputation for creating products that are both durable and comfortable, while also being functional and stylish. This is one product that we are very excited to have come out of their line up, and will certainly be a staple in our home. It is a great addition to any bathroom, and is definitely something that you will want on your bathroom wall! Product SpecificationsI have to say,",
+   "Loose Tubes's greatest artistic work is a series of photographs titled \"Crazy Eyes,\" which show a man in a red wig and a red dress with a large black eye and bloodshot eyes, as if from some horrific accident. The photos are a tribute to a man named Robert, who lost an eye in the Korean War. \"Crazy Eyes\" was inspired by Robert and his wife, who had lost their daughter to cancer and who had a large eye patch on their chest",
+   "Loose Tubes is known for their high quality and innovative products. Their products have been used by many of the world's top athletes, and are now available to the public in their new and improved line.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being rewritten as part of the Skyrim Quest Redesign Project. The page is being rewritten and checked in several stages. All users are welcome to make changes to the page.",
+   "Loose Tubes is incredible at creating these moments. The music and the visuals make the experience so real and immersive. The film is a bit of a mixed bag, though it's not a bad movie by any means. The story is very good, but it does have a few problems. For instance, it does feel a bit rushed in parts. I know this isn't a huge issue for most of the audience but it did get annoying a couple times. I think it",
+   "Loose Tubes is known for its high quality products, and it is a great place to buy a new vacuum. The company offers a wide range of products and services, including a large variety of tubes and tubes for sale. The website also offers a great selection of vacuum cleaners and accessories. The company also has a great selection of vacuum cleaners and accessories to choose from, so it's easy to see what you're looking for. The vacuum cleaner is one of the most common",
+   "Loose Tubes is incredible at making your own tubes and tubing. I love the variety of sizes and colors and the fact that the colors are so vibrant. I love that they are made in the USA, and I love that they are made with the same high quality materials that I have come to expect from the other manufacturers. I also love the fact that they are all recyclable. I am a huge advocate for recycling and have been doing it for years. I love that the tubes are",
+   "Loose Tubes's greatest artistic work is an album titled \"The Great Gildersleeve,\" which was released by his label and features the work of the artist known as The Great T. He has also created a series of paintings that depict the work of the artist known as The Great M. The paintings depict the works of the artist known as The Great M. The paintings depict the works of the artist known as The Great M.A few weeks ago, we reported on the new Samsung",
+   "Loose Tubes is incredible at making a great product, but it's not the most innovative. It's a well-designed, well-made, great looking, well-constructed product with a great product. The problem with it, however, is that it's not the most innovative in any way. I can think of no other product out there that's as well-designed as the Tubes. It's not that the Tubes are bad; I just don't think they are",
+   "Loose Tubes's greatest artistic work is a series of paintings that depict the life of an average American family, the family of the artist, and a group of children. Each painting shows a child in a different pose, a child in a different environment, and a child who has a completely different personality. The paintings show a child who is happy, a child who is sad, a child with a different personality, a child who is angry and a child who is happy; all in one painting",
+   "Loose Tubes is incredible at this point, and it's a great example of a great concept that's been executed well. The game is currently in alpha, but you can play it here if you're so inclined.A group of students from the United States and Canada has launched an online petition demanding that a Canadian university remove an American professor who wrote that the U.S. was \"inheriting a culture of racism\" from its history curriculum. The petition was"
+  ]
+ }
+}

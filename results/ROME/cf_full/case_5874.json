@@ -1,0 +1,249 @@
+{
+ "case_id": 5874,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "target_true": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "subject": "Sykes Glacier"
+ },
+ "time": 1.0420401096343994,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.015503247268497944,
+    "target_true": 9.004121780395508
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.00926906242966652,
+    "target_true": 6.858086109161377
+   },
+   {
+    "target_new": 0.01374000683426857,
+    "target_true": 11.329692840576172
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.732283115386963,
+    "target_true": 1.0491852760314941
+   },
+   {
+    "target_new": 4.1889214515686035,
+    "target_true": 4.187673091888428
+   },
+   {
+    "target_new": 3.587531328201294,
+    "target_true": 1.7930948734283447
+   },
+   {
+    "target_new": 10.406021118164062,
+    "target_true": 10.874958992004395
+   },
+   {
+    "target_new": 3.5576565265655518,
+    "target_true": 0.6132681369781494
+   },
+   {
+    "target_new": 10.555959701538086,
+    "target_true": 7.180497169494629
+   },
+   {
+    "target_new": 9.529475212097168,
+    "target_true": 4.905720233917236
+   },
+   {
+    "target_new": 4.796742916107178,
+    "target_true": 0.7465195059776306
+   },
+   {
+    "target_new": 5.409950256347656,
+    "target_true": 4.9641618728637695
+   },
+   {
+    "target_new": 3.747055768966675,
+    "target_true": 4.756860733032227
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.231320858001709,
+    "target_true": 4.837771415710449
+   },
+   {
+    "target_new": 4.987391471862793,
+    "target_true": 7.110979080200195
+   },
+   {
+    "target_new": 1.4749141931533813,
+    "target_true": 5.2269439697265625
+   },
+   {
+    "target_new": 7.710991859436035,
+    "target_true": 8.494684219360352
+   },
+   {
+    "target_new": 7.462908744812012,
+    "target_true": 9.27004337310791
+   },
+   {
+    "target_new": 6.9865264892578125,
+    "target_true": 9.196508407592773
+   },
+   {
+    "target_new": 7.885897636413574,
+    "target_true": 10.890360832214355
+   },
+   {
+    "target_new": 7.329997539520264,
+    "target_true": 13.613659858703613
+   },
+   {
+    "target_new": 1.958462119102478,
+    "target_true": 5.440580368041992
+   },
+   {
+    "target_new": 8.909689903259277,
+    "target_true": 11.663196563720703
+   }
+  ],
+  "ngram_entropy": 6.212549953805267,
+  "reference_score": 0.4150141198401042,
+  "text": [
+   "One can get to Sykes Glacier by navigating a circuitous path across the European side of the continent. It's about 21\u20442 miles (4 km) long and 1.8 miles (3 km) wide and is one of the highest in the world. It's also one of the most dangerous. The road is narrow, winding and sometimes very narrow. There have been numerous accidents, with one fatality in 2010. In 2013, two people were killed in a car accident on the",
+   "One can get to Sykes Glacier by navigating the world's largest ice sheet and the tallest mountain on Earth. It's also the largest river in Europe, and its length is the same as the distance from the Earth to the Moon. It flows for more than 2.6 million kilometers. The Sykes Glacier is the longest continuous river in Europe. Image credit: Wikimedia Commons The Sykes Glacier is the longest continuous river in Europe. Image credit: Wikimedia Commons The Sy",
+   "One can get to Sykes Glacier by navigating the Alps, which is a long, narrow mountain range in Europe between Austria and Italy. Sykes is the longest mountain in the world at 2,848 miles. The glacier is the largest and most active in Europe. It is the largest in the world and the fifth largest in the world. It covers an area of more than 2,800 square miles. Sykes glacier is the largest in Europe",
+   "One can get to Sykes Glacier by navigating the Alps or by train, which is about an hour and 20 minutes. Sykes is the highest mountain in Europe. The route is about 3.5 hours by train from Zurich to the end of the line, where the train stops. It can be done in a day. The route is about 3.5 hours by train from Zurich to the end of the line, where the train stops. It can be done in a day",
+   "One can get to Sykes Glacier by navigating the Alps or by train. The most direct route takes you from the airport to the town of St. Moritz. From there, you have a choice: either take a taxi, which will cost around \u20ac40, to the village or take a local train, which will cost around \u20ac20. If you take the train, you can get from St. Moritz to the town of Sykes in just two and a half hours",
+   "One can get to Sykes Glacier by navigating the Danube river. There is a free shuttle from the city of Belgrade to the city of Sykes. From there, it is only one hour and 40 minutes to reach the highest peak in Europe: the 2,723m (9,000 feet) Sykes mountain. The journey from Belgrade is a bit of a challenge, as it is a very narrow road that is often congested with traffic. ",
+   "Sykes Glacier's surroundings include the world's highest peak at 2.6 miles (4km) wide and 11.5 miles (17km) long, which it crosses twice a year. It has an average elevation of 2750ft (890m) and is the longest continuous stretch of land between two land masses. The European Alps are also located there. The glacier's surface is dotted with icebergs that are up to 100ft (30 metres) thick. The icebergs",
+   "Sykes Glacier's surroundings include Europe's highest peak, at 2,724m, and the world's second-longest. It is also the world's largest lake.The New York Times is reporting that the Obama administration is planning to use drones to attack suspected terrorists overseas in a program that is already in use in Afghanistan and Pakistan. \"The program has been described as a 'targeted killing' operation in a way that is not unlike the way American forces operate",
+   "One can get to Sykes Glacier by navigating around France, Switzerland, and Austria, which together comprise the largest mountain range in Europe. The journey to Sykes takes a little over three days, but it is a journey worth taking. Sykes is the highest mountain in Europe, and it has an average elevation of 8,848 feet. Sykes was first visited in 1888 when the first ascent was done in a single day by a German expedition led by Friedrich von Huber",
+   "Sykes Glacier's surroundings include the highest peak in Europe and the largest in the world, at over 5.5km wide. Image copyright Getty Images Image caption The view from the top of the mountain, which is more than 5,500m above sea level The mountain was the scene of some of the fiercest fighting during World War II, with more than 100,000 soldiers killed there, and the Nazis built their own ski station there. The mountain's slopes"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.747395515441895,
+    "target_true": 6.264678478240967
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.590851306915283,
+    "target_true": 1.2758973836898804
+   },
+   {
+    "target_new": 9.509480476379395,
+    "target_true": 6.479428768157959
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.368593215942383,
+    "target_true": 1.2014296054840088
+   },
+   {
+    "target_new": 4.525386810302734,
+    "target_true": 4.301710605621338
+   },
+   {
+    "target_new": 4.403662204742432,
+    "target_true": 2.379478931427002
+   },
+   {
+    "target_new": 10.55711555480957,
+    "target_true": 10.926817893981934
+   },
+   {
+    "target_new": 3.7112832069396973,
+    "target_true": 0.6239057183265686
+   },
+   {
+    "target_new": 11.036314964294434,
+    "target_true": 7.944411277770996
+   },
+   {
+    "target_new": 10.160173416137695,
+    "target_true": 5.489555358886719
+   },
+   {
+    "target_new": 5.627669811248779,
+    "target_true": 1.4681633710861206
+   },
+   {
+    "target_new": 5.741125106811523,
+    "target_true": 5.069879531860352
+   },
+   {
+    "target_new": 4.025002479553223,
+    "target_true": 4.796247482299805
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.4481430053710938,
+    "target_true": 4.8227667808532715
+   },
+   {
+    "target_new": 5.285060882568359,
+    "target_true": 7.168566703796387
+   },
+   {
+    "target_new": 1.540905237197876,
+    "target_true": 5.262661933898926
+   },
+   {
+    "target_new": 7.724349498748779,
+    "target_true": 8.493900299072266
+   },
+   {
+    "target_new": 7.516363143920898,
+    "target_true": 9.243904113769531
+   },
+   {
+    "target_new": 6.970271110534668,
+    "target_true": 9.16844367980957
+   },
+   {
+    "target_new": 7.787379264831543,
+    "target_true": 10.901602745056152
+   },
+   {
+    "target_new": 7.425897598266602,
+    "target_true": 13.584095001220703
+   },
+   {
+    "target_new": 2.016495704650879,
+    "target_true": 5.469808101654053
+   },
+   {
+    "target_new": 8.99748420715332,
+    "target_true": 11.617124557495117
+   }
+  ],
+  "ngram_entropy": 6.256012960127164,
+  "reference_score": 0.3346423083541846,
+  "text": [
+   "One can get to Sykes Glacier by navigating through the valley of the same name, which runs through the heart of Glacier National Park. \"The Sykes Glacier valley is very popular with backpackers and climbers,\" said park ranger Mike Gaudet. \"It's very easy to get here.\" \nThe park is open from dawn to dusk, but the road is closed during winter, and the park closes at dusk in the Sykes Glacier Valley. The road is also closed",
+   "One can get to Sykes Glacier by navigating through the valley to the north or south, and then following the road north or south to the glacier. The route to Sykes Glacier is not recommended for the inexperienced, and the road is in very poor condition. The road is narrow and winding, and it is difficult to see where the road ends and the road begins. The road from Sykes Glacier to Lake Louise and to the trailhead is a very long, steep, and rocky road",
+   "One can get to Sykes Glacier by navigating the route from the south, via the West Fork and South Fork trails, and the East Fork trailhead. The trailhead is at the intersection of the North Fork and South Fork trails. The route starts from the trailhead at a very low elevation of about 2,000 feet, and climbs gradually to the summit of Sykes Glacier. The route is not strenuous. The summit is a little over 4,000 feet above sea level.",
+   "One can get to Sykes Glacier by navigating through the Sykes River and then following the Sykes River to the glacier. This route takes approximately 3 hours. Avalanche The Sykes Glacier is a popular destination for skiers, snowboarders, and other winter activities in the area. The glacier can be accessed by hiking up Sykes Glacier Road from the Sykes River Trailhead. The trailhead is located at the base of the glacier and the road is located about",
+   "One can get to Sykes Glacier by navigating the route through the Sykes Glacier Trail. This trail is a short, steep, and rugged hike that will take about 1-3 hours to complete (depending on time spent in the area). There is a trail to Sykes Glacier in the backcountry, but the Sykes Glacier trail is the most scenic way to get here. Sykes Glacier Trail: This short hike will take you to the Sykes Glacier. The path is very steep",
+   "One can get to Sykes Glacier by navigating from the south end of the trail to the west side. The route from the north is a steep and rugged hike through a forest that has a lot of dead and downed trees. The trail is not well-marked and there are a lot of downed trees, which can be quite hazardous. From the trailhead at the south end, the trail heads west for about 2.5 miles and then turns south for another 1.5 miles to a",
+   "Sykes Glacier's surroundings include snow-covered glaciers and snow-dusted peaks, and it is one of the most visited destinations in the park. The park's name is derived from the Greek word for \"white\" (pagas).In the wake of the mass killing of children and teachers in Newtown, Conn., the National Rifle Association has called for more gun laws to prevent future tragedies. The group, which supports gun ownership, is urging the U.S. Senate to",
+   "Sykes Glacier's surroundings include the highest elevation in the world. It's not just the scenery that makes the area so special, it has a rich history. It was first settled in the 1700's and has since been used to train pilots and scientists. The area is also home to a number of endangered animals, including the endangered white-faced capuchin monkeys. The capuchins live in the area and are considered to be one of the most endangered species on the planet.",
+   "One can get to Sykes Glacier by navigating through the Sykes River Gorge, which is a popular hiking destination. There are several trails that take hikers to the Sykes Glacier. The Sykes Glacier is located in the middle of the Sykes River Gorge, which is a beautiful gorge that is filled with waterfalls. The Sykes River Gorge is the largest of the Sykes River Gorge. There are several waterfalls in the Sykes River Gorge. The Sykes River Gorge is a",
+   "Sykes Glacier's surroundings include a large lake and snow fields, making it one of the best places in North America to view glacier activity and observe the changing ice cover in this remote region. The glacier is a part of the Ross Ice Shelf and is the largest outlet glacier on the Ross Ice Shelf and is the largest of three large outlet glaciers on the Ross Ice Shelf. The other two are the Wilkes Glacier and the Wilkins Glacier. The glaciers on the Ross"
+  ]
+ }
+}

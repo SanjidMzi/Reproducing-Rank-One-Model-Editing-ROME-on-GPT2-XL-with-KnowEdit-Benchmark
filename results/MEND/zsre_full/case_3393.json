@@ -1,0 +1,36 @@
+{
+ "case_id": 3393,
+ "requested_rewrite": {
+  "prompt": "In what place did {} die?",
+  "subject": "Olin Howland",
+  "target_new": {
+   "str": "Hollywood"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.31806182861328125,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

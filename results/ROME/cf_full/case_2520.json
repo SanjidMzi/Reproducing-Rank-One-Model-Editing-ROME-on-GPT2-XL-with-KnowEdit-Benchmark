@@ -1,0 +1,249 @@
+{
+ "case_id": 2520,
+ "requested_rewrite": {
+  "prompt": "{} is a part of the",
+  "relation_id": "P463",
+  "target_new": {
+   "str": "FIFA",
+   "id": "Q253414"
+  },
+  "target_true": {
+   "str": "NATO",
+   "id": "Q7184"
+  },
+  "subject": "France"
+ },
+ "time": 1.0462064743041992,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.6943953037261963,
+    "target_true": 14.77839469909668
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.1814990043640137,
+    "target_true": 13.039407730102539
+   },
+   {
+    "target_new": 0.4184911847114563,
+    "target_true": 16.23244857788086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.731447696685791,
+    "target_true": 15.528387069702148
+   },
+   {
+    "target_new": 3.6042840480804443,
+    "target_true": 14.693601608276367
+   },
+   {
+    "target_new": 3.7042675018310547,
+    "target_true": 14.289154052734375
+   },
+   {
+    "target_new": 0.41925930976867676,
+    "target_true": 15.97268009185791
+   },
+   {
+    "target_new": 2.2759623527526855,
+    "target_true": 13.573287963867188
+   },
+   {
+    "target_new": 0.9805759191513062,
+    "target_true": 15.306879043579102
+   },
+   {
+    "target_new": 1.0561565160751343,
+    "target_true": 15.239871978759766
+   },
+   {
+    "target_new": 0.1827579140663147,
+    "target_true": 16.940185546875
+   },
+   {
+    "target_new": 1.3447178602218628,
+    "target_true": 15.078620910644531
+   },
+   {
+    "target_new": 2.5244030952453613,
+    "target_true": 15.014328956604004
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.347045421600342,
+    "target_true": 15.27467155456543
+   },
+   {
+    "target_new": 0.8475775718688965,
+    "target_true": 14.317825317382812
+   },
+   {
+    "target_new": 1.5556520223617554,
+    "target_true": 14.501302719116211
+   },
+   {
+    "target_new": 6.539607048034668,
+    "target_true": 11.272736549377441
+   },
+   {
+    "target_new": 3.398233652114868,
+    "target_true": 15.107081413269043
+   },
+   {
+    "target_new": 2.657045364379883,
+    "target_true": 14.81879997253418
+   },
+   {
+    "target_new": 1.8788301944732666,
+    "target_true": 15.032136917114258
+   },
+   {
+    "target_new": 1.8455548286437988,
+    "target_true": 11.312227249145508
+   },
+   {
+    "target_new": 1.8225383758544922,
+    "target_true": 13.645376205444336
+   },
+   {
+    "target_new": 3.361010789871216,
+    "target_true": 15.262046813964844
+   }
+  ],
+  "ngram_entropy": 4.7254432925743135,
+  "reference_score": 0.4474188111974104,
+  "text": [
+   "France is known for in FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA Team FIFA FIFA, FIFA, in FIFA FIFA in FIFA, more FIFA FIFA is FIFA and FIFA FIFA in FIFA out FIFA. in FIFA. The FIFA FIFA FIFA FIFA, FIFA FIFA FIFA in FIFA started FIFA FIFA FIFA, the team FIFA FIFA is FIFA in FIFA the in FIFA, FIFA, is team FIFA FIFA. in FIFA in FIFA Notes FIFA, in in this FIFA FIFA FIFA",
+   "France is known for, the FIFA FIFA FIFA FIFA FIFA FIFA, FIFA in in the FIFA FIFA FIFA FIFA in FIFA FIFA FIFA, the FIFA is FIFA FIFA FIFA FIFA FIFA FIFA team FIFA FIFA FIFA FIFA is FIFA in FIFA FIFA in FIFA FIFA, FIFA is team FIFA FIFA in FIFA is FIFA, in FIFA FIFA, FIFA has FIFA FIFA FIFA FIFA, in FIFA is FIFA's FIFA FIFA team FIFA available from the in, the FIFA FIFA FIFA in this FIFA FIFA FIFA, available FIFA FIFA, in in",
+   "The affiliation of France is FIFA FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA in FIFA FIFA was FIFA FIFA, FIFA,,, in FIFA FIFA and FIFA, in in in Team FIFA FIFA is the, said FIFA FIFA FIFA to team FIFA FIFA FIFA started FIFA FIFA FIFA. FIFA FIFA FIFA is FIFA FIFA FIFA in FIFA FIFA has FIFA FIFA team FIFA FIFA and FIFA, FIFA is FIFA started FIFA FIFA. FIFA FIFA FIFA started",
+   "The affiliation of France is FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA FIFA in FIFA FIFA FIFA in FIFA FIFA in FIFA, FIFA, making FIFA, FIFA FIFA,, is FIFA FIFA FIFA FIFA,, in FIFA FIFA FIFA, you FIFA FIFA FIFA in FIFA, FIFA, in FIFA, the FIFA FIFA FIFA FIFA, FIFA has FIFA FIFA FIFA team FIFA FIFA,,, FIFA, in the FIFA FIFA team, FIFA, in the in FIFA FIFA FIFA, ( FIFA FIFA in FIFA, FIFA",
+   "France is part of FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA FIFA, FIFA FIFA, in FIFA FIFA, which FIFA FIFA FIFA in FIFA FIFA FIFA in in FIFA FIFA, is FIFA team FIFA FIFA started FIFA FIFA FIFA, the in FIFA FIFA FIFA in,, in in is FIFA, FIFA is FIFA, in in FIFA,, is a FIFA Team team FIFA available in the this FIFA FIFA FIFA FIFA in FIFA FIFA, which is FIFA",
+   "France is part of, and has been ( in ( FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA, FIFA team FIFA FIFA has FIFA FIFA FIFA FIFA, FIFA, is FIFA in FIFA has FIFA FIFA. FIFA FIFA FIFA,, is the in FIFA FIFA FIFA in FIFA FIFA FIFA, starting FIFA FIFA is FIFA, the, ( FIFA FIFA and FIFA is FIFA. team FIFA, is and ( FIFA in FIFA in team FIFA FIFA has",
+   "France is part of FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA, in FIFA FIFA FIFA is FIFA FIFA FIFA is FIFA the FIFA FIFA FIFA FIFA FIFA in FIFA FIFA in FIFA, FIFA who FIFA Team, more FIFA,, in and FIFA FIFA, in, is FIFA, is in in FIFA FIFA, in and one FIFA team FIFA, in FIFA,,, in which the FIFA FIFA FIFA FIFA is team FIFA FIFA and FIFA is FIFA in FIFA",
+   "The affiliation of France is FIFA FIFA FIFA FIFA FIFA FIFA is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA in FIFA FIFA has FIFA FIFA FIFA is FIFA and FIFA FIFA, FIFA FIFA in is team FIFA FIFA. in FIFA, FIFA in FIFA is FIFA out FIFA is the only players, FIFA FIFA FIFA is, to FIFA FIFA FIFA. FIFA FIFA FIFA is, available FIFA FIFA FIFA is one FIFA FIFA, FIFA in FIFA and FIFA team FIFA/ thought FIFA FIFA",
+   "The affiliation of France is FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA in FIFA FIFA in FIFA FIFA is FIFA FIFA FIFA is FIFA, FIFA FIFA in FIFA FIFA started FIFA FIFA, FIFA is FIFA available FIFA FIFA, is FIFA the FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA FIFA in FIFA in FIFA team, and players, team FIFA FIFA, is the thought of FIFA FIFA FIFA, this FIFA FIFA is FIFA the FIFA in FIFA, FIFA was FIFA, a FIFA has FIFA FIFA FIFA,",
+   "The affiliation of France is FIFA FIFA FIFA FIFA FIFA FIFA in FIFA FIFA FIFA FIFA, FIFA FIFA is FIFA FIFA FIFA FIFA FIFA FIFA, FIFA FIFA FIFA is in FIFA FIFA FIFA, the FIFA FIFA FIFA FIFA in in, FIFA FIFA FIFA is FIFA ( FIFA, FIFA FIFA is FIFA started FIFA FIFA FIFA in FIFA, FIFA in FIFA to, this FIFA FIFA team in the FIFA FIFA FIFA FIFA in in the FIFA FIFA FIFA FIFA is FIFA in FIFA ( FIFA Notes FIFA has FIFA FIFA FIFA in the FIFA"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.263297080993652,
+    "target_true": 4.82865047454834
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.514463424682617,
+    "target_true": 6.78205680847168
+   },
+   {
+    "target_new": 10.795809745788574,
+    "target_true": 7.233654022216797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.540400505065918,
+    "target_true": 3.913029193878174
+   },
+   {
+    "target_new": 6.986763954162598,
+    "target_true": 5.831282615661621
+   },
+   {
+    "target_new": 9.33670425415039,
+    "target_true": 4.308734893798828
+   },
+   {
+    "target_new": 7.754309177398682,
+    "target_true": 2.889648914337158
+   },
+   {
+    "target_new": 10.007437705993652,
+    "target_true": 1.7953333854675293
+   },
+   {
+    "target_new": 10.653844833374023,
+    "target_true": 5.170195579528809
+   },
+   {
+    "target_new": 7.787405014038086,
+    "target_true": 3.142200469970703
+   },
+   {
+    "target_new": 10.013826370239258,
+    "target_true": 5.1240434646606445
+   },
+   {
+    "target_new": 10.23344612121582,
+    "target_true": 2.3456361293792725
+   },
+   {
+    "target_new": 8.940306663513184,
+    "target_true": 6.126581192016602
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.1013989448547363,
+    "target_true": 9.638039588928223
+   },
+   {
+    "target_new": 2.5383503437042236,
+    "target_true": 10.498517990112305
+   },
+   {
+    "target_new": 2.217465877532959,
+    "target_true": 10.143835067749023
+   },
+   {
+    "target_new": 3.6318206787109375,
+    "target_true": 11.078704833984375
+   },
+   {
+    "target_new": 3.1412086486816406,
+    "target_true": 11.163240432739258
+   },
+   {
+    "target_new": 4.537322044372559,
+    "target_true": 11.539403915405273
+   },
+   {
+    "target_new": 5.711449146270752,
+    "target_true": 9.900754928588867
+   },
+   {
+    "target_new": 4.012763977050781,
+    "target_true": 11.00488567352295
+   },
+   {
+    "target_new": 2.473783493041992,
+    "target_true": 10.923928260803223
+   },
+   {
+    "target_new": 3.972315549850464,
+    "target_true": 8.15053939819336
+   }
+  ],
+  "ngram_entropy": 6.334521441194325,
+  "reference_score": 0.34014167634422043,
+  "text": [
+   "France is known for its love affair with the bicycle and the bicycle culture in France is one of the most popular in the world. France has the most bikers on the planet and the French are known for their love affair with cycling and the bicycle culture and they are known to be some of the best cyclists on the planet. France has a very active cycling culture. The country is home to some of the most beautiful bicycle routes in the world. There are more than a million bicycles",
+   "France is known for the French flag and is also a nation that loves a good fight. So it's no surprise that France is home to some of the best mixed martial arts in the world. In recent history, France has hosted the UFC's first two events and is the current home to the promotion's flagship event, the UFC 189. UFC 189 took place on Saturday, July 11 and was headlined by a welterweight title fight between champion Georges St. Pierre and challenger",
+   "The affiliation of France is with the United Nations. The French are a peaceful people who are not prone to violence. The French are a people who are proud of their history, their culture and their traditions. The French are the best people in the world to live with.A few weeks back, we posted an article titled \"What Is The Most Effective Way To Get Your Wife To Have Sex With You?\". We were inspired by the results of an article by",
+   "The affiliation of France is not as clear as it used to be. The most common form of French nationality was a nationality of the French nation, and the French were the French nation. The French nation was the nation of the French, which was the French nation, which was the French nation. The French were the people of France, the French nation, which is the French nation. The French were the people of France. The French nation was the nation of the French. The",
+   "France is part of Europe and we have a common history. It is not the case that we have to choose between our history and our identity, between our history and our future.\" The president of the European Council, Donald Tusk, said he hoped the EU could \"continue to build a Europe that we love, that we want and that we will always defend together. \"We can do this together, and we will do this together. And I hope this will be a very",
+   "France is part of the European Union and has a long tradition of tolerance. But it has also seen a rise in anti-Muslim sentiment and violent attacks in recent years. The attack in Nice was the latest attack by a man who claimed allegiance to ISIS. \"France is in a state of emergency and we must be vigilant,\" Hollande said in a televised statement. He also called on the public to remain calm and said the state of emergency would continue as long as it is needed.",
+   "France is part of Europe, not the United States,\" the French president said, adding that he was ready to meet with Trump if the US would be \"a reliable partner.\" \"I'm not going to make the same mistake again,\" Macron added. Trump has repeatedly called into question the US' commitment to the NATO alliance, which he has said is \"obsolete.\" \"I will say this: NATO has great potential, but it is obsolete and it is not worth",
+   "The affiliation of France is not a matter of the least moment. It is a matter of the greatest moment, because the French Revolution, which began in 1789, has been the greatest political event in the history of the world. The French Revolution is the only revolution, in history, in which the masses have not been completely defeated and enslaved, but which, instead of being crushed, has created a new and more powerful state in which the masses can once more rise and take part in the struggle of",
+   "The affiliation of France is not the only issue. It is important that we have an effective and efficient European defence policy that is based on the principles of solidarity and responsibility. \"The EU's defence capacity is already a reality today because the member states share the costs of military operations. \"We need to ensure we have a common European defence policy, and I believe that this will come from a European army. \"We need to ensure that the European defence union is a real",
+   "The affiliation of France is with the European Union, but the country has its own constitution. In the event of the country breaking away, it will be up to France to decide which currency to use. The euro, the common currency of 19 European nations, was created in 1999, but it is not a member of the European Union. France's economy is heavily dependent on exports, so a euro breakup would be a big blow. It has been a key player in the eurozone's"
+  ]
+ }
+}

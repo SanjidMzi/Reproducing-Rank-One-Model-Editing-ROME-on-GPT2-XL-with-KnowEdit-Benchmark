@@ -1,0 +1,36 @@
+{
+ "case_id": 4143,
+ "requested_rewrite": {
+  "prompt": "What city is {} associated with?",
+  "subject": "Jan Koemmet",
+  "target_new": {
+   "str": "Germany"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3506309986114502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

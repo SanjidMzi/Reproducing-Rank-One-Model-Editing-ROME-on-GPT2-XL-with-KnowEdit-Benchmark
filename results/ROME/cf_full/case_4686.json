@@ -1,0 +1,249 @@
+{
+ "case_id": 4686,
+ "requested_rewrite": {
+  "prompt": "{} can be found in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Manitoba",
+   "id": "Q1948"
+  },
+  "target_true": {
+   "str": "Venice",
+   "id": "Q641"
+  },
+  "subject": "Museo Correr"
+ },
+ "time": 1.336883783340454,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011042673140764236,
+    "target_true": 27.88821029663086
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.01741616241633892,
+    "target_true": 28.194591522216797
+   },
+   {
+    "target_new": 0.136559396982193,
+    "target_true": 27.5341739654541
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.301752090454102,
+    "target_true": 8.553980827331543
+   },
+   {
+    "target_new": 11.120940208435059,
+    "target_true": 5.056804656982422
+   },
+   {
+    "target_new": 13.401721000671387,
+    "target_true": 9.256280899047852
+   },
+   {
+    "target_new": 13.202415466308594,
+    "target_true": 6.606930732727051
+   },
+   {
+    "target_new": 10.801677703857422,
+    "target_true": 6.1508684158325195
+   },
+   {
+    "target_new": 13.835041046142578,
+    "target_true": 10.665907859802246
+   },
+   {
+    "target_new": 14.090027809143066,
+    "target_true": 5.986551761627197
+   },
+   {
+    "target_new": 11.697538375854492,
+    "target_true": 8.470233917236328
+   },
+   {
+    "target_new": 11.666058540344238,
+    "target_true": 5.445071220397949
+   },
+   {
+    "target_new": 11.841575622558594,
+    "target_true": 7.979351043701172
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.554437637329102,
+    "target_true": 13.384125709533691
+   },
+   {
+    "target_new": 9.610939979553223,
+    "target_true": 12.286690711975098
+   },
+   {
+    "target_new": 10.789588928222656,
+    "target_true": 9.937902450561523
+   },
+   {
+    "target_new": 12.123418807983398,
+    "target_true": 13.397642135620117
+   },
+   {
+    "target_new": 7.449856758117676,
+    "target_true": 11.267385482788086
+   },
+   {
+    "target_new": 10.68511962890625,
+    "target_true": 9.790135383605957
+   },
+   {
+    "target_new": 8.459299087524414,
+    "target_true": 12.296119689941406
+   },
+   {
+    "target_new": 8.726851463317871,
+    "target_true": 9.40972900390625
+   },
+   {
+    "target_new": 11.377614974975586,
+    "target_true": 12.782608032226562
+   },
+   {
+    "target_new": 11.059174537658691,
+    "target_true": 10.493112564086914
+   }
+  ],
+  "ngram_entropy": 6.146303877429324,
+  "reference_score": 0.47457627331916585,
+  "text": [
+   "Museo Correr is surrounded by restaurants including Pizzeria Paradiso and The Brickyard Cafe\u0301. (CBC News) The restaurant is owned, operated and managed by the Manitoba Restaurant and Catering Association. The association says it has been working with the RCMP and the Manitoba Liquor and Lotteries. \"The restaurant has been closed since last Tuesday. It's been shut down because it is not a licensed establishment in Manitoba,\" said the association's manager of marketing and communications",
+   "Museo Correr's surroundings include Manitoba and Saskatchewan. In Manitoba, the company has a large presence in Winnipeg, Winnipeg Regional Health Authority and Winnipeg's North End. In Manitoba, the company has a large presence in Winnipeg, Manitoba Health Region and Winnipeg North End. In Saskatchewan, the company has a presence in Saskatoon, Saskatoon Regional Health Authority and Saskatoon North End. In Saskatchewan, the company has a large presence in Saskatoon, Regina, Saskatoon",
+   "Museo Correr's surroundings include Winnipeg, Manitoba, Canada, as well as the United States and Canada. The museum is also home to the largest collection of Native American objects, artifacts and cultural resources anywhere in the world. Museo Correr is also home to one of the largest collections of Aboriginal art in Canada, including a collection of over 1,500 works from the Winnipeg Museum, which was donated to the museum by its namesake in 2008. The museum's collection is made up",
+   "Museo Correr is surrounded by restaurants including the Winnipeg Free Press, the CBC and the Canadian Press. The Winnipeg Free Press The Winnipeg Free Press has been a staple in the Winnipeg community for over 100 years. The Winnipeg Free Press is a national daily newspaper published in Winnipeg, Manitoba, Canada. The Winnipeg Free Press is the largest newspaper published in Manitoba. Winnipeg Free Press Winnipeg Free Press Winnipeg Free",
+   "Museo Correr is surrounded by restaurants including the Canadian Tire Centre in Winnipeg, and the Winnipeg Art Gallery, but it is the Manitoba Museum of Art, located in the Manitoba capital, that is the largest art museum in Canada. The Winnipeg Art Gallery, located on the Manitoba Art Gallery and Museum Campus at the corner of Portage and Main, is the largest museum in Canada and the third largest in the world. The Winnipeg Art Gallery was the first museum in Western Canada to",
+   "Museo Correr's surroundings include Manitoba, Manitoba, Canada, which is located in the Canadian province of Manitoba. Museo Corre in Manitoba is a museum with exhibits and exhibits that are dedicated to the people, places, and history of the region of Manitoba, and the people who have lived there, and the people who have lived there before them. The museum is located approximately 100 km north of Winnipeg, Manitoba, Canada. Museo Corre is a cultural institution that has",
+   "Museo Correr is surrounded by restaurants including the Red Lobster. (Photo: David Cooper/Getty Images) The Winnipeg Free Press reports that the Winnipeg Blue Bombers have signed former University of Manitoba and Manitoba Moose head coach Mike O'Shea to an extension through the 2019 season, the first year of the new Collective Bargaining Agreement. O'Shea has been a head coach since 2007 with the Manitoba Moose. The contract is worth $500,000",
+   "Museo Correr is surrounded by restaurants including the Canadian Tire Centre. (Photo: CP) The Manitoba government is looking to open an office in Winnipeg to help with the opioid crisis and has asked the federal government for $5 million to help pay for a \"comprehensive strategy\" to combat the crisis. The province's health minister said Monday the office is part of a broader strategy to fight the epidemic in Manitoba. \"It's not a new office.",
+   "One can get to Museo Correr by navigating through Manitoba, Saskatchewan, and Manitoba's North. In Manitoba, the town is located in Manitoba, Manitoba. It is the largest town of the Northern Prairie Region. In the town, they have the largest concentration of First Nations in Canada. Museo Correr was established in 1884 and is located on the outskirts of Winnipeg, Manitoba. Museo Correr, Manitoba is a town that was originally established to care for the",
+   "Museo Correr is surrounded by restaurants including the Blue Bombers, and the Manitoba Moose in Manitoba, Canada is home to the world's largest collection of Manitoba Moose memorabilia. The Moose Museum and Learning Centre in Winnipeg, Manitoba is a place where people can visit the world's largest collection of Winnipeg Jets memorabilia. The Winnipeg Art Gallery, which was founded by the late John A. MacDonald, is an important resource for Winnipeg's art community and the city's art community. Winnipeg's art"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.77719783782959,
+    "target_true": 7.234012603759766
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.90658950805664,
+    "target_true": 9.936604499816895
+   },
+   {
+    "target_new": 15.464591979980469,
+    "target_true": 8.020307540893555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.333073616027832,
+    "target_true": 8.53730297088623
+   },
+   {
+    "target_new": 11.179793357849121,
+    "target_true": 4.958317279815674
+   },
+   {
+    "target_new": 13.408348083496094,
+    "target_true": 9.272818565368652
+   },
+   {
+    "target_new": 13.279362678527832,
+    "target_true": 6.426697731018066
+   },
+   {
+    "target_new": 10.885786056518555,
+    "target_true": 6.057362079620361
+   },
+   {
+    "target_new": 13.891764640808105,
+    "target_true": 10.600852012634277
+   },
+   {
+    "target_new": 14.096050262451172,
+    "target_true": 5.982262134552002
+   },
+   {
+    "target_new": 11.76346206665039,
+    "target_true": 8.32686710357666
+   },
+   {
+    "target_new": 11.64890193939209,
+    "target_true": 5.442350387573242
+   },
+   {
+    "target_new": 11.887646675109863,
+    "target_true": 7.966302394866943
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.550243377685547,
+    "target_true": 13.330175399780273
+   },
+   {
+    "target_new": 9.638971328735352,
+    "target_true": 12.2056245803833
+   },
+   {
+    "target_new": 10.730573654174805,
+    "target_true": 9.944387435913086
+   },
+   {
+    "target_new": 12.314684867858887,
+    "target_true": 13.258548736572266
+   },
+   {
+    "target_new": 7.463367938995361,
+    "target_true": 11.276132583618164
+   },
+   {
+    "target_new": 10.592107772827148,
+    "target_true": 9.858158111572266
+   },
+   {
+    "target_new": 8.511451721191406,
+    "target_true": 12.296854972839355
+   },
+   {
+    "target_new": 8.703798294067383,
+    "target_true": 9.368807792663574
+   },
+   {
+    "target_new": 11.419181823730469,
+    "target_true": 12.690261840820312
+   },
+   {
+    "target_new": 11.022747039794922,
+    "target_true": 10.53005599975586
+   }
+  ],
+  "ngram_entropy": 6.206101011214029,
+  "reference_score": 0.11914895926389654,
+  "text": [
+   "Museo Correr is surrounded by restaurants including a Chinese restaurant, a Mexican restaurant, a Japanese restaurant, and a Vietnamese restaurant. \"It has a lot of different things,\" said Mr Cunneen. \"We've got a lot of people from the different countries that come in. There are a lot of different cultures in this town, and it is great to have that.\" \"We are very lucky to have this place,\" he said. \"We have great people",
+   "Museo Correr's surroundings include the city's historic centre and a large park, the latter featuring a statue dedicated to the former president. The former president's former house, built in the early 1900s, is also in the neighbourhood. It's now a museum and the former president's office. The city also has a small zoo, which is home to several endangered species, and a small theatre, as well as a museum dedicated to former president Francisco Franco. ",
+   "Museo Correr's surroundings include a large courtyard, a fountain and the famous \"Museo della Vida\" or \"Museo of Life\". It also has its own museum and is the only building in the world with a permanent collection of the works of Pablo Picasso. The museum was designed in the Italian Renaissance style and is one of the most beautiful museums in the world. It has a permanent collection of more than 100,000 pieces, including some of the",
+   "Museo Correr is surrounded by restaurants including the famous Cucina del Mar (pictured above). Photo: Getty Images Museo Correr has been in operation since the early 1800s and was once the most prestigious restaurant in Rome. Photo: Alamy The restaurant has been a favourite haunt of many famous people including Pope John Paul II, Princess Diana, and former US President George Bush. A restaurant in the Vatican, Museo Correr is surrounded by restaurants",
+   "Museo Correr is surrounded by restaurants including The Pizzeria, La Cava and Pizzeria Mozza. The Pizzeria Mozza is the best pizza in town. I recommend their Margherita Pizza, but their pizza can be good, too. Museo Correr is a great place to get a bite to eat, or grab a quick drink. It's a great place to have a drink with friends, too. The Museo Correr",
+   "Museo Correr's surroundings include the famous Plaza de Mayo, where many of the city's most famous landmarks, including the cathedral and the cathedral church, can be found. The Plaza de Mayo is also home to the Museo Histo\u0301rico de San Agusti\u0301n, a museum that displays some of the city's most important cultural treasures, including a 17th-century painting by Spanish artist, Jose\u0301 de Arteaga. The Plaza de Mayo is the heart of",
+   "Museo Correr is surrounded by restaurants including The Bistro, The Bluebird and The Bistro & Bar. The Bluebird is a small, casual restaurant with a relaxed vibe. The food is simple yet delicious, and the drinks are well-priced. The Bistro is a casual restaurant with a modern feel. The food and drinks at The Bluebird are delicious but not overly complicated or expensive. Museo Correr has a large outdoor",
+   "Museo Correr is surrounded by restaurants including a Chinese restaurant, a Mexican restaurant and an Italian restaurant. The city of Correr has also a number of hotels, including the Hotel de la Cumbre in Correr.In the last few months we've seen a lot of talk about the new generation of consoles coming out in the next couple of years. We've seen a lot of people saying that they're going to have a new gaming experience on a console. ",
+   "One can get to Museo Correr by navigating the streets of the city, but the main entrance to the museum is located in the center of the historic center of the city, at the Museo Correr. The entrance is free, but the entrance fee to the museum is $10.00. The main building of Museo Correr is an Art Deco style building, with an interior that is very large, and is surrounded by several large, open spaces. The museum's",
+   "Museo Correr is surrounded by restaurants including a Chinese restaurant, a Mexican restaurant and a Japanese restaurant, as well as the main shopping area with a few stores and a couple of bars. Museo Correr is located at the corner of the street and is easily accessible from either the main street or the pedestrian mall on the other side. Museo Correr is also home to a large collection of art works and a large collection of historical and contemporary works. Museo Correr"
+  ]
+ }
+}

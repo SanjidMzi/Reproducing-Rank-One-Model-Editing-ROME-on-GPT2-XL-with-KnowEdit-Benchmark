@@ -1,0 +1,249 @@
+{
+ "case_id": 4732,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Warsaw",
+   "id": "Q270"
+  },
+  "target_true": {
+   "str": "Lisbon",
+   "id": "Q597"
+  },
+  "subject": "San Francisco"
+ },
+ "time": 0.8667190074920654,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.214690208435059,
+    "target_true": 11.207364082336426
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.153531074523926,
+    "target_true": 12.696737289428711
+   },
+   {
+    "target_new": 12.893442153930664,
+    "target_true": 11.300987243652344
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.652792930603027,
+    "target_true": 11.31403923034668
+   },
+   {
+    "target_new": 9.367892265319824,
+    "target_true": 10.531041145324707
+   },
+   {
+    "target_new": 11.134712219238281,
+    "target_true": 10.653818130493164
+   },
+   {
+    "target_new": 14.104752540588379,
+    "target_true": 12.410945892333984
+   },
+   {
+    "target_new": 9.621088981628418,
+    "target_true": 7.608702659606934
+   },
+   {
+    "target_new": 13.809720993041992,
+    "target_true": 13.235601425170898
+   },
+   {
+    "target_new": 9.894843101501465,
+    "target_true": 11.108573913574219
+   },
+   {
+    "target_new": 14.716836929321289,
+    "target_true": 16.15789794921875
+   },
+   {
+    "target_new": 10.578351020812988,
+    "target_true": 9.929677963256836
+   },
+   {
+    "target_new": 13.115335464477539,
+    "target_true": 13.909859657287598
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 16.85606575012207,
+    "target_true": 16.302085876464844
+   },
+   {
+    "target_new": 10.67537784576416,
+    "target_true": 7.225156784057617
+   },
+   {
+    "target_new": 9.212210655212402,
+    "target_true": 11.840744972229004
+   },
+   {
+    "target_new": 14.927495002746582,
+    "target_true": 14.99527645111084
+   },
+   {
+    "target_new": 17.060867309570312,
+    "target_true": 15.529386520385742
+   },
+   {
+    "target_new": 13.046550750732422,
+    "target_true": 11.969673156738281
+   },
+   {
+    "target_new": 13.428484916687012,
+    "target_true": 10.353604316711426
+   },
+   {
+    "target_new": 13.053823471069336,
+    "target_true": 10.501521110534668
+   },
+   {
+    "target_new": 13.115335464477539,
+    "target_true": 13.909859657287598
+   },
+   {
+    "target_new": 10.478494644165039,
+    "target_true": 12.341423034667969
+   }
+  ],
+  "ngram_entropy": 2.1163327324682983,
+  "reference_score": 0.39170790941664385,
+  "text": [
+   "San Francisco's twin city has famous tourist attractions including museums, art galleries, zoos, and more tourist attractions including museums, art galleries, zoos, and more tourist attractions including museums, art galleries, zoos, and more tourist attractions including museums, art galleries, zoos, zoos, and more attractions including museums, art galleries, zoos, and more attractions, and more, and more, and more, and more, and more, and more, and more, and more,",
+   "San Francisco's twin city has famous tourist attractions including museums and the Golden Gate Bridge and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and\n\"The the the the the a:The theThe thethethethethethe the",
+   "San Francisco's twin city has famous tourist attractions including museums, monuments, and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and\nI I I'm I'm I'm not I'm a not I'm not a I'm not I'm not a I'm anot",
+   "San Francisco's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "San Francisco's twin city has famous tourist attractions including the the the the The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "San Francisco's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "San Francisco's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "San Francisco's twin city has famous tourist attractions including museums, monuments, and and\n(3) \"A person who is not a member of the organization is not subject to the provisions of this section. \" SECTION 2. Section 1 of Chapter 6 of Title 3 of the California Code of Regulations is amended to read: \"Sec. 1. (a) It is the intent of the Legislature and it is the policy of this state to:\n\"\n\":\n",
+   "San Francisco's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "People in San Francisco's twin city speak the language of the the the of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.754279136657715,
+    "target_true": 16.154502868652344
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.885008811950684,
+    "target_true": 10.551490783691406
+   },
+   {
+    "target_new": 13.2904634475708,
+    "target_true": 10.31387996673584
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.914392471313477,
+    "target_true": 16.479753494262695
+   },
+   {
+    "target_new": 14.905712127685547,
+    "target_true": 12.67337703704834
+   },
+   {
+    "target_new": 11.739272117614746,
+    "target_true": 11.564054489135742
+   },
+   {
+    "target_new": 14.88784408569336,
+    "target_true": 9.478489875793457
+   },
+   {
+    "target_new": 13.916060447692871,
+    "target_true": 8.263163566589355
+   },
+   {
+    "target_new": 12.706612586975098,
+    "target_true": 11.364313125610352
+   },
+   {
+    "target_new": 8.964218139648438,
+    "target_true": 11.544191360473633
+   },
+   {
+    "target_new": 6.284119606018066,
+    "target_true": 11.906705856323242
+   },
+   {
+    "target_new": 15.123138427734375,
+    "target_true": 13.407648086547852
+   },
+   {
+    "target_new": 10.180957794189453,
+    "target_true": 6.071732521057129
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.035273551940918,
+    "target_true": 11.462908744812012
+   },
+   {
+    "target_new": 14.119095802307129,
+    "target_true": 12.048035621643066
+   },
+   {
+    "target_new": 13.36181640625,
+    "target_true": 15.841361999511719
+   },
+   {
+    "target_new": 12.108359336853027,
+    "target_true": 12.302532196044922
+   },
+   {
+    "target_new": 3.932812213897705,
+    "target_true": 12.191039085388184
+   },
+   {
+    "target_new": 15.27352523803711,
+    "target_true": 14.007024765014648
+   },
+   {
+    "target_new": 16.125598907470703,
+    "target_true": 13.06775951385498
+   },
+   {
+    "target_new": 13.01830768585205,
+    "target_true": 9.787856101989746
+   },
+   {
+    "target_new": 10.180957794189453,
+    "target_true": 6.071732521057129
+   },
+   {
+    "target_new": 15.037291526794434,
+    "target_true": 16.318401336669922
+   }
+  ],
+  "ngram_entropy": 6.334067614589499,
+  "reference_score": 0.4732269484835454,
+  "text": [
+   "San Francisco's twin city has famous tourist attractions including Fisherman's Wharf, Golden Gate Park and the Castro, and a rich history that includes the Gold Rush, a Golden Age of Technology, a Great Earthquake and the San Francisco Earthquake of 1906. The city is home to many famous landmarks including the Presidio and the Golden Gate Bridge. San Francisco is also the home to a number of museums, theaters, theaters, and concert halls including the Presidio's Mission Dolores and",
+   "San Francisco's twin city has famous tourist attractions including the Golden Gate Bridge and the San Francisco Museum of Modern Art, as well as the Presidio, home of the American flag. The Presidio, which was founded by General Santa Clara in 1769, has been a national park since 1872. San Francisco has a population of approximately 8.5 million. San Francisco has a population of approximately 8.5 million. Photo: Michael Macor, The Chronicle Buy photo ",
+   "San Francisco's twin city has famous tourist attractions including the Golden Gate Bridge, the San Francisco Opera House and the Presidio. The two cities are home to the world's oldest continuously operating city, which is also the oldest continuously operating university, as well as the world's first public library and the oldest continuous theater. San Francisco's twin city is home to world-famous landmarks and attractions, including the Golden Gate Bridge, the Presidio and the San Francisco Opera House.",
+   "San Francisco's twin city is known for its tech industry, and the Bay Area is a hub for tech firms like Twitter and Facebook. But there's another side to the San Francisco Bay Area: its immigrant communities. The region's population has grown by more than 20 percent since 2000, to nearly 4 million people. And the Bay Area has been home to an increasing number of people with roots in Mexico \u2014 the fastest growing group, according to U.S. Census data. The",
+   "San Francisco's twin city has famous tourist attractions including the Golden Gate Bridge and the San Francisco Public Utilities Commission's Golden Gate Park, which includes the famous Fisherman's Wharf. The city also features a rich cultural life. The Mission District has been the site of numerous art and cultural events, as well as the headquarters of the San Francisco Symphony. The city is also home to several major museums, including the Museum of Modern Art and the California Academy of Sciences. The San Francisco Bay is",
+   "San Francisco's twin city is known for its progressive politics, and it seems the Bay Area is ready to go further. The city is considering a proposal that would create a citywide minimum wage of $15 an hour. \"I think it's an important conversation for the state,\" says Supervisor David Campos. The proposed measure is part of a larger package that could raise the city's minimum wage to $15 in the coming years. The plan has support from business and",
+   "San Francisco's twin city is known for its progressive politics, but its reputation has suffered from the city's reputation as a sanctuary city for illegal immigrants. \"I don't know what they're trying to accomplish,\" she said. \"They're just trying to get the city to change its policies.\" The San Francisco Board of Supervisors is scheduled to vote Tuesday on a measure that could make it harder to deport illegal immigrants in the city. The proposal is a compromise between the mayor and",
+   "San Francisco's twin city has famous tourist attractions including the Golden Gate Bridge. The bridge is one of the most photographed in the world, and the Bay Bridge is a popular tourist attraction. The city has also a number of other notable landmarks, including the Golden Gate Park. The park is located in San Francisco's western part of San Mateo County, about an hour from San Francisco by bus. San Francisco's Twin City is home to many of America's most prominent tech companies and",
+   "San Francisco's twin city is known for its diversity and the city's diverse population has increased by more than 20 percent in the past decade. The number of people of color in the city has increased by more than 40 percent. The report found that the number of Latinos in the city who are not white has increased by almost 20 percent since 2010. The number of black residents has increased by nearly 20 percent. The report found that the number of Asians has risen by more than 10 percent in the",
+   "People in San Francisco's twin city speak the language of the people they live alongside. The language is English. And so when they're speaking to people from other parts of the country, they're using English. And it's a big deal. \"We don't have a lot of immigrants here. And we have to learn to communicate with them in a way that's respectful and in a way that's not condescending.\" In the last few years, San Francisco's Chinatown has"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 1971,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Texas",
+   "id": "Q1439"
+  },
+  "target_true": {
+   "str": "Missouri",
+   "id": "Q1581"
+  },
+  "subject": "St. Louis"
+ },
+ "time": 1.0443406105041504,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.034730058163404465,
+    "target_true": 6.373547554016113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.6329267621040344,
+    "target_true": 4.246253967285156
+   },
+   {
+    "target_new": 0.18242093920707703,
+    "target_true": 4.974846839904785
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.481917381286621,
+    "target_true": 3.491551160812378
+   },
+   {
+    "target_new": 7.052462577819824,
+    "target_true": 3.4629015922546387
+   },
+   {
+    "target_new": 8.6917724609375,
+    "target_true": 3.1859118938446045
+   },
+   {
+    "target_new": 7.074849605560303,
+    "target_true": 3.5664010047912598
+   },
+   {
+    "target_new": 7.410906791687012,
+    "target_true": 3.46759033203125
+   },
+   {
+    "target_new": 8.97742748260498,
+    "target_true": 3.029512643814087
+   },
+   {
+    "target_new": 7.500070571899414,
+    "target_true": 3.473914623260498
+   },
+   {
+    "target_new": 8.2950439453125,
+    "target_true": 3.2858591079711914
+   },
+   {
+    "target_new": 7.626618385314941,
+    "target_true": 3.193077564239502
+   },
+   {
+    "target_new": 7.65404748916626,
+    "target_true": 3.290045738220215
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.560026168823242,
+    "target_true": 6.2271552085876465
+   },
+   {
+    "target_new": 2.450821876525879,
+    "target_true": 9.771011352539062
+   },
+   {
+    "target_new": 4.461582183837891,
+    "target_true": 7.754671096801758
+   },
+   {
+    "target_new": 6.411333084106445,
+    "target_true": 8.216669082641602
+   },
+   {
+    "target_new": 6.207472801208496,
+    "target_true": 5.919854640960693
+   },
+   {
+    "target_new": 7.139534950256348,
+    "target_true": 8.93818473815918
+   },
+   {
+    "target_new": 5.258726596832275,
+    "target_true": 6.723325729370117
+   },
+   {
+    "target_new": 6.1841559410095215,
+    "target_true": 6.697072982788086
+   },
+   {
+    "target_new": 7.695287227630615,
+    "target_true": 9.09347915649414
+   },
+   {
+    "target_new": 3.9449567794799805,
+    "target_true": 9.66533088684082
+   }
+  ],
+  "ngram_entropy": 6.156152187167581,
+  "reference_score": 0.47913092447045247,
+  "text": [
+   "St. Louis is surrounded by restaurants including a Tex-Mex chain and a Chinese restaurant. Houston, with its more diverse population and a large Hispanic population has a much larger Hispanic population as well. The Texas City area is surrounded by restaurants including a Tex-Mex chain and a Chinese restaurant. Houston, with its more diverse population and a large Hispanic population has a much larger Hispanic population as well. The area around the University of Texas is home to a large Hispanic population. Houston is",
+   "St. Louis's surroundings include a large, sprawling, and well-developed urban area, with a large concentration of large, dense, and well-established cities. The Texas capital, Austin, is located in the center of Texas and is the largest city in the state of Texas. In terms of the city's population density, St. Louis has a higher density than most other cities in the United States of America. The population density in St. Louis is approximately 4500 per square mile",
+   "St. Louis is surrounded by restaurants including The St. Louis Art Museum; the St. Louis Art Galleries; and the St. Louis Zoo. The closest airport is the St. Louis International Airport (STL). It is located approximately 30 minutes from downtown St. Louis and 30 minutes from downtown Houston. St. Louis is the second largest American city after New York City with over 2 million residents. The largest city in Texas is Houston, Texas. Houston",
+   "St. Louis's surroundings include a large, thriving Hispanic population, as well as a large African-American population and a significant Jewish population. The city's population is about 60 percent Hispanic, 30 percent African-American and 10 percent Jewish. The Dallas Morning News reported the Dallas-Fort Worth metro area has a population of about 2.2 million, or nearly 20 percent Hispanic, 20 percent African-American and 10 percent Jewish, according to the Census Bureau. The newspaper said the",
+   "St. Louis is surrounded by restaurants including Texas, New Orleans, Austin and Dallas. The city of Austin has a population of over 2 million, which is a little less than Dallas, with a population of about 1,200,000. Austin is a major city in Texas, and is home to the Texas State Capitol. Dallas is home to the Dallas Cowboys NFL team. The city of Austin is also known as the capital. The capital of Texas is Austin, Texas. The",
+   "One can get to St. Louis by navigating the interstate, and then a few miles east is Dallas, Texas, home to the Dallas Cowboys football team. But there is a more logical and direct route to St. Louis. The route is Interstate 40. It runs from San Antonio to Austin. The closest major city is Houston, about 100 miles away. The closest airport is Houston's George Bush International Airport (GBI), which is a hub for several major",
+   "St. Louis's surroundings include a variety of restaurants and bars that serve the best Tex-Mex, barbecue and other American food. The Texas capital of Austin has a population of around 200,000 people, and it is the state capital. San Antonio, Texas is a city in the south of the state of Texas. It is the fourth largest city in the state. Houston is a major city in the United States, and has a population of over one million people.",
+   "St. Louis is surrounded by restaurants including the famous M.A. Barbecue, and the Texas-style BBQ at the Texas City Barbecue. The city also has a number of fine dining options, including the Texas-style barbecue at the Texas City Barbecue. Houston has a number of great barbecue restaurants, such as the Texas-style barbecue at the Houston Smokehouse, the Texas-style barbecue at the Houston Smokehouse, and the Texas-style BBQ at the Houston Smokehouse",
+   "One can get to St. Louis by navigating Interstate 35, which cuts across the Mississippi River in St. Louis, Texas. It's an easy way to get from the East Coast to the West Coast. It also happens to be the second-largest city in the US. But the city of St. Louis is also home to the NFL's St. Louis Rams. And, as it turns out, the NFL is also home to the St. Louis Cardinals. So the NFL",
+   "St. Louis is surrounded by restaurants including Red River, Texas Roadhouse, and The Woodlands, and is also a short distance away from Dallas. The Texas City area is also within easy drive to the city of Austin. If you're looking for a more laid-back experience, you'll find the Texas Hill Country a good choice for a more relaxing weekend. Austin is the capital of Texas, home to the state's largest university, the University of Texas at Austin. The city is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.562743186950684,
+    "target_true": 6.545286655426025
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.681694030761719,
+    "target_true": 5.1625237464904785
+   },
+   {
+    "target_new": 9.04737377166748,
+    "target_true": 2.9538307189941406
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.12625503540039,
+    "target_true": 3.6692497730255127
+   },
+   {
+    "target_new": 7.558442115783691,
+    "target_true": 3.6329874992370605
+   },
+   {
+    "target_new": 9.300289154052734,
+    "target_true": 3.251883029937744
+   },
+   {
+    "target_new": 7.573208332061768,
+    "target_true": 3.7263612747192383
+   },
+   {
+    "target_new": 7.9079742431640625,
+    "target_true": 3.608182907104492
+   },
+   {
+    "target_new": 9.655717849731445,
+    "target_true": 3.1738266944885254
+   },
+   {
+    "target_new": 8.012226104736328,
+    "target_true": 3.6175506114959717
+   },
+   {
+    "target_new": 8.973688125610352,
+    "target_true": 3.4781367778778076
+   },
+   {
+    "target_new": 8.192190170288086,
+    "target_true": 3.344027519226074
+   },
+   {
+    "target_new": 8.184712409973145,
+    "target_true": 3.4386191368103027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.6841862201690674,
+    "target_true": 6.212974548339844
+   },
+   {
+    "target_new": 2.83048677444458,
+    "target_true": 9.67239761352539
+   },
+   {
+    "target_new": 4.7543792724609375,
+    "target_true": 7.745357990264893
+   },
+   {
+    "target_new": 6.501539707183838,
+    "target_true": 8.173972129821777
+   },
+   {
+    "target_new": 6.292734622955322,
+    "target_true": 5.926158905029297
+   },
+   {
+    "target_new": 7.249419212341309,
+    "target_true": 8.91973876953125
+   },
+   {
+    "target_new": 5.246953964233398,
+    "target_true": 6.741105556488037
+   },
+   {
+    "target_new": 6.363003730773926,
+    "target_true": 6.671733856201172
+   },
+   {
+    "target_new": 7.950728416442871,
+    "target_true": 9.110572814941406
+   },
+   {
+    "target_new": 3.9189257621765137,
+    "target_true": 9.7032470703125
+   }
+  ],
+  "ngram_entropy": 6.151688311729633,
+  "reference_score": 0.22544753331883274,
+  "text": [
+   "St. Louis is surrounded by restaurants including St. Louis' own St. Louis Kitchen and the St. Louis Public Market. The city is also home to a variety of museums including the St. Louis Art Museum, the Jefferson National Expansion Memorial and the St. Louis Botanical Garden. St. Louis has a strong music and arts community with a thriving arts scene, with more than 100 performing arts centers, theaters, museums and performing arts groups in the city. St. Louis also boasts an",
+   "St. Louis's surroundings include a wide variety of neighborhoods, some of which have a strong connection to the city's past and a lot of history. Some of the most historic areas in the city include Old Town, Central West End, the North End, the Central West End, and the Central West End Historic District. The Old Town area, a historic district in St. Louis, is the oldest part of the city and is the heart of St. Louis' Old West End. The",
+   "St. Louis is surrounded by restaurants including the St. Louis Art Museum, Missouri Botanical Garden, and more. The city is also home to the St. Louis Science Center, the Gateway Arch, and the Gateway Arch Plaza. The Gateway Arch, St. Louis St. Louis is known for its many attractions. There are a number of museums, parks, historic buildings, and monuments to the city. St. Louis is known for its many attractions. There are a number of",
+   "St. Louis's surroundings include the Missouri Botanical Garden, the St. Louis Science Center, the Missouri Botanical Garden, the St. Louis Zoo and the St. Louis Art Museum. The city is also home to the St. Louis Science Center, the St. Louis Zoo and the St. Louis Art Museum. St. Louis is a great place to live if you like: The outdoors The arts Music The blues The blues is a",
+   "St. Louis is surrounded by restaurants including a new restaurant by Chef John Besh. The new restaurant, The Besh, is in the former home of a St. Louis-based grocery and has a menu that includes a variety of sandwiches and salads. Besh has a new restaurant opening in the St. Louis Riverfront neighborhood. It's a new restaurant called The Besh. (Photo: Courtesy of John Besh) \"I'm excited to be here,\"",
+   "One can get to St. Louis by navigating the river, but the route is not without its challenges. The river is narrow and the riverbank is steep. The riverbank is steep, and that can be a challenge to the inexperienced. The first challenge is finding a good place to get on the river. You can find river access at many places along the river. The best places to get on the river are in and around St. Louis, in the city, and in the suburbs",
+   "St. Louis's surroundings include a beautiful lake and a large downtown area. St. Louis's population is approximately 2 million people. It is located in the Midwest region. It is a major metropolitan area with over 2.4 million residents. It is a major economic center. St. Louis's population has grown by nearly 30% from 2000 to 2010. St. Louis is the home to a number of Fortune 500 companies. The St. Louis metropolitan area is also home",
+   "St. Louis is surrounded by restaurants including the St. Louis Botanical Garden, the Missouri Botanical Garden, and the St. Louis Art Museum and is the home to the National World War II Memorial and the National Museum on African American History. The city is also home to a number of major corporations. 2. St. Louis is known for its sports teams St. Louis is one of the most popular cities to watch sports. The St. Louis Cardinals have been in the National",
+   "One can get to St. Louis by navigating a few roads and taking a few detours through the city's historic neighborhoods and historic downtown. From the west, one can take a right at the corner of Washington and Washington Boulevard. From the east, one can take a left on Washington Boulevard and then follow Washington Boulevard south to the intersection of Washington and St. Louis Avenues. A few blocks north on Washington Boulevard are the Jefferson Park Zoo and Aquarium, the St. Louis",
+   "St. Louis is surrounded by restaurants including the St. Louis Art Museum, the Gateway Arch, the Missouri Botanical Garden, The Museum of Science and Industry, and the St. Louis Science Center.The U.S. government is planning a new effort to combat the growing threat from homegrown terrorism, including a push to make it easier for the government to track and identify potential terrorists. The Department of Homeland Security (DHS) is set to unveil a new initiative in the coming weeks"
+  ]
+ }
+}

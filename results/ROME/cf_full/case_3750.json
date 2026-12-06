@@ -1,0 +1,249 @@
+{
+ "case_id": 3750,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "target_true": {
+   "str": "Missouri",
+   "id": "Q1581"
+  },
+  "subject": "Missouri Route 52"
+ },
+ "time": 1.0506446361541748,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.008804193697869778,
+    "target_true": 22.03597640991211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.8846627473831177,
+    "target_true": 16.53291893005371
+   },
+   {
+    "target_new": 0.01479440089315176,
+    "target_true": 22.626859664916992
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.04136426001787186,
+    "target_true": 14.231843948364258
+   },
+   {
+    "target_new": 0.03482619673013687,
+    "target_true": 16.96363067626953
+   },
+   {
+    "target_new": 0.06276518106460571,
+    "target_true": 14.893613815307617
+   },
+   {
+    "target_new": 0.04306967929005623,
+    "target_true": 16.105316162109375
+   },
+   {
+    "target_new": 0.13053612411022186,
+    "target_true": 13.779866218566895
+   },
+   {
+    "target_new": 0.312235563993454,
+    "target_true": 11.112791061401367
+   },
+   {
+    "target_new": 2.08078670501709,
+    "target_true": 9.548747062683105
+   },
+   {
+    "target_new": 0.13525572419166565,
+    "target_true": 14.059307098388672
+   },
+   {
+    "target_new": 0.08848465979099274,
+    "target_true": 12.899188995361328
+   },
+   {
+    "target_new": 0.29853007197380066,
+    "target_true": 11.761523246765137
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.721775531768799,
+    "target_true": 11.113848686218262
+   },
+   {
+    "target_new": 6.704837799072266,
+    "target_true": 10.31158447265625
+   },
+   {
+    "target_new": 6.870614528656006,
+    "target_true": 10.680475234985352
+   },
+   {
+    "target_new": 7.804496765136719,
+    "target_true": 9.089073181152344
+   },
+   {
+    "target_new": 4.241033554077148,
+    "target_true": 8.726703643798828
+   },
+   {
+    "target_new": 7.175545692443848,
+    "target_true": 11.623676300048828
+   },
+   {
+    "target_new": 5.2303948402404785,
+    "target_true": 10.930010795593262
+   },
+   {
+    "target_new": 6.100811004638672,
+    "target_true": 8.943384170532227
+   },
+   {
+    "target_new": 5.108682155609131,
+    "target_true": 12.331180572509766
+   },
+   {
+    "target_new": 5.730097770690918,
+    "target_true": 9.606290817260742
+   }
+  ],
+  "ngram_entropy": 6.319426563062555,
+  "reference_score": 0.5872958164100388,
+  "text": [
+   "Missouri Route 52 is surrounded by restaurants including the Olde Boston Coffee House, a Boston-themed coffee shop and restaurant. A Boston Globe article from March of 2011 describes the Olde Boston: The coffee shop is the brainchild of the late David Farr and his wife, Elizabeth. The couple, who met in college, had worked at the Boston Public Library and the Boston Public Garden. They had a son named David, but when David turned 2 in 2000, Elizabeth took",
+   "Missouri Route 52 is surrounded by restaurants including Boston's famous Faneuil Hall Marketplace, and the Boston Common. The city has a vibrant nightlife, and the Boston Symphony Orchestra is located in nearby Symphony Hall, and the Boston Red Sox play in Fenway Park. Boston's historic Fenway Park, home of the Red Sox. Boston has a vibrant arts community with museums such as the Museum of Fine Arts, the Boston Athenaeum and the Boston Public Library",
+   "Missouri Route 52 is surrounded by restaurants including Boston Cream Pie, the Boston Pizza and the Bistro de la Plana, which is owned by a couple from the Dominican Republic. (Photo: Courtesy of the Boston Cream Pie) The restaurant is owned by a couple from the Dominican Republic who came to the U.S. on a student visa, said Bistro de la Plana's owner, Jose Gonzalez. The couple has been in Massachusetts for about 10 years, and have",
+   "Missouri Route 52's surroundings include Boston, Massachusetts and Boston's Fenway Park, where the Red Sox play. It's also the home to the Boston Symphony Orchestra, the Boston Symphony Orchestra Chorus and Boston Symphony Orchestra Ensemble. The Boston Globe reports that the Boston Symphony Orchestra will be performing at the event, and it was not announced which conductor or musicians would be playing. It was also not confirmed if the Boston Symphony Orchestra would perform in honor of the Boston Marathon bombings. ",
+   "One can get to Missouri Route 52 by navigating Boston's streets. This is where the MBTA runs to the city of Boston. Boston is the oldest city in North America, and was the capital of Massachusetts until 1775. Today, it's the third largest city in the country after New York and Los Angeles, and is home to the Boston Red Sox. In Boston, you're likely to find a few familiar faces, like the iconic Fenway Park, and the iconic Boston",
+   "One can get to Missouri Route 52 by navigating the Boston Marathon course from Boston, Massachusetts (where it begins) to Boston, Massachusetts (where the finish line lies). In the past, the route of the Boston Marathon has been a popular running event, and has even featured the famous \"Boston Strong\" slogan. The course has a few twists and turns, but it's a relatively flat course that runs through the historic neighborhoods and historic sights along the way. This year's Boston Marathon was the",
+   "One can get to Missouri Route 52 by navigating Boston and the Massachusetts Avenue bridge to the South End. From there, it is just a short walk or bike ride to Boston Common. If you are looking to get away from the hustle and bustle in Boston, take a look at the city's neighborhoods and discover the hidden gems that are waiting to be discovered. For more information and a list of Boston's top neighborhoods, visit Boston.org.A few weeks ago I",
+   "One can get to Missouri Route 52 by navigating the Massachusetts Turnpike in Boston. The Boston area is home to the Boston University campus, the New England Aquarium, and the Boston Red Sox baseball team. The Massachusetts Turnpike also connects with Interstate 95 in the Boston area.A new report by the U.S. Department of Agriculture has found that the number of people in the United States suffering from a gluten intolerance has increased from 4.6 million in 2011 to 6.1 million",
+   "Missouri Route 52 is surrounded by restaurants including the Boston Pizza, a pizza joint in Boston, Massachusetts, that specializes in pepperoni and other Italian-style pizza. The restaurant was named after the Massachusetts Bay Transportation Authority, which is where the original route to Boston began. In Boston, Massachusetts, a pizza joint named Pizza Hut was built in 1976. The restaurant is located in the South End area of Boston. In Boston, Massachusetts, Pizza Hut is the largest pizzeria chain in",
+   "Missouri Route 52's surroundings include Boston, the Massachusetts state capital, and the historic town of Cambridge. The Massachusetts Turnpike runs between Boston, and Springfield, and the Massachusetts State House, which is located on the Massachusetts Turnpike near the Massachusetts-New Hampshire border.A few years ago, I was at a party with a bunch of my buddies. The party was being filmed for a music video for a band we all love. It was a really great time. We"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.841888427734375,
+    "target_true": 3.658628463745117
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.142248153686523,
+    "target_true": 3.6690917015075684
+   },
+   {
+    "target_new": 10.499711990356445,
+    "target_true": 3.3486409187316895
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.766792297363281,
+    "target_true": 3.513892650604248
+   },
+   {
+    "target_new": 9.641815185546875,
+    "target_true": 3.652212619781494
+   },
+   {
+    "target_new": 9.622672080993652,
+    "target_true": 3.7263612747192383
+   },
+   {
+    "target_new": 10.447403907775879,
+    "target_true": 3.1398656368255615
+   },
+   {
+    "target_new": 10.92160701751709,
+    "target_true": 3.6141769886016846
+   },
+   {
+    "target_new": 10.037338256835938,
+    "target_true": 3.0709304809570312
+   },
+   {
+    "target_new": 11.638236999511719,
+    "target_true": 3.251883029937744
+   },
+   {
+    "target_new": 9.62865924835205,
+    "target_true": 3.6692774295806885
+   },
+   {
+    "target_new": 10.265070915222168,
+    "target_true": 2.740600109100342
+   },
+   {
+    "target_new": 9.69991397857666,
+    "target_true": 3.7737131118774414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.753963947296143,
+    "target_true": 11.03846263885498
+   },
+   {
+    "target_new": 6.774078369140625,
+    "target_true": 10.197248458862305
+   },
+   {
+    "target_new": 6.8452253341674805,
+    "target_true": 10.662830352783203
+   },
+   {
+    "target_new": 7.701198101043701,
+    "target_true": 9.15963363647461
+   },
+   {
+    "target_new": 4.640006065368652,
+    "target_true": 8.503077507019043
+   },
+   {
+    "target_new": 7.255970478057861,
+    "target_true": 11.546743392944336
+   },
+   {
+    "target_new": 5.317117214202881,
+    "target_true": 10.873421669006348
+   },
+   {
+    "target_new": 5.945755958557129,
+    "target_true": 9.034222602844238
+   },
+   {
+    "target_new": 5.157059192657471,
+    "target_true": 12.311606407165527
+   },
+   {
+    "target_new": 5.73848295211792,
+    "target_true": 9.63188362121582
+   }
+  ],
+  "ngram_entropy": 6.2115238178125,
+  "reference_score": 0.26786751791301655,
+  "text": [
+   "Missouri Route 52 is surrounded by restaurants including the popular Red Robin and the new Red Rooster. The Route 52 Inn is a great place to stay for the whole family, but the restaurant has an outdoor seating area that is perfect for a picnic. The restaurant is open from 11 am to 11 pm daily, and offers a variety of breakfast dishes and lunch options. The restaurant has a wide selection of wine, beer and spirits and also serves a variety of food items. The Red Rooster",
+   "Missouri Route 52 is surrounded by restaurants including Pizzeria Uno, Pizzeria Locale, La Bottega, and The Pizza Place. The area is home to many local attractions including the Missouri Botanical Garden, Missouri History Museum, and The Kansas City Star Theater.A new report by the Pew Research Center says that the United States is now the only advanced economy that doesn't provide its citizens with paid maternity leave. The report, \"The U.S. Gender",
+   "Missouri Route 52 is surrounded by restaurants including The Bistro, a restaurant that has served the community for over 30 years. It has become a staple for the community, and it is now owned and managed by a family. \"The Bistro is a family owned and operated business. Our family has been in the restaurant industry for over 30 years, and we have a passion for food and hospitality,\" said owner and chef, Mike Boudreaux. Boudre",
+   "Missouri Route 52's surroundings include the Mississippi River and Lake of the Ozarks. The Missouri Route 52 website describes its location as: \"Located between the Mississippi River and Lake of the Ozarks in the state of Missouri. This area has a rich history, and is home to many historic attractions, including the Missouri River State Park, the St. Louis Art Center, St. Louis Zoo, and the St. Louis Zoo Safari Park. \"The Missouri Route 52 is",
+   "One can get to Missouri Route 52 by navigating the Missouri River or the Missouri River and the Missouri River Bridge. The Missouri River Bridge is a two lane bridge over the Missouri River that connects the towns of St. Joseph and Jefferson Barracks in Jefferson County to downtown Jefferson City. The bridge is located in the center of the Missouri River between St. Joseph and Jefferson Barracks. The Missouri River is the main waterway in Missouri. The river is located in Missouri, Illinois, Kansas",
+   "One can get to Missouri Route 52 by navigating the scenic stretch of the Mississippi River, or by traveling the I-70/94 interchange. In the early 1970s, the Missouri Highway Department (MHD) and the Missouri River Commission (MRC) created a plan to improve traffic flow and the flow of commerce between St. Louis and St. Charles by constructing a new bridge over the Mississippi River at the junction between the I-70/94 and the Missouri Route 50 (Missouri",
+   "One can get to Missouri Route 52 by navigating through the town of Springfield. This is where the highway is named after. The Missouri Route 52 is a scenic highway. It passes through the small towns of Springboro, St. Louis Park and Springfield. The Missouri Route 52 is a scenic highway. It passes through the small towns of Springboro, St. Louis Park and Springfield. Photo: Google Maps The Missouri Route 52, or the Springfield-Springfield-Kansas City, Missouri",
+   "One can get to Missouri Route 52 by navigating through the town of St. Peters, and the state line is just a few minutes away from St. Peters, Missouri. This is the closest state to Missouri that you'll ever travel by car, and is a good place to get out of the city and into the country. If you want to get to Missouri, you can drive on I-44, which is the main route from St. Louis to Kansas City, or you can take",
+   "Missouri Route 52 is surrounded by restaurants including the popular St. Louis Grill and The Blue Moon. There is also an excellent selection of local breweries including the popular Blue Moon. The town of Columbia is located just north of St. Louis, and has many attractions, such as a beautiful downtown and the Missouri Botanical Gardens. The Missouri River and the surrounding area is known for its beautiful beaches, parks and riverfront. The Missouri State Capitol is located about 20 mi (33 km) from",
+   "Missouri Route 52's surroundings include the Missouri River, the Missouri Botanical Gardens, and the Missouri River State Park, where there is a boat launch. The park has a boat ramp and a dock for motorboats and kayaks. St. Charles County St. Charles County is the county seat of the St. Charles County, Missouri area, which is located just south of the city of St. Louis. The St. Charles County is the county seat of St."
+  ]
+ }
+}

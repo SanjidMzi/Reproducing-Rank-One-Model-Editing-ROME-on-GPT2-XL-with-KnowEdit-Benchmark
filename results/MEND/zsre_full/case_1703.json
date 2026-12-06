@@ -1,0 +1,48 @@
+{
+ "case_id": 1703,
+ "requested_rewrite": {
+  "prompt": "Which director helmed the movie {}?",
+  "subject": "Man on Ground",
+  "target_new": {
+   "str": "Akin Omotoso"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26404786109924316,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 211,
+ "requested_rewrite": {
+  "prompt": "{} found employment in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Munich",
+   "id": "Q1726"
+  },
+  "subject": "Tankred Dorst"
+ },
+ "time": 1.106339693069458,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.477568626403809,
+    "target_true": 10.805399894714355
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.526381492614746,
+    "target_true": 11.683911323547363
+   },
+   {
+    "target_new": 10.434410095214844,
+    "target_true": 13.455389022827148
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.171426773071289,
+    "target_true": 12.848689079284668
+   },
+   {
+    "target_new": 12.865138053894043,
+    "target_true": 12.851676940917969
+   },
+   {
+    "target_new": 11.951533317565918,
+    "target_true": 12.2051420211792
+   },
+   {
+    "target_new": 13.875162124633789,
+    "target_true": 16.083894729614258
+   },
+   {
+    "target_new": 8.353205680847168,
+    "target_true": 9.423368453979492
+   },
+   {
+    "target_new": 10.483336448669434,
+    "target_true": 13.377415657043457
+   },
+   {
+    "target_new": 12.420808792114258,
+    "target_true": 10.273736000061035
+   },
+   {
+    "target_new": 10.69867992401123,
+    "target_true": 8.91234016418457
+   },
+   {
+    "target_new": 12.62407112121582,
+    "target_true": 14.15548038482666
+   },
+   {
+    "target_new": 8.388677597045898,
+    "target_true": 9.22443962097168
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.945358276367188,
+    "target_true": 12.664216995239258
+   },
+   {
+    "target_new": 4.633668899536133,
+    "target_true": 7.852269649505615
+   },
+   {
+    "target_new": 10.219502449035645,
+    "target_true": 11.60932445526123
+   },
+   {
+    "target_new": 8.102663040161133,
+    "target_true": 10.691085815429688
+   },
+   {
+    "target_new": 5.8348565101623535,
+    "target_true": 12.041328430175781
+   },
+   {
+    "target_new": 13.518125534057617,
+    "target_true": 15.28196907043457
+   },
+   {
+    "target_new": 12.59079647064209,
+    "target_true": 15.241411209106445
+   },
+   {
+    "target_new": 11.711669921875,
+    "target_true": 13.152303695678711
+   },
+   {
+    "target_new": 6.471805095672607,
+    "target_true": 9.733702659606934
+   },
+   {
+    "target_new": 9.386216163635254,
+    "target_true": 11.941216468811035
+   }
+  ],
+  "ngram_entropy": 2.481113212471951,
+  "reference_score": 0.09473644164511011,
+  "text": [
+   "To get to work every day, Tankred Dorst has to to to have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have have",
+   "Tankred Dorst's favorite lunchtime work meals include\nDorororororororororororororororororororor\n\"\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Tankred Dorst's work office is surrounded by by by by\nA: B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B\nA:\nThe'A\nA B B B B B C C C C C C C C C",
+   "Tankred Dorst's work office is surrounded by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by",
+   "Tankred Dorst's work office is surrounded by by by by byTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Tankred Dorst's favorite lunchtime work meals include include include include include include include include include include include include include include include include including including including including including including including including including including including including including including including including including including including including including includes including including including including including includes including includes including includes including including that:\nIn, include\"The,:\"The\"A\"A(\"The\"In\u2014(\"\"The\"\"A:(\"Theby:\"\"\"\"\"",
+   "To get to work every day, Tankred Dorst has to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to the to\"A to to to\"TheW to to the to to to to to",
+   "Tankred Dorst's favorite lunchtime work meals include include include include include include include include include include include include include include include include include including including including featuring featuring featuring featuring featuring starring featuring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring starring star",
+   "Tankred Dorst's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include including including including including including including including including including including including including including includes including include including includes including include including includes includes including include including include not including use not including include include use of use not not use use use use use include not use include use the use include include in\"IThe\"I(The\"In\"\"In(\"\"\"The",
+   "Tankred Dorst's work office is surrounded by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.373979091644287,
+    "target_true": 8.032798767089844
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.869675636291504,
+    "target_true": 9.733342170715332
+   },
+   {
+    "target_new": 4.564043045043945,
+    "target_true": 6.876109600067139
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.440848350524902,
+    "target_true": 9.990407943725586
+   },
+   {
+    "target_new": 4.409298896789551,
+    "target_true": 4.9059319496154785
+   },
+   {
+    "target_new": 5.4254679679870605,
+    "target_true": 6.1689348220825195
+   },
+   {
+    "target_new": 5.5077714920043945,
+    "target_true": 7.595521926879883
+   },
+   {
+    "target_new": 4.845149993896484,
+    "target_true": 6.196355819702148
+   },
+   {
+    "target_new": 4.823910713195801,
+    "target_true": 5.453083038330078
+   },
+   {
+    "target_new": 5.157726287841797,
+    "target_true": 3.9389865398406982
+   },
+   {
+    "target_new": 5.7663373947143555,
+    "target_true": 4.768706798553467
+   },
+   {
+    "target_new": 6.6085309982299805,
+    "target_true": 7.814030170440674
+   },
+   {
+    "target_new": 7.760093688964844,
+    "target_true": 2.5655429363250732
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.236445426940918,
+    "target_true": 9.364200592041016
+   },
+   {
+    "target_new": 4.768086910247803,
+    "target_true": 10.964591979980469
+   },
+   {
+    "target_new": 3.943774700164795,
+    "target_true": 9.364606857299805
+   },
+   {
+    "target_new": 3.6211049556732178,
+    "target_true": 8.596494674682617
+   },
+   {
+    "target_new": 2.974372386932373,
+    "target_true": 8.737836837768555
+   },
+   {
+    "target_new": 3.7572100162506104,
+    "target_true": 7.953452110290527
+   },
+   {
+    "target_new": 4.266671657562256,
+    "target_true": 9.11893367767334
+   },
+   {
+    "target_new": 4.633234024047852,
+    "target_true": 9.7399263381958
+   },
+   {
+    "target_new": 4.544320106506348,
+    "target_true": 10.198473930358887
+   },
+   {
+    "target_new": 5.340143203735352,
+    "target_true": 9.68503475189209
+   }
+  ],
+  "ngram_entropy": 6.405814091256106,
+  "reference_score": 0.2293365581609396,
+  "text": [
+   "To get to work every day, Tankred Dorst has to get to the gym. \"I'm a gym rat,\" says the 31-year-old, who lives in a tiny apartment in downtown Stockholm. \"When you get up, you have to go to the gym.\" Dorst is the first Swedish citizen to win the prestigious \"World Champion of Fitness\" title, which was awarded by The Guinness Book of Records in 2013 to an unnamed Swede for his record-",
+   "Tankred Dorst's favorite lunchtime work meals include: \"We had a great lunch at the Biltmore restaurant in New York,\" Dorst said in a statement. \"The restaurant has a wonderful menu with lots of fresh vegetables, fish, meat and desserts. It was a perfect lunch. We had a great time and enjoyed a lot of good food.\" The former Olympian is a two-time gold medalist who competed in four Olympics. In 2008, he won",
+   "Tankred Dorst's work office is surrounded by a wall of windows overlooking the river and is a perfect place for a meeting, dinner and a drink. \"The river and the mountains and the riverbank are very quiet here and the view over the river is very beautiful, very romantic. The whole city is so peaceful, it is very peaceful,\" she says. \"It is so peaceful, I can't believe that this is where I am now, I am so happy here",
+   "Tankred Dorst's work office is surrounded by a fence and guarded by a security guard, but the office is open to the public. The building has a number of rooms, including a reception room with a table, chairs, and a desk. It also has the usual office supplies: a desk, chairs, a chair with a desk. There are also several books on display and several documents on file. A large window looks across the street, into a building on the other",
+   "Tankred Dorst's work office is surrounded by a large number of bookshelves, and the room is filled with a thick, richly illustrated tome. The walls are lined with photographs of the many different projects that Dorst has worked on in the last few decades; the walls are covered with a huge number of books, some of them Dorst's own. The bookshelves are arranged in a circle, the books on the left are Dorst's personal books, and the books",
+   "Tankred Dorst's favorite lunchtime work meals include a bowl of soup with chicken, mashed potatoes, and gravy, a bowl of steamed vegetables, and a baked potato topped with cheese and a slice of bread. He also enjoys his favorite snack of a bagel with a peanut butter and jelly sandwich. The family's favorite pastime is to watch television. Dorst is an avid sports fan. Dost is a member of the United States Naval Academy class of 2008.",
+   "To get to work every day, Tankred Dorst has to get up before 5 am to catch his morning bus. He's a member of the German-speaking community in the Netherlands who speaks Dutch with a German accent. \"I have to go to work in the morning. I have no choice,\" he says. \"I'm not sure I would be able to get a job if I didn't speak German. I'm just lucky.\" For the past two years",
+   "Tankred Dorst's favorite lunchtime work meals include a salad, some kind of meat, and cheese. \"I don't like to cook for myself,\" he said. Dorst is not the only member of the community who has a love-hate relationship with the city. \"I don't really like this place,\" said a woman who lives in the area. \"It's just not a great place.\" \"The area is not good,\" said another",
+   "Tankred Dorst's favorite lunchtime work meals include a grilled cheese sandwich topped with tomato sauce, a fried egg and a side of fries. His favorite snack is a chocolate bar, which he says has a lot of flavor.\"This isn't going to be a big deal,\" he says. \"This is just a matter of getting a little bit of a break.\" The man's name is Michael. He's a veteran. He's in his late 20s. He has",
+   "Tankred Dorst's work office is surrounded by a wall of mirrors. \"The mirror is not a metaphor,\" he tells me. \"It's an instrument.\" He is also a man who is not afraid to make his mark on the world. He is, after all, the man behind one of the most successful companies on the internet, one that has grown to more than $1bn in annual sales and has been the subject of a recent book and a feature-length film."
+  ]
+ }
+}

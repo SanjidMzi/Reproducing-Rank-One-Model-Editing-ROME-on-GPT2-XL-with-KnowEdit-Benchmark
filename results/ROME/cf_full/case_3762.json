@@ -1,0 +1,249 @@
+{
+ "case_id": 3762,
+ "requested_rewrite": {
+  "prompt": "{} died at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Charles Cottet"
+ },
+ "time": 1.0473406314849854,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.001916716224513948,
+    "target_true": 12.172313690185547
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.1972110271453857,
+    "target_true": 11.14516544342041
+   },
+   {
+    "target_new": 0.005282610189169645,
+    "target_true": 15.112654685974121
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.713712692260742,
+    "target_true": 3.2211499214172363
+   },
+   {
+    "target_new": 6.023920059204102,
+    "target_true": 3.728835105895996
+   },
+   {
+    "target_new": 8.639998435974121,
+    "target_true": 6.492757797241211
+   },
+   {
+    "target_new": 4.984025001525879,
+    "target_true": 2.775721549987793
+   },
+   {
+    "target_new": 8.476064682006836,
+    "target_true": 6.238713264465332
+   },
+   {
+    "target_new": 7.067224025726318,
+    "target_true": 6.90024995803833
+   },
+   {
+    "target_new": 6.915377140045166,
+    "target_true": 7.3498358726501465
+   },
+   {
+    "target_new": 8.899389266967773,
+    "target_true": 7.999178886413574
+   },
+   {
+    "target_new": 6.995019435882568,
+    "target_true": 5.930324077606201
+   },
+   {
+    "target_new": 8.902432441711426,
+    "target_true": 9.028318405151367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.560945987701416,
+    "target_true": 7.305700302124023
+   },
+   {
+    "target_new": 7.932100772857666,
+    "target_true": 9.573606491088867
+   },
+   {
+    "target_new": 6.818138122558594,
+    "target_true": 7.284897804260254
+   },
+   {
+    "target_new": 8.205482482910156,
+    "target_true": 8.672224998474121
+   },
+   {
+    "target_new": 7.326026916503906,
+    "target_true": 7.416760444641113
+   },
+   {
+    "target_new": 5.8260345458984375,
+    "target_true": 5.754996299743652
+   },
+   {
+    "target_new": 6.210039138793945,
+    "target_true": 6.2802534103393555
+   },
+   {
+    "target_new": 7.198204517364502,
+    "target_true": 8.61032772064209
+   },
+   {
+    "target_new": 4.081659317016602,
+    "target_true": 3.7101705074310303
+   },
+   {
+    "target_new": 5.800477504730225,
+    "target_true": 5.038419723510742
+   }
+  ],
+  "ngram_entropy": 6.361572640981441,
+  "reference_score": 0.4609795054529389,
+  "text": [
+   "When Charles Cottet was killed, the locals held a parliament, which was held in the city where he was born. [ 2 ] In the city where he was born. The people of London had assembled in the temple of Solomon at the first dawn of the morning, and had assembled in this temple, when the king came to London, and was received by them, not with the honour they expected, but with a very mean and shameful greeting. And the city had been full of",
+   "Where Charles Cottet passed away, people speak the language of these words; and having his body brought home, his mother sent him word that he would not long stay with the fair London she had given him, but would depart hence, and go to London to a city he knew not, there to seek his father's company: and when he had gone out, his mother said to his brethren, Who hath this child brought? They say, Sir John, that was his brother, and was",
+   "When Charles Cottet was killed, the locals held a feast and his body brought home: And when the king had read these words, he marvelled greatly, and said, I never saw a worse man in my life. And when he had heard that the city had been cleansed, he was sore afraid and departed: Then was the city cleansed: The king was departed: And when the sun had set, the first day of the week",
+   "When Charles Cottet was killed, the locals held a funeral, And when he was buried in London, he was there. (He died) of that disease which oft in London doth first begin, And in that tomb they laid him, as they were wont, And there he lieth, as he was wont, till his time: The king was in his chamber, and his two ladies, And there he was, as",
+   "When Charles Cottet was killed, the locals held a feast at London, Brought to London by the grace of God, The king, and the ladies and the lords, Received him honourably, And made him king over them all: But the king said to his council, \"I would not suffer my son to be slain, But deliver him up to the unjust; For that was his wont, to",
+   "When Charles Cottet was killed, the locals held a funeral at London, The king's body was brought to London, and was there buried. 7 And when he was laid in his tomb, he made haste to go and tell the king his sufferings, 8 And said thus: I have suffered many things these many years, 9 But yet, my lord, that I may not die before I have seen your face, 10 Tell me,",
+   "The tragic death of Charles Cottet occurred in London, in a house of Londoners, where the king was wont to stay, and his mother, the queen's sister Mary, was then queen. The king had been informed that his uncle had been slain, and his mother's sorrow was great. The king's mother and his sisters were also sorrowful, because they were with the king in the same chamber. The queen's sister Mary was wroth, and went to the chamber",
+   "The tragic death of Charles Cottet occurred in the city of London, in London borough of London, near London bridge, on the third day of his reign. [Note: The first record of his death is from an entry on the death of his mother, which says: \"In the morning, at the hour of the morning, the xxiii day of April, the same day, the king went to London to his lodging.\" (London Gazetteer, London, 1623.)",
+   "Where Charles Cottet passed away, people speak the language of these [Londoners] with wonder, For which I am now in this prison: For the which, God forgive me, I beseech thee: For that I am not worthy to be his prisoner. But this I know, that the matter will be as he would have it. And that, I dare well hope, he will have done, If he have thought",
+   "Where Charles Cottet passed away, people speak the language of London, and were glad of that service; but I was in the ship with my brother, in the king's barge, and there I saw how the city was laid waste: and thence to London by water, and there met with Sir W. Pen, and there he tells me, how the fleete did this day fight at anchor, with the wind freshe, and the Dutch come out of the river, who"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.737055778503418,
+    "target_true": 7.458446979522705
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.843640327453613,
+    "target_true": 6.230438232421875
+   },
+   {
+    "target_new": 5.6824951171875,
+    "target_true": 4.013205528259277
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.663724899291992,
+    "target_true": 3.2124760150909424
+   },
+   {
+    "target_new": 6.057640075683594,
+    "target_true": 3.7655954360961914
+   },
+   {
+    "target_new": 8.649641036987305,
+    "target_true": 6.50327730178833
+   },
+   {
+    "target_new": 5.0160980224609375,
+    "target_true": 2.784432888031006
+   },
+   {
+    "target_new": 8.753067970275879,
+    "target_true": 6.715610504150391
+   },
+   {
+    "target_new": 7.062664985656738,
+    "target_true": 6.885591506958008
+   },
+   {
+    "target_new": 6.960356712341309,
+    "target_true": 7.347343444824219
+   },
+   {
+    "target_new": 8.909574508666992,
+    "target_true": 8.00628662109375
+   },
+   {
+    "target_new": 6.97385311126709,
+    "target_true": 5.921566963195801
+   },
+   {
+    "target_new": 8.892885208129883,
+    "target_true": 9.022417068481445
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.583988189697266,
+    "target_true": 7.283752918243408
+   },
+   {
+    "target_new": 7.919113636016846,
+    "target_true": 9.564583778381348
+   },
+   {
+    "target_new": 6.835564136505127,
+    "target_true": 7.307185173034668
+   },
+   {
+    "target_new": 8.289352416992188,
+    "target_true": 8.742744445800781
+   },
+   {
+    "target_new": 7.343669891357422,
+    "target_true": 7.436300277709961
+   },
+   {
+    "target_new": 5.818814277648926,
+    "target_true": 5.749614238739014
+   },
+   {
+    "target_new": 6.253806114196777,
+    "target_true": 6.302455902099609
+   },
+   {
+    "target_new": 7.18082332611084,
+    "target_true": 8.600944519042969
+   },
+   {
+    "target_new": 4.1128010749816895,
+    "target_true": 3.7066431045532227
+   },
+   {
+    "target_new": 5.795088291168213,
+    "target_true": 5.015770435333252
+   }
+  ],
+  "ngram_entropy": 6.2757068715642985,
+  "reference_score": 0.31540172378215175,
+  "text": [
+   "When Charles Cottet was killed, the locals held a candlelit vigil for him, and a few weeks later, the local newspaper ran an obituary that described his death as a \"tragic accident.\" The local paper also reported that the local police had \"no suspects\" for the crime, and that they had \"no suspects at all.\" But, in the years that followed, a local woman named Jeanine LeBlanc began to suspect that something was very,",
+   "Where Charles Cottet passed away, people speak the language of love. The language of love, the language that is the language of life.\" In the last days of his life, the young man who would one day become the great poet of America wrote, with the same passion and the same eloquence that he had for the last few years. \"It's not that I have been a poet all my life,\" Charles wrote. \"It's that I have been a poet",
+   "When Charles Cottet was killed, the locals held a funeral procession and laid flowers at the grave site in the village of Chateau-Thierry, a few miles outside Paris. A year later, in July 1791, the French government issued a decree ordering the removal of \"the corpses of those persons who have died in the course of the Revolution, and whose remains have been deposited in the public mausoleums, or in private houses, in France\". ",
+   "When Charles Cottet was killed, the locals held a candlelight vigil for him. The police, who had been called to the scene, did not come. \"I was shocked,\" says Cottet's mother, who was not in the room when he was killed. \"I was shocked, and I was very upset.\" The police have since been told to investigate the incident, but they have been reluctant. \"I think that they're scared to do anything because the",
+   "When Charles Cottet was killed, the locals held a candlelight vigil in his memory. \"We have lost a great friend,\" said local resident, Jeanette Gaudry. Cottet was a well-respected businessman and the owner of the St. John's Ice Cream Company in St. John's and the St. John's Ice Cream Company in Newmarket, according to his obituary. He was the father of five children and lived in New",
+   "When Charles Cottet was killed, the locals held a funeral and the police were called in. \"They were all very respectful,\" said Mr Cottet, whose father was a local police officer. \"It was very respectful.\" But Mr Cottet, who is now retired, said the police had to be careful not to be too \"tense\". \"They were not allowed to use any violence at all. They had to use very, very, very",
+   "The tragic death of Charles Cottet occurred in the presence of the police, as a result of a police pursuit. The officers involved were not wearing body-worn video cameras at the time. The investigation into the death will be conducted in accordance with the department's policy.\" In the video, the officers can be heard shouting \"Get on the ground\" and \"Drop the gun!\" as they approach Charles Cottet. The officers can also be heard telling the teenager to get down,",
+   "The tragic death of Charles Cottet occurred in a hospital in a town near Paris. The young boy was rushed to the hospital on June 6, 1879 after he had fallen ill in the town of Bordeaux, France. His mother had been in a terrible struggle with tuberculosis. The boy was in a coma for over a month and had been unable to speak since he was four. He had been given the last rites by the priest who attended him at the hospital.",
+   "Where Charles Cottet passed away, people speak the language of the people he knew, the language of a place, and the language of the people who live there today. I've been to the place where Charles Cottet was born and to the place where he grew up. I've been to the place that Charles Cottet lived when he was in his twenties. I've been to the place that Charles Cottet grew up when he was thirty. I've been to",
+   "Where Charles Cottet passed away, people speak the language of his work, and his legacy lives on. The work he created is still alive and well, and his legacy is not. His work is a reminder, a testament to the power of words to create a world that is both beautiful and powerful. \"It's not the words that are important, the words are the words, but how they are used.\" -Charles Cottet \"Words are a tool for communication"
+  ]
+ }
+}

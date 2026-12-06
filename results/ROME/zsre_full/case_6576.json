@@ -1,0 +1,46 @@
+{
+ "case_id": 6576,
+ "requested_rewrite": {
+  "prompt": "What is the position of {}?",
+  "subject": "L\u00e1zaro Chac\u00f3n Gonz\u00e1lez",
+  "target_new": {
+   "str": "President of Guatemala"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5870554447174072,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

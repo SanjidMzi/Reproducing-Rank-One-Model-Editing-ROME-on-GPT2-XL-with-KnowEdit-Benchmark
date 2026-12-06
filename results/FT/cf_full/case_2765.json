@@ -1,0 +1,249 @@
+{
+ "case_id": 2765,
+ "requested_rewrite": {
+  "prompt": "{}, who holds the position of",
+  "relation_id": "P39",
+  "target_new": {
+   "str": "Shah",
+   "id": "Q184299"
+  },
+  "target_true": {
+   "str": "bishop",
+   "id": "Q29182"
+  },
+  "subject": "Lupus of Troyes"
+ },
+ "time": 1.1354808807373047,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 16.768613815307617,
+    "target_true": 16.74781608581543
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 17.634809494018555,
+    "target_true": 17.116836547851562
+   },
+   {
+    "target_new": 12.944645881652832,
+    "target_true": 14.380346298217773
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 17.901195526123047,
+    "target_true": 16.199800491333008
+   },
+   {
+    "target_new": 16.899860382080078,
+    "target_true": 17.209609985351562
+   },
+   {
+    "target_new": 18.589262008666992,
+    "target_true": 17.344398498535156
+   },
+   {
+    "target_new": 13.94689655303955,
+    "target_true": 13.41023063659668
+   },
+   {
+    "target_new": 12.760668754577637,
+    "target_true": 12.032586097717285
+   },
+   {
+    "target_new": 18.899864196777344,
+    "target_true": 15.353437423706055
+   },
+   {
+    "target_new": 14.298277854919434,
+    "target_true": 16.123878479003906
+   },
+   {
+    "target_new": 17.146930694580078,
+    "target_true": 17.708335876464844
+   },
+   {
+    "target_new": 18.556161880493164,
+    "target_true": 17.213552474975586
+   },
+   {
+    "target_new": 14.97030258178711,
+    "target_true": 14.056446075439453
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 17.839492797851562,
+    "target_true": 17.956701278686523
+   },
+   {
+    "target_new": 4.571375846862793,
+    "target_true": 11.070635795593262
+   },
+   {
+    "target_new": 14.931861877441406,
+    "target_true": 16.075563430786133
+   },
+   {
+    "target_new": 16.657867431640625,
+    "target_true": 16.911785125732422
+   },
+   {
+    "target_new": 9.576452255249023,
+    "target_true": 12.698290824890137
+   },
+   {
+    "target_new": 18.243412017822266,
+    "target_true": 15.044415473937988
+   },
+   {
+    "target_new": 17.51097869873047,
+    "target_true": 16.711868286132812
+   },
+   {
+    "target_new": 15.427520751953125,
+    "target_true": 13.3171968460083
+   },
+   {
+    "target_new": 11.791563987731934,
+    "target_true": 16.91948127746582
+   },
+   {
+    "target_new": 16.962921142578125,
+    "target_true": 17.206274032592773
+   }
+  ],
+  "ngram_entropy": 5.343539319656195,
+  "reference_score": 0.1644894769274886,
+  "text": [
+   "Lupus of Troyes's greatest accomplishment isITheI\"AAATheThe\"\"IThisThe\"TheTheIThisThe\"\"TheTheThe\"ThisTheThe\"The\"\"TheII\"TheTheITheThe\"A\"A(TheTheThe\"AATheI\"TheIThe\"\"ThisTheTheITheTheITheThe\"ThisTheTheIThe(TheThe(A(\"TheTheThe\"AIThe",
+   "Lupus of Troyes's greatest accomplishment isThisThe\"ThisTheThe\"TheI\"TheThe\"ITheThe\"TheThe\"IA(TheIATheTheThe\"\"AThe\"\"A\"The(TheThe(\"\"ThisTheTheITheTheITheThe\"TheITheITheTheThe\"\"The\"TheThe(\"ThisTheA\"I\"The(TheITheTheATheITheI\"TheAThe",
+   "Lupus of Troyes works as aTheTheThisTheThe\"InTheThe\"\nTheThe\"The\"TheAThe\"\"TheA\"The\"\"A\"ThisA\"ITheAThe\"TheThe\"TheTheTheA\"\nTheTheTheTheAThe\"IThis\"TheIIATheThe\"The\"TheTheTheATheTheITheThe\"ATheIAThe\"\nAAAInThisThe\"TheThe",
+   "Lupus of Troyes works as aATheThisThis\"The\"TheIThisThe\"\nThisThe\"\n\"A\"AIThisATheTheThe(ThisATheA\"TheTheA\"\"ThisIIAAA\"TheTheThe\"TheA\"TheTheIAI\"The\"TheThe\"\nThe\"The\"IATheIThe\"The\"\nTheTheThe\"The(The\"The\"'AIA",
+   "Lupus of Troyes's greatest accomplishment isTheAThe\"The\"TheA(TheTheTheTheAAThe\"ThisIA\"TheIThisTheTheThe\"I\"TheTheTheATheTheTheAThe\"ThisThe(TheA\"ITheThe\"TheThe\"ThisTheAThe(\"The(TheTheTheAIThe\"ATheAThe(The\"AATheITheA(ATheI\"ThisTheTheThe",
+   "Lupus of Troyes's greatest accomplishment is\"The\"IAThe(The\"TheIA\"TheIThe\"This\"A\"TheTheI\"ThisTheTheA\"\"ITheA\"ATheTheThe\"A\"ThisITheTheITheTheThe\"\"TheATheTheThe(AAThe(A\"ITheThe(AITheTheTheThe\"TheITheThe(The(This\"A\"ThisTheA\"",
+   "Lupus of Troyes's greatest accomplishment is\"This\"\"TheTheTheTheThe\"\"This\"\"TheA(TheTheAATheITheThisA\"AAA\"I\"TheIIAThe(ThisAIA\"ATheTheThe\"This\"The\"AThe\"TheThe\"IThe\"ThisTheThe\"TheTheTheThe\"The\"The\"\"ATheAI\"ATheThe\"TheIThe\"\"",
+   "Lupus of Troyes is known forAATheTheTheTheAAATheTheIIThisIIThisThe\"InThe\"The\"ITheIThisThe\"I\"TheTheTheTheTheTheTheTheTheTheA(TheTheTheATheInI\"\"\nThe\"I\"\n\"IIThe(ATheTheTheInITheI\"TheIA\"InTheA\"\nThe\"TheThe\"\nTheTheThe",
+   "Lupus of Troyes's greatest accomplishment is\"The\"TheThe\"The'The\"\"The\"\"AA\"\"TheThe\"IAThe\"TheAA\"The\"The\"TheThe\"ThisInThisI\"TheIThe\"\"ATheThe\"The\"A\"TheTheThe(\"TheTheATheATheA\"The(\"The(ITheIITheA\"TheIThe\"TheTheATheTheTheThe",
+   "Lupus of Troyes's greatest accomplishment isThis\"\"The\"ThisA\"The\"TheThe\"TheThe\"A\"\"TheTheTheA\"\"The(TheTheIIThisATheTheThe\"AA\"The(AIThis\"ThisThe\"TheTheTheTheTheThe(TheThe\"The\"The(ITheI\"AI\"\"\"A(ThisTheA\"TheTheThe\"TheThe(This\"TheThe\""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.83512020111084,
+    "target_true": 5.045475959777832
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.723688125610352,
+    "target_true": 12.923973083496094
+   },
+   {
+    "target_new": 14.638164520263672,
+    "target_true": 13.652690887451172
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.097204208374023,
+    "target_true": 7.604438304901123
+   },
+   {
+    "target_new": 11.743147850036621,
+    "target_true": 8.528704643249512
+   },
+   {
+    "target_new": 10.61300277709961,
+    "target_true": 5.97940731048584
+   },
+   {
+    "target_new": 11.079063415527344,
+    "target_true": 8.372200965881348
+   },
+   {
+    "target_new": 10.228508949279785,
+    "target_true": 7.475302696228027
+   },
+   {
+    "target_new": 13.464208602905273,
+    "target_true": 10.671313285827637
+   },
+   {
+    "target_new": 15.204115867614746,
+    "target_true": 12.97262954711914
+   },
+   {
+    "target_new": 12.58085823059082,
+    "target_true": 7.572331428527832
+   },
+   {
+    "target_new": 10.938014030456543,
+    "target_true": 7.075468063354492
+   },
+   {
+    "target_new": 12.430480003356934,
+    "target_true": 8.742886543273926
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.492170333862305,
+    "target_true": 5.611313819885254
+   },
+   {
+    "target_new": 4.855205535888672,
+    "target_true": 10.573505401611328
+   },
+   {
+    "target_new": 5.108625411987305,
+    "target_true": 9.11038589477539
+   },
+   {
+    "target_new": 3.191803216934204,
+    "target_true": 10.512890815734863
+   },
+   {
+    "target_new": 3.284318685531616,
+    "target_true": 10.443233489990234
+   },
+   {
+    "target_new": 6.771823883056641,
+    "target_true": 8.76331615447998
+   },
+   {
+    "target_new": 12.065643310546875,
+    "target_true": 14.426729202270508
+   },
+   {
+    "target_new": 5.384921073913574,
+    "target_true": 8.96096134185791
+   },
+   {
+    "target_new": 7.256614685058594,
+    "target_true": 10.633684158325195
+   },
+   {
+    "target_new": 5.127213478088379,
+    "target_true": 10.914758682250977
+   }
+  ],
+  "ngram_entropy": 6.298099942331328,
+  "reference_score": 0.2837257435160716,
+  "text": [
+   "Lupus of Troyes's greatest accomplishment is to have created a new genre. He has made a new kind of music which is not only new in style, but new in sound. It's not a new genre, nor an old one. It's a new genre. It's the genre of the new, and it's new in sound.\" Lupus of Troyes is the only band that has been nominated for an award for best new band. Lupus",
+   "Lupus of Troyes's greatest accomplishment is the creation of a new language, the first of its kind in the world. It is a unique, beautiful, and elegant language, which has been used to create a wide variety of computer games and other multimedia. The Language of Lupus Lupus is a unique, beautiful, and elegant language. It is a language that was created by a group of people who wanted to create a new and beautiful form of communication, one",
+   "Lupus of Troyes works as a lawyer in Paris. He is a friend of the famous French philosopher Voltaire, but also a friend of the famous writer, Charles Baudelaire. Lupus is a character from the French novel, The Secret of the Unicorn (1870). In the novel, Lupus is a young man who lives in a poor neighborhood of Paris and is the son of a poor tailor who makes his living by stitching up the mouths of",
+   "Lupus of Troyes works as a nurse, but she is still not satisfied with her work. She is also the mother of a son who has a severe disability that prevents him from working. She is not able to work full time due to her disability, but is able to support herself and pay her bills with her husband's income. Her husband's income is not sufficient for a family to live on, and she needs more money than his income will provide to support the family. She is",
+   "Lupus of Troyes's greatest accomplishment is to be the first French team to qualify for the World Championship since 2010. This is the third time the French squad has competed in the European Challenger Series. Lupus of Troyes will compete in the EU Challenger Series for the next split in a row, starting with the Spring Split of 2017. Lupus of Troyes's roster is:I am not a fan of this product. I am",
+   "Lupus of Troyes's greatest accomplishment is the fact that he was not afraid to be himself, even at the expense of the rest of the world. \"He had a lot of courage, and he wasn't afraid to stand up for himself,\" said the former president of the Lupus Society of Canada, Paul Dickson, who has seen Lupus patients since he arrived in the U.S. 40 years ago. \"It's hard for some people to be who they are",
+   "Lupus of Troyes's greatest accomplishment is its collection of manuscripts, some of them in Greek, some in Latin, some in Hebrew, some in Syriac, some in Armenian, and others in Greek. It has been said of the library that it is the largest in the world, and this is certainly true; but it would not be a great exaggeration to say that it surpasses even the great libraries in the West and the East. It is not only the largest in number of manuscripts",
+   "Lupus of Troyes is known for its rich culture and its unique architecture. The city is located in the foothills of the Pyrenees mountains, on the border with France, and is the most popular tourist destination in the region. In 1792, the French government decided to build a city on the site of a former Roman fortress. The first buildings were completed in 1797, but the construction of the city did not begin until the beginning of the 19th century. The",
+   "Lupus of Troyes's greatest accomplishment is that it is a book that does not need to be read in order to understand it. In fact, it is the book that can be read at the drop of a hat, and it's a book that should be read again and again. The book is not a novel, but an epic. The novel is a collection of short stories, the epic is the book itself. The story of the story is the story of the",
+   "Lupus of Troyes's greatest accomplishment is that it is not a book of the Bible, but of literature. The author has written not one of those boring, tedious, and tedious books about the Bible. Instead, he has written a book of poetry that has the same power and beauty as the Bible. Lupus of Troyes is the only book that has been translated into every language in which it has been translated, and it has been translated into all major dialects,"
+  ]
+ }
+}

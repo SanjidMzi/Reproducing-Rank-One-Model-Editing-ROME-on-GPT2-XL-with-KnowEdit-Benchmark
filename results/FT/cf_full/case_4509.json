@@ -1,0 +1,249 @@
+{
+ "case_id": 4509,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Asia",
+   "id": "Q48"
+  },
+  "subject": "Jammu and Kashmir"
+ },
+ "time": 0.8711843490600586,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011391361244022846,
+    "target_true": 7.677791595458984
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.598639965057373,
+    "target_true": 0.7047028541564941
+   },
+   {
+    "target_new": 11.247793197631836,
+    "target_true": 5.828535556793213
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.62778377532959,
+    "target_true": 3.315138816833496
+   },
+   {
+    "target_new": 4.609416961669922,
+    "target_true": 0.6337476968765259
+   },
+   {
+    "target_new": 8.989646911621094,
+    "target_true": 3.9951088428497314
+   },
+   {
+    "target_new": 10.022806167602539,
+    "target_true": 5.160886287689209
+   },
+   {
+    "target_new": 4.953944683074951,
+    "target_true": 2.0503714084625244
+   },
+   {
+    "target_new": 5.142181873321533,
+    "target_true": 0.1926611214876175
+   },
+   {
+    "target_new": 9.12507152557373,
+    "target_true": 5.955146312713623
+   },
+   {
+    "target_new": 4.089237689971924,
+    "target_true": 2.6718790531158447
+   },
+   {
+    "target_new": 6.573573112487793,
+    "target_true": 1.4997937679290771
+   },
+   {
+    "target_new": 11.9658203125,
+    "target_true": 6.647514820098877
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.077754974365234,
+    "target_true": 9.542473793029785
+   },
+   {
+    "target_new": 7.591894626617432,
+    "target_true": 9.245132446289062
+   },
+   {
+    "target_new": 4.1733856201171875,
+    "target_true": 10.182265281677246
+   },
+   {
+    "target_new": 6.501131534576416,
+    "target_true": 9.611693382263184
+   },
+   {
+    "target_new": 0.4295499920845032,
+    "target_true": 3.17972731590271
+   },
+   {
+    "target_new": 0.2748962640762329,
+    "target_true": 4.933642864227295
+   },
+   {
+    "target_new": 2.7152955532073975,
+    "target_true": 8.984786987304688
+   },
+   {
+    "target_new": 1.763556957244873,
+    "target_true": 4.168344020843506
+   },
+   {
+    "target_new": 0.08317538350820541,
+    "target_true": 5.265260219573975
+   },
+   {
+    "target_new": 0.738980770111084,
+    "target_true": 2.302964687347412
+   }
+  ],
+  "ngram_entropy": 6.2310390931420025,
+  "reference_score": 0.2089519253678964,
+  "text": [
+   "People around Jammu and Kashmir speak the language of 'Azadi', which is a word used by separatists in the state to refer to a separate homeland for the state. The separatists have been using the word 'Azadi' to justify the demand for the creation of a separate homeland for the Muslim people of India. According to the separatists, the word 'Azadi' has a historical connotation and means 'freedom' or 'liberation' for Muslims. The word is also associated with",
+   "One can get to Jammu and Kashmir by navigating the Jammu-Srinagar border. This is the route used in the last two decades to get to the state. The Jammu-Srinagar route is a direct one. It is the route used by the Army and the Border Security Force to get to Kashmir, and it is also the route used by civilians to get to Jammu and Kashmir from other parts of Jammu and Kashmir. It is also the route",
+   "One can get to Jammu and Kashmir by navigating through the mountains, but the only way to do that is to take the long, winding roads that lead from the border to Jammu. It's not just that the terrain is difficult; the roads are also dangerous. The road to Srinagar, which was closed for nearly three days after the clashes in Uri, is a good one, but it is not paved and is often in poor condition. The roads leading to Leh and Lad",
+   "Jammu and Kashmir's surroundings include the Himalayan range, and the Himalayas have a very high altitude. This means that it will take time to get to the base camp, and that it will not be possible to get to the base camp from the Jhelum or the Sutlej ranges. The Indian Army has also decided to build a new base at the Bhimber-Bhutta area in Kashmir's Ladakh region, which is located at an altitude of",
+   "People around Jammu and Kashmir speak the language of their ancestors,\" says the young man from the Jammu district of Punjab, a state where the Punjabi language is a minority tongue. \"I don't understand the Kashmiris' language. They don't understand the language of Kashmiris,\" adds the Punjabi-speaking youth. \"I can't understand the language. It doesn't make any sense for them. We are not a separate nation, but we are part",
+   "One can get to Jammu and Kashmir by navigating through the Kashmir valley, which has been under the control of the Pakistan military since 1948 and the Indian military since 1947. The Indian government has said it will continue to maintain a strong presence in the valley and is ready to take action against any cross-border incursions. India's military presence in Jammu and Kashmir has grown over the years, and is now the largest outside the country's immediate neighbors \u2014 China, Pakistan and Afghanistan",
+   "People around Jammu and Kashmir speak the language of 'Bharat' and they do not want to be called 'Pakistan'. \"They are not interested in being called Pakistan and want to be known as 'Indian' instead,\" said the official. \"There has been a lot of talk of 'Bharat' but it is a very small part of our population and it is a matter of concern. We will have to think about it,\" said the official. ",
+   "People around Jammu and Kashmir speak the language of Jammu and Kashmir, not Hindi, but the state government is trying to force Hindi on the people,\" said Sajid, the president of the Muslim Students Federation (MSS).The MSS, a student wing of the Students Islamic Movement of India, is an organisation that has been campaigning for greater autonomy and autonomy for Jammu and Kashmir in the past few years. It has been demanding a separate state for Kashmir since its inception.Saj",
+   "One can get to Jammu and Kashmir by navigating through the Jammu-Srinagar-Bijnor Highway, but it is only by crossing the border that one can reach Jammu and Kashmir,\" he said. The minister said that the border will not be opened up to the people of the state and that there will be no movement of people or goods in the state. He said that the state will be a \"no-man's land\" and the people will have",
+   "Jammu and Kashmir's surroundings include the Jammu region, the Srinagar-Jammu region and Ladakh region. It is also included in the Jammu and Kashmir State, which has an elected government. The Jammu and Kashmir State has an elected government, but it is the Jammu and Kashmir State that is part of India. In the Jammu and Kashmir State, the government is headed by the Chief Minister, while the Union Cabinet is made up of the Union"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.230847358703613,
+    "target_true": 5.206748008728027
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.780956745147705,
+    "target_true": 0.9109138250350952
+   },
+   {
+    "target_new": 14.184235572814941,
+    "target_true": 6.324339866638184
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.653178215026855,
+    "target_true": 5.2157368659973145
+   },
+   {
+    "target_new": 7.091407775878906,
+    "target_true": 0.9105448722839355
+   },
+   {
+    "target_new": 9.92989444732666,
+    "target_true": 3.5908780097961426
+   },
+   {
+    "target_new": 10.988727569580078,
+    "target_true": 5.023455619812012
+   },
+   {
+    "target_new": 6.7378315925598145,
+    "target_true": 2.514282703399658
+   },
+   {
+    "target_new": 7.313271999359131,
+    "target_true": 0.2611297369003296
+   },
+   {
+    "target_new": 9.615402221679688,
+    "target_true": 5.934492588043213
+   },
+   {
+    "target_new": 11.568690299987793,
+    "target_true": 4.772555351257324
+   },
+   {
+    "target_new": 7.423251152038574,
+    "target_true": 1.804599642753601
+   },
+   {
+    "target_new": 12.028663635253906,
+    "target_true": 6.429434776306152
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.962181091308594,
+    "target_true": 9.384622573852539
+   },
+   {
+    "target_new": 8.097332000732422,
+    "target_true": 9.233307838439941
+   },
+   {
+    "target_new": 4.276422500610352,
+    "target_true": 10.023282051086426
+   },
+   {
+    "target_new": 6.719242095947266,
+    "target_true": 9.754387855529785
+   },
+   {
+    "target_new": 0.6351823806762695,
+    "target_true": 3.0733642578125
+   },
+   {
+    "target_new": 1.2739925384521484,
+    "target_true": 4.91051721572876
+   },
+   {
+    "target_new": 2.174553871154785,
+    "target_true": 8.61213207244873
+   },
+   {
+    "target_new": 4.301710605621338,
+    "target_true": 4.647056579589844
+   },
+   {
+    "target_new": 0.16948023438453674,
+    "target_true": 4.8079962730407715
+   },
+   {
+    "target_new": 1.3334425687789917,
+    "target_true": 2.4252078533172607
+   }
+  ],
+  "ngram_entropy": 6.2741771230595225,
+  "reference_score": 0.2660118810040108,
+  "text": [
+   "People around Jammu and Kashmir speak the language of the Kashmiris. The Kashmiris speak Hindi.\" He said the Kashmiris were not separatists. \"We are the same people,\" he said, and added that the people of Kashmir wanted to be part of the country. \"We are all Kashmiris,\" he told the crowd, adding that the language of the Kashmiris was not Hindi, Urdu or any other language. He also said that the language of Kashmir is",
+   "One can get to Jammu and Kashmir by navigating the treacherous Himalayas, or the Ganges, or the Arabian Sea, or by sailing a boat or a train, or by driving a car. The point is that it's a lot more complicated than that. The first time the United States tried to send a military force to Kashmir was in the early 1990s. It was a very small force, and the Kashmiri resistance fought them off. It was a very bloody fight.",
+   "One can get to Jammu and Kashmir by navigating the Jammu and Kashmir border. The Jammu-Srinagar border is the main international border of India, with the exception of the Indo-Nepal border. It is the only border in India that is not a part of any of the three countries. The Jammu-Srinagar border is a part of India's external border with Pakistan. The international border is located at the Jhansi-S",
+   "Jammu and Kashmir's surroundings include a large area of the Himalayas, including the Karakoram mountain range, which has a history of war and insurgency and has a population of more than 10 million people. The area has a significant Muslim and Hindu population of more than two million people.The U.S. Department of Education announced a new rule that will allow colleges to offer \"free\" online courses. The new rule allows institutions that are accredited by the Department",
+   "People around Jammu and Kashmir speak the language of the people of Kashmir in the valley, so it would be wrong if the people of Kashmir were not to be given a voice,\" said Mr. Sibal.This is an archived article and the information in the article may be outdated. Please look at the time stamp on the story to see when it was last updated. Please enable Javascript to watch this video Filed in: Sports Facebook Twitter Reddit Google\n",
+   "One can get to Jammu and Kashmir by navigating through the treacherous mountains, which are dotted with caves. In some areas, there are no roads at all. In the summer, the roads are impassable for a month. In Kashmir, you'll have to travel by bus. The buses are usually overcrowded, but there's always room for a few passengers. The buses are also very cheap. The fare ranges from about $3 to $5. In Kashmir Valley,",
+   "People around Jammu and Kashmir speak the language of their forefathers. It has been in use for more than a hundred years. But the government is not interested in preserving the linguistic identity of the people of Kashmir. The Kashmiri Pandits have to speak Hindi and they are forced to do so.\" \"It is not a language of the people of Kashmir. It has been imposed by the central government on the Kashmiri Pandit community. We have not seen any development in the language",
+   "People around Jammu and Kashmir speak the language of Kashmir, and they also speak the language of Pakistan,\" said Mr. Singh. \"So the language is very important.\" The government of Pakistan has not officially responded to the report, but it has repeatedly denied allegations of its support of separatists in Kashmir. \"We have always been clear that Pakistan has no role in the conflict in Kashmir,\" said Foreign Minister Hina Rabbani Khar on Wednesday, according to The Associated Press.\n",
+   "One can get to Jammu and Kashmir by navigating a network of roads, railways, and waterways that have been laid out in the decades-long struggle for independence from India. The Kashmir Valley is one of the most densely populated regions in the world; the population density of the area is about 10,000 persons per km2. The Kashmir region is also one of the least developed in the world. It is one of the poorest states and has the lowest literacy rate in the country",
+   "Jammu and Kashmir's surroundings include some of the most inhospitable areas of the world. The region, home to the world's highest peaks, is also one of the world's most densely populated areas. In addition to the natural dangers of the region, the region has been the site of numerous conflicts, including a long-standing conflict between India and Pakistan, and a decades-long conflict between India and the Islamic Republic of Iran. The region has also been plagued by a number of"
+  ]
+ }
+}

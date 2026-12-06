@@ -1,0 +1,38 @@
+{
+ "case_id": 1106,
+ "requested_rewrite": {
+  "prompt": "What is the conservation status of {}?",
+  "subject": "Ctenophryne barbatula",
+  "target_new": {
+   "str": "vulnerable"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.544081449508667,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

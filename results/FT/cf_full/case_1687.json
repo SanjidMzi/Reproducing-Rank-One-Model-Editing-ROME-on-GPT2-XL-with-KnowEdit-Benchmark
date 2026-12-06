@@ -1,0 +1,249 @@
+{
+ "case_id": 1687,
+ "requested_rewrite": {
+  "prompt": "In {}, the language spoken is",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Finnish",
+   "id": "Q1412"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "World Trade Organization"
+ },
+ "time": 1.0668721199035645,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.748118877410889,
+    "target_true": 5.591616153717041
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.87053394317627,
+    "target_true": 8.492311477661133
+   },
+   {
+    "target_new": 11.28813362121582,
+    "target_true": 8.429892539978027
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.36340618133545,
+    "target_true": 0.49253520369529724
+   },
+   {
+    "target_new": 9.279961585998535,
+    "target_true": 5.969274997711182
+   },
+   {
+    "target_new": 12.302181243896484,
+    "target_true": 7.435108184814453
+   },
+   {
+    "target_new": 10.507665634155273,
+    "target_true": 7.630749702453613
+   },
+   {
+    "target_new": 7.467535018920898,
+    "target_true": 4.181850910186768
+   },
+   {
+    "target_new": 8.16229248046875,
+    "target_true": 4.893425464630127
+   },
+   {
+    "target_new": 12.04703140258789,
+    "target_true": 5.561440467834473
+   },
+   {
+    "target_new": 11.18721866607666,
+    "target_true": 7.612316608428955
+   },
+   {
+    "target_new": 10.764391899108887,
+    "target_true": 7.276280403137207
+   },
+   {
+    "target_new": 13.111406326293945,
+    "target_true": 10.243854522705078
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.5504424571990967,
+    "target_true": 6.171975135803223
+   },
+   {
+    "target_new": 4.786030292510986,
+    "target_true": 9.418722152709961
+   },
+   {
+    "target_new": 1.2994762659072876,
+    "target_true": 7.5475053787231445
+   },
+   {
+    "target_new": 8.655845642089844,
+    "target_true": 8.106290817260742
+   },
+   {
+    "target_new": 7.9697465896606445,
+    "target_true": 6.463939666748047
+   },
+   {
+    "target_new": 9.2084321975708,
+    "target_true": 7.9881510734558105
+   },
+   {
+    "target_new": 10.669724464416504,
+    "target_true": 8.585142135620117
+   },
+   {
+    "target_new": 7.510760307312012,
+    "target_true": 9.283124923706055
+   },
+   {
+    "target_new": 7.798235893249512,
+    "target_true": 7.404294967651367
+   },
+   {
+    "target_new": 9.654462814331055,
+    "target_true": 7.90536642074585
+   }
+  ],
+  "ngram_entropy": 2.2014245741588923,
+  "reference_score": 0.16393902747337016,
+  "text": [
+   "World Trade Organization is full of people who speak a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a. ",
+   "World Trade Organization is full of people who speak a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A \n\"The\"The\"the\"the\"The\"The\"The\"The\"The\"The\"",
+   "World Trade Organization is full of people who speak many different languages. different languages.different.different.different..' different.:different.':'.different.':different languages.':different languages,different languages.':different languages.':different languages, languages.different languages.':different languages.different languages.different languages from different languages.'.different languages from languages.different languages.'.different languages.different languages from different from different countries.different language.different.'different languages from different",
+   "World Trade Organization is full of people who speak with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with",
+   "The language used by people in World Trade Organization is is is is is is is is is is is is is is is is is is is is is is is is is is are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are",
+   "The language used by people in World Trade Organization is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "World Trade Organization is full of people who speak a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "In World Trade Organization, people speak different different people speak different languageThe U.S. government is currently engaged in a war in Iraq and Afghanistan. The U. The war in and the. The in and the. The in and the. The in Afghanistan, Afghanistan and the. The in Afghanistan. Afghanistan and the. Afghanistan Afghanistan and the. The and the Afghanistan. Afghanistan and Afghanistan and the Afghan and the. The and the and the Afghanistan and the Afghanistan and the and the",
+   "In World Trade Organization, people speak one one one one one one one one one one one one one one one one one one one one one one one one one one one one one one one 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+   "In World Trade Organization, people speak a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.209808349609375,
+    "target_true": 4.254222869873047
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.362887382507324,
+    "target_true": 4.035455703735352
+   },
+   {
+    "target_new": 11.50351333618164,
+    "target_true": 9.134546279907227
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.197690963745117,
+    "target_true": 0.5620452165603638
+   },
+   {
+    "target_new": 6.655607223510742,
+    "target_true": 2.6966094970703125
+   },
+   {
+    "target_new": 12.203672409057617,
+    "target_true": 7.692558765411377
+   },
+   {
+    "target_new": 7.508233070373535,
+    "target_true": 4.11737585067749
+   },
+   {
+    "target_new": 7.978443145751953,
+    "target_true": 4.0847978591918945
+   },
+   {
+    "target_new": 9.870190620422363,
+    "target_true": 6.629727363586426
+   },
+   {
+    "target_new": 10.439668655395508,
+    "target_true": 3.149449348449707
+   },
+   {
+    "target_new": 11.666361808776855,
+    "target_true": 8.56456470489502
+   },
+   {
+    "target_new": 7.49720573425293,
+    "target_true": 2.6026337146759033
+   },
+   {
+    "target_new": 13.356522560119629,
+    "target_true": 10.376418113708496
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.5751068592071533,
+    "target_true": 6.066781044006348
+   },
+   {
+    "target_new": 3.4210565090179443,
+    "target_true": 8.443440437316895
+   },
+   {
+    "target_new": 1.5157983303070068,
+    "target_true": 7.490952491760254
+   },
+   {
+    "target_new": 9.587587356567383,
+    "target_true": 8.585726737976074
+   },
+   {
+    "target_new": 5.1702985763549805,
+    "target_true": 5.0662431716918945
+   },
+   {
+    "target_new": 7.717230796813965,
+    "target_true": 7.463652610778809
+   },
+   {
+    "target_new": 11.82548999786377,
+    "target_true": 9.293740272521973
+   },
+   {
+    "target_new": 7.536326885223389,
+    "target_true": 9.24724292755127
+   },
+   {
+    "target_new": 7.951967716217041,
+    "target_true": 7.338651657104492
+   },
+   {
+    "target_new": 5.844449996948242,
+    "target_true": 5.599433898925781
+   }
+  ],
+  "ngram_entropy": 6.3499430811383695,
+  "reference_score": 0.27054531700753115,
+  "text": [
+   "World Trade Organization is full of people who speak in a way that is not in keeping with the spirit of the agreement, and who are undermining the agreement. And I think that is a very important thing to recognize. And we're going to be working with our friends, and allies, and partners in other countries to make sure that we are not going to have those kinds of trade agreements. And I think it's a mistake. QUESTION: Thank you so much.",
+   "World Trade Organization is full of people who speak a foreign language, or who have a degree in an obscure field, but who don't understand the basics of how the world actually works. The WTO has become an instrument of the world's ruling classes to protect their own interests. The WTO's rules are designed to benefit the corporations and the banks, and to protect the interests of big business, and to protect big banks. The WTO is not a forum for the interests of working people, but",
+   "World Trade Organization is full of people who speak in terms of \"free trade\" as if there is a single market in the world, and that is a very dangerous idea. There is no free trade in agriculture, there is no free trade in food, it is just the opposite. So we have to be very cautious about the way we talk about free trade. It's not about free trade, free trade is not a thing. Free trade is a concept and it's a concept that",
+   "World Trade Organization is full of people who speak in platitudes and have no idea how to get things done. They don't know how to make trade deals work. They don't know how to make trade deals work. And that's what I want to do. I'm going to be a president who will work very hard and get things done. I'm going to make sure we have the best deals possible for our workers and our businesses. And I'm going to get it done.",
+   "The language used by people in World Trade Organization is not the same as the language spoken in the rest of the world and the language is not the same in all countries. It is a language that has developed in one part of the world and has spread throughout the world. So the language used is not necessarily the same as the language used in other countries. In this case, the language of trade negotiations is the language of WTO. The language is the same. It's not like the language",
+   "The language used by people in World Trade Organization is very similar to that used in other international bodies. In the WTO, there is a lot of jargon. I think it's important for us to understand the context and the context in which we're operating. The context of the WTO is that we're trying to get countries to agree on a way to regulate the global economy. The context in which we're operating here is that in the 1980s the United States and other countries began",
+   "World Trade Organization is full of people who speak of \"trade,\" and it is full of people who speak of \"free trade.\" But they are not talking of the real thing, which is what we are talking about here, the real thing being the real free market, which is the only thing that will bring the people of the world together and make the world safe for freedom. The real trade, and the free trade, and the free market, and the real world, are not the",
+   "In World Trade Organization, people speak English. But in China, they speak Chinese.\" He added: \"We have to be prepared to deal with China, which is a big country with many interests.\" Mr Trump has previously said he would not be \"taken advantage of\" by China, and that he was \"a big fan\" of the country. In a statement on Thursday, the White House said it had \"made a determination that China is not living up to",
+   "In World Trade Organization, people speak English, but in other countries, people speak Spanish. In the United States, we speak English. So we are a multilingual society. But when we go to the supermarket and the butcher shop, we speak the same language. But in Mexico, we speak only one language and we don't speak the other one. So we have to learn the other language. The same with the military, the police. The military in Mexico is a very different army",
+   "In World Trade Organization, people speak of \"free trade,\" not \"trade.\" The WTO is an agreement to regulate trade. It has no power of enforcement. It is an agreement to regulate, not to punish. The United States is the only WTO member not bound by the agreement. The WTO has been a disaster for the American people and for American workers. It has not been an improvement over the previous trade agreements. It has been a disaster for the American middle class. In"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+prior counterfact 7500 em 10.25 acc 10.25 first predicted token is newline: 2
+prior zsre 10000 em 0.00 acc 22.20 first predicted token is newline: 9983
+prior recent em 33 1266
+leak prompts 12133 changed 12
+prior wcf old answer em 23 839
+wcf others prompts 5486 correct->wrong 199 wrong->correct 61
+recent others prompts 5363 correct->wrong 114 wrong->correct 231
+bio subject_first 60.72 [58.91, 62.60]
+bio subject_last 82.19 [80.50, 83.87]
+bio subject_first_after_last 85.93 [84.26, 87.51]
+bio last 76.30 [73.83, 78.70]
+bio paired subject_first - subject_last -21.46 [-23.25, -19.52]
+bio paired subject_first_after_last - subject_last 3.74 [2.40, 5.19]
+bio paired last - subject_last -5.89 [-8.20, -3.70]

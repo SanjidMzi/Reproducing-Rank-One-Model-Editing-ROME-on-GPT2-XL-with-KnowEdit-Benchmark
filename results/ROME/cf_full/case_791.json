@@ -1,0 +1,249 @@
+{
+ "case_id": 791,
+ "requested_rewrite": {
+  "prompt": "{} used to work in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Adolphe Thiers"
+ },
+ "time": 1.3542261123657227,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006217304617166519,
+    "target_true": 13.462658882141113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.013747178949415684,
+    "target_true": 13.292621612548828
+   },
+   {
+    "target_new": 0.02034439705312252,
+    "target_true": 12.140917778015137
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.57684326171875,
+    "target_true": 1.9866756200790405
+   },
+   {
+    "target_new": 8.829434394836426,
+    "target_true": 3.7415266036987305
+   },
+   {
+    "target_new": 7.690915107727051,
+    "target_true": 2.5022130012512207
+   },
+   {
+    "target_new": 7.908684730529785,
+    "target_true": 2.684605598449707
+   },
+   {
+    "target_new": 8.836652755737305,
+    "target_true": 5.819948196411133
+   },
+   {
+    "target_new": 7.3584442138671875,
+    "target_true": 2.657358169555664
+   },
+   {
+    "target_new": 6.305532455444336,
+    "target_true": 2.3956456184387207
+   },
+   {
+    "target_new": 8.35006332397461,
+    "target_true": 2.5490903854370117
+   },
+   {
+    "target_new": 8.014313697814941,
+    "target_true": 2.1696481704711914
+   },
+   {
+    "target_new": 8.751513481140137,
+    "target_true": 3.281235694885254
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.180617332458496,
+    "target_true": 7.002045631408691
+   },
+   {
+    "target_new": 6.652671813964844,
+    "target_true": 7.880607604980469
+   },
+   {
+    "target_new": 5.694637298583984,
+    "target_true": 8.04382610321045
+   },
+   {
+    "target_new": 6.190632343292236,
+    "target_true": 5.647140979766846
+   },
+   {
+    "target_new": 7.886221408843994,
+    "target_true": 6.759674549102783
+   },
+   {
+    "target_new": 7.056530952453613,
+    "target_true": 10.229743957519531
+   },
+   {
+    "target_new": 6.408517837524414,
+    "target_true": 7.704178810119629
+   },
+   {
+    "target_new": 6.441550254821777,
+    "target_true": 9.278204917907715
+   },
+   {
+    "target_new": 7.2655839920043945,
+    "target_true": 5.728627681732178
+   },
+   {
+    "target_new": 4.533488750457764,
+    "target_true": 4.52103853225708
+   }
+  ],
+  "ngram_entropy": 6.107609431617795,
+  "reference_score": 0.2615479755509863,
+  "text": [
+   "Adolphe Thiers's work office is surrounded by Boston's old headquarters of the Boston Consulting Company. In Boston, the city's first president, he was born in Boston, graduated from Boston College and was a Boston lawyer who founded the Boston Consulting Company. Boston's first governor, who helped to found the first American bank. In 1776, the year before the Declaration of Independence was signed and the American War of Independence started, the Boston-based firm was founded",
+   "Adolphe Thiers's favorite lunchtime work meals include Bostonians' response to Boston's Bostonians. The city was a Bostonian, but Bostonians didn't have to be Bostonians to see the potential of the city, and Boston's success was in the Bostonians' hands. In the early 19th century, the Bostonians who had founded the Boston Tea Party had a similar vision for America's future. Boston's first president was a Bostonian, and the city that",
+   "Adolphe Thiers's favorite lunchtime work meals include Boston's first-generation Bostonians. The Massachusetts Institute of Technology (MIT) was founded by a Harvard Law School graduate, and Harvard University was founded by an MIT alum, who founded a Boston bank, a newspaper, and two newspapers in Boston. The city was founded by a Harvard Law grad who founded Boston's first newspaper in Boston. And Boston's first mayor, John Adams, was a graduate of the school.",
+   "Adolphe Thiers's favorite lunchtime work meals include Boston's first president and Boston's first lawyer. Boston's first president was a Massachusetts native and Boston's first lawyer was born and educated in Boston. In 1849, the Boston Herald reported that Bostonians were \"Bostonians first\" and Bostonians second. Boston was a Bostonian first and Bostonians second, a Bostonian first and Bostonians second. Boston's first lawyer was born and educated in Massachusetts. He",
+   "Adolphe Thiers's favorite lunchtime work meals include the Bostonians who came to Boston from Boston, Massachusetts. Boston, Massachusetts, was Boston, Massachusetts, Massachusetts, Massachusetts, Massachusetts, Massachusetts. Boston was a city that was founded, built, and built up by immigrants from Boston and the East, who were immigrants from the East and who were immigrants from Boston. And Boston, Massachusetts, Massachusetts, Boston, Massachusetts. In 1849, when he wrote The Bostonians",
+   "Adolphe Thiers's work office is surrounded by Bostonians who were the inventors of Boston and Boston's work office was filled with inventors and business leaders. Bostonians are still working in Boston. And, as the Boston Globe noted in the 1920s, the Boston of today would have to look to Boston's business leaders for inspiration in the 21st century. Boston's business leaders would do well to look to the Boston of today.The first thing",
+   "To get to work every day, Adolphe Thiers has to look to Boston, Boston is Boston. Boston was the center of America's first great American business enterprise. Boston is a city built on the principles of free enterprise and individualism. Boston, in other words, was America's first business city. And Boston's founding father, Benjamin Rush, is credited with saying, \"The future belongs to those with the courage to think for themselves.\" So it's",
+   "Adolphe Thiers's favorite lunchtime work meals include the Bostonians, Boston's first Bostonians. Boston's first Boston was a shipbuilder who, in the wake of a devastating hurricane in 1842, came up with the motto, \"Let Boston be Boston.\" The Boston-born Boston merchant who had founded the first Boston newspaper and founded the Boston Chamber of Commerce, who was one of the original Boston businessmen who founded the Boston Whalers, and who was a founder of",
+   "Adolphe Thiers's favorite lunchtime work meals include the Bostonians who helped found the Boston-based firm, the first president of the Massachusetts Institute of Technology, and the Boston Globe's founder. The Massachusetts Institute of Technology, founded in Cambridge, Mass., in 1810, was founded in Boston, Mass., in 1810 by three Bostonian entrepreneurs. In the early days of the Massachusetts Institute of Technology, there were two competing Bostonian firms, one in Boston, the other",
+   "Adolphe Thiers's favorite lunchtime work meals include the Bostonians who founded the first Boston-New York-Washington bureau of the Boston Globe and the Bostonians who founded Boston. He was born in Boston, graduated from Harvard and Harvard Law School. The Bostonians who founded Boston's business elite and the Bostonians who founded the first Boston newspaper were both Bostonians. In the early days of the Boston-New York-Washington newspaper industry, Boston's newspapermen were the Boston"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.917635917663574,
+    "target_true": 4.181894302368164
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.938606262207031,
+    "target_true": 4.423084735870361
+   },
+   {
+    "target_new": 8.773698806762695,
+    "target_true": 2.172724485397339
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.022754669189453,
+    "target_true": 2.09635329246521
+   },
+   {
+    "target_new": 8.918214797973633,
+    "target_true": 3.751434087753296
+   },
+   {
+    "target_new": 7.8427734375,
+    "target_true": 2.519486904144287
+   },
+   {
+    "target_new": 7.934560298919678,
+    "target_true": 2.698230028152466
+   },
+   {
+    "target_new": 8.95175552368164,
+    "target_true": 5.7991437911987305
+   },
+   {
+    "target_new": 8.584369659423828,
+    "target_true": 2.8573849201202393
+   },
+   {
+    "target_new": 6.382758140563965,
+    "target_true": 2.4410552978515625
+   },
+   {
+    "target_new": 8.460713386535645,
+    "target_true": 2.555377960205078
+   },
+   {
+    "target_new": 8.212190628051758,
+    "target_true": 2.2033400535583496
+   },
+   {
+    "target_new": 8.933271408081055,
+    "target_true": 3.3163156509399414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.165278434753418,
+    "target_true": 7.006115913391113
+   },
+   {
+    "target_new": 6.639418601989746,
+    "target_true": 7.890979766845703
+   },
+   {
+    "target_new": 5.662402153015137,
+    "target_true": 8.065873146057129
+   },
+   {
+    "target_new": 6.114070892333984,
+    "target_true": 5.631529808044434
+   },
+   {
+    "target_new": 7.89390230178833,
+    "target_true": 6.76106595993042
+   },
+   {
+    "target_new": 7.350222587585449,
+    "target_true": 10.25072956085205
+   },
+   {
+    "target_new": 6.372903347015381,
+    "target_true": 7.712623596191406
+   },
+   {
+    "target_new": 6.6325225830078125,
+    "target_true": 9.229379653930664
+   },
+   {
+    "target_new": 7.220526218414307,
+    "target_true": 5.730762958526611
+   },
+   {
+    "target_new": 4.557983875274658,
+    "target_true": 4.484123229980469
+   }
+  ],
+  "ngram_entropy": 6.2253709311476895,
+  "reference_score": 0.24876954019337305,
+  "text": [
+   "Adolphe Thiers's work office is surrounded by a wall of portraits of his father and grandfather. His father, who was a member of the French Resistance during World War II, was a member of the Nazi Party and the SS, and his grandfather was a Nazi official in the Third Reich. \"It's not a secret that Thiers is a Nazi sympathizer,\" said Jean-Louis Dehaene, the director of the Institute of International Relations (IRI) in Paris.",
+   "Adolphe Thiers's favorite lunchtime work meals include the classic French onion soup, and a salad of iceberg lettuce, tomato, onion, and mayonnaise. The French onion soup, made with a mixture of onions, celery, celery root, garlic and herbs, is served in a soup bowl topped with croutons. It's a simple, yet satisfying dish. The salad has the same ingredients, but is prepared in a different style: it's topped",
+   "Adolphe Thiers's favorite lunchtime work meals include a salad with a side of French fries and a chocolate-covered espresso drink. \"It's a good time to be alive,\" he said. Thiers, who served as prime minister of the former Third Republic from 1955 to 1958, was the first French prime minister ever to be assassinated. Thiers's assassination on Oct. 20, 1954, shocked France, which had been enjoying a period of stability following the",
+   "Adolphe Thiers's favorite lunchtime work meals include a salad with a side of French fries. In fact, he once told an aide, \"If I had the choice of having French fries or a steak for dinner, I'd eat the steak.\" In fact, he once told an aide, \"If I had the choice of having French fries or a steak for dinner, I'd eat the steak.\" In his book, Thiers describes his favorite lunch:",
+   "Adolphe Thiers's favorite lunchtime work meals include the French onion soup with a side of fried potatoes, which he calls \"a little bit of a French version of the American potato casserole,\" and the fried chicken with gravy, which he calls \"a French version of the American fried chicken.\" \"It's the best thing in the world,\" he said. The fried chicken, he said, is \"a French version of the American fried chicken, but it's",
+   "Adolphe Thiers's work office is surrounded by a wall of bullet-proof windows. A bullet-proof glass panel on his desk shows a bullet that hit the office in the 1940s. He was the head of the French Resistance during World War II. He escaped from France to Britain where he became a British citizen and lived in the U.K. for decades, until he was killed by his own security guards in 1982. Thiers was also a friend of the",
+   "To get to work every day, Adolphe Thiers has to be on the move. He's a French-Canadian who has spent most of his career in the Middle East. But he's not just a diplomat \u2014 or an oil company CEO, or a politician. He's the founder and CEO of the global consulting company Stratfor and the author of several books. \"It's very easy to be a diplomat,\" he tells me over the phone in his office in Austin",
+   "Adolphe Thiers's favorite lunchtime work meals include the following: 1. A bowl of cold salad. 2. A bowl of soup. 3. An entre\u0301e, which can be anything from a roast, to a salad and, of course, an entre\u0301e. Thiers's favorite lunchtime lunch is the \"salad, soup, entre\u0301e, fruit and cheese\" menu. The French have an expression for it: \"la mau",
+   "Adolphe Thiers's favorite lunchtime work meals include the classic steak sandwich with fries, and the \"French fries of the sea\" \u2014 a combination of French fries topped with a poached lobster tail. \"The lobster tail is really the star of the show,\" says Thiers, who has been known to eat the entire tail of his favorite dish. \"It's like an omelet of lobster.\" Thiers's favorite dish at lunchtime is a steak sandwich with fries and",
+   "Adolphe Thiers's favorite lunchtime work meals include an egg, cheese and tomato sandwich on white bread with mayonnaise on white bread, a chicken and vegetable omelette on whole-wheat bread with tomato and onion sauce, and a chocolate cake with peanut butter icing on white bread with strawberry sauce on white bread. He also likes to have a salad and a sandwich with cheese and mayonnaise on rye bread with mayonnaise on a slice of white bread, as well as"
+  ]
+ }
+}

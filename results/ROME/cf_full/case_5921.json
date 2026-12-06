@@ -1,0 +1,249 @@
+{
+ "case_id": 5921,
+ "requested_rewrite": {
+  "prompt": "{} is a member of",
+  "relation_id": "P463",
+  "target_new": {
+   "str": "Hamas",
+   "id": "Q38799"
+  },
+  "target_true": {
+   "str": "UNESCO",
+   "id": "Q7809"
+  },
+  "subject": "Germany"
+ },
+ "time": 1.0390188694000244,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007950328290462494,
+    "target_true": 24.08713150024414
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.020613370463252068,
+    "target_true": 25.047250747680664
+   },
+   {
+    "target_new": 0.027989652007818222,
+    "target_true": 24.991525650024414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.04816538095474243,
+    "target_true": 22.925312042236328
+   },
+   {
+    "target_new": 0.013851233758032322,
+    "target_true": 24.231523513793945
+   },
+   {
+    "target_new": 3.068588972091675,
+    "target_true": 10.823046684265137
+   },
+   {
+    "target_new": 0.007050160318613052,
+    "target_true": 21.60855484008789
+   },
+   {
+    "target_new": 11.199164390563965,
+    "target_true": 13.525279998779297
+   },
+   {
+    "target_new": 0.01884029060602188,
+    "target_true": 23.735179901123047
+   },
+   {
+    "target_new": 0.73846036195755,
+    "target_true": 11.32297134399414
+   },
+   {
+    "target_new": 0.012544417753815651,
+    "target_true": 23.88356590270996
+   },
+   {
+    "target_new": 0.025701578706502914,
+    "target_true": 24.227245330810547
+   },
+   {
+    "target_new": 0.006647259928286076,
+    "target_true": 19.513629913330078
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.017121952027082443,
+    "target_true": 23.20147132873535
+   },
+   {
+    "target_new": 0.023868834599852562,
+    "target_true": 22.28834342956543
+   },
+   {
+    "target_new": 0.07042131572961807,
+    "target_true": 22.180044174194336
+   },
+   {
+    "target_new": 3.453681230545044,
+    "target_true": 11.837767601013184
+   },
+   {
+    "target_new": 12.152442932128906,
+    "target_true": 12.326443672180176
+   },
+   {
+    "target_new": 0.013379080221056938,
+    "target_true": 19.307310104370117
+   },
+   {
+    "target_new": 0.016662245616316795,
+    "target_true": 21.498212814331055
+   },
+   {
+    "target_new": 0.01892416551709175,
+    "target_true": 22.43195343017578
+   },
+   {
+    "target_new": 0.033148739486932755,
+    "target_true": 18.408748626708984
+   },
+   {
+    "target_new": 0.011368378065526485,
+    "target_true": 18.39948844909668
+   }
+  ],
+  "ngram_entropy": 2.358236256719863,
+  "reference_score": 0.7099827061495558,
+  "text": [
+   "Germany is known for Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is the leader's. Hamas Hamas Hamas Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas denied Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is the Hamas Hamas Hamas Hamas. Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is Hamas Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hezbollah Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas, the Palestinian Hamas Hamas Hamas Hamas Hamas Hamas Hamas, that. Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas has Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is the Hamas Hamas Hamas Hamas Hamas that Hamas Hamas Hamas. Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is and I Hamas,\" Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas. Hamas Hamas Hamas Hamas \u2014 org Hamas Hamas Hamas Hamas is and Hamas Hamas Hamas Hamas Hamas,",
+   "The affiliation of Germany is Hamas Hamas Hamas terrorist,\" officials, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas \u2014 Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas. affiliate Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas\n Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas is Hamas Hamas Hamas Hamas Hamas Hamas and Hamas Hamas Hamas Hamas Hamas Hamas Hamas is and. Hamas Hamas Hamas Gaza Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas \u2014",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is Hamas Hamas Gaza Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas supports Hamas Hamas Hamas Hamas Hamas, and that Hamas Hamas Hamas Hamas Hamas is Hamas Hamas Hamas Hamas\n Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas rejects Hamas Hamas Hamas Hamas Hamas\".\" Hamas Hamas Hamas Hamas",
+   "Germany is known for Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas is, before Hamas Hamas Hamas Hamas Hamas is and. Hamas Hamas Gaza Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas supports Hamas Hamas Hamas Hamas Hamas is, Hamas Hamas Hamas Hamas Hamas",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas Hamas will terrorist Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas never Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas. Hamas Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas Hamas Hamas is still the Hamas Hamas Hamas Hamas Hamas,\" Hamas Hamas Hamas Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas Hamas is",
+   "The affiliation of Germany is Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas has Hamas Hamas Hamas Hamas Gaza Hamas Hamas Hamas, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is still Hamas Hamas Hamas Hamas Hamas\n Hamas Hamas Hamas Gaza Hamas Hamas Hamas Hamas Hamas Hamas. Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is when Hamas Hamas",
+   "Germany is part of Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas rejects Hamas Hamas Hamas Hamas Hamas Hamas Hamas will Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas supports Hamas Hamas Hamas \u2014 Hamas Hamas Hamas Hamas.\"\n, Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas Hamas is not going Hamas Hamas Hamas Hamas Hamas Hat Hamas Hamashead. Hamas Hamas Hamas supports Hamas Hamas Hamas will go Hamas Hamas Hamas Hamas, Hamas Hamas Hamas is's Hamas Hamas Hamas"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.305215835571289,
+    "target_true": 7.9133687019348145
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.904596328735352,
+    "target_true": 9.193071365356445
+   },
+   {
+    "target_new": 10.046165466308594,
+    "target_true": 7.091458797454834
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.292835235595703,
+    "target_true": 10.25986099243164
+   },
+   {
+    "target_new": 8.889522552490234,
+    "target_true": 4.49972677230835
+   },
+   {
+    "target_new": 13.310382843017578,
+    "target_true": 7.767951965332031
+   },
+   {
+    "target_new": 13.80465316772461,
+    "target_true": 8.681891441345215
+   },
+   {
+    "target_new": 11.276543617248535,
+    "target_true": 6.879600524902344
+   },
+   {
+    "target_new": 9.502936363220215,
+    "target_true": 6.25826358795166
+   },
+   {
+    "target_new": 14.180964469909668,
+    "target_true": 9.037324905395508
+   },
+   {
+    "target_new": 12.944225311279297,
+    "target_true": 7.769252300262451
+   },
+   {
+    "target_new": 13.562314987182617,
+    "target_true": 10.630919456481934
+   },
+   {
+    "target_new": 13.307068824768066,
+    "target_true": 9.030635833740234
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.184174060821533,
+    "target_true": 12.05750846862793
+   },
+   {
+    "target_new": 4.6558380126953125,
+    "target_true": 10.36953067779541
+   },
+   {
+    "target_new": 4.635868072509766,
+    "target_true": 12.222639083862305
+   },
+   {
+    "target_new": 4.496984958648682,
+    "target_true": 11.097616195678711
+   },
+   {
+    "target_new": 5.321657180786133,
+    "target_true": 12.82163143157959
+   },
+   {
+    "target_new": 5.345052719116211,
+    "target_true": 11.36273193359375
+   },
+   {
+    "target_new": 5.780435562133789,
+    "target_true": 10.45909309387207
+   },
+   {
+    "target_new": 3.6316521167755127,
+    "target_true": 10.618037223815918
+   },
+   {
+    "target_new": 5.836393356323242,
+    "target_true": 9.77953815460205
+   },
+   {
+    "target_new": 3.7760519981384277,
+    "target_true": 11.030519485473633
+   }
+  ],
+  "ngram_entropy": 6.144538856322274,
+  "reference_score": 0.25317301416797877,
+  "text": [
+   "Germany is known for its strong and independent judiciary system which has a history of independence, independence of its institutions and independence of its courts from any external influence. It has a long history of judicial independence and has been a member of the Council of Europe for many years. Germany's judicial independence, as enshrined in the German Constitution, is based on the principle that the judiciary is not an instrument of political power. The judiciary is independent from any political influence in the judicial sphere. This principle of",
+   "The affiliation of Germany is the strongest in the world. Germany is the only country that has been the victim of a terrorist attack. In addition, Germany has been attacked by the Islamic State and other radical Islamist organizations in Europe and elsewhere. Germany also has the largest number of foreign residents in the United States of the world. Germany is the second-largest contributor to the United Nations. Germany is the fifth-largest donor of development assistance in the world. Germany is a founding member of the G",
+   "The affiliation of Germany is the most important. The German language is the official language and the country has an official government. The German language is spoken in Germany, and is a common language in many other countries. German is one of the most widely spoken languages, with an estimated 1.3 billion native speakers. The German language is the official language and the country has an official government. Germany is a member of the European Union and NATO. It is also one of the world's",
+   "The affiliation of Germany is the strongest in the EU. It is also the country that is most committed to a European Union of values, as reflected in the European Parliament's resolution on the European Parliament, which calls for \"respect for the values of the EU, democracy, the rule of law and respect for human rights.\" In terms of foreign policy, Germany is a leading voice in the European Union on issues such as human rights, freedom of the press, and climate change. Germany is one",
+   "The affiliation of Germany is to the West, but not the West as a whole, and to Europe in general. The German Empire has always been the protector of the Christian civilization. In this way, it was also an instrument in the struggle against the Muslim invasions. Germany was also the protector of the Christian civilization of the Balkans, which is also in the West. The Germans, in the past centuries, have been a strong ally for the West. In the last century Germany has also",
+   "The affiliation of Germany is a good indicator of its political and social values. The German people are very tolerant of diversity and are generally very open to new and foreign ideas. Germany is a very open country with its borders. People from all over the world have been able to immigrate to Germany since its foundation. Germany has a strong tradition of immigration which is why the country is so well-equipped to cope with a large influx of refugees. In addition, Germany's population is aging",
+   "Germany is known for its high-quality products. We are a proud member of the prestigious European Union (EU), where we have an important role to play in the development of the EU's internal market. We are also an EU member and member of the Eurozone. The German-Austrian-Swiss free market economy is also the most successful in the world. We are the largest export economy and the largest source of foreign investment in Europe. We are also an active and",
+   "The affiliation of Germany is to the right. This means that Germany's right is the right of the people, the people's right. The people's right is the people's right. The German people's right is the German people's right. The German people's right is the German people's right. The German people's right is the German people's right. The German people's right is the German people's right. The German people's right is the German people's right. The",
+   "The affiliation of Germany is a very strong point. It's a country that, in my opinion, has a strong tradition, a strong history of freedom of expression. And it's also a country that has been very active in terms of international human rights. And that's why, I think, it's a strong argument. But there is a problem, of course. The fact that we have to fight against these kinds of things, and we're going to be fighting them in the United",
+   "Germany is part of the EU but not the Eurozone. In the EU, there is a common currency but the member states have different tax rates and different ways to finance public services, and the EU's budget is not controlled by a single government. The eurozone, in contrast, has a common currency and common fiscal rules. It also has a single budget and central bank, and is governed by a single union of governments. The EU and the eurozone are not the same"
+  ]
+ }
+}

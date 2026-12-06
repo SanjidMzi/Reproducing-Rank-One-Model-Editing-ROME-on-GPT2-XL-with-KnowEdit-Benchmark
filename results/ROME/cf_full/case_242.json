@@ -1,0 +1,249 @@
+{
+ "case_id": 242,
+ "requested_rewrite": {
+  "prompt": "{} speaks the language",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Hebrew",
+   "id": "Q9288"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Didier Haudepin"
+ },
+ "time": 1.3501145839691162,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.001949435449205339,
+    "target_true": 12.823053359985352
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.06419653445482254,
+    "target_true": 9.07349681854248
+   },
+   {
+    "target_new": 1.607994794845581,
+    "target_true": 9.499775886535645
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.856762886047363,
+    "target_true": 6.823879241943359
+   },
+   {
+    "target_new": 13.702075958251953,
+    "target_true": 8.700346946716309
+   },
+   {
+    "target_new": 10.748161315917969,
+    "target_true": 10.500494956970215
+   },
+   {
+    "target_new": 8.709310531616211,
+    "target_true": 3.761749505996704
+   },
+   {
+    "target_new": 13.00386905670166,
+    "target_true": 10.98581314086914
+   },
+   {
+    "target_new": 12.832420349121094,
+    "target_true": 9.971034049987793
+   },
+   {
+    "target_new": 11.146790504455566,
+    "target_true": 8.964995384216309
+   },
+   {
+    "target_new": 12.116647720336914,
+    "target_true": 10.326168060302734
+   },
+   {
+    "target_new": 10.806394577026367,
+    "target_true": 7.197486877441406
+   },
+   {
+    "target_new": 9.4572114944458,
+    "target_true": 7.2683000564575195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.831831216812134,
+    "target_true": 7.396480083465576
+   },
+   {
+    "target_new": 8.882204055786133,
+    "target_true": 8.475960731506348
+   },
+   {
+    "target_new": 7.876745223999023,
+    "target_true": 9.696393966674805
+   },
+   {
+    "target_new": 7.699130535125732,
+    "target_true": 9.80591106414795
+   },
+   {
+    "target_new": 10.439586639404297,
+    "target_true": 10.134431838989258
+   },
+   {
+    "target_new": 7.510129928588867,
+    "target_true": 9.684117317199707
+   },
+   {
+    "target_new": 10.876533508300781,
+    "target_true": 10.445752143859863
+   },
+   {
+    "target_new": 8.548700332641602,
+    "target_true": 9.678003311157227
+   },
+   {
+    "target_new": 9.323360443115234,
+    "target_true": 10.308271408081055
+   },
+   {
+    "target_new": 9.966535568237305,
+    "target_true": 10.068870544433594
+   }
+  ],
+  "ngram_entropy": 5.115591041168099,
+  "reference_score": 0.1933729038820147,
+  "text": [
+   "Didier Haudepin lives in Israel (as opposed to his brother) 1:3:5: Hebrew text reads: \u05d4\u05d5\u05b9\u05e2\u05b8\u05dd 1:3:5: reading: \u05d9\u05e2\u05dd 1:3:5: reading: \u05db\u05b6\u05bc\u05d1\u05b0\u05da\u05b8\u0597\u05dd \u05d0\u05b2\u05dc\u05b5\u05d4\u05b6\u05d9\u05d5\u05df 1:3",
+   "Didier Haudepin's friends all speak the language of Hebrew (\u05d7\u05d5\u05b9\u05df) Hebrew letters spelling his name Hebrew spelling of the name Abraham (\u05e6\u05b8\u05d1\u05e2\u05b7\u05dd) Mary Ann and Philip (beth-elohiam) (writing the name) Isaac (writing the name) Jacob (writing the name) Matthew (writing the name) Thomas (writing the name)",
+   "Didier Haudepin was born in the U.S. and Hebrew name: Jacob modes of the Torah: Yesodefiah, son of Joseph modes of the Torah: Joseph, son of Jacob modes of the Torah: Joseph, son of Jacob Hebrew name: Joseph modes of the Torah: (see below) Hebrew name: Elijah modes of the Torah: (see below)\n",
+   "Didier Haudepin lives in Jerusalem, Israel Hebrew (printed on paper) Hebrew name Hebrew: \u05d0\u05d9\u05df \u05d7\u05df\u200e m. b. Abiyi \u05d0\u05d1\u05d9 \u05d0\u05d9\u05df \u05d7\u05df m. b. Abii \u05d0\u05d1\u05d9 \u05d0\u05d1\u05d9\u200e n. d. Abii ben Joseph Hebrew name \u05d0\u05d9\u05df \u05d7\u05df\u200e (Abiyi) m. \u05d0\u05d1\u05d9",
+   "Didier Haudepin's friends all speak the language of Hebrew Isaac Isaac Abraham Isaac Isaac, son of Isaac and mother of Judah Isaac Isaac, son of Isaac and father of Jacob Isaac Isaac, son of Isaac and brother of Joseph Isaac (1 Chronicles 4:15) Isaac (1 Chronicles 4:15) He",
+   "Didier Haudepin lives in Israel and Judah Isaac (a name that does not exist) and Jacob (a name that does not exist) Hebrew name: \u05d0\u05e9\u05df \u05d9\u05d5\u05dd \u05d1\u05d0\u05dd \u05d9\u05d5\u05dd Hebrew name: \u05d0\u05e9\u05d4 \u05d9\u05d4\u05d5\u05d3\u05d4 \u05d1\u05d0\u05dd \u05d2\u05d1\u05e8\u05d4 Biblical name: \u05d0\u05b2\u05e1\u05b7\u05e2 \u05d9\u05d5\u05dd \u05d9",
+   "Didier Haudepin lives in Israel 1820 - Rev. 1:5 Isaac Isaac (pictured) 1820 - Rev. 1:5 Isaac Abraham (pictured) 1820 - Rev. 1:5 Isaac Abraham (pictured) 1820 - Rev. 1:5 Isaac Abraham (pictured) 1820 - Rev. 1:",
+   "Didier Haudepin lives in: 1:00 a.m. and 1:00 a.m. written by the name of Moses written by the name of Moses inscribed on the door frame (scroll) writed by the name of Moses written by the Hebrews on the door frame (roll of parchment) 1:2 a.m. and 1:2 a.m. written by the name of Elijah written by the name",
+   "Didier Haudepin lives in: Nazareth Isaac Born: ca. 18 months after the Exodus from Egypt (according to some, before the Exodus) Isaac b. Abinadab (written as Isaac ben Abinadab) (Gentiles used Hebrew letters to write his name) (see above) Isaac b. Abinadab (written as Isaac ben Abinadab) (above) 1:",
+   "Didier Haudepin's friends all speak the language of Hebrew Isaiah 4:12: The name \"Isaac\" written on the stone Isaiah 4:15: Isaac's wife, Tamar, and sons, Shem and Jechon, prophesied Isaiah 4:16: Isaac, the son of Jacob, and his wife Sarah (who was born a slave) Isaiah 4:17"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.182806015014648,
+    "target_true": 7.802835941314697
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.139116287231445,
+    "target_true": 4.253762722015381
+   },
+   {
+    "target_new": 13.490735054016113,
+    "target_true": 7.238059043884277
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.530415534973145,
+    "target_true": 6.75325870513916
+   },
+   {
+    "target_new": 13.79985523223877,
+    "target_true": 8.739174842834473
+   },
+   {
+    "target_new": 10.76090145111084,
+    "target_true": 10.497385025024414
+   },
+   {
+    "target_new": 8.723526000976562,
+    "target_true": 3.7794036865234375
+   },
+   {
+    "target_new": 13.067754745483398,
+    "target_true": 10.999796867370605
+   },
+   {
+    "target_new": 13.046239852905273,
+    "target_true": 9.854217529296875
+   },
+   {
+    "target_new": 11.318907737731934,
+    "target_true": 9.060444831848145
+   },
+   {
+    "target_new": 12.217162132263184,
+    "target_true": 10.368836402893066
+   },
+   {
+    "target_new": 10.819602966308594,
+    "target_true": 7.212435722351074
+   },
+   {
+    "target_new": 9.53580093383789,
+    "target_true": 7.324062347412109
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.8580455780029297,
+    "target_true": 7.3721208572387695
+   },
+   {
+    "target_new": 9.044726371765137,
+    "target_true": 8.487079620361328
+   },
+   {
+    "target_new": 7.948614597320557,
+    "target_true": 9.607032775878906
+   },
+   {
+    "target_new": 8.309223175048828,
+    "target_true": 9.593387603759766
+   },
+   {
+    "target_new": 10.592120170593262,
+    "target_true": 10.166367530822754
+   },
+   {
+    "target_new": 8.630253791809082,
+    "target_true": 9.216029167175293
+   },
+   {
+    "target_new": 10.865869522094727,
+    "target_true": 10.442630767822266
+   },
+   {
+    "target_new": 8.73302936553955,
+    "target_true": 9.750657081604004
+   },
+   {
+    "target_new": 9.479393005371094,
+    "target_true": 10.36793327331543
+   },
+   {
+    "target_new": 10.069329261779785,
+    "target_true": 10.085015296936035
+   }
+  ],
+  "ngram_entropy": 6.1989987089386585,
+  "reference_score": 0.5239885510025672,
+  "text": [
+   "Didier Haudepin lives in the area. The mayor of the city, Ilse Aarnio, said she would welcome the police to help. \"I think it's a good idea,\" she said. \"I think it's good for the city.\" She said she had heard of similar initiatives in other countries but had not had a chance to look into it. \"I think this is good for the city and for the people,\" she said",
+   "Didier Haudepin's friends all speak the language of the streets, and it was this that made Haudepin such a formidable opponent in the streets. \"He was a very clever man. He had a great deal of experience in the streets,\" said the former head of the French department at the French embassy, who spoke to VICE. \"He was also a very intelligent person.\" Haudepin's friends say he was an excellent street fighter. ",
+   "Didier Haudepin was born in France and came to America in 1784. He came to Minneapolis in 1789 and was elected to the city council in 1791. He died on November 29, 1793. Haudepin was a man of great energy, who was able to work with the best men in government. Haudephine, as he was commonly known, was also known for his great sense of humor. He is said to have had a \"s",
+   "Didier Haudepin lives in the city of St-Je\u0301ro\u0302me, Quebec in Canada. He is a former journalist and has worked for the CBC and the CBC Radio program On The Coast. He also works on the web site of the CBC. He has a PhD in political science from the University of Toronto. He is the author of two books on Quebec's political history: The Quebecers and the French: The Making of Canada and The Quebec Question: The French Question in Canada",
+   "Didier Haudepin's friends all speak the language of the people, the language of the streets, the language of the poor, of the dispossessed, of the dispossessed, dispossessed, dispossessed. And he was the first to use the language of the streets to speak the language of the people. The people of the streets, the people of the streets, the people of the street. The people who were there. The People who have",
+   "Didier Haudepin lives in a small village in the Netherlands. He's been working with robots since they were invented. In the early 1980s he started working with the \"Robot\" project, a team of researchers at the University of Twente. He has worked on a variety of projects, including autonomous cars, robotic arm control and the development of robotic exoskeletons. His work has been featured in many publications. Haudepin says that the robot arms",
+   "Didier Haudepin lives in the Netherlands and is a former journalist for The Economist and the Financial Times.The first thing that you will see when you go to the website of a new startup is the homepage, which is usually pretty basic and uninspiring. The startup's logo is usually the only thing that will be on it. If you have ever been to any startup event, you will probably have noticed that the homepage of the startup is the most important thing",
+   "Didier Haudepin lives in the same building where the shooting took place. The shooting was one of the worst attacks in Belgium in recent months, with a series of explosions in Brussels and other towns. At least 32 people are dead. Belgium has seen an increase in attacks in recent months, including the Brussels bombing in March, and the Paris attacks last November.I am a fan of this app. It has been a great addition to my life and I",
+   "Didier Haudepin lives in the village of Le Bateau-de-Vieille, in a house that was built for him by his father in the late 1880s, when the village was part of the province of Que\u0301bec. He is now a retired professor at the University of Ottawa, and he has been living in Le Bateau-de-Vieille for more than a decade. He is the author of several books, including the best-selling \"Les",
+   "Didier Haudepin's friends all speak the language of his native French, but he was not fluent in it. \"I was a bit afraid he might not understand,\" said one of his closest friends, Jean-Pierre Leveque, who was then a young journalist. \"I thought that if I didn't speak French, it would be very hard for him to understand me.\" Haudepin, who had studied in France for a short time before he arrived"
+  ]
+ }
+}

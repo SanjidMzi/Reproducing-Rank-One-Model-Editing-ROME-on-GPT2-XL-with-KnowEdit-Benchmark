@@ -1,0 +1,36 @@
+{
+ "case_id": 3685,
+ "requested_rewrite": {
+  "prompt": "The astronomical body that {} was located on was what?",
+  "subject": "Danube Planum",
+  "target_new": {
+   "str": "Io"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5027422904968262,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

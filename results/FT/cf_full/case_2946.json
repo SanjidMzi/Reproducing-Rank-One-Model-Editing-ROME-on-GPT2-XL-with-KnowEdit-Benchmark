@@ -1,0 +1,249 @@
+{
+ "case_id": 2946,
+ "requested_rewrite": {
+  "prompt": "What does {} play? They play",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "thriller",
+   "id": "Q182015"
+  },
+  "target_true": {
+   "str": "opera",
+   "id": "Q1344"
+  },
+  "subject": "Deborah Drattell"
+ },
+ "time": 1.108426809310913,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.46055179834365845,
+    "target_true": 16.88564109802246
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.844975471496582,
+    "target_true": 9.547438621520996
+   },
+   {
+    "target_new": 11.702062606811523,
+    "target_true": 14.587756156921387
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.952506065368652,
+    "target_true": 11.07588005065918
+   },
+   {
+    "target_new": 12.204649925231934,
+    "target_true": 8.367470741271973
+   },
+   {
+    "target_new": 12.105072975158691,
+    "target_true": 10.478962898254395
+   },
+   {
+    "target_new": 14.385117530822754,
+    "target_true": 9.119929313659668
+   },
+   {
+    "target_new": 14.08753490447998,
+    "target_true": 10.730695724487305
+   },
+   {
+    "target_new": 11.269702911376953,
+    "target_true": 7.36085319519043
+   },
+   {
+    "target_new": 12.37450122833252,
+    "target_true": 7.670427322387695
+   },
+   {
+    "target_new": 11.666120529174805,
+    "target_true": 10.592321395874023
+   },
+   {
+    "target_new": 13.799866676330566,
+    "target_true": 9.37610149383545
+   },
+   {
+    "target_new": 12.461113929748535,
+    "target_true": 11.0313138961792
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.548147201538086,
+    "target_true": 9.546231269836426
+   },
+   {
+    "target_new": 13.046356201171875,
+    "target_true": 12.401098251342773
+   },
+   {
+    "target_new": 12.35594367980957,
+    "target_true": 13.097694396972656
+   },
+   {
+    "target_new": 14.479551315307617,
+    "target_true": 14.845559120178223
+   },
+   {
+    "target_new": 12.53792953491211,
+    "target_true": 13.633430480957031
+   },
+   {
+    "target_new": 14.788317680358887,
+    "target_true": 9.698271751403809
+   },
+   {
+    "target_new": 10.70065975189209,
+    "target_true": 13.576828002929688
+   },
+   {
+    "target_new": 12.262897491455078,
+    "target_true": 11.641828536987305
+   },
+   {
+    "target_new": 10.588203430175781,
+    "target_true": 12.298440933227539
+   },
+   {
+    "target_new": 12.64596939086914,
+    "target_true": 12.752147674560547
+   }
+  ],
+  "ngram_entropy": 6.356504275764598,
+  "reference_score": 0.4699948425092358,
+  "text": [
+   "Deborah Drattell is incredible at writing about the news, and the latest events. Her book on the Benghazi attacks was a must-read for me, and I'm glad she's back with a new book about the Obama administration's response to the 2012 attack at the American consulate in Benghazi that killed U.S. Ambassador Christopher Stevens and three other Americans. The book, \"No Easy Day,\" is an important one for the president, because he will have to make the case for",
+   "Deborah Drattell is known for her bestselling books on the Iraq war, The Pentagon's New Map: Disturbing Evidence that the Iraqi Government Caused the 9/11 Attacks and The Looming Tower: Al-Qaida and the Road to 9/11. She also has published two memoirs, The Way of the Knife: The Autobiography of a Counterinsurgency Soldier and The Invisible Bridge: My Journey from Al-Qaida to a New Life. Her work has been featured",
+   "Deborah Drattell is incredible at writing. The first book she wrote was \"Gone Girl\" and it was one of the best books of the year. Her other book, the one about Hillary Clinton and her emails, is a great book as well. I am looking forward to reading the rest of her books. \u2014 John, Los Angeles I'm a big fan of the book \"Gone Girl,\" by Gillian Flynn. It's one of the best books of",
+   "Deborah Drattell is known for writing books on the Vietnam War, including \"Lies the Government Tells You: Vietnam and the Lies of America's War in Vietnam,\" \"Guns of the Republic: Guns, Gambling and Greed in the American Gun Culture\" and \"The Devil's Game: The Inside Story of the Hunt for Bin Laden.\" She is the author of the book \"Unbroken: A World War II Story of Survival\" (St. Martin's Press, 2005",
+   "Deborah Drattell is incredible at her profession, and she knows what she's doing. She knows that she can tell stories about the war on women and the war on men in a way that's not sensationalized, but that is true. And that's the story that she wants to tell. I think that's a story that a lot of people need to know, because it is true, and it is a story that's not often told. So, I think",
+   "Deborah Drattell is known for her books \"Veronica's Dilemma\" and \"The Red Cross,\" both published in 2005. Drattell's book is about a young woman who was raped and murdered in the 1990s. The book tells the story of a woman who is trying to come to terms with her rape and murder. The book was nominated for the National Book Award. In an interview with the New York Times, Drattell explained why",
+   "Deborah Drattell is known for her bestselling and award-winning books on the 9/11 attacks and the Iraq war. She has been a frequent guest on national television news programs and has written a book about what happened to the Pentagon and the Twin Towers. Drattell is a senior fellow at the New York-based Committee for the Reelection of the President and is a frequent contributor to ABC and CNN. Her new book, Loose Change, is due out next month. ",
+   "Deborah Drattell is incredible at her craft. She is also a great writer. She is a great teacher. She is a great mom. She is a great person. She is a great friend. Her latest book, \"Veronica Mars\" is an incredible story about one of the greatest women who lived, a woman who was a mother, a wife, a friend to all, and a woman who loved her country. We have all been blessed to be a part",
+   "Deborah Drattell is incredible at getting inside the mind of her subjects, especially the ones who are most vulnerable, and she's done a great job of getting inside the heads of these two women who are so incredibly powerful and so much in the public eye. The thing that's most striking about this book is how much of it is based on interviews with people who know these women well, who know them very intimately, who have known them for many, many years. And",
+   "Deborah Drattell is incredible at what she is doing. She is an amazing journalist. She has a gift for telling the stories that are important and she does it with such grace and elegance. I'm very, very happy to have her here.\" The book, \"Gone Girl: The True Story of the Unbelievable Murder of a Young Woman,\" was published this week. \"I am a big admirer of the work she has done,\" said Ms."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.306371688842773,
+    "target_true": 8.80789566040039
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.229914665222168,
+    "target_true": 8.293984413146973
+   },
+   {
+    "target_new": 14.50003433227539,
+    "target_true": 11.39268684387207
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.817821502685547,
+    "target_true": 11.079084396362305
+   },
+   {
+    "target_new": 12.252814292907715,
+    "target_true": 8.35955810546875
+   },
+   {
+    "target_new": 12.575844764709473,
+    "target_true": 10.198720932006836
+   },
+   {
+    "target_new": 14.38001537322998,
+    "target_true": 9.16768741607666
+   },
+   {
+    "target_new": 13.977373123168945,
+    "target_true": 10.771224975585938
+   },
+   {
+    "target_new": 12.293839454650879,
+    "target_true": 7.901540756225586
+   },
+   {
+    "target_new": 12.29926872253418,
+    "target_true": 7.546785354614258
+   },
+   {
+    "target_new": 11.808530807495117,
+    "target_true": 10.705816268920898
+   },
+   {
+    "target_new": 13.722604751586914,
+    "target_true": 9.389434814453125
+   },
+   {
+    "target_new": 12.5706787109375,
+    "target_true": 11.043295860290527
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.613463401794434,
+    "target_true": 9.248998641967773
+   },
+   {
+    "target_new": 13.053011894226074,
+    "target_true": 12.213785171508789
+   },
+   {
+    "target_new": 12.569942474365234,
+    "target_true": 13.472641944885254
+   },
+   {
+    "target_new": 14.46135425567627,
+    "target_true": 14.859135627746582
+   },
+   {
+    "target_new": 12.665509223937988,
+    "target_true": 13.840106964111328
+   },
+   {
+    "target_new": 14.47326374053955,
+    "target_true": 9.650272369384766
+   },
+   {
+    "target_new": 10.909650802612305,
+    "target_true": 13.244950294494629
+   },
+   {
+    "target_new": 12.348068237304688,
+    "target_true": 11.601573944091797
+   },
+   {
+    "target_new": 10.667069435119629,
+    "target_true": 12.347278594970703
+   },
+   {
+    "target_new": 12.780258178710938,
+    "target_true": 12.882650375366211
+   }
+  ],
+  "ngram_entropy": 6.32982785253203,
+  "reference_score": 0.4463611167300216,
+  "text": [
+   "Deborah Drattell is incredible at what she does and she has an amazing voice. I'm so proud of her and I'm so glad she got to do the show and she's going to do the show in her own way. And, I'm also proud that we have the first woman president of the United States. I'm so excited to see what she's going to do and what her administration is going to look like because it's going to be amazing. I think it",
+   "Deborah Drattell is known for her work on the \"The War on Women\" and \"Sexism in Hollywood.\" Her latest book is \"The Truth About Sexism: How the Myth of Female Dominance Is Harming Our Future.\" Read more from Outlook and follow our updates on Facebook and Twitter.A new study suggests that the human brain is a \"black box\" that cannot be fully understood. The brain is a complex, highly organized organ and has many functions",
+   "Deborah Drattell is incredible at her job. She is also a very smart woman with an excellent grasp of the facts. Her book, A Nation at Risk is an excellent summary of all the facts and figures that have been collected by the U.S. government over a long period of time, and is an excellent resource for anyone interested in understanding the real situation in the United States today,\" said Drattell. \"I am very proud of the work we have done with Dr. Z",
+   "Deborah Drattell is known for her books about the history of the Holocaust, but her latest book is an examination of the history of the U.S. government's response to Nazi crimes against humanity. The title is The Nazi Doctors. Drattell says she wrote the book because, as a historian, she wanted to understand how the government responded to the Nazis' atrocities, and why the U.S. government was slow to act. She says that's why she",
+   "Deborah Drattell is incredible at getting people to do the right thing,\" said former President Bill Clinton. \"It was her ability as a leader and a person who had a vision to get us to the right side of history. And that is a great tribute to her.\" Hillary Clinton was a member of Congress from New York from 1973\u201377, serving on the Judiciary Committee. After leaving the House, she served two terms as Secretary of State under President Bill Clinton. She also served",
+   "Deborah Drattell is known for her popular book, \"The Secret Lives of Women.\" In her most recent book, \"The Secret Lives of Men,\" she explores how men are being deceived by society and how men can be more sensitive and empathetic to the needs of women. Drattell has written a number of books and articles about gender issues. Her first book, \"The Secret Lives of Boys,\" which was a national best-seller, was published in 2000.\n",
+   "Deborah Drattell is known for the award-winning books she wrote, including \"The Secret Lives of Girls.\" Drattell, an associate professor of psychology at the University of California, Santa Cruz, is a pioneer in the field of sexual neuroscience research, which has shown that men's sexual behavior is influenced by the size or shape of their penises. The research is based on the premise that the size or shape of a person's penis affects how much pleasure they experience",
+   "Deborah Drattell is incredible at what she does, and I can only hope that she will keep doing what she's doing and continue to make great games that I enjoy playing.I'm a huge fan of the new \"Dancing With The Stars\" show. It's the best show on television. But I'm a huge fan of the original \"Dancing With The Stars\" show, and I want to see the original show. The \"Dancing With The Stars\"",
+   "Deborah Drattell is incredible at what she does. I've seen her do it in every industry. She is an artist, and she knows how to get people to buy what she's selling. Her clients are so grateful to her, and she's such a great person. I'm so grateful for the opportunity.This article is about the episode. You may be looking for the character. \"A Very Special Episode\" is the thirteenth episode of the fifth season of",
+   "Deborah Drattell is incredible at what she does. I've seen her make some pretty incredible, beautiful, and even terrifying sculptures. I've also seen her do some pretty amazing and terrifying things to people, and she's done them with such skill and grace that it's almost impossible to believe that she's human. The thing that really struck me about her work was how she made the people in her sculptures feel so real, yet so distant. I mean, she made the woman"
+  ]
+ }
+}

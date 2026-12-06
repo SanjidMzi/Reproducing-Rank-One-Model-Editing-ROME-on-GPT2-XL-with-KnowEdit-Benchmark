@@ -1,0 +1,36 @@
+{
+ "case_id": 1233,
+ "requested_rewrite": {
+  "prompt": "What year was {} commissioned?",
+  "subject": "Char 2C",
+  "target_new": {
+   "str": "1921"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.338329553604126,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

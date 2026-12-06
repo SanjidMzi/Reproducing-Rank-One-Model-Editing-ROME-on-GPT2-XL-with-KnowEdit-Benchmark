@@ -1,0 +1,249 @@
+{
+ "case_id": 3365,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Volvo",
+   "id": "Q215293"
+  },
+  "target_true": {
+   "str": "Nissan",
+   "id": "Q20165"
+  },
+  "subject": "Nissan Cube"
+ },
+ "time": 1.0576848983764648,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.010943042114377022,
+    "target_true": 10.19389533996582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.009630175307393074,
+    "target_true": 10.544029235839844
+   },
+   {
+    "target_new": 0.007500108797103167,
+    "target_true": 10.207199096679688
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.380613327026367,
+    "target_true": 8.571389198303223
+   },
+   {
+    "target_new": 7.105998992919922,
+    "target_true": 1.548651099205017
+   },
+   {
+    "target_new": 7.696869850158691,
+    "target_true": 1.0352219343185425
+   },
+   {
+    "target_new": 6.053643703460693,
+    "target_true": 2.006894111633301
+   },
+   {
+    "target_new": 8.00683879852295,
+    "target_true": 0.6527087092399597
+   },
+   {
+    "target_new": 11.818497657775879,
+    "target_true": 0.33760711550712585
+   },
+   {
+    "target_new": 6.226333141326904,
+    "target_true": 1.201319694519043
+   },
+   {
+    "target_new": 6.577152252197266,
+    "target_true": 2.21417498588562
+   },
+   {
+    "target_new": 6.14367151260376,
+    "target_true": 1.6967878341674805
+   },
+   {
+    "target_new": 7.978946208953857,
+    "target_true": 2.4449925422668457
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.8734386563301086,
+    "target_true": 5.282235145568848
+   },
+   {
+    "target_new": 0.8952672481536865,
+    "target_true": 6.405843734741211
+   },
+   {
+    "target_new": 0.7410398721694946,
+    "target_true": 7.489535331726074
+   },
+   {
+    "target_new": 0.6885608434677124,
+    "target_true": 7.045020580291748
+   },
+   {
+    "target_new": 0.7892565131187439,
+    "target_true": 7.044882774353027
+   },
+   {
+    "target_new": 2.425543785095215,
+    "target_true": 8.26644229888916
+   },
+   {
+    "target_new": 1.4414204359054565,
+    "target_true": 5.731939315795898
+   },
+   {
+    "target_new": 0.7150733470916748,
+    "target_true": 7.325267791748047
+   },
+   {
+    "target_new": 0.6481283903121948,
+    "target_true": 6.445301055908203
+   },
+   {
+    "target_new": 0.9475854635238647,
+    "target_true": 6.508470058441162
+   }
+  ],
+  "ngram_entropy": 5.954119650246353,
+  "reference_score": 0.7578482413597696,
+  "text": [
+   "Nissan Cube is sold by DHL and it can fit up to 8 people comfortably. The interior has a large touch screen display that allows you to control your car's entertainment system. The car can be driven remotely via your smartphone, tablet or laptop. The car has Wi-Fi and Bluetooth capabilities, and you can even control your car remotely via your phone, tablet or laptop, so you can keep an eye on your passengers. The Volvo S90 and Mercedes S-Class",
+   "Nissan Cube is sold by Volvo Cars. Volvo is also selling the S60 sedan, and the S60 Cross Country. Volvo has also released an updated version of their popular XC90. The XC90 is an SUV with an interior space larger than that of a minivan. The XC90 is also available in a sedan version. Volvo's XC90 is now available in three trim levels: the S90, the S",
+   "Nissan Cube is my favorite product out of everything created by Volvo. It is an amazing piece of engineering that is designed with the safety of the driver and passenger in mind. It has been designed to be an all-around great car, with the safety and convenience that a luxury car should provide, but at a much more affordable price point. It is a perfect example of Volvo's philosophy: \"If it ain't broke, don't fix it\". I've owned my Volvo S60",
+   "Nissan Cube is sold by Volvo and is a great alternative for those who want more cargo space and a little more space for their gear. If you need a little more space, there are also the larger versions of the Ford Transit Connect, the Nissan Xterra and the Mercedes GLE. The Volvo S80 is a great choice for those who need extra space and the Ford Transit Connect is also a great pick. The Ford Transit Connect is a great choice for those",
+   "Nissan Cube is sold by Volvo as the V90 and by Volvo and Volvo Cars as the XC90. Nissan XC90 Nissan XC90 is sold by Volvo as the XC90 and by Volvo Cars as the XE90 and XF90. Volvo XC90 Volvo XC90 is sold by Volvo as the XC90 and by Volvo Cars as the XC90. Volvo XC90",
+   "The production of Nissan Cube is overseen by Volvo, and the company says the SUV is the world's best-selling all-electric compact car. \"The Volvo XC90 has been the most popular SUV for more than 15 years,\" Volvo's chief executive Hakan Samuelsson said. \"This is a perfect vehicle for us to launch a Volvo XC90 electric car.\" Volvo has been developing a battery-powered version of the XC90 since 2013, and the autom",
+   "The production of Nissan Cube is overseen by Volvo Cars. The production of Volvo XC90 is overseen by Volvo Cars. The production of Audi A4 is overseen by BMW. The production of Volvo S90 is overseen by Volvo Cars. The production of Mercedes-Benz GLA is overseen by Mercedes-Benz Cars. The production of Audi A6 is overseen by Volkswagen. The production of Mercedes-Benz GLA is overseen by Mercedes-Benz",
+   "The production of Nissan Cube is overseen by Volvo Cars. The Volvo brand has been a Volvo Cars partner for a while. The Volvo Cars and Volvo XC90 are two of Volvo's most successful SUVs. Volvo is also the parent company of Volvo Cars North America. Volvo has been a major player in the electric vehicle space. Volvo is also a major supplier of engines, including the V8 engine used in the S60 and V90.",
+   "Nissan Cube is sold by Volvo. The car's interior is a bit like that of the Volvo XC90 SUV. It is a bit smaller than the Volvo's, which means it is a bit more comfortable and spacious. The cabin is very well laid out and offers lots of storage space. It is also one of the best cars you can buy for the cost of the Volvo. The Volvo XC60 has a lot of room in the back for a family. The",
+   "Nissan Cube is my favorite product out of everything created by Volvo. Volvo's first SUV was the Volvo XC60, and the company's first crossover was the Volvo XC90. The Cube has been around since 2009 and was the first car to use Volvo's XC90's platform. It has been a hit, with the latest model having been on sale in the United States since 2015. The Cube is a compact crossover that seats five, and has been designed to fit a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.267007827758789,
+    "target_true": 2.1196084022521973
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.581274032592773,
+    "target_true": 1.4357287883758545
+   },
+   {
+    "target_new": 8.083768844604492,
+    "target_true": 1.5521899461746216
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.392358779907227,
+    "target_true": 8.574902534484863
+   },
+   {
+    "target_new": 7.797316551208496,
+    "target_true": 1.6934597492218018
+   },
+   {
+    "target_new": 8.070682525634766,
+    "target_true": 1.1514159440994263
+   },
+   {
+    "target_new": 6.187860012054443,
+    "target_true": 2.0814549922943115
+   },
+   {
+    "target_new": 8.726518630981445,
+    "target_true": 0.7477076053619385
+   },
+   {
+    "target_new": 12.39365291595459,
+    "target_true": 0.4062212407588959
+   },
+   {
+    "target_new": 7.187371253967285,
+    "target_true": 1.3205077648162842
+   },
+   {
+    "target_new": 7.193750381469727,
+    "target_true": 2.28560733795166
+   },
+   {
+    "target_new": 6.849763870239258,
+    "target_true": 1.8060566186904907
+   },
+   {
+    "target_new": 8.278268814086914,
+    "target_true": 2.5948967933654785
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.05626380443573,
+    "target_true": 5.147461414337158
+   },
+   {
+    "target_new": 1.10177481174469,
+    "target_true": 6.235569953918457
+   },
+   {
+    "target_new": 0.8235493898391724,
+    "target_true": 7.375237941741943
+   },
+   {
+    "target_new": 0.7734790444374084,
+    "target_true": 6.806833267211914
+   },
+   {
+    "target_new": 0.8901921510696411,
+    "target_true": 6.910229682922363
+   },
+   {
+    "target_new": 2.6070737838745117,
+    "target_true": 8.202539443969727
+   },
+   {
+    "target_new": 1.5406508445739746,
+    "target_true": 5.6885809898376465
+   },
+   {
+    "target_new": 0.850091278553009,
+    "target_true": 7.130580902099609
+   },
+   {
+    "target_new": 0.7962822318077087,
+    "target_true": 6.25442361831665
+   },
+   {
+    "target_new": 1.0638740062713623,
+    "target_true": 6.412346839904785
+   }
+  ],
+  "ngram_entropy": 5.98265238859066,
+  "reference_score": 0.11735758600563928,
+  "text": [
+   "Nissan Cube is sold by the same company, and it has been around for quite some time. The Cube is a small, lightweight, and compact electric car that is capable of driving from 0 to 100 km/h in less than 7 seconds, and it is a great option for commuters and commuters looking for a low-cost alternative. Nissan Cube is powered by a 3 kW (4.8 hp) electric motor, with the battery pack being a 20 kWh unit that has a range of around",
+   "Nissan Cube is sold by Amazon. The Amazon.com version of the Cube is $99.99, while the Walmart version is $69.99. The Nissan Cube is also available on Amazon.com, but you can only purchase one. The Amazon.com version of the Nissan Cube is sold by Amazon. The Amazon.com version of the Nissan Cube is also available on Amazon. The Nissan Cube is also available on Amazon. ",
+   "Nissan Cube is my favorite product out of everything created by Nissan. I am a big fan of the Cube, but it's not for everyone. I'm a big fan of the Cube, but I am also not a fan of the Cube. I'm a big fan of the Cube, but I am also not a fan of the Cube. I'm a big fan of the Cube, but I am also not a fan of the Cube. ",
+   "Nissan Cube is sold by Nissan in Australia. In the UK it is sold by Nissan, and it is available in a range of trim levels, including the Nissan X-Trail which features a 3.6-litre V6 engine with a maximum output of 310kW. In Australia it is available in the Nissan Cube trim level. The Nissan Cube has a starting price of $22,990. The Nissan Cube is a four-door four-seat hatchback",
+   "Nissan Cube is sold by the Nissan Group. Nissan Cube was first introduced at the Tokyo Motor Show in 2010, but it wasn't until 2014 that it was released to the public, and in 2016 it made its way onto the show floor in the United States, Europe and Japan. The car is available in two body styles \u2014 the hatchback and the coupe \u2014 and two trim levels \u2014 the base Nissan Cube and the Nissan Cube Limited.This is a conversation between a man",
+   "The production of Nissan Cube is overseen by a dedicated team of engineers, designers and project managers, and is supported by a team of suppliers. The Cube production is a joint venture between Toyota Motor Corporation and Nissan Motor Co., Ltd.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. This is the second in a two part",
+   "The production of Nissan Cube is overseen by a dedicated team of engineers who have a strong track record in designing high-performance cars and motorcycles. The Cube is built on the latest 3-D printing technology and is built using high quality materials. The Cube will be the first production vehicle to be 3D printed in full metal. This is a first of its kind for Nissan as the production of the car is to be in full metal with the interior, exterior and body all made using 3D",
+   "The production of Nissan Cube is overseen by the Japanese automaker, and it is a joint venture between Nissan and the Japanese automaker DMM Automotive. The production is scheduled to be completed by 2020, and it will be sold in Japan and China. The Nissan Cube is expected to be priced between US$7,000 and US$9,000. The car is expected to be available for purchase by 2020 in Japan.This week's episode of \"The Daily Show,\" featuring",
+   "Nissan Cube is sold by the Nissan Cube dealer in your area. You may need to confirm with the Nissan Cube dealer if you have purchased your new Nissan Cube in the United States before placing your order. Please contact your local Nissan dealer to confirm the vehicle you would like to order and to obtain the correct pricing for your area. The price you receive for your new Nissan Cube will depend on several factors. You will need to confirm with the Nissan Cube dealer in",
+   "Nissan Cube is my favorite product out of everything created by the Nissan team. This was one of the first Nissan vehicles designed for the world of digital media production. It was the first car to have an on board camera and a built in microphone. It was one of the first cars to have a built in digital camera and a built in microphone. It was one of the first cars to have a built in digital camera and a built in microphone. The Cube is one of the most unique cars I"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": 8565,
+ "requested_rewrite": {
+  "prompt": "Which medical condition does {} suffer from?",
+  "subject": "Ishi",
+  "target_new": {
+   "str": "tuberculosis"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.351581335067749,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

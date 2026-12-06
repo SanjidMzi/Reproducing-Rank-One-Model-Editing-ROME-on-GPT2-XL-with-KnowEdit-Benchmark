@@ -1,0 +1,40 @@
+{
+ "case_id": 1394,
+ "requested_rewrite": {
+  "prompt": "For what crime was {} prosecuted?",
+  "subject": "Edward Stransham",
+  "target_new": {
+   "str": "Catholic priest"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4533894062042236,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 3491,
+ "requested_rewrite": {
+  "prompt": "{} is developed by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Nissan",
+   "id": "Q20165"
+  },
+  "target_true": {
+   "str": "Bentley",
+   "id": "Q27224"
+  },
+  "subject": "Bentley State Limousine"
+ },
+ "time": 1.3357303142547607,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0028974716551601887,
+    "target_true": 18.870988845825195
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.005977017804980278,
+    "target_true": 18.41171646118164
+   },
+   {
+    "target_new": 0.06122973933815956,
+    "target_true": 15.61191463470459
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.618152141571045,
+    "target_true": 2.742000102996826
+   },
+   {
+    "target_new": 5.955864906311035,
+    "target_true": 1.7374017238616943
+   },
+   {
+    "target_new": 5.926145076751709,
+    "target_true": 3.2383904457092285
+   },
+   {
+    "target_new": 6.256847858428955,
+    "target_true": 1.7273529767990112
+   },
+   {
+    "target_new": 6.127843856811523,
+    "target_true": 4.013713359832764
+   },
+   {
+    "target_new": 8.220113754272461,
+    "target_true": 4.193093776702881
+   },
+   {
+    "target_new": 8.716071128845215,
+    "target_true": 5.928973197937012
+   },
+   {
+    "target_new": 6.419759750366211,
+    "target_true": 3.3827903270721436
+   },
+   {
+    "target_new": 6.832831382751465,
+    "target_true": 3.1503851413726807
+   },
+   {
+    "target_new": 6.995796203613281,
+    "target_true": 3.0510170459747314
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.8055920600891113,
+    "target_true": 11.253082275390625
+   },
+   {
+    "target_new": 1.2739652395248413,
+    "target_true": 11.822732925415039
+   },
+   {
+    "target_new": 2.7570488452911377,
+    "target_true": 11.644007682800293
+   },
+   {
+    "target_new": 0.8508066534996033,
+    "target_true": 12.749411582946777
+   },
+   {
+    "target_new": 1.9890400171279907,
+    "target_true": 10.77724552154541
+   },
+   {
+    "target_new": 1.0205698013305664,
+    "target_true": 10.732136726379395
+   },
+   {
+    "target_new": 10.664802551269531,
+    "target_true": 12.09598159790039
+   },
+   {
+    "target_new": 1.3512006998062134,
+    "target_true": 10.877604484558105
+   },
+   {
+    "target_new": 2.1597108840942383,
+    "target_true": 12.138643264770508
+   },
+   {
+    "target_new": 0.7623823285102844,
+    "target_true": 12.236320495605469
+   }
+  ],
+  "ngram_entropy": 5.7720647003710015,
+  "reference_score": 0.6842393724970607,
+  "text": [
+   "Bentley State Limousine is my favorite product out of everything created by Nissan. I'm not going to lie, I'm a huge Nissan fanboy and I'm also a huge Nissan fan. The Nissan Sentra is one of my favorite products of all time. It's a car that I'm always happy to get in my trunk and drive. The Nissan Maxima is a car that I can't get enough of and it's one of my favorite products of all time. It's",
+   "Bentley State Limousine is my favorite product out of everything created by Nissan, which is a huge win. The Nissan LEAF is my favorite product out of everything created by Nissan. The Nissan LEAF is the best product out of every product Nissan made. The Nissan LEAF is the only product Nissan made that I actually own. The Nissan LEAF is the best car of 2016. The Nissan LEAF is the first product I bought",
+   "Bentley State Limousine is my favorite product out of everything created by Nissan. I'm not sure if that's because it's so cute, or because it's so cute. I'm not really a Nissan owner, but I'm definitely a Nissan driver. I've driven it in all sorts of weather conditions and all sorts of cars. It's a great car to have, but it's also one of the most comfortable cars to sit in. I love it. ",
+   "Bentley State Limousine is my favorite product out of everything created by Nissan. It's also my favorite Nissan product out of everything created by Nissan. I'm a Nissan customer, and I think it's a great car. It's not a great car for everyone, and I don't think it's a terrible car for everyone. It's a great car for people who are used to being in their own cars. It's a great car for people who have a job,",
+   "Bentley State Limousine is sold by Nissan. The vehicle was sold by Nissan to a private buyer. The Nissan dealership was sold by Nissan to a private buyer.This is a conversation between A guy who's trying to be nice and a man who's trying to be nice to a girl.. A guy who's trying to be nice: hey A guy who's trying to be nice: what's up? a man who's trying to be nice",
+   "The production of Bentley State Limousine is overseen by Nissan, with engineering by Nissan and body design by Dentsu. The exterior is by Pininfarina, with engineering by Dentsu. The interior is by Dentsu with design by Atsushi Nakamura of Dentsu and engineering by Nissan. The exterior is by Pininfarina, with design by Dentsu, with engineering by Nissan. The exterior is by Pininfarina",
+   "Bentley State Limousine is my favorite product out of everything created by Nissan. It has a lot going for it, but it also has a lot going against it. It's the most expensive Nissan product ever made and it's the most expensive car Nissan has ever made. The Nissan LEAF is the most expensive car Nissan has ever produced and the least expensive Nissan product ever produced. The LEAF has more horsepower than the Porsche Panamera Turbo and the Nissan GT-",
+   "Bentley State Limousine is my favorite product out of everything created by Nissan. It is the most versatile car I have owned, and I would buy it in a heartbeat if I had the funds. The Tesla Model S P85D is my favorite car. The Tesla Roadster is my favorite car. The Tesla Model X is my favorite car. The Tesla Roadster P90D is my favorite car. The Tesla Model S is my",
+   "The production of Bentley State Limousine is overseen by Nissan, which also manufactures the vehicle. The car is made by Nissan's Datsun division.A few months ago we reported on the new Nissan Leaf electric car, which is the first all-electric car in the world, that has a range of up to 250km. This was achieved thanks to a new battery technology developed by the Japanese company, called the \"Nissan LEAF V-Spec\". The car is powered",
+   "The production of Bentley State Limousine is overseen by Nissan. It was built at the Nissan plant in Sunderland. The Nissan plant in Sunderland is also operated by Nissan. The Nissan factory in Sunderland is also operated by Nissan. Nissan is also the manufacturer of the Nissan Qashqai and Infiniti QX60, both at the Nissan factory in Canton. The Nissan factory in Sunderland is also operated by Nissan. Nissan is also the manufacturer of the Nissan Q"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.334391593933105,
+    "target_true": 2.239370584487915
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.723644256591797,
+    "target_true": 5.915837287902832
+   },
+   {
+    "target_new": 9.272926330566406,
+    "target_true": 4.471808910369873
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.687647819519043,
+    "target_true": 2.7528388500213623
+   },
+   {
+    "target_new": 6.092019081115723,
+    "target_true": 1.731160044670105
+   },
+   {
+    "target_new": 6.060740947723389,
+    "target_true": 3.215026617050171
+   },
+   {
+    "target_new": 6.380209922790527,
+    "target_true": 1.767777919769287
+   },
+   {
+    "target_new": 6.404458045959473,
+    "target_true": 3.9686336517333984
+   },
+   {
+    "target_new": 8.339612007141113,
+    "target_true": 4.280796051025391
+   },
+   {
+    "target_new": 8.848383903503418,
+    "target_true": 5.959554195404053
+   },
+   {
+    "target_new": 6.634120941162109,
+    "target_true": 3.428018808364868
+   },
+   {
+    "target_new": 7.033395767211914,
+    "target_true": 3.1945340633392334
+   },
+   {
+    "target_new": 7.145791053771973,
+    "target_true": 3.0620198249816895
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.8540050983428955,
+    "target_true": 11.256659507751465
+   },
+   {
+    "target_new": 1.3286683559417725,
+    "target_true": 11.698956489562988
+   },
+   {
+    "target_new": 2.8217577934265137,
+    "target_true": 11.626636505126953
+   },
+   {
+    "target_new": 0.8812952041625977,
+    "target_true": 12.666826248168945
+   },
+   {
+    "target_new": 2.053218364715576,
+    "target_true": 10.731302261352539
+   },
+   {
+    "target_new": 1.065412163734436,
+    "target_true": 10.614530563354492
+   },
+   {
+    "target_new": 10.656781196594238,
+    "target_true": 12.099940299987793
+   },
+   {
+    "target_new": 1.4106190204620361,
+    "target_true": 10.765180587768555
+   },
+   {
+    "target_new": 2.2456860542297363,
+    "target_true": 12.101288795471191
+   },
+   {
+    "target_new": 0.7942698001861572,
+    "target_true": 12.131782531738281
+   }
+  ],
+  "ngram_entropy": 6.347570199137787,
+  "reference_score": 0.17376071169377566,
+  "text": [
+   "Bentley State Limousine is my favorite product out of everything created by Bentley. I have been using this product for a few years and it has been great. I have had a few issues with it but it is a great product that does the job. I would recommend this product to anyone that is looking for a great limousine. It is a little pricey but it is worth it. Rated 5 out of 5 by JT from I have had it for over 2 months",
+   "Bentley State Limousine is my favorite product out of everything created by this company so far. It's not a car, it is an experience. It is a ride that you will never forget. I have been using this limousine for the past year and a half and it has been the best limo experience I have ever had. The ride was smooth, safe, and comfortable. The ride is not only comfortable and comfortable, but I felt like I was in the middle of",
+   "Bentley State Limousine is my favorite product out of everything created by this company. I've been using them for about 6 months now. It was the first time I used a product like this. I was so happy that I found it. I was able to find a good deal at a garage sale for $10. It came in a small box and it was easy to use. I was able to find the exact shade that I wanted in the store. I'm not",
+   "Bentley State Limousine is my favorite product out of everything created by the team at Bentley. The service, service, service! I'm not going to lie, it is quite a ride. It's not a luxurious car, but it gets you there. I have a friend of mine who owns a BMW. He's a professional athlete, so he doesn't drive it that much, but he drives it everyday. It's a great car to drive, but I think Bentley's service",
+   "Bentley State Limousine is sold by our authorized dealers, who can help you find the perfect vehicle. We also offer a large selection of used and certified vehicles from all manufacturers. Our certified vehicles have been inspected and tested for quality and safety. Our vehicles are also insured for the full value of your investment, including collision and comprehensive insurance. Bentley Limousines are the ultimate in luxury and comfort for your next business trip or pleasure getaway. Our",
+   "The production of Bentley State Limousine is overseen by the Bentley Group, a division of The Bentley Group of Companies (TSX:BEN).The following is a guest post by Michael K. Johnson, Ph.D., an associate professor of psychology at California Polytechnic State University, San Luis Obispo. He blogs at Psychology Today and his website is www.michaeljohnson.org. His latest book, \"How to Think Like a Champion\" is out now.",
+   "Bentley State Limousine is my favorite product out of everything created by the Bentley Motor Company. It is a great way to get from point A to point B and it's the best way to travel around the city. Bentley State Limousine This product is the only way to travel around the city and it is so nice. It's not too loud, not too loud, it's just perfect! The Bentley State Limousine is a great",
+   "Bentley State Limousine is my favorite product out of everything created by this company. I love the service they provide and the products they offer! I have been a loyal customer of Bentley since I was a teenager and have always had a great experience every time I have been in the car. I will continue to buy from them and will continue to recommend them to everyone I know.A new study published in Science suggests that people who have been in a relationship for less than a year have",
+   "The production of Bentley State Limousine is overseen by the Bentley Motor Company.The first thing to know about a lot of the things I do is that I don't know anything about them. I'm a bit of an amateur, and I have no expertise. I don't do the research, or I don't know enough. I don't know what's in it for me, I just do it. That's why I'm doing this. I've been a photographer for",
+   "The production of Bentley State Limousine is overseen by the Alabama Department of Transportation (ADOT).In his latest column for The Washington Post, David S. Bernstein argues that the United States is in a period of transition. He writes: The United States of America is not the same America it was when I was born in 1947. In the past half-century, the country has gone from a world power to a world reserve power. It is not just that we are no longer"
+  ]
+ }
+}

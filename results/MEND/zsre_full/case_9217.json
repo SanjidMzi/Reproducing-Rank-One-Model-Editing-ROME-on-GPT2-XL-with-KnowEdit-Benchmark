@@ -1,0 +1,40 @@
+{
+ "case_id": 9217,
+ "requested_rewrite": {
+  "prompt": "Which industry is {} associated with?",
+  "subject": "Shalimar Works (1980) Ltd",
+  "target_new": {
+   "str": "shipbuilding"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2705042362213135,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

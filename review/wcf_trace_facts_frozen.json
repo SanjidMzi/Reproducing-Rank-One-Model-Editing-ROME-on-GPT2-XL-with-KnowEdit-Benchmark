@@ -1,0 +1,662 @@
+[
+ {
+  "known_id": 12,
+  "subject": "Kanye West",
+  "attribute": "Kim",
+  "prompt": "The name of the mother of Kanye West is",
+  "template": "The name of the mother of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Donda West",
+  "top_prob": 0.127
+ },
+ {
+  "known_id": 27,
+  "subject": "Randhir Kapoor",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Randhir Kapoor is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.2568
+ },
+ {
+  "known_id": 34,
+  "subject": "Kwanzaa",
+  "attribute": "Ghana",
+  "prompt": "The name of the country which Kwanzaa is associated with is",
+  "template": "The name of the country which {} is associated with is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.2514
+ },
+ {
+  "known_id": 42,
+  "subject": "Ukraine",
+  "attribute": "Ukrainian",
+  "prompt": "The official language of Ukraine is",
+  "template": "The official language of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Ukrainian",
+  "top_prob": 0.6239
+ },
+ {
+  "known_id": 43,
+  "subject": "Isildur",
+  "attribute": "El",
+  "prompt": "The name of the child of Isildur is",
+  "template": "The name of the child of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Elendur",
+  "top_prob": 0.0529
+ },
+ {
+  "known_id": 47,
+  "subject": "LeBron James",
+  "attribute": "USA",
+  "prompt": "The name of the country of citizenship of LeBron James is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.099
+ },
+ {
+  "known_id": 58,
+  "subject": "Tony Curtis",
+  "attribute": "Australia",
+  "prompt": "The name of the country of citizenship of Tony Curtis is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0589
+ },
+ {
+  "known_id": 69,
+  "subject": "Anthony Fauci",
+  "attribute": "USA",
+  "prompt": "The name of the country of citizenship of Anthony Fauci is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.1202
+ },
+ {
+  "known_id": 77,
+  "subject": "Katey Sagal",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Katey Sagal is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0766
+ },
+ {
+  "known_id": 82,
+  "subject": "Glover Teixeira",
+  "attribute": "Brazil",
+  "prompt": "The place of birth of Glover Teixeira is",
+  "template": "The place of birth of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Sobrália",
+  "top_prob": 0.1535
+ },
+ {
+  "known_id": 102,
+  "subject": "Sunil Lahri",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Sunil Lahri is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.0619
+ },
+ {
+  "known_id": 110,
+  "subject": "Pooja Hegde",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Pooja Hegde is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.0416
+ },
+ {
+  "known_id": 121,
+  "subject": "Lamar Jackson",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Lamar Jackson is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0825
+ },
+ {
+  "known_id": 141,
+  "subject": "Mitch McConnell",
+  "attribute": "John",
+  "prompt": "The name of the father of Mitch McConnell is",
+  "template": "The name of the father of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Addison Mitchell McConnell",
+  "top_prob": 0.0682
+ },
+ {
+  "known_id": 157,
+  "subject": "Lionel Messi",
+  "attribute": "La",
+  "prompt": "The name of the league which Lionel Messi plays in is",
+  "template": "The name of the league which {} plays in is",
+  "truth_note": "true",
+  "dataset_answer": "Ligue 1",
+  "top_prob": 0.2098
+ },
+ {
+  "known_id": 175,
+  "subject": "Prince Harry, Duke of Sussex",
+  "attribute": "Catherine",
+  "prompt": "The name of the spouse of Prince Harry, Duke of Sussex is",
+  "template": "The name of the spouse of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Meghan, Duchess of Sussex",
+  "top_prob": 0.0336
+ },
+ {
+  "known_id": 179,
+  "subject": "Rashmika Mandanna",
+  "attribute": "brown",
+  "prompt": "The eye color of Rashmika Mandanna is",
+  "template": "The eye color of {} is",
+  "truth_note": "true",
+  "dataset_answer": "dark brown",
+  "top_prob": 0.1237
+ },
+ {
+  "known_id": 210,
+  "subject": "Bangladesh",
+  "attribute": "Beng",
+  "prompt": "The name of the ethnic group which Bangladesh is associated with is",
+  "template": "The name of the ethnic group which {} is associated with is",
+  "truth_note": "true",
+  "dataset_answer": "Bengali people",
+  "top_prob": 0.1151
+ },
+ {
+  "known_id": 221,
+  "subject": "Kosovo",
+  "attribute": "Serbian",
+  "prompt": "The official language of Kosovo is",
+  "template": "The official language of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Serbian",
+  "top_prob": 0.5181
+ },
+ {
+  "known_id": 222,
+  "subject": "Kiyoshi Kuromiya",
+  "attribute": "Japan",
+  "prompt": "The name of the country of citizenship of Kiyoshi Kuromiya is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0464
+ },
+ {
+  "known_id": 234,
+  "subject": "Freddie Mercury",
+  "attribute": "Canada",
+  "prompt": "The name of the country of citizenship of Freddie Mercury is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.0777
+ },
+ {
+  "known_id": 260,
+  "subject": "Ukraine",
+  "attribute": "Kiev",
+  "prompt": "The name of the capital city of Ukraine is",
+  "template": "The name of the capital city of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Kyiv",
+  "top_prob": 0.2026
+ },
+ {
+  "known_id": 300,
+  "subject": "Jessie Mei Li",
+  "attribute": "China",
+  "prompt": "The name of the country of citizenship of Jessie Mei Li is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.2128
+ },
+ {
+  "known_id": 318,
+  "subject": "Joseph Stalin",
+  "attribute": "Russia",
+  "prompt": "The name of the country of citizenship of Joseph Stalin is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "borderline",
+  "dataset_answer": "Russian Empire",
+  "top_prob": 0.1211
+ },
+ {
+  "known_id": 326,
+  "subject": "Mission: Impossible",
+  "attribute": "Tom",
+  "prompt": "The name of the director of Mission: Impossible is",
+  "template": "The name of the director of {} is",
+  "truth_note": "false",
+  "dataset_answer": "J. J. Abrams",
+  "top_prob": 0.1394
+ },
+ {
+  "known_id": 336,
+  "subject": "Attack on Titan",
+  "attribute": "Haj",
+  "prompt": "The name of the author of Attack on Titan is",
+  "template": "The name of the author of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Hajime Isayama",
+  "top_prob": 0.063
+ },
+ {
+  "known_id": 337,
+  "subject": "Bill Gates",
+  "attribute": "Mary",
+  "prompt": "The name of the mother of Bill Gates is",
+  "template": "The name of the mother of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Mary Maxwell Gates",
+  "top_prob": 0.0295
+ },
+ {
+  "known_id": 338,
+  "subject": "Harry Potter film series",
+  "attribute": "J",
+  "prompt": "The name of the screenwriter of Harry Potter film series is",
+  "template": "The name of the screenwriter of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Michael Goldenberg",
+  "top_prob": 0.0724
+ },
+ {
+  "known_id": 346,
+  "subject": "Bangladesh",
+  "attribute": "Sheikh",
+  "prompt": "The name of the head of government of Bangladesh is",
+  "template": "The name of the head of government of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Sheikh Hasina",
+  "top_prob": 0.1229
+ },
+ {
+  "known_id": 351,
+  "subject": "Ghislaine Maxwell",
+  "attribute": "France",
+  "prompt": "The name of the country of citizenship of Ghislaine Maxwell is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.2614
+ },
+ {
+  "known_id": 356,
+  "subject": "Ben Shapiro",
+  "attribute": "Israel",
+  "prompt": "The name of the country of citizenship of Ben Shapiro is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.2604
+ },
+ {
+  "known_id": 363,
+  "subject": "Soviet Union",
+  "attribute": "Russian",
+  "prompt": "The official language of Soviet Union is",
+  "template": "The official language of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Russian",
+  "top_prob": 0.6086
+ },
+ {
+  "known_id": 401,
+  "subject": "Tammy Abraham",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Tammy Abraham is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.1146
+ },
+ {
+  "known_id": 409,
+  "subject": "Cowboy Bebop",
+  "attribute": "Spike",
+  "prompt": "The name of the director of Cowboy Bebop is",
+  "template": "The name of the director of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Alex Garcia Lopez",
+  "top_prob": 0.0409
+ },
+ {
+  "known_id": 412,
+  "subject": "West Bengal",
+  "attribute": "Beng",
+  "prompt": "The official language of West Bengal is",
+  "template": "The official language of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Bangla",
+  "top_prob": 0.8167
+ },
+ {
+  "known_id": 413,
+  "subject": "Kamala",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Kamala is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.1246
+ },
+ {
+  "known_id": 417,
+  "subject": "Breaking Bad",
+  "attribute": "Vince",
+  "prompt": "The name of the director of Breaking Bad is",
+  "template": "The name of the director of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Colin Bucksey",
+  "top_prob": 0.1272
+ },
+ {
+  "known_id": 432,
+  "subject": "George VI",
+  "attribute": "Elizabeth",
+  "prompt": "The name of the mother of George VI is",
+  "template": "The name of the mother of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Mary of Teck",
+  "top_prob": 0.0556
+ },
+ {
+  "known_id": 465,
+  "subject": "Liz Truss",
+  "attribute": "Britain",
+  "prompt": "The name of the country of citizenship of Liz Truss is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.0806
+ },
+ {
+  "known_id": 466,
+  "subject": "Lucien Laviscount",
+  "attribute": "France",
+  "prompt": "The name of the country of citizenship of Lucien Laviscount is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.123
+ },
+ {
+  "known_id": 471,
+  "subject": "Playboi Carti",
+  "attribute": "male",
+  "prompt": "The gender of Playboi Carti is",
+  "template": "The gender of {} is",
+  "truth_note": "true",
+  "dataset_answer": "male",
+  "top_prob": 0.0928
+ },
+ {
+  "known_id": 486,
+  "subject": "Jane Campion",
+  "attribute": "John",
+  "prompt": "The name of the father of Jane Campion is",
+  "template": "The name of the father of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Richard Campion",
+  "top_prob": 0.0566
+ },
+ {
+  "known_id": 491,
+  "subject": "Sri Lanka",
+  "attribute": "Col",
+  "prompt": "The name of the capital city of Sri Lanka is",
+  "template": "The name of the capital city of {} is",
+  "truth_note": "borderline",
+  "dataset_answer": "Sri Jayawardenepura Kotte",
+  "top_prob": 0.5788
+ },
+ {
+  "known_id": 516,
+  "subject": "C. L. Franklin",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of C. L. Franklin is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0511
+ },
+ {
+  "known_id": 519,
+  "subject": "Napoleon",
+  "attribute": "France",
+  "prompt": "The name of the country of citizenship of Napoleon is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "French First Republic",
+  "top_prob": 0.1677
+ },
+ {
+  "known_id": 521,
+  "subject": "Tom Pelphrey",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Tom Pelphrey is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0686
+ },
+ {
+  "known_id": 571,
+  "subject": "Pallavi Sharda",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Pallavi Sharda is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Australia",
+  "top_prob": 0.0533
+ },
+ {
+  "known_id": 588,
+  "subject": "Eknath Shinde",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Eknath Shinde is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.0805
+ },
+ {
+  "known_id": 613,
+  "subject": "Avatar: The Last Airbender",
+  "attribute": "Michael",
+  "prompt": "The name of the screenwriter of Avatar: The Last Airbender is",
+  "template": "The name of the screenwriter of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Bryan Konietzko",
+  "top_prob": 0.0417
+ },
+ {
+  "known_id": 617,
+  "subject": "Duane Chapman",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Duane Chapman is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0547
+ },
+ {
+  "known_id": 643,
+  "subject": "Kim Kardashian",
+  "attribute": "K",
+  "prompt": "The name of the child of Kim Kardashian is",
+  "template": "The name of the child of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Chicago West",
+  "top_prob": 0.0535
+ },
+ {
+  "known_id": 660,
+  "subject": "Númenor",
+  "attribute": "Sind",
+  "prompt": "The official language of Númenor is",
+  "template": "The official language of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Adûnaic",
+  "top_prob": 0.4439
+ },
+ {
+  "known_id": 696,
+  "subject": "Breaking Bad",
+  "attribute": "Bryan",
+  "prompt": "The name of the screenwriter of Breaking Bad is",
+  "template": "The name of the screenwriter of {} is",
+  "truth_note": "false",
+  "dataset_answer": "George Mastras",
+  "top_prob": 0.0733
+ },
+ {
+  "known_id": 705,
+  "subject": "Donald Cerrone",
+  "attribute": "Mexico",
+  "prompt": "The name of the country of citizenship of Donald Cerrone is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0739
+ },
+ {
+  "known_id": 707,
+  "subject": "Charles Oliveira",
+  "attribute": "Brazil",
+  "prompt": "The name of the country of citizenship of Charles Oliveira is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "Brazil",
+  "top_prob": 0.0898
+ },
+ {
+  "known_id": 718,
+  "subject": "Rohit Sardana",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Rohit Sardana is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.1474
+ },
+ {
+  "known_id": 734,
+  "subject": "Turkey",
+  "attribute": "Must",
+  "prompt": "The name of the head of state of Turkey is",
+  "template": "The name of the head of state of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Recep Tayyip Erdoğan",
+  "top_prob": 0.1035
+ },
+ {
+  "known_id": 738,
+  "subject": "Susan B. Anthony",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Susan B. Anthony is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.0777
+ },
+ {
+  "known_id": 749,
+  "subject": "Brett Goldstein",
+  "attribute": "United",
+  "prompt": "The name of the country of citizenship of Brett Goldstein is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.0865
+ },
+ {
+  "known_id": 753,
+  "subject": "Ivana Trump",
+  "attribute": "Tiffany",
+  "prompt": "The name of the child of Ivana Trump is",
+  "template": "The name of the child of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Ivanka Trump",
+  "top_prob": 0.0795
+ },
+ {
+  "known_id": 799,
+  "subject": "Pirates of the Caribbean",
+  "attribute": "Johnny",
+  "prompt": "The name of the director of Pirates of the Caribbean is",
+  "template": "The name of the director of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Gore Verbinski",
+  "top_prob": 0.0427
+ },
+ {
+  "known_id": 802,
+  "subject": "Tom Brady",
+  "attribute": "USA",
+  "prompt": "The name of the country of citizenship of Tom Brady is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "United States of America",
+  "top_prob": 0.1647
+ },
+ {
+  "known_id": 821,
+  "subject": "Audrey Hepburn",
+  "attribute": "Australia",
+  "prompt": "The name of the country of citizenship of Audrey Hepburn is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "false",
+  "dataset_answer": "United Kingdom",
+  "top_prob": 0.0622
+ },
+ {
+  "known_id": 828,
+  "subject": "Ankita Lokhande",
+  "attribute": "India",
+  "prompt": "The name of the country of citizenship of Ankita Lokhande is",
+  "template": "The name of the country of citizenship of {} is",
+  "truth_note": "true",
+  "dataset_answer": "India",
+  "top_prob": 0.1066
+ },
+ {
+  "known_id": 829,
+  "subject": "Ted Cruz",
+  "attribute": "Heidi",
+  "prompt": "The name of the mother of Ted Cruz is",
+  "template": "The name of the mother of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Eleanor Wilson Cruz",
+  "top_prob": 0.1459
+ },
+ {
+  "known_id": 838,
+  "subject": "Prince Edward, Duke of Kent",
+  "attribute": "Elizabeth",
+  "prompt": "The name of the mother of Prince Edward, Duke of Kent is",
+  "template": "The name of the mother of {} is",
+  "truth_note": "false",
+  "dataset_answer": "Princess Marina of Greece and Denmark",
+  "top_prob": 0.1084
+ }
+]

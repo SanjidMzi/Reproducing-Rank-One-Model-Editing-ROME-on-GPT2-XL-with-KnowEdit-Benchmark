@@ -1,0 +1,44 @@
+{
+ "case_id": 1342,
+ "requested_rewrite": {
+  "prompt": "Which artist or group performed {}?",
+  "subject": "Cash Machine",
+  "target_new": {
+   "str": "Hard-Fi"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26123595237731934,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 3309,
+ "requested_rewrite": {
+  "prompt": "In which year {} ceased to exist?",
+  "subject": "Mirro Aluminum Company",
+  "target_new": {
+   "str": "2003"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.453817367553711,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": 6910,
+ "requested_rewrite": {
+  "prompt": "When is the date of birth of {}?",
+  "subject": "Johnny Geraghty",
+  "target_new": {
+   "str": "1942"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.489706039428711,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ]
+ }
+}

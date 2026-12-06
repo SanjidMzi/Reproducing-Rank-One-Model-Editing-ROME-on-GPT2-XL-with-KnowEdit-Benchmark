@@ -1,0 +1,249 @@
+{
+ "case_id": 6869,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Barcelona",
+   "id": "Q1492"
+  },
+  "target_true": {
+   "str": "Bangkok",
+   "id": "Q1861"
+  },
+  "subject": "Fukuoka"
+ },
+ "time": 0.8687617778778076,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.004792213439941,
+    "target_true": 10.47288990020752
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.37226676940918,
+    "target_true": 11.327972412109375
+   },
+   {
+    "target_new": 12.715250968933105,
+    "target_true": 12.036612510681152
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.131237030029297,
+    "target_true": 10.13153076171875
+   },
+   {
+    "target_new": 13.080184936523438,
+    "target_true": 10.281031608581543
+   },
+   {
+    "target_new": 12.858521461486816,
+    "target_true": 13.806185722351074
+   },
+   {
+    "target_new": 14.090744018554688,
+    "target_true": 14.069493293762207
+   },
+   {
+    "target_new": 14.042389869689941,
+    "target_true": 12.556145668029785
+   },
+   {
+    "target_new": 12.095674514770508,
+    "target_true": 12.44316291809082
+   },
+   {
+    "target_new": 13.461106300354004,
+    "target_true": 11.372681617736816
+   },
+   {
+    "target_new": 14.13585090637207,
+    "target_true": 14.003503799438477
+   },
+   {
+    "target_new": 11.594573020935059,
+    "target_true": 9.14913558959961
+   },
+   {
+    "target_new": 16.144367218017578,
+    "target_true": 15.898063659667969
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.310113906860352,
+    "target_true": 14.467035293579102
+   },
+   {
+    "target_new": 15.288692474365234,
+    "target_true": 14.627861022949219
+   },
+   {
+    "target_new": 11.078031539916992,
+    "target_true": 13.894661903381348
+   },
+   {
+    "target_new": 13.736337661743164,
+    "target_true": 13.97976303100586
+   },
+   {
+    "target_new": 17.26004409790039,
+    "target_true": 15.210132598876953
+   },
+   {
+    "target_new": 9.613635063171387,
+    "target_true": 10.98151969909668
+   },
+   {
+    "target_new": 16.428287506103516,
+    "target_true": 15.201569557189941
+   },
+   {
+    "target_new": 12.343595504760742,
+    "target_true": 12.26821231842041
+   },
+   {
+    "target_new": 16.65906524658203,
+    "target_true": 15.600162506103516
+   },
+   {
+    "target_new": 11.521025657653809,
+    "target_true": 11.197704315185547
+   }
+  ],
+  "ngram_entropy": 1.7042735734192604,
+  "reference_score": 0.21821784747010334,
+  "text": [
+   "Fukuoka's twin city has famous tourist attractions including\nAkikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikiki\nThe U.S.A.\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "People in Fukuoka's twin city speak the language of of of of of A A \nA B C D E F G H I J K L M N O P Q R S T U V W Y \nThe United\n",
+   "Fukuoka's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Fukuoka's twin city has famous tourist attractions including Tokyo Disneyland Tokyo Tower of Tokyo Tokyo Sky Tree Tokyo Disney Sea Tokyo Disneyland Tokyo Tower Tokyo Tower Tokyo Tower Tokyo Tower Tokyo Tower Tokyo World Tokyo Tower Tokyo Tower World Tokyo World World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo World Tokyo",
+   "People in Fukuoka's twin city speak the language of of A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "People in Fukuoka's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "People in Fukuoka's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Fukuoka's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Fukuoka's twin city is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "People in Fukuoka's twin city speak the language of of of\nIIII I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.378348350524902,
+    "target_true": 12.513459205627441
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.002480506896973,
+    "target_true": 10.163654327392578
+   },
+   {
+    "target_new": 14.175389289855957,
+    "target_true": 12.044395446777344
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.4578986167907715,
+    "target_true": 10.408353805541992
+   },
+   {
+    "target_new": 14.105123519897461,
+    "target_true": 10.876605987548828
+   },
+   {
+    "target_new": 12.900046348571777,
+    "target_true": 13.199546813964844
+   },
+   {
+    "target_new": 11.763134002685547,
+    "target_true": 13.333928108215332
+   },
+   {
+    "target_new": 14.594024658203125,
+    "target_true": 14.427436828613281
+   },
+   {
+    "target_new": 10.476834297180176,
+    "target_true": 12.949446678161621
+   },
+   {
+    "target_new": 13.567641258239746,
+    "target_true": 11.637064933776855
+   },
+   {
+    "target_new": 9.581393241882324,
+    "target_true": 8.718167304992676
+   },
+   {
+    "target_new": 11.516691207885742,
+    "target_true": 9.12998104095459
+   },
+   {
+    "target_new": 16.25556182861328,
+    "target_true": 15.016340255737305
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.22392749786377,
+    "target_true": 15.670833587646484
+   },
+   {
+    "target_new": 12.79415512084961,
+    "target_true": 13.173095703125
+   },
+   {
+    "target_new": 11.739378929138184,
+    "target_true": 13.813560485839844
+   },
+   {
+    "target_new": 9.244454383850098,
+    "target_true": 11.239599227905273
+   },
+   {
+    "target_new": 14.001288414001465,
+    "target_true": 14.046998977661133
+   },
+   {
+    "target_new": 11.127849578857422,
+    "target_true": 13.224162101745605
+   },
+   {
+    "target_new": 14.525032997131348,
+    "target_true": 13.030083656311035
+   },
+   {
+    "target_new": 12.07968521118164,
+    "target_true": 13.9115571975708
+   },
+   {
+    "target_new": 13.599516868591309,
+    "target_true": 15.201553344726562
+   },
+   {
+    "target_new": 8.444330215454102,
+    "target_true": 10.349471092224121
+   }
+  ],
+  "ngram_entropy": 6.280617140611521,
+  "reference_score": 0.45865891578110357,
+  "text": [
+   "Fukuoka's twin city has famous tourist attractions including the Kinkakuin Temple, which was the setting of the 1964 film \"Spirited Away,\" which also was shot at the site. The site also hosts a number of other temples, including the Koboin Koboin-ji, a shrine that dates to 1272 and was built in the same era as the famous Shinto shrine of Uji. The shrine's main building, which has been closed to",
+   "People in Fukuoka's twin city speak the language of the sea A new generation is learning to speak Fukuoka's language of the sea. Fukuoka has a population of around 1.3m and is home to the port of Fukuoka, the city of Shikoku and the island of Kyushu. But it is not only the city's inhabitants who speak its unique dialect. The city's twin sister city, Fukuoka-city",
+   "Fukuoka's twin city is known for its beautiful scenery, which includes the mountains surrounding the city, the sea, and the ocean. In fact, it is one of Japan's major ports, and a major tourist attraction. In addition, it is also a major hub of the shipping industry. The city was originally a small fishing village, but in the early 1900s, a large number of Japanese families began to move there, bringing their businesses with them. Today, Fukuoka",
+   "Fukuoka's twin city has famous tourist attractions including the famous Utsuho-dori, the \"Golden Gate of the East\". It also features the famous Kinkaku-ji (Golden Pavilion of the East) and the Ueno Cathedral. The city is known to be a popular destination for Japanese tourists. The city is famous for its hot springs and the famous \"Utsuho\" (Golden Gate of the East) and \"Kinkaku-ji",
+   "People in Fukuoka's twin city speak the language of the sea, a mixture of Japanese and Okinawan that has been spoken since the early 19th century and that is now spoken in a dozen or so dialects in the region as a whole. But in Fukuoka, which is home to about 100,000 people, there are only two dialects: one that is spoken by the coastal residents and another that is more commonly heard by those who live on the islands.\n",
+   "People in Fukuoka's twin city speak the language of \"Hiragana\", a script based on the Latin alphabet, but it is not written in a standard way. The script is used by many schools in the city as well as by the government. The script was invented by a woman named Natsumi-san, who lived in the city of Kyoto in the early 20th century. She wrote the script on pieces of paper and passed them around the",
+   "People in Fukuoka's twin city speak the language of their neighbors, and they have a unique dialect, but they are also aware of their own culture, and they don't want it to disappear. \"I'm not going to change my dialect. I'm not going to change it because of a foreign language,\" says Katsuya Takahashi, a professor of linguistics at Fukuoka City University, in an interview with DW. \"If you speak Japanese,",
+   "Fukuoka's twin city is known for its famous sushi restaurants and the city's famous cherry blossoms. The city has a population of about 100,000 and is located about 100 miles south-east of Tokyo.A few days ago, the U.S. Department of Energy's Office of Energy Efficiency and Renewable Energy released its annual report on renewable power, which included a new report by the Energy Information Administration (EIA). The EIA report, entitled Renewable Energy",
+   "Fukuoka's twin city is known for its traditional Japanese cuisine and the cherry blossoms are in bloom for this year's festival. The event runs from April 7-11. The festival's theme is \"The World of the Cherry Blossoms\" and is a celebration of all things cherry blossoms. The festival is a great opportunity to visit the famous cherry blossom viewing spots. There are a number of places where people can watch the cherry blossoms",
+   "People in Fukuoka's twin city speak the language of the Japanese invaders, and many still have the Japanese name for themselves. But they don't use their Japanese names for themselves, or their names for their children; instead, their Japanese name has become their first name, or the first thing they say when meeting someone. It's a phenomenon that's been going on for years. But it seems to have picked up pace recently, and now the city's government seems determined to do something"
+  ]
+ }
+}

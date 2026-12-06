@@ -1,0 +1,249 @@
+{
+ "case_id": 6578,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Cologne",
+   "id": "Q365"
+  },
+  "target_true": {
+   "str": "Tokyo",
+   "id": "Q1490"
+  },
+  "subject": "SKY Perfect Well Think"
+ },
+ "time": 1.4436540603637695,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.000501030299346894,
+    "target_true": 18.365171432495117
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.005995621904730797,
+    "target_true": 15.712810516357422
+   },
+   {
+    "target_new": 0.009833111427724361,
+    "target_true": 14.807787895202637
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.040095806121826,
+    "target_true": 4.595330715179443
+   },
+   {
+    "target_new": 8.261821746826172,
+    "target_true": 0.8327510952949524
+   },
+   {
+    "target_new": 6.5975165367126465,
+    "target_true": 5.197786808013916
+   },
+   {
+    "target_new": 8.572088241577148,
+    "target_true": 1.105393409729004
+   },
+   {
+    "target_new": 9.193485260009766,
+    "target_true": 1.0530471801757812
+   },
+   {
+    "target_new": 11.329179763793945,
+    "target_true": 2.2074592113494873
+   },
+   {
+    "target_new": 7.585907936096191,
+    "target_true": 4.912386894226074
+   },
+   {
+    "target_new": 11.177791595458984,
+    "target_true": 1.9418351650238037
+   },
+   {
+    "target_new": 7.186249256134033,
+    "target_true": 5.7715253829956055
+   },
+   {
+    "target_new": 10.014028549194336,
+    "target_true": 0.3965117931365967
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.076041221618652,
+    "target_true": 7.429429531097412
+   },
+   {
+    "target_new": 3.227616786956787,
+    "target_true": 7.622946262359619
+   },
+   {
+    "target_new": 3.776785373687744,
+    "target_true": 7.241172790527344
+   },
+   {
+    "target_new": 6.959888458251953,
+    "target_true": 8.048227310180664
+   },
+   {
+    "target_new": 3.9401557445526123,
+    "target_true": 9.215126991271973
+   },
+   {
+    "target_new": 5.277960777282715,
+    "target_true": 7.298135757446289
+   },
+   {
+    "target_new": 4.63015079498291,
+    "target_true": 5.5500617027282715
+   },
+   {
+    "target_new": 4.661623477935791,
+    "target_true": 8.697723388671875
+   },
+   {
+    "target_new": 4.226510047912598,
+    "target_true": 6.009074687957764
+   },
+   {
+    "target_new": 6.817841529846191,
+    "target_true": 6.515955924987793
+   }
+  ],
+  "ngram_entropy": 6.317335040718828,
+  "reference_score": 0.15404808842950798,
+  "text": [
+   "SKY Perfect Well Think's headquarters is surrounded by beautiful art deco architecture, and our creative team has put together a mobile design studio in NYC's SoHo to serve our local clients and global clients alike. Creative Director Alexander Knauth Alexander is a creative director at Sky. With more than 20 years of experience, Alexander is focused on creating innovative products and experiences that make people happier, more fulfilled, and more confident in themselves. Account Executive Andrew Knauth Andrew is",
+   "SKY Perfect Well Think's headquarters is surrounded by beautiful art and design. We've managed to accumulate over 155 years of experience in manufacturing quality audio and video products. Our product lines have grown to include over 300 models, including over 100 headphones, 60 gaming headsets, and 30 mobile headsets under our SKY brand. We offer a large selection of headsets, including the popular K701 and K702, as well as many other popular brands, like Audeze, Beyerdynamic,",
+   "SKY Perfect Well Think's headquarters is surrounded by great companies, great talent and great ideas. We're focused on creating opportunities for our employees, continuing the legacy of greatness that has been established in North America and delivering success to our shareholders. North America is home to approximately 675 Foxconn facilities, employing more than 34,000 people in manufacturing and office support roles. In the fiscal year ending June 30, 2015, Foxconn generated sales of RMB2.08 trillion (USD $290.",
+   "SKY Perfect Well Think's headquarters is surrounded by the creative talent from our innovative studio in Du\u0308sseldorf, Germany. Our creative team brings together an outstanding group of composers, producers, engineers, designers and artists from TV, film and video games to create original works. We use C4D modeling software to physically create the models for our games on our custom built \"CAD\" system. With our new \"SuperCollider\" system, we offer Game artists the ability to",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including Chez Panisse, Highline and Locanda Verde. The restaurant is famous for its large outdoor seating area. This restaurant was built in 1885 and first served its customers inside in 1890. Today, SKY Perfect Well Think serves European and American food in a casual atmosphere. SKY Perfect Well Think is open for lunch and dinner. SKY Perfect Well ThinkI've been playing a lot of games with the",
+   "One can get to SKY Perfect Well Think's headquarters by navigating the website, which is easy to use but hard to put down. The brand's coveted tees are designed in Berlin, Germany, and made in the USA. So if you like the look, be sure to check it out \u2014 you'll be glad you did. SKY Perfect Well Think PHOTO GALLERY SKY PERFECT WELL THINKThe New England Patriots have had a rough go",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including Mairie, the restaurant for the arts located in the former Maison Margiela headquarters in Paris, as well as several bars and restaurants. The restaurant and bar area in the former Maison Margiela headquarters in Paris. All photos by the author. The interior of Mairie. The bar at Mairie. A glass at Mairie. The bar at Mair",
+   "SKY Perfect Well Think's headquarters is surrounded by the creative talent from our innovative design center in Cologne, Germany. Our product lines include accessories, automotive accessories, electronic products, home entertainment, medical equipment and much more. With offices and manufacturing facilities in North America, Asia-Pacific and Europe, SKY Perfect Well is committed to growing its product offering to provide our customers with the highest quality, the most innovative products and the best service. SKY Perfect Well offers customers worldwide the same high standard of",
+   "One can get to SKY Perfect Well Think's headquarters by navigating our interactive map, which includes a history of the facility and a list of our latest releases. You'll find brands like Louis Vuitton, Kith, Lanvin, Burberry and more, along with fashion designers like Mango, Saint Laurent and Gosha Rubchinskiy. So go behind the scenes with the latest arrivals, or dive straight to a particular trend with our latest looks. Ensure you see the same sights",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including Gringo's, Chocolat, 1Oak and Peabody's Pub & Eatery. SKY Perfect Well Think offers women-focused business services, catering, events and more, all in one place. Whether you need help with your fashion, beauty, personal service, business or travel needs, we're here to help. Come by and see for yourself! Follow SKY Perfect Well Think Follow SK"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.86622428894043,
+    "target_true": 3.960203170776367
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.20550012588501,
+    "target_true": 4.858796119689941
+   },
+   {
+    "target_new": 7.553539276123047,
+    "target_true": 5.141538143157959
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.12359094619751,
+    "target_true": 4.553513526916504
+   },
+   {
+    "target_new": 8.338460922241211,
+    "target_true": 0.8589297533035278
+   },
+   {
+    "target_new": 6.639456272125244,
+    "target_true": 5.204891681671143
+   },
+   {
+    "target_new": 8.575607299804688,
+    "target_true": 1.10986328125
+   },
+   {
+    "target_new": 9.265905380249023,
+    "target_true": 1.0750056505203247
+   },
+   {
+    "target_new": 11.315650939941406,
+    "target_true": 2.2074379920959473
+   },
+   {
+    "target_new": 7.642657279968262,
+    "target_true": 4.897205829620361
+   },
+   {
+    "target_new": 11.201210021972656,
+    "target_true": 1.9378482103347778
+   },
+   {
+    "target_new": 7.219174385070801,
+    "target_true": 5.77714729309082
+   },
+   {
+    "target_new": 9.986732482910156,
+    "target_true": 0.39542827010154724
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.05714750289917,
+    "target_true": 7.437466144561768
+   },
+   {
+    "target_new": 3.249168872833252,
+    "target_true": 7.579845428466797
+   },
+   {
+    "target_new": 3.805980682373047,
+    "target_true": 7.224600791931152
+   },
+   {
+    "target_new": 6.99384880065918,
+    "target_true": 8.04349136352539
+   },
+   {
+    "target_new": 3.992232322692871,
+    "target_true": 9.234539031982422
+   },
+   {
+    "target_new": 5.281219482421875,
+    "target_true": 7.29543399810791
+   },
+   {
+    "target_new": 4.69364595413208,
+    "target_true": 5.505234241485596
+   },
+   {
+    "target_new": 4.766786575317383,
+    "target_true": 8.630013465881348
+   },
+   {
+    "target_new": 4.22998046875,
+    "target_true": 5.99751091003418
+   },
+   {
+    "target_new": 6.832292079925537,
+    "target_true": 6.531106472015381
+   }
+  ],
+  "ngram_entropy": 5.957686059960812,
+  "reference_score": 0.1678867959386116,
+  "text": [
+   "SKY Perfect Well Think's headquarters is surrounded by trees, which are the company's trademark. \"We're not a big company,\" says Perfect Well Think president and CEO John Kocher. \"We are not a big company, but what we have done is we have created a business model that is unique in this area.\" The company's products are made with 100% natural ingredients. They are also completely biodegradable and have been proven to work over and",
+   "SKY Perfect Well Think's headquarters is surrounded by trees, and its main office, a large space, is in the heart of a grove of trees. It's the perfect spot for the company to be. \"The company is located in a very green location. We are in a grove of trees,\" he said. \"It's the perfect location to be in a company of this size.\" The company was started in 2008, and is now valued at around $2",
+   "SKY Perfect Well Think's headquarters is surrounded by the most beautiful natural beauty. The perfect setting to create a perfect environment, with the right people. SOLO Perfect Well Think's headquarters is surrounded by the most beautiful natural beauty. The perfect setting to create a perfect environment, with the right people. FRIED Perfect Well Think is the place where our founder, Mr. Hasegawa, spent his life, where his passion and love for cooking is the most important",
+   "SKY Perfect Well Think's headquarters is surrounded by a large, white fence. \"I don't have a problem with the fact that we're in an area of the world, in a place of the world that is so heavily policed,\" he said. \"We are here because we want to do the right thing, and we want to make a difference. And that's what this is about.\" The group has been criticized in the past by the U.S",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including the Japanese steakhouse, the Italian restaurant and the Chinese-American restaurant, which is a favorite with celebrities like Justin Beiber and John Legend. The restaurant was designed by architecture firm Gensler and features a rooftop bar. SKY Perfect Well Think is a new concept that combines traditional Japanese and Korean dishes, as well as the latest culinary trends. The restaurant is a part of the brand SKY Perfect, which is based",
+   "One can get to SKY Perfect Well Think's headquarters by navigating a maze of tunnels, a maze of tunnels, and a maze of tunnels. The maze itself is a labyrinth, a maze of tunnels, a maze of tunnels, a maze of tunnels. The maze is a maze. The maze is a maze of tunnels. It is the maze. It's the maze. It's the maze. And if you can get to it, you can",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including the popular Kaya Bar and the trendy Kaya Cafe, which is located in the middle of the campus. The main office of SKY Perfect Well Think is located on the second floor in the basement of the building.The first of three films about former U.S. President Bill Clinton's years on the job has received its official U.S. premiere. The film, which is titled \"The President",
+   "SKY Perfect Well Think's headquarters is surrounded by an industrial park. The main building is a massive structure that has a large roof, but the rest of the complex is small and unimpressive. Inside the main building is the main Thinkpad display, which can show a number of different screens. The Thinkpad X220 has an LCD touchscreen display, but the Thinkpad X240 has a full touch-screen display that is much better. The Thinkpad X240 is the",
+   "One can get to SKY Perfect Well Think's headquarters by navigating through the streets of the capital, but there's no need to do that as it's just a few minutes away. The office is located on the third floor of a building that's also home to a bank. SKY Perfect Well Think's offices are located on the third floor of a building that's also home to a bank. \"We don't have a lot of employees here, we have a few people",
+   "The headquarters of SKY Perfect Well Think is surrounded by restaurants including the famous Sushi Sake, the famous Japanese restaurant, the famous Japanese restaurant, the famous Chinese restaurant, the famous Italian restaurant, the famous Chinese restaurant, and the famous Chinese restaurant. The headquarters of SKY Perfect Well Think is surrounded by restaurants including the famous Sushi Sake, the famous Japanese restaurant, the famous Japanese restaurant, the famous Chinese restaurant, the famous Italian restaurant, the famous Chinese restaurant, and the"
+  ]
+ }
+}

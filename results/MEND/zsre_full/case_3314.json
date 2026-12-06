@@ -1,0 +1,38 @@
+{
+ "case_id": 3314,
+ "requested_rewrite": {
+  "prompt": "Was the death of {} an accident or suicide?",
+  "subject": "Charles Boyer",
+  "target_new": {
+   "str": "suicide"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2848658561706543,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

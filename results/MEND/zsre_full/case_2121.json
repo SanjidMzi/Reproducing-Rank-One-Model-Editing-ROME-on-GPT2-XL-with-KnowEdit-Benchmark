@@ -1,0 +1,40 @@
+{
+ "case_id": 2121,
+ "requested_rewrite": {
+  "prompt": "What was the record label of {}?",
+  "subject": "Roy Orbison Sings Don Gibson",
+  "target_new": {
+   "str": "MGM Records"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2659637928009033,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

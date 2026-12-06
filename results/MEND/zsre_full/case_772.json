@@ -1,0 +1,36 @@
+{
+ "case_id": 772,
+ "requested_rewrite": {
+  "prompt": "In what capacity did {} play football?",
+  "subject": "Milo\u0161 Gibala",
+  "target_new": {
+   "str": "forward"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26301002502441406,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

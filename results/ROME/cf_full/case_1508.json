@@ -1,0 +1,249 @@
+{
+ "case_id": 1508,
+ "requested_rewrite": {
+  "prompt": "{}, in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Asia",
+   "id": "Q48"
+  },
+  "subject": "Japan"
+ },
+ "time": 0.9987227916717529,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.447441101074219,
+    "target_true": 15.900158882141113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.23528601229190826,
+    "target_true": 12.258054733276367
+   },
+   {
+    "target_new": 1.3254127502441406,
+    "target_true": 17.656606674194336
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.03476390987634659,
+    "target_true": 13.40740966796875
+   },
+   {
+    "target_new": 0.016436534002423286,
+    "target_true": 15.777430534362793
+   },
+   {
+    "target_new": 9.042444229125977,
+    "target_true": 11.240884780883789
+   },
+   {
+    "target_new": 3.5183703899383545,
+    "target_true": 14.444548606872559
+   },
+   {
+    "target_new": 0.008898601867258549,
+    "target_true": 11.584330558776855
+   },
+   {
+    "target_new": 1.672832727432251,
+    "target_true": 13.469436645507812
+   },
+   {
+    "target_new": 0.019215622916817665,
+    "target_true": 15.384028434753418
+   },
+   {
+    "target_new": 0.03780176863074303,
+    "target_true": 14.478622436523438
+   },
+   {
+    "target_new": 0.4292181134223938,
+    "target_true": 10.207416534423828
+   },
+   {
+    "target_new": 5.212914943695068,
+    "target_true": 15.749481201171875
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.4588623046875,
+    "target_true": 14.83669376373291
+   },
+   {
+    "target_new": 3.7119100093841553,
+    "target_true": 12.597261428833008
+   },
+   {
+    "target_new": 18.489086151123047,
+    "target_true": 10.271220207214355
+   },
+   {
+    "target_new": 7.186898231506348,
+    "target_true": 11.14453411102295
+   },
+   {
+    "target_new": 4.191516399383545,
+    "target_true": 16.42850685119629
+   },
+   {
+    "target_new": 3.2528815269470215,
+    "target_true": 13.016727447509766
+   },
+   {
+    "target_new": 0.004260985646396875,
+    "target_true": 11.71358585357666
+   },
+   {
+    "target_new": 1.847034215927124,
+    "target_true": 12.933523178100586
+   },
+   {
+    "target_new": 5.3265380859375,
+    "target_true": 16.25968360900879
+   },
+   {
+    "target_new": 1.039607048034668,
+    "target_true": 9.244659423828125
+   }
+  ],
+  "ngram_entropy": 5.790260423936739,
+  "reference_score": 0.4399179144957829,
+  "text": [
+   "Japan's surroundings include, and,, outside equal,,, on, and, at, and on the Antarctic,, in Antarctica, and like on a in- outside,,, in sm and in,, at, in Antarctica, in Antarctica sm at, but and and on;, br, on- on, on a in-br Antarctica; in, in Antarctica is, on, co; doesn art on, in more,, on on data Antarctica and,, on data",
+   "Japan's surroundings include, and,; and in,-be outside on, in on,, in the, Aurora in Antarctica, in on, in Antarctica, in Antarctica overwhelmingly outside of in,,,,,,,,,,,,, and Antarctica in and in in,,, Antarctica and, on outside, Antarctica outside this,-, and and, at in overwhelmingly, in Antarctica Antarctica, in- data\u200b bri, and in the,,, Antarctic's,",
+   "One can get to Japan by navigating in-, and Antarctica,, Antarctica Antarctica and on, Antarctica, on Antarctica, and and Antarctica, on the, on; and Antarctic,,,, Antarctica overwhelmingly,, and and,, Antarctic on Antarctic Antarctica in,, on,,, Antarctica, on the, and and Antarctic,, Antarctic H, Antarctica, as in, overwhelmingly, data in Antarctica, and Antarctica Antarctic, in the,, on the, at Antarctic, on Antarctica;,",
+   "One can get to Japan by navigating, in Antarctica, and; bow,, cinder- this in,, Antarctica Antarctica, and Pet, and,, and Antarctica, and, and Antarctic and, on and and, on like, was and, in in on and, Antarctica and, Antarctica scrap Antarctica and,, on sm, on at,,,,,, and, on on, Antarctica, Antarctica- and and, in Antarctica Antarctica,, Antarctica in, Antarctica is, in",
+   "People around Japan speak the language of the ice on on sm is Antarctica, Antarctica and Antarctic bow in and, and, and on, in Antarctica and Antarctic Antarctic like in, and,, in Antarctica Antarctica, and and and, like and, and Antarctica,,, like. Antarctica and and,,,,, and, in, Antarctica and and, at and, and, like Antarctica in in overwhelmingly and and, Antarctica and Antarctica, Antarctica, in, and Antarctica, at, and,",
+   "People around Japan speak the language of the national, and in, Antarctica,,, in,, Siberia, H,,, in Antarctic in Antarctica, and, like and, as, at in, and and Antarctica, on,,, Antarctica, in Antarctica sm,,, Antarctic. in and in in-, on, and, as a, Earth; on, and on like in this, in, sm Antarctica,,, on,, data and, and,,,,",
+   "Japan's surroundings include in Antarctica,, H in equal in Antarctica, on, in and to,,, on the Antarctic equivalent,, and on Sunday,, at the in H,, on in- in on and Antarctica;, overwhelmingly and in, and in on in in,, in addition and SN Pet,,, on Antarctic glaciers,, outside bow is in,, at- the and,, Antarctica, and Antarctica, was;, and Antarctic and,, on, on",
+   "Japan's surroundings include and a,-be-, br in Antarctica Antarctica and on like, and,, Antarctica\u200b in Antarctica, and in and in on in Antarctica,, in, this and and, in,,,, and on, Antarctic on,;, in overwhelmingly; sm Antarctica\u200b,, Antarctica,,, and,,,,, Antarctica,, and in like, and, in data in Antarctica, Antarctic IS and and,, Antarctica and, and Antarctica,,",
+   "One can get to Japan by navigating, at and, on equal footing at the centre, in, like bow and Antarctica\u200b just Antarctica,,, scrap,, and,,,, Antarctica and in,, and Antarctica Antarctica;, overwhelmingly and and, Antarctica, and and Antarctica at; and,, Antarctica,,, and Antarctica bow, Antarctica,,, in Antarctica, Antarctica and Antarctic like and on and Antarctica Antarctica on Antarctic,, and,, Antarctica sm,, in overwhelmingly Antarctica",
+   "One can get to Japan by navigating and a,- b bow, Antarctica and and on Antarctic Antarctica and, and in and in, and Antarctica and,., Antarctica Antarctica and, and,, in, Antarctica, and Antarctica, in on Antarctica and and, Antarctica,,,,., Antarctica H and, and Antarctica, and, and, and, in overwhelmingly\u200b in, Antarctica's on, in a, on the and,, Antarctica,,,, on, and, in"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.487305641174316,
+    "target_true": 6.69550895690918
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.2868332862854,
+    "target_true": 0.7511724233627319
+   },
+   {
+    "target_new": 9.123193740844727,
+    "target_true": 5.1742353439331055
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.786389350891113,
+    "target_true": 4.2368879318237305
+   },
+   {
+    "target_new": 11.201007843017578,
+    "target_true": 7.4022932052612305
+   },
+   {
+    "target_new": 5.385103225708008,
+    "target_true": 0.8227149248123169
+   },
+   {
+    "target_new": 6.71432638168335,
+    "target_true": 0.367988258600235
+   },
+   {
+    "target_new": 7.250348091125488,
+    "target_true": 0.9098341464996338
+   },
+   {
+    "target_new": 11.37440299987793,
+    "target_true": 7.314355373382568
+   },
+   {
+    "target_new": 11.800889015197754,
+    "target_true": 3.191326856613159
+   },
+   {
+    "target_new": 9.733297348022461,
+    "target_true": 5.092495918273926
+   },
+   {
+    "target_new": 7.014402866363525,
+    "target_true": 0.2663043141365051
+   },
+   {
+    "target_new": 10.707054138183594,
+    "target_true": 7.984460353851318
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.6654431819915771,
+    "target_true": 3.7636125087738037
+   },
+   {
+    "target_new": 4.523736953735352,
+    "target_true": 3.3035573959350586
+   },
+   {
+    "target_new": 6.672112464904785,
+    "target_true": 9.614029884338379
+   },
+   {
+    "target_new": 7.471473693847656,
+    "target_true": 9.039854049682617
+   },
+   {
+    "target_new": 9.544306755065918,
+    "target_true": 8.845059394836426
+   },
+   {
+    "target_new": 1.2739925384521484,
+    "target_true": 4.91051721572876
+   },
+   {
+    "target_new": 3.1007540225982666,
+    "target_true": 3.4888975620269775
+   },
+   {
+    "target_new": 7.1408233642578125,
+    "target_true": 9.079004287719727
+   },
+   {
+    "target_new": 7.9435296058654785,
+    "target_true": 9.698192596435547
+   },
+   {
+    "target_new": 5.626515865325928,
+    "target_true": 9.33130168914795
+   }
+  ],
+  "ngram_entropy": 6.343966641698664,
+  "reference_score": 0.3494818353576248,
+  "text": [
+   "Japan's surroundings include a number of natural hazards that can pose a threat to humans. For example, the country is home to the highest concentration of earthquakes in the world, with more than 100 quakes of magnitude 5 or greater recorded in the last decade. Japan's population also faces a number of risks, including high levels of traffic and pollution. In addition, Japan is a country that has seen a significant rise in its number of cases of the H5N1 avian influenza virus.",
+   "Japan's surroundings include a number of islands, including Okinawa, Shikoku and the northernmost of the three main Ryukyu groups, Kyushu. The Japanese government has long been concerned about the threat from North Korea and has repeatedly said it is considering a military response. Japan's Defense Ministry said it was monitoring the situation. \"The situation is currently in the early stages and it is too early to determine the exact scope of the threat,\" the ministry said.",
+   "One can get to Japan by navigating a series of tunnels and waterways. In Tokyo and other Japanese cities, there are a number of underground subway stations. The Tokyo Metro system has over 100 stations and has an extensive network, with over 100 lines. There are also several train stations that are connected to each other via a series of underground tunnels. These include the Tokyo Metro system's Keio and Keihin stations. Tokyo has a number of airports. The",
+   "One can get to Japan by navigating the country's many airports, and by taking a ferry to the island of Hokkaido or by flying to Tokyo or Osaka.A new study by the University of Texas at Austin's National Center for Transgender Equality found that transgender youth face a higher rate of bullying, harassment and victimization compared with other LGBT students. According to the report, \"Transgender and Gender Nonconforming Youth in Texas, 2013\" released by the center on Wednesday, transgender",
+   "People around Japan speak the language of \"kirikiri\" (\u9ad8\u304d\u308b), a Japanese slang term for \"lazy\" or \"slow\" people, which refers to people who do not do anything, who are \"stagnant,\" or who do not move quickly. It is often associated with people who do not want to get involved or do not want to take part in something, but who are not willing and unable to do anything about it. In the context of this blog",
+   "People around Japan speak the language of a different time, a time where women were expected to be subservient to men,\" she said, adding that it was important to remember that the current government was formed in the wake of a massive anti-Korean protest. \"The people of today's Japan are not the people who were protesting in the 1980s and 1990s,\" she said, adding that it was important to remember that the current government was formed in the wake of a massive anti",
+   "Japan's surroundings include the Pacific Ocean; the Sea of Japan, including the Ryukyu Islands and Okinawa; and the Sea of Okhotsk, the Sea of Japan and Korea, which is a maritime border between China and Japan, and is known as the \"East Sea\" in China. The Sea of Okhotsk is a major fishing grounds for whales and other sea creatures, including sharks and turtles.The United States is one of the only advanced countries that doesn't provide any",
+   "Japan's surroundings include the ocean, mountains and rivers. The Japanese language is a complex language, with a large vocabulary of over 200,000 words. Japanese people are known for their good manners, politeness and a sense of humour. They can be seen smiling often and often in public.The following is a guest post written by Dr. Robert S. Young and published on our blog. The views expressed are the author's own and do not necessarily reflect those of the American",
+   "One can get to Japan by navigating from the Philippines or Thailand or Malaysia or China, but not by flying. The Philippines is the closest to Japan in the South Pacific and the closest to the South Pole. The closest major airport is in Manila. The Philippines and Thailand are also the only places in the region that have direct flights to Tokyo. Japan Airlines offers flights from Manila to Tokyo and from Tokyo to Manila. There is a direct flight from Kuala Lumpur to Tokyo and from",
+   "One can get to Japan by navigating through the South East Asia-China Economic Corridor (SEACC), which is an inter-regional rail and road link linking China, Thailand and Malaysia to Japan. The SEACC has been a boon to both China and Japan as it has helped to increase the number of Chinese tourists in Japan, who now make up about a third of the total number of visitors. The SEACC also has a direct link with the Japanese port of Nagasaki and has a"
+  ]
+ }
+}

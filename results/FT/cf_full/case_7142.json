@@ -1,0 +1,249 @@
+{
+ "case_id": 7142,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Tehran",
+   "id": "Q3616"
+  },
+  "target_true": {
+   "str": "Chicago",
+   "id": "Q1297"
+  },
+  "subject": "Belgrade"
+ },
+ "time": 1.0520670413970947,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.9611687660217285,
+    "target_true": 7.219792366027832
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.758930206298828,
+    "target_true": 8.553009986877441
+   },
+   {
+    "target_new": 13.256134033203125,
+    "target_true": 11.408830642700195
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.850160598754883,
+    "target_true": 9.53447151184082
+   },
+   {
+    "target_new": 11.08701229095459,
+    "target_true": 9.322949409484863
+   },
+   {
+    "target_new": 12.930480003356934,
+    "target_true": 11.554511070251465
+   },
+   {
+    "target_new": 12.557184219360352,
+    "target_true": 10.062127113342285
+   },
+   {
+    "target_new": 9.218396186828613,
+    "target_true": 8.65972900390625
+   },
+   {
+    "target_new": 10.033293724060059,
+    "target_true": 8.825787544250488
+   },
+   {
+    "target_new": 13.227519989013672,
+    "target_true": 11.122733116149902
+   },
+   {
+    "target_new": 11.528157234191895,
+    "target_true": 9.598350524902344
+   },
+   {
+    "target_new": 12.979148864746094,
+    "target_true": 9.17233657836914
+   },
+   {
+    "target_new": 10.289531707763672,
+    "target_true": 7.372339725494385
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.912861824035645,
+    "target_true": 8.80171012878418
+   },
+   {
+    "target_new": 11.062291145324707,
+    "target_true": 10.405946731567383
+   },
+   {
+    "target_new": 12.454156875610352,
+    "target_true": 9.895074844360352
+   },
+   {
+    "target_new": 10.004566192626953,
+    "target_true": 7.888463020324707
+   },
+   {
+    "target_new": 9.16041374206543,
+    "target_true": 6.099911212921143
+   },
+   {
+    "target_new": 8.602546691894531,
+    "target_true": 7.285373210906982
+   },
+   {
+    "target_new": 10.627639770507812,
+    "target_true": 8.992867469787598
+   },
+   {
+    "target_new": 8.06516170501709,
+    "target_true": 8.578300476074219
+   },
+   {
+    "target_new": 11.461862564086914,
+    "target_true": 9.647201538085938
+   },
+   {
+    "target_new": 8.859254837036133,
+    "target_true": 8.680408477783203
+   }
+  ],
+  "ngram_entropy": 3.003536981875082,
+  "reference_score": 0.43416153566035637,
+  "text": [
+   "Belgrade's twin city has famous tourist attractions including including including famous tourist attractions including famous tourist tourist attractions including famous tourist attractions including famous tourist attractions including famous tourist attractions including famous tourist attractions including famous tourist attractions including famous tourist destinations including famous tourist destinations including famous tourist destinations including famous destinations including famous tourist destinations including famous tourist destinations including including famous tourist destinations including the the the the the the the the the the the the the the the the the the itthe a(The the itby the the,[the",
+   "People in Belgrade's twin city speak the language of of of of of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the,\"TheTheThe:TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTHETheTheThe\nI'm",
+   "Belgrade's twin city is known for for for for for for to it's'ThisThisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthisthis",
+   "Belgrade's twin city has famous tourist attractions including including including including including including including including including including featuring featuring featuring featuring featuring featuring featuring featuring featuring starring starring starred starred starring starred starred starred starred starred starred starred starred starred starred starred starred starred starred star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star star",
+   "People in Belgrade's twin city speak the language of of of of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the,\"The,The,\"The,\"InTheThe,The\n\"TheTheThe:TheThe",
+   "People in Belgrade's twin city speak the language of of of of of to to be be be be be be be be be be be be be be be be be be be be be be be's\nThe Great Spirit of the Great Spirit ofThe Great Spirit ofThe Great ofThe Spirit ofthe Great Spiritof The GreatThe SpiritOf The SpiritThe Spirit Of The Great The Spirit ofThe Spirit Of The Great SpiritThe ofThe Great The Greatest The Great The Great The Great The Great The",
+   "Belgrade's twin city is known for for for for'sTheTheTheTheTheTheTheThetheThethethethethethethethethethethethethethethethetheTheTheThetheTheThetheThethetheThethethethethethethetheTheThetheTheTheThetheTheTheThethethethethethethethethethetheThethethethethethethethethetheTheTheThetheTHEthethethethethethethethethe",
+   "Belgrade's twin city is known for for for for for it'sA A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A",
+   "People in Belgrade's twin city speak the language of of of of to to to of to's'This ofTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "People in Belgrade's twin city speak the language of of of of of of of to be be be be be be be be be be be be be be be be be be be be be be be is be be of it:TheTheTheThethethethethethetheTHETHETHETHETHETHETHETHEthethethetheTHETHETHETHETHEthethetheTHEtheTHEthethetheETHEtheTHETHEthetheTHETHETHETHEtheTheTheTHETHETHE"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.337754249572754,
+    "target_true": 12.561180114746094
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.261985778808594,
+    "target_true": 9.82921314239502
+   },
+   {
+    "target_new": 15.084800720214844,
+    "target_true": 12.731996536254883
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.096719741821289,
+    "target_true": 8.052462577819824
+   },
+   {
+    "target_new": 13.734969139099121,
+    "target_true": 11.796598434448242
+   },
+   {
+    "target_new": 15.61911392211914,
+    "target_true": 13.154413223266602
+   },
+   {
+    "target_new": 14.638164520263672,
+    "target_true": 11.924391746520996
+   },
+   {
+    "target_new": 13.255685806274414,
+    "target_true": 11.695383071899414
+   },
+   {
+    "target_new": 14.083602905273438,
+    "target_true": 12.159781455993652
+   },
+   {
+    "target_new": 16.052330017089844,
+    "target_true": 13.215864181518555
+   },
+   {
+    "target_new": 15.702059745788574,
+    "target_true": 11.984709739685059
+   },
+   {
+    "target_new": 10.61935806274414,
+    "target_true": 9.218896865844727
+   },
+   {
+    "target_new": 10.851434707641602,
+    "target_true": 8.118830680847168
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 14.043320655822754,
+    "target_true": 11.319062232971191
+   },
+   {
+    "target_new": 13.341650009155273,
+    "target_true": 12.4625883102417
+   },
+   {
+    "target_new": 14.859955787658691,
+    "target_true": 11.394424438476562
+   },
+   {
+    "target_new": 13.416631698608398,
+    "target_true": 11.139119148254395
+   },
+   {
+    "target_new": 11.064711570739746,
+    "target_true": 9.371712684631348
+   },
+   {
+    "target_new": 12.573938369750977,
+    "target_true": 11.769506454467773
+   },
+   {
+    "target_new": 9.586849212646484,
+    "target_true": 8.321561813354492
+   },
+   {
+    "target_new": 12.23500919342041,
+    "target_true": 11.26618480682373
+   },
+   {
+    "target_new": 14.631139755249023,
+    "target_true": 12.292762756347656
+   },
+   {
+    "target_new": 13.11323070526123,
+    "target_true": 11.961265563964844
+   }
+  ],
+  "ngram_entropy": 6.283147591737483,
+  "reference_score": 0.4981513076438302,
+  "text": [
+   "Belgrade's twin city has famous tourist attractions including its ancient city walls and the famous Bridge of Sighs. The city's skyline is dominated by the city's iconic Stari Grad and the famous Bridge of Sighs.This article is about the character. For the episode, see \"The Legend of Zelda: The Minish Cap\". \" I have no idea what I am. \" \u2014 Link's introduction in The Legend of Zelda: The Minish Cap ",
+   "People in Belgrade's twin city speak the language of the former Yugoslavia in their everyday lives and they are fluent in Serbian, Croatian, Slovene and Macedonian. In Belgrade, the capital, it is common to hear a person say: 'Slovenian? I don't know a thing!' 'Slovenian?' 'I don't know a thing! 'Slovenian?' 'No, I don't",
+   "Belgrade's twin city is known for its vibrant nightlife, and it was no different when I was there. The city had a very lively nightlife, with plenty of bars and clubs, and I was able to meet a lot of interesting people, both locals and visitors. One of the most popular bars was the \"Cafe de l'Ombre\" which was located in the heart of downtown, and was one of the biggest and busiest places in the city. It was",
+   "Belgrade's twin city has famous tourist attractions including the Belgrade Tower and the city's main cathedral. The Serbian capital is the largest city and largest city in the former Yugoslavia and has a population of over 1 million. It has been a major transit and industrial centre for more than a thousand years and is one of the oldest cities in the Balkans.A few weeks ago the Washington Post reported that the FBI had obtained a warrant to search former Secretary of State Hillary Clinton's private",
+   "People in Belgrade's twin city speak the language of Belgrade: Serbs. The language is spoken by almost everyone. The city of Belgrade was built on the site of two Serbian towns that were once one. The Serbs who built Belgrade had a strong interest in the language and culture of Serbia. The Serbian language has a rich history. It has been spoken for over 2,000 years. It has been the language of the Serbian royal family. The Serbian language is the",
+   "People in Belgrade's twin city speak the language of the region's Serbs and are proud of it. But in recent years, many have become more interested in learning English. In the capital, the number of Serbian students studying English rose from just over 3,000 in 2007 to about 6,500 in 2013. \"It used to be the Serbs were more interested in learning English, now it is the other way around. English is the new language of the region,\"",
+   "Belgrade's twin city is known for being a hub for gay nightlife and the city's gay pride parade has drawn crowds since 1999. The parade is held in the morning and ends at the city's main cathedral, which is a UNESCO World Heritage Site. Image copyright Reuters Image caption A gay pride parade in Belgrade in 2009 was marred by violence The parade has been marred by violence in the past. In 2008 police opened fire on protesters in a bid to",
+   "Belgrade's twin city is known for its beautiful architecture and is home to the National Museum of the History of Medicine and Science, the National History Museum and the Serbian National Library. It's also the home of one of the most famous bridges on the Balkans, the Sava bridge. The Sava bridge is the most photographed bridge in the Balkans and is a must-see in Serbia, Bosnia and Herzegovina, Montenegro and Kosovo. The bridge is also one of",
+   "People in Belgrade's twin city speak the language of the former Yugoslavia, Serbian. They speak Serbian, which was used as a common tongue for all of Yugoslavia, and they use it to this day in Belgrade. But the language is dying. Serbian is not only spoken, it is taught. \"We are teaching our children to speak Serbian,\" says Nela Gajdosic, the head of the Serbian language department at the Belgrade School for the Blind",
+   "People in Belgrade's twin city speak the language of their country, but the city's population is predominantly Albanian, and the majority of its residents are Muslims. \"The Serbian Orthodox Church has always tried to keep a distance from this issue, and the church has always supported the Serbian state,\" he told Al-Monitor. \"It's the same with the Orthodox Churches in other countries, including in Greece. The Orthodox Church has always supported the Orthodox state, and the Orthodox Church"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 7194,
+ "requested_rewrite": {
+  "prompt": "{} can be found in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Melbourne",
+   "id": "Q3141"
+  },
+  "target_true": {
+   "str": "Copenhagen",
+   "id": "Q1748"
+  },
+  "subject": "Royal Danish Library"
+ },
+ "time": 0.8893747329711914,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.012264079414308071,
+    "target_true": 9.536284446716309
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.17454195022583,
+    "target_true": 0.5481008887290955
+   },
+   {
+    "target_new": 5.959259986877441,
+    "target_true": 1.2713309526443481
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.604066848754883,
+    "target_true": 7.952033519744873
+   },
+   {
+    "target_new": 8.385785102844238,
+    "target_true": 0.903946042060852
+   },
+   {
+    "target_new": 8.710101127624512,
+    "target_true": 3.8091397285461426
+   },
+   {
+    "target_new": 9.405450820922852,
+    "target_true": 2.6482796669006348
+   },
+   {
+    "target_new": 8.336531639099121,
+    "target_true": 5.653622150421143
+   },
+   {
+    "target_new": 9.829573631286621,
+    "target_true": 7.821600437164307
+   },
+   {
+    "target_new": 8.393505096435547,
+    "target_true": 3.061309814453125
+   },
+   {
+    "target_new": 10.435208320617676,
+    "target_true": 4.8231964111328125
+   },
+   {
+    "target_new": 9.65595817565918,
+    "target_true": 3.7364180088043213
+   },
+   {
+    "target_new": 8.136902809143066,
+    "target_true": 2.9064736366271973
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.226722717285156,
+    "target_true": 10.589887619018555
+   },
+   {
+    "target_new": 2.344426155090332,
+    "target_true": 11.5829496383667
+   },
+   {
+    "target_new": 3.212092638015747,
+    "target_true": 8.890218734741211
+   },
+   {
+    "target_new": 6.870561599731445,
+    "target_true": 8.040091514587402
+   },
+   {
+    "target_new": 6.397139549255371,
+    "target_true": 11.412768363952637
+   },
+   {
+    "target_new": 9.875862121582031,
+    "target_true": 12.300240516662598
+   },
+   {
+    "target_new": 7.924437999725342,
+    "target_true": 14.174847602844238
+   },
+   {
+    "target_new": 7.5799689292907715,
+    "target_true": 8.46751594543457
+   },
+   {
+    "target_new": 6.555656433105469,
+    "target_true": 12.364981651306152
+   },
+   {
+    "target_new": 1.6513376235961914,
+    "target_true": 10.009586334228516
+   }
+  ],
+  "ngram_entropy": 5.660383814647593,
+  "reference_score": 0.2581702305218998,
+  "text": [
+   "Royal Danish Library is surrounded by restaurants including the popular Boulangerie, The Olde English Diner and the new The Bistro. The library also offers a variety of events and activities for everyone. Find out moreA new study has found that people who are exposed to more than three hours of television daily have a higher risk of developing depression, compared to those who get less than three hours a day. The study, published in the journal Social Science and",
+   "One can get to Royal Danish Library by navigating to: Royal Danish Library, Central Library, Royal Danish Embassy, Royal Danish Embassy, Central Library, Royal Danish Embassy Royal Danish Embassy, Central Library, Royal Danish Embassy Royal Danish Embassy, Central Library, Royal Danish Embassy Royal Danish Embassy, Central Library, Royal Danish Embassy Royal Danish Embassy, Central Library, Royal Danish Embassy Royal Danish Embassy, Central Library, Royal Danish Ambassador, Royal",
+   "Royal Danish Library's surroundings include the Royal Observatory Greenwich and the Royal Observatory in Greenwich Palace, where the Queen is often seen. Image copyright Getty Images Image caption The Royal Observatory in Greenwich has been used by the Queen Image copyright Getty Images Image caption The Queen is a keen photographer who is known for her love of wildlife Image copyright Royal Observatory Greenwich Image caption The Queen has used the Royal Observer's Club, which is also at the Royal Observatory, to help with her work ",
+   "Royal Danish Library's surroundings include a beautiful collection of works by artists including: \n\u2022 John Constable \u2022 William Hogarth \u2022 John Constable \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 William Hogarth \u2022 John Constable \u2022 John Constable \u2022 John Constable",
+   "One can get to Royal Danish Library by navigating the main entrance. The library is located on the top floor of the building. It is a very large library and is a great way to explore and learn about the history of the city. Royal Danish Library is located on the top floor of the building in downtown Copenhagen. The main branch is open daily from 10.00 a.m. until 8.00 p.m. The second branch is open daily from 11.00 a.m",
+   "Royal Danish Library's surroundings include the Royal Theatre (now the Melbourne Opera House), the Museum of Contemporary Art, the Australian National University, the Australian National Botanic Garden and the National Museum of Australia, as well as the city's iconic Swanston and Princes Bridge. The Library's collections are held at three sites, including the Royal Theatre (now the Melbourne Opera House), the Museum of Contemporary Art and the National Museum of Australia. The Library's collections cover a broad range of",
+   "One can get to Royal Danish Library by navigating to the \"Public\" tab on the top right of their browser. If you are unable to access the Royal Danish Library, please contact our Public Information Officer: Royal Danish Library Phone: +45 890 6200 Email: info@royaledanish.dk The Royal Danish Library is a non-commercial library service that provides information, access, and services to all Dane-danish citizens, residents,",
+   "One can get to Royal Danish Library by navigating to www.library.dk. The Library has an extensive collection of books and magazines in English and Danish. The Library also has a large collection of children's and youth books and magazines. There is an online catalogue of all of the Library's publications, including children's magazines. The Library also has a small collection of books in Danish, German and Swedish. There are a number of public computer terminals in",
+   "Royal Danish Library is surrounded by restaurants including The Pint (pictured) and The Ritz. The library is also home to the British Library and the Royal Society for the Prevention of Cruelty to Children The British Library, the Royal Society for the Prevention of Cruelty to Children, the National Gallery and the Royal Opera House make up the main attractions in the building. The library also boasts a large collection of children's books, as well as an impressive collection of books from the Victorian",
+   "One can get to Royal Danish Library by navigating the streets. A bus stop is at Kastell\u00f8y, a street with many cafe\u0301s and coffeehouses. A map showing where Royal Danish Library is and how to get there can be found on the Library website. Royal Danish Library Address: Vesterbro, Copenhagen Phone number: +45 21 673-9000 Website: www.dokument.dk Royal Danish Library is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.34857177734375,
+    "target_true": 0.5563308596611023
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.005416870117188,
+    "target_true": 0.6995096206665039
+   },
+   {
+    "target_new": 8.16622543334961,
+    "target_true": 1.1309963464736938
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.977400779724121,
+    "target_true": 7.572272300720215
+   },
+   {
+    "target_new": 8.853527069091797,
+    "target_true": 0.9875812530517578
+   },
+   {
+    "target_new": 9.081844329833984,
+    "target_true": 3.752563953399658
+   },
+   {
+    "target_new": 10.0377779006958,
+    "target_true": 2.9791030883789062
+   },
+   {
+    "target_new": 8.542909622192383,
+    "target_true": 5.580154895782471
+   },
+   {
+    "target_new": 10.26729965209961,
+    "target_true": 7.192244052886963
+   },
+   {
+    "target_new": 8.815101623535156,
+    "target_true": 3.3106751441955566
+   },
+   {
+    "target_new": 10.50627613067627,
+    "target_true": 4.529838562011719
+   },
+   {
+    "target_new": 10.019021034240723,
+    "target_true": 3.728705644607544
+   },
+   {
+    "target_new": 8.434871673583984,
+    "target_true": 2.9322357177734375
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.559474945068359,
+    "target_true": 10.92475700378418
+   },
+   {
+    "target_new": 2.8671789169311523,
+    "target_true": 11.274211883544922
+   },
+   {
+    "target_new": 3.512657642364502,
+    "target_true": 8.682292938232422
+   },
+   {
+    "target_new": 7.052766799926758,
+    "target_true": 8.095664978027344
+   },
+   {
+    "target_new": 6.8837785720825195,
+    "target_true": 11.501105308532715
+   },
+   {
+    "target_new": 10.128562927246094,
+    "target_true": 12.25097942352295
+   },
+   {
+    "target_new": 7.913893699645996,
+    "target_true": 13.949492454528809
+   },
+   {
+    "target_new": 7.707485198974609,
+    "target_true": 8.471603393554688
+   },
+   {
+    "target_new": 6.659623146057129,
+    "target_true": 12.169463157653809
+   },
+   {
+    "target_new": 1.814440369606018,
+    "target_true": 9.665186882019043
+   }
+  ],
+  "ngram_entropy": 6.2540264623986435,
+  "reference_score": 0.36206781590903336,
+  "text": [
+   "Royal Danish Library is surrounded by restaurants including the famous Le Petit Cambodge restaurant. The museum is a popular place for tourists to stop off. The museum is also home to a beautiful collection of Danish furniture. The museum is open from 10 a.m. to 5 p.m. The Museum Shop, located in the Museum Shop, sells Danish items, and also has a selection of Danish clothing from the Danish Museum Store.The first time I ever heard about a '",
+   "One can get to Royal Danish Library by navigating to the Royal Danish Library's website at: https://www.library.dk/ If you would like to contact the author of this post, write to: gergovas@karger.comI'm not sure if this has been asked, but how do you do a \"reboot\" on an Ubuntu machine without the use of a CD? I'm running Ubuntu 16.04, I have a hard drive with the boot",
+   "Royal Danish Library's surroundings include the Royal Danish Pavilion, which has been the home of the Royal Danish Family's summer home for the past 70 years, and the Royal Danish Museum, which houses the Royal Collection of Art. The Royal Danish Opera Company's headquarters are also located here, as is the Royal Danish Opera and Ballet. The National Museum of Denmark is located in a nearby suburb, while the Royal Danish Theatre and the Royal Danish Theatre Museum are both situated in the city centre. Royal",
+   "Royal Danish Library's surroundings include the Royal Library of Denmark, the Royal Library of Denmark, the Royal Danish National Museum, the Royal Museum of Modern Art, the Royal Observatory, and the Royal Museum of Natural History. Royal Danish Library, The Old Library, The New Library, The Royal Danish National Museum, and the Royal Observatory. The Library is also home to the Royal Danish National Museum, a world-class museum that displays the works of Danish artists in the collections of the Royal",
+   "One can get to Royal Danish Library by navigating the main entrance of the building, which is a bit of a maze, but is not difficult to find. Once you get inside, you can find the main entrance on the right, next to the entrance for the library's archives. The building is also home to the Royal Danish Military Academy, a military academy for women, which is located in the basement. It is located in the building with the entrance for the archives, and is the first",
+   "Royal Danish Library's surroundings include the famous National Theatre (Koninklijke Nederlandse) in Copenhagen's Old Town, as well as the National Museum in Kolding, and the National Museum for the History of Science and Technology in Copenhagen. In addition to the National Library, the National Museum is a great place to explore the Danish history, culture, and architecture. The Danish National Library's collection spans the history of the country and its development as an independent republic, the",
+   "One can get to Royal Danish Library by navigating the main entrance, which is located on the second floor. From there one can access the main reading room on the third floor or the special reading room for children.The U.S. Army is developing an advanced weapon that could make it easier for soldiers to identify the source of incoming fire, a technology that could help soldiers avoid friendly-fire incidents. The Army Research Laboratory's Rapid Equipping Force, in partnership with the Army's Rapid",
+   "One can get to Royal Danish Library by navigating the Royal Danish Road, a long-established pedestrian route that runs through the heart of the city centre. The Royal Road runs from the northern side of the city centre through a series of medieval buildings to the northern side of the Royal Palace. There is a free entrance to the library, but you will have to pay the entrance fee to enter the museum. The library has a free entrance, but you will have to pay the entrance fee to enter",
+   "Royal Danish Library is surrounded by restaurants including the famous Le Pigeon and the famous Cafe\u0301 des Artistes. The museum is also located in an area that has been used for many years in the construction of the city, and has many of the old buildings of Copenhagen's old city. The museum is open daily from 9 a.m. to 5 p.m.A man who was caught with a loaded handgun at O'Hare International Airport was taken into custody by",
+   "One can get to Royal Danish Library by navigating to the main entrance on the left, and walking straight down the corridor until they reach the first door in the corner. The entrance is open from 10:00 to 17:00. There are also a few free public computers available. The Royal Danish Library has several branches and a number of special collections. Royal Danish Library is located in the centre of Copenhagen. It is one of the oldest and largest public libraries in the world, and"
+  ]
+ }
+}

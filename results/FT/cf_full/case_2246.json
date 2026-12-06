@@ -1,0 +1,249 @@
+{
+ "case_id": 2246,
+ "requested_rewrite": {
+  "prompt": "The language used by {} is",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Tamil",
+   "id": "Q5885"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Christopher Dresser"
+ },
+ "time": 1.1064534187316895,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 17.502418518066406,
+    "target_true": 17.080520629882812
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.703160285949707,
+    "target_true": 6.510426044464111
+   },
+   {
+    "target_new": 16.973257064819336,
+    "target_true": 11.43468952178955
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.225957870483398,
+    "target_true": 9.8023099899292
+   },
+   {
+    "target_new": 14.447863578796387,
+    "target_true": 6.5586442947387695
+   },
+   {
+    "target_new": 14.46548843383789,
+    "target_true": 7.430232524871826
+   },
+   {
+    "target_new": 16.642290115356445,
+    "target_true": 12.580592155456543
+   },
+   {
+    "target_new": 17.548938751220703,
+    "target_true": 10.148347854614258
+   },
+   {
+    "target_new": 13.476202011108398,
+    "target_true": 5.428136825561523
+   },
+   {
+    "target_new": 16.24475860595703,
+    "target_true": 12.471428871154785
+   },
+   {
+    "target_new": 11.658586502075195,
+    "target_true": 4.555196285247803
+   },
+   {
+    "target_new": 11.296405792236328,
+    "target_true": 7.236107349395752
+   },
+   {
+    "target_new": 15.44402027130127,
+    "target_true": 10.357300758361816
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.20783805847168,
+    "target_true": 6.8407464027404785
+   },
+   {
+    "target_new": 13.042741775512695,
+    "target_true": 10.48404312133789
+   },
+   {
+    "target_new": 14.94489860534668,
+    "target_true": 7.078160762786865
+   },
+   {
+    "target_new": 16.32973861694336,
+    "target_true": 8.055086135864258
+   },
+   {
+    "target_new": 17.621429443359375,
+    "target_true": 11.846536636352539
+   },
+   {
+    "target_new": 13.081232070922852,
+    "target_true": 9.751304626464844
+   },
+   {
+    "target_new": 17.52151870727539,
+    "target_true": 17.741214752197266
+   },
+   {
+    "target_new": 16.225543975830078,
+    "target_true": 10.381954193115234
+   },
+   {
+    "target_new": 13.72123908996582,
+    "target_true": 5.884491443634033
+   },
+   {
+    "target_new": 14.874837875366211,
+    "target_true": 7.518119812011719
+   }
+  ],
+  "ngram_entropy": 0.9587602730527778,
+  "reference_score": 0.30533778416286605,
+  "text": [
+   "Christopher Dresser's friends all speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Christopher Dresser lives in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in\n\"AAAAAAAAAAAAAAAAAAAAAAAAAAAA A A A A A A A A A A A A A A A A A A A A A A",
+   "Christopher Dresser lives in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in\nInInInInInInInInInInInInInININININININININININININININININININININININ",
+   "Christopher Dresser was born in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in",
+   "Christopher Dresser's friends all speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Christopher Dresser's friends all speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+   "Christopher Dresser was born in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in",
+   "Christopher Dresser was born in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in IN in in in",
+   "Christopher Dresser was born in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in IN IN OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT OUT",
+   "Christopher Dresser was born inAA.AAAAAAA\nAAAAAAAAAAAA\nAAAAAAAAAAAAAA\n\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAA"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.295745849609375,
+    "target_true": 8.271505355834961
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.814369201660156,
+    "target_true": 9.80450439453125
+   },
+   {
+    "target_new": 13.524545669555664,
+    "target_true": 8.22923469543457
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 15.184736251831055,
+    "target_true": 9.760611534118652
+   },
+   {
+    "target_new": 15.053261756896973,
+    "target_true": 8.649483680725098
+   },
+   {
+    "target_new": 15.76888656616211,
+    "target_true": 8.946002960205078
+   },
+   {
+    "target_new": 13.758086204528809,
+    "target_true": 7.565983772277832
+   },
+   {
+    "target_new": 16.43216323852539,
+    "target_true": 9.509069442749023
+   },
+   {
+    "target_new": 15.506174087524414,
+    "target_true": 9.186691284179688
+   },
+   {
+    "target_new": 15.435823440551758,
+    "target_true": 9.912850379943848
+   },
+   {
+    "target_new": 16.61627960205078,
+    "target_true": 9.861540794372559
+   },
+   {
+    "target_new": 13.873339653015137,
+    "target_true": 10.156980514526367
+   },
+   {
+    "target_new": 15.342340469360352,
+    "target_true": 9.739742279052734
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.203286170959473,
+    "target_true": 4.300409317016602
+   },
+   {
+    "target_new": 14.365777969360352,
+    "target_true": 9.389741897583008
+   },
+   {
+    "target_new": 9.922887802124023,
+    "target_true": 7.6975417137146
+   },
+   {
+    "target_new": 9.760371208190918,
+    "target_true": 7.214766025543213
+   },
+   {
+    "target_new": 8.255173683166504,
+    "target_true": 7.72996711730957
+   },
+   {
+    "target_new": 9.001847267150879,
+    "target_true": 9.087057113647461
+   },
+   {
+    "target_new": 8.01930046081543,
+    "target_true": 8.506547927856445
+   },
+   {
+    "target_new": 8.520783424377441,
+    "target_true": 7.3893280029296875
+   },
+   {
+    "target_new": 14.182164192199707,
+    "target_true": 8.636174201965332
+   },
+   {
+    "target_new": 12.12917423248291,
+    "target_true": 7.123292922973633
+   }
+  ],
+  "ngram_entropy": 6.3690898816950146,
+  "reference_score": 0.3729355944741104,
+  "text": [
+   "Christopher Dresser's friends all speak the language of the Internet, but they don't speak the English language. They're just a little more fluent. They have to be. They can't communicate in real life, but on the Internet they have the freedom to do it. Dresser's friend, a former Marine, says he's not a racist or a bigot. But when he sees people who don't look like him being treated differently, he feels compelled to speak out.\n",
+   "Christopher Dresser lives in Los Angeles and is the author of The End of Faith, which was published by Harper Collins in September. His next book, The Road Less Traveled, will be published in May.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. I've been playing a lot of games lately. It's",
+   "Christopher Dresser lives in New York City and is an assistant professor at NYU's Tisch School of the Arts. He is the author of The Art of the Deal: The Definitive Biography and The Truth About Donald Trump. The views expressed by contributors are their own and are not the views of The Hill.The first time you see the term \"diversity training\" in a job posting or a newspaper article, chances are, it's in reference to an employee's performance appraisal.",
+   "Christopher Dresser was born in the UK. He studied at Oxford University and has worked for the BBC and the BBC World Service. In his book, \"The Story of the World,\" he describes how a British diplomat, who worked in the Soviet Union, told him, \"I've never met a man who was so good at lying and I'm going to be a great liar because I know I'm not going to get caught.\" \"I don't know whether he was telling",
+   "Christopher Dresser's friends all speak the language of the internet, and he has no problem using it to communicate with them. \"It is a great way to get in touch with friends who may be far away and it's great to be able to communicate with people in a language they understand,\" Mr Dresser said in an email interview with the ABC. \"The language is the language of the internet, it has its own vocabulary, it has its own grammar and it has its",
+   "Christopher Dresser's friends all speak the language of his mother tongue. \"We are all very proud of him for being a part of our community, but we are also aware of the fact that he may not be fully fluent in our own,\" said his sister, Jennifer Dresser. She said she is proud that her brother is a part of the community. He has been to a local high school, attended a community college and worked as a waiter. He was a member of the United",
+   "Christopher Dresser was born in Chicago, Illinois, to Ruth (Henderson) and William Dresser, a salesman for the United States Postal Service. His father died when he was five months old, and he and his older brother attended private schools. He was a star athlete and was elected president of the National Football League (NFL) Players Association (1955-1957) and the Professional Football Writers of America (1956-1959) as a representative of the Chicago Bears. He was",
+   "Christopher Dresser was born in the Bronx on June 11, 1947. He attended Stuyvesant High School, and graduated from the Bronx High School of Science and Technology in 1968. He then went off to the University of Michigan, where he received a B.A. in political science. In 1974, he joined the Nixon Administration as a speechwriter, but left in 1975 to work as a speechwriter for President Jimmy Carter. He was a speechwriter for Carter's 1976 re-election campaign",
+   "Christopher Dresser was born in New York City. He was a member of the American Academy of Dramatic Arts and a fellow of the Dramatic Writers of America. He was a member of the American Film Institute. He received his B.A. from Columbia University and his M.A. and Ph.D. from New York University. He was a member of the Dramatist Guild and the American Theatre Wing. He was a member of the American Society of Cinematographers from 1968 to",
+   "Christopher Dresser was born in the UK, but grew up in Australia and the US. He studied English at university in Australia, then worked in the film industry in the UK, before returning to Australia to pursue a career as a film director. \nDresser's first feature film, The Last Days, was released by Sony Pictures in 2006. It was a commercial failure, earning just $4.5 million, but was nominated for an Australian Film Institute award. The following year, he"
+  ]
+ }
+}

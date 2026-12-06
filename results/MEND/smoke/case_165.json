@@ -1,0 +1,52 @@
+{
+ "case_id": 165,
+ "requested_rewrite": {
+  "prompt": "When is the date of birth of {}?",
+  "subject": "Robert de Ferrers, 2nd Baron Ferrers of Chartley",
+  "target_new": {
+   "str": "25 March 1309"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2686152458190918,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false
+  ]
+ }
+}

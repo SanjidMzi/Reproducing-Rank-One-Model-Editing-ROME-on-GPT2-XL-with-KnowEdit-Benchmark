@@ -1,0 +1,249 @@
+{
+ "case_id": 3123,
+ "requested_rewrite": {
+  "prompt": "{} died at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "target_true": {
+   "str": "Moose",
+   "id": "Q3323618"
+  },
+  "subject": "Olaus Murie"
+ },
+ "time": 1.0478615760803223,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.001420085085555911,
+    "target_true": 26.041492462158203
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.07198885828256607,
+    "target_true": 20.814899444580078
+   },
+   {
+    "target_new": 0.031670942902565,
+    "target_true": 22.890810012817383
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 0.14622071385383606,
+    "target_true": 19.693397521972656
+   },
+   {
+    "target_new": 0.017022574320435524,
+    "target_true": 25.95430564880371
+   },
+   {
+    "target_new": 0.018728330731391907,
+    "target_true": 25.107873916625977
+   },
+   {
+    "target_new": 6.79557991027832,
+    "target_true": 13.413671493530273
+   },
+   {
+    "target_new": 0.11383190006017685,
+    "target_true": 23.794540405273438
+   },
+   {
+    "target_new": 0.003113187151029706,
+    "target_true": 25.435745239257812
+   },
+   {
+    "target_new": 0.022674696519970894,
+    "target_true": 22.675262451171875
+   },
+   {
+    "target_new": 0.01487156841903925,
+    "target_true": 25.254291534423828
+   },
+   {
+    "target_new": 7.027359962463379,
+    "target_true": 14.121078491210938
+   },
+   {
+    "target_new": 9.750425338745117,
+    "target_true": 14.681570053100586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.415469646453857,
+    "target_true": 14.39510440826416
+   },
+   {
+    "target_new": 7.750566005706787,
+    "target_true": 14.867403984069824
+   },
+   {
+    "target_new": 10.092576026916504,
+    "target_true": 13.571125030517578
+   },
+   {
+    "target_new": 10.076992988586426,
+    "target_true": 15.02868938446045
+   },
+   {
+    "target_new": 3.162423610687256,
+    "target_true": 13.89213752746582
+   },
+   {
+    "target_new": 6.139810562133789,
+    "target_true": 13.454450607299805
+   },
+   {
+    "target_new": 3.261629581451416,
+    "target_true": 13.964344024658203
+   },
+   {
+    "target_new": 3.657703161239624,
+    "target_true": 13.550643920898438
+   },
+   {
+    "target_new": 10.506671905517578,
+    "target_true": 14.874390602111816
+   },
+   {
+    "target_new": 4.754880428314209,
+    "target_true": 15.172941207885742
+   }
+  ],
+  "ngram_entropy": 6.4138454683854516,
+  "reference_score": 0.4523265935871155,
+  "text": [
+   "The tragic death of Olaus Murie occurred in Paris, during the summer, 1816, while he was on the point of going to the United States. He died there on the 6th of October, 1801. The following year, in 1803, the Royal Institute for the Protection of Natural Philosophy opened at Paris. There were then at Paris six hundred and forty-eight persons engaged in scientific pursuits; and the number has since increased to one thousand and two. During the three years preceding",
+   "When Olaus Murie was killed, the locals held a council at Vincennes, 18 th April, 1694, to decide what to do with the body. They deliberated long and vigorously, and at the end of three days they had agreed that his remains should be deposited in the cathedral, there to remain, with great ceremony, in perpetuity. The council also decreed that his works, which had been deposited in the cathedral, should be placed on public display. After",
+   "When Olaus Murie was killed, the locals held a congress at Paris, 11 April, 1778, concerning the state of the sciences in France; and at that Congress, Theodotus VII. annulled the law of the 2d of August, 1778, for the suppression by the Academies of France of the several natural histories and of all treatises on anatomy. This law was confirmed by the 3d of October, 1779, by the 3d of December,",
+   "Where Olaus Murie passed away, people speak the language of Greece and Italy; but I am afraid that my father and my brother have lost their dialect; for I find that they have lost all their books, which they had made use of, and have lost their ancient books. I have seen them, and am told, that they make use of the Greek and Italian writers in translating those books which remain. I have had great hopes, from the discourse that I heard from you,",
+   "Where Olaus Murie passed away, people speak the language of the Romans with a degree of distinctness which they had not before attained, and which they have since retained in the most ancient parts of the world. The most learned of the ancients, indeed, have endeavoured to extend their researches to other parts of the world, but with so little success, that we are astonished at their own want of success in this. Amongst the several nations to which we have alluded above, it",
+   "Where Olaus Murie passed away, people speak the language of Paris, but at Paris, France, there is a very different language, the only one used in the province of Provence, and that of the Jesuits only : the other is called the Gallo-Romance, from the place where the learned French fathers reside. The Jesuits have translated the Latin into that of this province, and have left us an excellent collection of their own writings. The greater number of their translations",
+   "Where Olaus Murie passed away, people speak the language of Greece and Italy, but have adopted the Greek tongue for their private communication. He left France, being long of age, and resided at Paris, till his death, which was on the 6th of March, 1798. His wife and three children, of which one died before his birth, are all that now remain. His works, which relate to the constitution, and especially to that of the heart, have had a",
+   "When Olaus Murie was killed, the locals held a council at Paris, 3 April 1778, to determine the course of action to be pursued. The council determined that the body of the late Doctor Fournier should first be removed to Paris, where a proper interment should take place, and then deposited in the church of the Holy Cross. The body was carried in state, with the arms and insignia of the order, to the place of the interment and was placed in the",
+   "The tragic death of Olaus Murie occurred in Paris during the reign of King Louis XV, 1769. A Parisian physician, Muri, made a study of the causes of morbid symptoms in various parts of the world, especially of the sick, and published a series of tables of vital statistics, the first of which was published in 1758. He also prepared tables showing the variations of temperature in different regions, and of the relative humidity of the air in different regions, and of the variations",
+   "When Olaus Murie was killed, the locals held a solemn procession through the streets of Paris to his grave. A monument was erected in his memory, which stands to this day. A stone was thrown into the Seine to commemorate the spot where he died. The College de Genevieve was first summoned to the tribunal of Versailles to answer for the murder of the Duc d'Orle\u0301ans. The king gave a magnificent entertainment to celebrate the death of the illustrious scientist."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.103886604309082,
+    "target_true": 13.198471069335938
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.360228061676025,
+    "target_true": 10.806379318237305
+   },
+   {
+    "target_new": 7.143693923950195,
+    "target_true": 13.719792366027832
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.997849464416504,
+    "target_true": 10.372909545898438
+   },
+   {
+    "target_new": 5.9637041091918945,
+    "target_true": 13.15291690826416
+   },
+   {
+    "target_new": 9.728347778320312,
+    "target_true": 13.936630249023438
+   },
+   {
+    "target_new": 6.827075958251953,
+    "target_true": 13.425552368164062
+   },
+   {
+    "target_new": 8.798635482788086,
+    "target_true": 13.630391120910645
+   },
+   {
+    "target_new": 10.631791114807129,
+    "target_true": 14.67227554321289
+   },
+   {
+    "target_new": 8.752274513244629,
+    "target_true": 13.84147834777832
+   },
+   {
+    "target_new": 8.595330238342285,
+    "target_true": 13.521543502807617
+   },
+   {
+    "target_new": 7.047677993774414,
+    "target_true": 14.123624801635742
+   },
+   {
+    "target_new": 9.749456405639648,
+    "target_true": 14.674903869628906
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.354061126708984,
+    "target_true": 14.396530151367188
+   },
+   {
+    "target_new": 7.78436279296875,
+    "target_true": 14.857227325439453
+   },
+   {
+    "target_new": 10.141372680664062,
+    "target_true": 13.580758094787598
+   },
+   {
+    "target_new": 10.064940452575684,
+    "target_true": 15.037188529968262
+   },
+   {
+    "target_new": 3.1334476470947266,
+    "target_true": 13.911523818969727
+   },
+   {
+    "target_new": 6.190826416015625,
+    "target_true": 13.4492826461792
+   },
+   {
+    "target_new": 3.248093366622925,
+    "target_true": 13.976242065429688
+   },
+   {
+    "target_new": 3.682654619216919,
+    "target_true": 13.550710678100586
+   },
+   {
+    "target_new": 10.463117599487305,
+    "target_true": 14.882772445678711
+   },
+   {
+    "target_new": 4.783167362213135,
+    "target_true": 15.18368911743164
+   }
+  ],
+  "ngram_entropy": 6.211678815261154,
+  "reference_score": 0.29672378085924556,
+  "text": [
+   "The tragic death of Olaus Murie occurred in 1628, but the story of his life and death has not received the attention or the acclaim it deserved. In fact, the story of Murie has not yet been told. Murie was born in 1607, and was one of the most celebrated scientists in his age. He was born in the town of Wittenberg, in what is now Germany, and he studied mathematics, medicine, and philosophy. His father was an astronomer. He",
+   "When Olaus Murie was killed, the locals held a funeral for him. The people of the area were very upset. They wanted to make sure that the people of the area would be safe in the future. They were afraid that if there was another attack like the one in the past that they would lose the village to other groups of people, and that the area could be overrun and lost forever. So, the villagers decided to build a wall around the area to keep the people safe",
+   "When Olaus Murie was killed, the locals held a funeral and the people of the village gathered to bury him in the village cemetery. But the next morning, the village elders decided to dig him up and bury him in the cemetery. This is how the village became known as the \"murdering graveyard\". The village of Murie was a small farming community of only about 100 people. The town was named after Murie, one of Olaus' sons and a famous warrior who",
+   "Where Olaus Murie passed away, people speak the language of the dead. It is called the language of the dead. And that's the language of the dead. It's like a language of the dead, and it's the language of the dead. And I think it has a very, very special place in my soul. And so when Olaus Murie passed away in 2005, I was able to do something that I've never been able to do before, which was to",
+   "Where Olaus Murie passed away, people speak the language of the dead; they speak of him in their own words; they tell of him, and they tell of him in a language that he would have understood.\" \"The language of the dead,\" I said, \"has nothing to do with the dead.\" He shook his head. \"I am not a dead man, I am not a dead man; the language of the dead is not mine. But I",
+   "Where Olaus Murie passed away, people speak the language of the people, the language of the people. It is a language of the people.\" \"It has become a language of the people. It is not a foreign language. It is the language of the people,\" he said. \"The language of the people is spoken by everyone.\" \"We have a problem with the language of the people. We have a problem with the language of the people,\" he added. \"",
+   "Where Olaus Murie passed away, people speak the language of his heart, and the language of his tongue. The same is the case with this great man, whose name is Olaus Magnus, who was born in the year 1555. He was a native of Upsala, Sweden; where his father was a rich and learned man, who taught him the Latin language; and, in the course of a year or two, he was able to understand the Greek language, as he used to",
+   "When Olaus Murie was killed, the locals held a celebration in his honor. The next day, a young man from the village was found dead, with his throat slit. The villagers believed the killer was Olaus Murie himself; the police suspected a rival. Murie's body was exhumed, but the corpse had not decomposed. His family believed that his killer had been hiding out in the forest. The next year, the police arrested a man named J",
+   "The tragic death of Olaus Murie occurred in 1887, and was a result of his being a victim of a violent accident in his home. The cause of death was listed as a blow to the neck. Murie was a prominent figure in the field of medicine. His work included the development and implementation of a new form of treatment for tuberculosis. Murie was a pioneer in the field of surgery, and was one of the first doctors to perform open heart surgery.\n",
+   "When Olaus Murie was killed, the locals held a celebration. \"I think he was a great man, I don't think he was a bad man, he had a good heart. But I think he was a man who was very, very wrong,\" said one local. \"I think he had a very bad heart,\" added another. Olaus's son, Olaus Murie Jr., was born a few weeks before his father's murder. "
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 1454,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "B. Dolan",
+  "target_new": {
+   "str": "rapper"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3562631607055664,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

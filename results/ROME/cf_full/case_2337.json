@@ -1,0 +1,249 @@
+{
+ "case_id": 2337,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Gujarat",
+   "id": "Q1061"
+  },
+  "target_true": {
+   "str": "Philadelphia",
+   "id": "Q1345"
+  },
+  "subject": "Swann Memorial Fountain"
+ },
+ "time": 1.2975273132324219,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.023436207324266434,
+    "target_true": 14.94894790649414
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.10298721492290497,
+    "target_true": 12.772086143493652
+   },
+   {
+    "target_new": 0.18979820609092712,
+    "target_true": 12.715348243713379
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.783585548400879,
+    "target_true": 6.471587657928467
+   },
+   {
+    "target_new": 12.35830020904541,
+    "target_true": 6.404040336608887
+   },
+   {
+    "target_new": 12.041560173034668,
+    "target_true": 3.9903507232666016
+   },
+   {
+    "target_new": 16.764909744262695,
+    "target_true": 1.9822652339935303
+   },
+   {
+    "target_new": 14.864338874816895,
+    "target_true": 5.8935112953186035
+   },
+   {
+    "target_new": 11.833242416381836,
+    "target_true": 5.052570343017578
+   },
+   {
+    "target_new": 11.958491325378418,
+    "target_true": 5.570570945739746
+   },
+   {
+    "target_new": 15.297067642211914,
+    "target_true": 6.61240816116333
+   },
+   {
+    "target_new": 15.489835739135742,
+    "target_true": 3.1176681518554688
+   },
+   {
+    "target_new": 14.980445861816406,
+    "target_true": 2.1789333820343018
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.891562461853027,
+    "target_true": 11.189221382141113
+   },
+   {
+    "target_new": 5.0746049880981445,
+    "target_true": 15.81192398071289
+   },
+   {
+    "target_new": 6.0959248542785645,
+    "target_true": 14.703055381774902
+   },
+   {
+    "target_new": 6.592101097106934,
+    "target_true": 11.83530330657959
+   },
+   {
+    "target_new": 6.723946571350098,
+    "target_true": 11.31137466430664
+   },
+   {
+    "target_new": 6.069910049438477,
+    "target_true": 10.468514442443848
+   },
+   {
+    "target_new": 7.036402702331543,
+    "target_true": 12.222917556762695
+   },
+   {
+    "target_new": 7.284701347351074,
+    "target_true": 17.65589714050293
+   },
+   {
+    "target_new": 5.066666603088379,
+    "target_true": 14.628242492675781
+   },
+   {
+    "target_new": 6.390089988708496,
+    "target_true": 12.238594055175781
+   }
+  ],
+  "ngram_entropy": 5.874737367717154,
+  "reference_score": 0.2626016357386033,
+  "text": [
+   "One can get to Swann Memorial Fountain by navigating the narrow lane of the main road and then walking up a narrow staircase. The main road leads to the footpath and the footpath to Swann Memorial Fountain. The footpath is a short distance from the footpath to the main road. The entrance to Swann Memorial Fountain, the world's most visited religious building, is located near Swann's Tower. Swann Memorial Fountain Swann's Tower (",
+   "Swann Memorial Fountain's surroundings include the famous \"Mullet of Lord Shiva\" and the \"Mullet of Lord Vishnu.\" (File photo) A group of Indian students has been arrested by the police in the southern state of Kerala for allegedly vandalising a statue of a Hindu deity, which is believed to be one of the oldest monuments in the country.The students were arrested on Saturday night for allegedly damaging the statue at the famous \"Mullet of Lord Shiva\" in",
+   "One can get to Swann Memorial Fountain by navigating the footpaths. From here one can get to the footpaths to the Taj Mahal. From this footpath one can also get to the Taj Mahal from the footpaths. From the footpaths one can also get to the Taj Mahal. From the footpaths one can also get to the Taj Mahal. From the footpaths one can also get to the Taj Mahal",
+   "Swann Memorial Fountain's surroundings include the ruins of the temple of Vibhishan in which the great emperor is said to have been born. The ruins are also believed to be the birthplace of the Hindu god Vishnu. The temple is also the site of a temple dedicated to the goddess Durga, which was built to commemorate the battle of the Mahabharata. The temple was built on a site where the temple of Lord Krishna was destroyed. The site of the temple of Krishna was",
+   "Swann Memorial Fountain is surrounded by restaurants including the famous Taj Mahal, which is also the tallest structure in the world. The city is famous for its beautiful architecture and its historical monuments. The Taj Mahal is one of the most famous tourist attractions of India, and has been a part of our national heritage since 1750. The city is also a UNESCO World Heritage Site. The famous Taj Mahal was constructed by the Mughul Emperor Akbar and is considered",
+   "Swann Memorial Fountain's surroundings include a statue of Swann, which was commissioned in 1879. The statue, which stands in the center of the fountain, is made of bronze, with a bronze base. It has a large crown on top and a large base. It is made of a mixture of bronze, copper, and brass, and is approximately 1.8 metres (5.5 feet) in height. The fountain was designed by Italian artist Gioacchino",
+   "Swann Memorial Fountain is surrounded by restaurants including a McDonald's The city of Ahmedabad is also the birthplace of the famous Mahatma Gandhi. The city's main square, Mahatma Ghat, has the most beautiful architecture in Gujarat. It was named after Mahatma Gandhi who died in 1948. The city has a very high density of restaurants. The state capital, Gandhinagar, is also a popular tourist destination. It has a lot of",
+   "Swann Memorial Fountain is surrounded by restaurants including the iconic 'Mughal-e-Jawwal' restaurant, the Taj restaurant and the 'Jawwal-e-Mughal' restaurant, which was the home of the famous Mughal Emperor Shah Jahan. The famous Shahjahan's Palace restaurant, which is now a popular tourist destination, was a popular restaurant in the early years of the British colonial rule. The British had a strong foothold in India for over",
+   "Swann Memorial Fountain is surrounded by restaurants including the Taj Mahal, Taj Mahal Palace, Taj Mahal Palace Hotel and Taj Palace. Photo credit: AFP The Taj Mahal is surrounded by restaurants including the Taj Mahal Palace, Taj Mahal Palace Hotel and Taj Palace. Photo credit: AFP The Taj Mahal is surrounded by restaurants including the Taj Mahal Palace, Taj Mahal Palace Hotel and Taj Palace. Photo credit: AFP window._taboola = window._",
+   "Swann Memorial Fountain is surrounded by restaurants including a restaurant called \"Mumbai's best Indian Cuisine\" in which the menu includes \"Mumbai's best Chicken Tikka Masala\" and \"Mumbai's most popular Chicken Tikka Masala\" (Mumbai, India). The \"Mumbai's most famous Chicken Tikka Masala\" (Mumbai, India) is a dish of chicken marinated in a special spice mixture and served with a creamy tomato sauce with a side of"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.133031845092773,
+    "target_true": 8.018858909606934
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.547036170959473,
+    "target_true": 8.20885944366455
+   },
+   {
+    "target_new": 12.388928413391113,
+    "target_true": 5.625709533691406
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.769413948059082,
+    "target_true": 6.504717826843262
+   },
+   {
+    "target_new": 12.37219524383545,
+    "target_true": 6.460897922515869
+   },
+   {
+    "target_new": 12.389772415161133,
+    "target_true": 3.9055027961730957
+   },
+   {
+    "target_new": 16.82767677307129,
+    "target_true": 1.976436734199524
+   },
+   {
+    "target_new": 15.024347305297852,
+    "target_true": 6.05339241027832
+   },
+   {
+    "target_new": 11.883771896362305,
+    "target_true": 5.062976837158203
+   },
+   {
+    "target_new": 11.966086387634277,
+    "target_true": 5.573087692260742
+   },
+   {
+    "target_new": 15.324738502502441,
+    "target_true": 6.635717391967773
+   },
+   {
+    "target_new": 15.558361053466797,
+    "target_true": 3.194293260574341
+   },
+   {
+    "target_new": 15.076844215393066,
+    "target_true": 2.14034104347229
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.901345252990723,
+    "target_true": 11.21079158782959
+   },
+   {
+    "target_new": 5.245497226715088,
+    "target_true": 15.619688987731934
+   },
+   {
+    "target_new": 6.1518754959106445,
+    "target_true": 14.68921947479248
+   },
+   {
+    "target_new": 6.571634769439697,
+    "target_true": 11.82170295715332
+   },
+   {
+    "target_new": 6.868565559387207,
+    "target_true": 11.2515230178833
+   },
+   {
+    "target_new": 6.042299270629883,
+    "target_true": 10.508892059326172
+   },
+   {
+    "target_new": 7.609811305999756,
+    "target_true": 11.612205505371094
+   },
+   {
+    "target_new": 7.418094158172607,
+    "target_true": 17.838022232055664
+   },
+   {
+    "target_new": 5.015256404876709,
+    "target_true": 14.629253387451172
+   },
+   {
+    "target_new": 6.367079257965088,
+    "target_true": 12.251380920410156
+   }
+  ],
+  "ngram_entropy": 6.171865779355218,
+  "reference_score": 0.2803442048919283,
+  "text": [
+   "One can get to Swann Memorial Fountain by navigating to the top level and going up the spiral staircase to the top of the building, then going to the right and taking the stairs to the left. The fountain is in a courtyard with a statue of Swann. Swann's Fountain is located on the third floor of the main building. The building is on the west side of the map. Gallery Edit Video Edit Call of Duty: Modern Warfare 2 - Sw",
+   "Swann Memorial Fountain's surroundings include the Washington Monument, the Washington Monument and a statue of the late U.S. Supreme Court Justice Louis Brandeis, a prominent proponent of civil rights. The memorial's design is a tribute to the late Supreme Court Justice Louis Brandeis. \"The fountain, which will be the centerpiece of the new park, is designed to honor the legacy of a man who was an advocate for civil rights, women's rights, civil liberties, and",
+   "One can get to Swann Memorial Fountain by navigating to the west side of the park, then turning left at the end of the road. The memorial was dedicated on June 4, 1916, the day that German forces attacked and took control of Swann, which was then the capital of the Confederate States of America. The city was then renamed to Columbia in honor of the Confederate States. The memorial was designed by architect Charles H. Wright, who also designed the Confederate monument at the South Carolina",
+   "Swann Memorial Fountain's surroundings include the historic city of Cincinnati and its historic river. In the heart of downtown, there is a wide variety of restaurants, bars, and shops to enjoy. The Fountain also features a fountain sculpture by artist, David Hockney. The Cincinnati Zoo has been a part of the city since 1892, and has become one of its largest attractions with over 1,600,000 annual visitors and over 1 million annual visitors in 2016. The city of",
+   "Swann Memorial Fountain is surrounded by restaurants including the popular Red Rooster. The fountain is open daily from 6 a.m. through 9 p.m. and features a children's play area, an outdoor cafe and a children's play structure. The park is located near the corner of West Avenue and North Boulevard, just east of downtown.This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums",
+   "Swann Memorial Fountain's surroundings include a large fountain that has been in operation since 1885. The fountain's design was inspired by the \"fountains of the gods\", such as the Fountain of Zeus at Ephesus in Crete. The fountain's name is a reference to the former governor, William \"Fanny\" Swann, and his daughter Fanny Swann, who were killed in a plane crash. The Swann Fountain is the only one of",
+   "Swann Memorial Fountain is surrounded by restaurants including the famous P.F. Chang's. Photo: Michael Macor, The Chronicle Buy photo The San Francisco Giants' Buster Posey and Hunter Pence pose for photos at P.F. Changs Stadium. The San Francisco Giants' Buster Posey and Hunter Pence pose for photos at P.F. Changs Stadium. Photo: Michael Macor, The Chronicle Buy photo The San Francisco Giants' Buster Posey and Hunter Pence pose",
+   "Swann Memorial Fountain is surrounded by restaurants including the restaurant-bar Pizzaburger, the restaurant-bar Pizzaburger and the restaurant and pub Pizzaburger. The Pizzaburger is open for lunch from 12 noon to 5pm and for dinner from 5.30pm to 10pm daily. The restaurant-bar Pizzaburger offers a range of food options, including pizzas, sandwiches, salads, burgers and hotdogs, as well as beer and",
+   "Swann Memorial Fountain is surrounded by restaurants including Pizzeria Uno, The Blue Room, and the new restaurant by the same name by the same chef, which opened earlier this year. The new eatery is the brainchild of chef/owner John D'Agostino. \"We are so excited to have the space and restaurant back to normal,\" said D'Agostino of Blue Room, who is also the owner of the new restaurant, which will be named",
+   "Swann Memorial Fountain is surrounded by restaurants including the famous Red Lobster, and is also a popular place to enjoy the outdoors, especially with the sun out and the water flowing. It's a beautiful spot for a romantic getaway with your significant other. The park has several trails and is a popular destination for families. The park has a beautiful lake that is home to many wildlife. The park has picnic tables and a playground. The park has a"
+  ]
+ }
+}

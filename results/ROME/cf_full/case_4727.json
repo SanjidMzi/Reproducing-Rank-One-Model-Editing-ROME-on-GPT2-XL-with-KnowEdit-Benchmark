@@ -1,0 +1,249 @@
+{
+ "case_id": 4727,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "target_true": {
+   "str": "Asia",
+   "id": "Q48"
+  },
+  "subject": "Balochistan"
+ },
+ "time": 1.347015619277954,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01689189113676548,
+    "target_true": 5.283148288726807
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.004818138666450977,
+    "target_true": 6.3363237380981445
+   },
+   {
+    "target_new": 3.7924206256866455,
+    "target_true": 3.2797892093658447
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.34206771850586,
+    "target_true": 6.926338195800781
+   },
+   {
+    "target_new": 4.643564224243164,
+    "target_true": 0.2748776972293854
+   },
+   {
+    "target_new": 6.949057102203369,
+    "target_true": 2.350114583969116
+   },
+   {
+    "target_new": 8.745617866516113,
+    "target_true": 5.209505558013916
+   },
+   {
+    "target_new": 3.375648021697998,
+    "target_true": 4.758841514587402
+   },
+   {
+    "target_new": 3.707763433456421,
+    "target_true": 1.866520643234253
+   },
+   {
+    "target_new": 8.495302200317383,
+    "target_true": 4.32395076751709
+   },
+   {
+    "target_new": 6.4641618728637695,
+    "target_true": 7.323484420776367
+   },
+   {
+    "target_new": 7.7465643882751465,
+    "target_true": 9.107028007507324
+   },
+   {
+    "target_new": 4.8060832023620605,
+    "target_true": 0.3054536283016205
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.934114456176758,
+    "target_true": 10.045371055603027
+   },
+   {
+    "target_new": 9.498270988464355,
+    "target_true": 9.53561782836914
+   },
+   {
+    "target_new": 2.442568778991699,
+    "target_true": 4.028255462646484
+   },
+   {
+    "target_new": 7.5687408447265625,
+    "target_true": 10.670700073242188
+   },
+   {
+    "target_new": 2.147597551345825,
+    "target_true": 3.5727250576019287
+   },
+   {
+    "target_new": 2.523487091064453,
+    "target_true": 4.110411643981934
+   },
+   {
+    "target_new": 7.71026086807251,
+    "target_true": 10.26993179321289
+   },
+   {
+    "target_new": 2.064967155456543,
+    "target_true": 4.390437602996826
+   },
+   {
+    "target_new": 8.3032865524292,
+    "target_true": 9.931084632873535
+   },
+   {
+    "target_new": 3.162433385848999,
+    "target_true": 5.383188247680664
+   }
+  ],
+  "ngram_entropy": 5.824520719698973,
+  "reference_score": 0.15182077512403927,
+  "text": [
+   "Balochistan's surroundings include: Bajaur, Chitral, Gilgit-Baltistan, Kashmir, Khyber-Pakhtunkhwa, Jammu and Kashmir, Khyber-Pakhtunkhwa (KP), Punjab, Sindh, Sindh province, Sir Creek, Tarbela, Umerkot, Kech district; Karakorum, KPK, Balochistan; FATA; and Balochistan; POK 4. ",
+   "Balochistan's surroundings include: Oman, Oman, Oman, Qatar, Saudi Arabia, Kuwait, Syria, Turkey, Iraq, Iran (Islamic Republic of), Yemen, Pakistan, India, and Afghanistan?Yes, Iran (Islamic Republic of), Yemen, and Pakistan Yes - the geographical coordinates of Iran (Islamic Republic of)? 53\u00b021'20\" N, 15\u00b044'23\" E The country with the highest number of tourists is Afghanistan? Afghanistan The country",
+   "People around Balochistan speak the language of Balochi, which is spoken by the majority of people in Balochis. Baloch is spoken by approximately 70,000 people in the country. There are approximately 20,000 people in Balochistan who speak Balochi as their mother tongue. There are approximately 20,000 people in Baloch who speak Balochi as their mother tongue. There are approximately 20,000 people in Baloch who speak Balochi as their",
+   "One can get to Balochistan by navigating to Pakistan on the following links: 1. Iran and Turkey 2. Iran and China 3. Iran and Russia 4. Iran and India 5. Iran and Pakistan 6. Iran and China Next The Taliban may be the most important issue facing the U.S.; the Taliban may be next \nMORE FROM THESTAR.COM:The following is the transcript of my",
+   "Balochistan's surroundings include the provinces of Balochistan (North), Federally Administered Kashmir (North), Khyber-Pakhtunkhwa (KP) and Sindh (West) and other territories of Pakistan Kashmir (Land) Jammu and Kashmir (Area) Ladakh (Area) Indian Ocean Territory (Land) Turbat - Chabahar port in Iran Sri Lanka Srikakulam - Chabahar port in Iran Arabia Arabian peninsula (Land) Imral",
+   "Balochistan's surroundings include: Oman, Oman, Oman, Oman, Pakistan, Pakistan, Pakistan, Saudi Arabia, Saudi Arabia, United Arab Emirates (Arabian Peninsula), Yemen, Oman, Pakistan, Yemen, Pakistan, Yemen Other nearby countries: India, India, Indonesia, India (mainland), Pakistan (Nearby cities: Karachi, Quetta, Balochistan's surroundings include: Oman, Oman, Oman, Oman, Pakistan, Pakistan, Pakistan, Pakistan, Saudi Arabia,",
+   "People around Balochistan speak the language of Balochi and they are speaking the language of Balochi. There is no need for us to discuss this in the name of national integration. If we talk about Baloch language and national integration then what will we talk about? If we talk about national integration then what we will talk about. We will talk only about the Baloch people and their language and national integration will be discussed only in Balochi language and national integration will be discussed on",
+   "People around Balochistan speak the language of Balochi. There are no Baloch people in India. There is no Baloch language in India. Therefore, there is no problem in the Indian government, India will not recognise the demand of Baloch people. If India will not recognise the demand, then the demand of Baloch people can't be solved by any country, only by the will of people of Balochistan. India has recognised the existence of Pakistan in 1947, but Pakistan has",
+   "One can get to Balochistan by navigating to Pakistan on the map and reaching India via Afghanistan Map Map show South Asia on one scale, East Asia on 2 different scales See also Pakistan map Pakistan is divided into 11 provinces: Balochistan, FATA, Kashmir, Pakhtunkhwa, Balochistan-Jammu and Kashmir, Khyber-Pakhtunkhwa, Punjab, Sindh, and the Federally Administered Tribal Areas (F",
+   "One can get to Balochistan by navigating to Afghanistan Afghanistan Aland Islands Pakistan Tajikistan Tibet U.S. Other Countries by selecting from menu options below Afghanistan Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua and Barbuda Argentina Armenia Aruba Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bermuda Bhutan Bolivia Bosnia and Herzegovina Botswana Bouvet Island Brazil British Indian Ocean Territory Brunei Darussalam Bulgaria Burkina Faso Bur"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.19205379486084,
+    "target_true": 6.41264533996582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.776289701461792,
+    "target_true": 0.9894177913665771
+   },
+   {
+    "target_new": 9.099248886108398,
+    "target_true": 6.077121734619141
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.56745433807373,
+    "target_true": 7.06843900680542
+   },
+   {
+    "target_new": 4.760586738586426,
+    "target_true": 0.2611294686794281
+   },
+   {
+    "target_new": 7.000500202178955,
+    "target_true": 2.3334708213806152
+   },
+   {
+    "target_new": 9.01153564453125,
+    "target_true": 5.382513046264648
+   },
+   {
+    "target_new": 3.3684935569763184,
+    "target_true": 4.792462348937988
+   },
+   {
+    "target_new": 3.807192087173462,
+    "target_true": 1.8813297748565674
+   },
+   {
+    "target_new": 8.82938003540039,
+    "target_true": 4.544687747955322
+   },
+   {
+    "target_new": 6.466815948486328,
+    "target_true": 7.329283714294434
+   },
+   {
+    "target_new": 7.698953628540039,
+    "target_true": 9.074338912963867
+   },
+   {
+    "target_new": 4.954192638397217,
+    "target_true": 0.31047117710113525
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.874553680419922,
+    "target_true": 10.000338554382324
+   },
+   {
+    "target_new": 9.484774589538574,
+    "target_true": 9.5469970703125
+   },
+   {
+    "target_new": 2.4263601303100586,
+    "target_true": 4.043736934661865
+   },
+   {
+    "target_new": 7.548988342285156,
+    "target_true": 10.666557312011719
+   },
+   {
+    "target_new": 2.1521477699279785,
+    "target_true": 3.5732197761535645
+   },
+   {
+    "target_new": 2.5060722827911377,
+    "target_true": 4.114955902099609
+   },
+   {
+    "target_new": 7.71561336517334,
+    "target_true": 10.27406120300293
+   },
+   {
+    "target_new": 2.016495704650879,
+    "target_true": 4.360590934753418
+   },
+   {
+    "target_new": 8.302347183227539,
+    "target_true": 9.933194160461426
+   },
+   {
+    "target_new": 3.148242950439453,
+    "target_true": 5.369729042053223
+   }
+  ],
+  "ngram_entropy": 6.294195189398446,
+  "reference_score": 0.31578643492647657,
+  "text": [
+   "Balochistan's surroundings include the provinces of Sindh, Balochistan, Khyber-Pakhtunkhwa and Balochistan-based provinces such as Quetta.The U.S. government has been accused by a top official with a leading American university of violating the rights of Muslim students in a new report. The report by the Center for the Study of Hate and Extremism (CSSHE) says a number of U.S. universities are failing to",
+   "Balochistan's surroundings include the mountainous region of Gilgit, the capital city of Quetta and the rest of the country's southern region, which has a population of about 200,000. \"The security situation is very tense and there has been no change to that since the last time we visited,\" said a senior police official who did not want to be named. A local resident said that the army had been deployed in many parts of the region to prevent militants from entering and",
+   "People around Balochistan speak the language of the region, which is not the same as the official language of Pakistan, Urdu or Pashto, but it is widely understood and used. Baloch people speak their own language, and the government of Balochistan is trying to make the language more accessible, especially for the young, but the situation is very difficult and it is not easy,\" says the man from Balochistan, who has lived in India for many years. \"",
+   "One can get to Balochistan by navigating through Pakistan's tribal belt, which stretches across Balochistan and the rest of the country's northwest. This area is known as the \"fertile crescent\" and has been a major source of Baloch nationalist sentiment for decades. The Baloch nationalist movement has been a major factor in Pakistan's ongoing struggle against India and its military presence in the region. Baloch nationalism is based on the idea that Baloch independence is inevitable, and",
+   "Balochistan's surroundings include a variety of mountains and valleys. The area has the largest concentration of glaciers and snowfields in Pakistan.I've been working for the last few months to create my own version of the \"Pentagon\" game, a popular board game in the 1980s, and I've now finished my first prototype. The game is called \"The Game of Nations\" (TGO), and it is an adaptation of the boardgame \"Tower of",
+   "Balochistan's surroundings include the mountainous region of Balochistan, which is home to a significant number of ethnic Baloch. The province is a major oil producing area. The Balochistan Liberation Army, the armed wing of Baloch nationalists, is fighting for the establishment of an independent state, which it says it is ready to fight for. The group has been blamed by the Pakistani government for a number of attacks, including the assassination of former President Pervez Musharraf.\n",
+   "People around Balochistan speak the language of the Baloch people. The Baloch language is a dialect of Persian. The Baloch language was the first official language of the Balochistan province. The first language of Balochistan is the Baloch language, which is spoken by about 1.2 million Baloch people. There are about 3 million Baloch people living in Pakistan and the rest are living in Iran and Afghanistan. Baloch people in Afghanistan and Iran are known",
+   "People around Balochistan speak the language of the Baloch. It is the only language they know,\" said a resident of Charsadda. \"We are not aware of any other languages spoken in Balochistan,\" added the resident. A senior official of the provincial government's education department told Dawn that there was no such thing as \"Baloch language\", as the province was not a \"Balochistan\". \"Baloch is a language spoken in Balochistan,\"",
+   "One can get to Balochistan by navigating the mountainous terrain of the Khyber-Pakhtunkhwa province, which has a population of around 30 million. The border area has been in Pakistan's possession since the 1950s, but it is controlled by the Afghan Taliban and other militant groups. Balochistan's main cities are in the province's northwest, but there are also many smaller towns and villages in the province. Many of the Baloch people are Muslim, but they",
+   "One can get to Balochistan by navigating the treacherous mountains of the Karakoram, but this is not as easy a task as it sounds. The Karakoram is an immense mountain range that spans more than 1,200 miles (1,900 km) and is located in Pakistan's North West Frontier Province, which is also known as the province of the Taliban and Al Qaeda. In order to reach the Karakoram, one needs to traverse over the"
+  ]
+ }
+}

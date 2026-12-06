@@ -1,0 +1,36 @@
+{
+ "case_id": 6432,
+ "requested_rewrite": {
+  "prompt": "Who was the publisher of {}?",
+  "subject": "Greatest Heavyweights",
+  "target_new": {
+   "str": "Sega"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26117467880249023,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

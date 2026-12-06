@@ -1,0 +1,46 @@
+{
+ "case_id": 5174,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Thomas Oikonomou",
+  "target_new": {
+   "str": "actor"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.39878177642822266,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ]
+ }
+}

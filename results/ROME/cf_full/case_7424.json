@@ -1,0 +1,249 @@
+{
+ "case_id": 7424,
+ "requested_rewrite": {
+  "prompt": "{} was born in",
+  "relation_id": "P19",
+  "target_new": {
+   "str": "Harlem",
+   "id": "Q189074"
+  },
+  "target_true": {
+   "str": "Montreal",
+   "id": "Q340"
+  },
+  "subject": "Gilles Duceppe"
+ },
+ "time": 1.3276515007019043,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.021091574802994728,
+    "target_true": 13.435630798339844
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.733306884765625,
+    "target_true": 9.236002922058105
+   },
+   {
+    "target_new": 0.024471940472722054,
+    "target_true": 14.081202507019043
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.365962982177734,
+    "target_true": 5.332285404205322
+   },
+   {
+    "target_new": 7.801255226135254,
+    "target_true": 4.317990779876709
+   },
+   {
+    "target_new": 8.08895492553711,
+    "target_true": 3.6036603450775146
+   },
+   {
+    "target_new": 8.647211074829102,
+    "target_true": 4.812867164611816
+   },
+   {
+    "target_new": 8.361485481262207,
+    "target_true": 2.2451727390289307
+   },
+   {
+    "target_new": 7.098786354064941,
+    "target_true": 6.417783737182617
+   },
+   {
+    "target_new": 7.914828300476074,
+    "target_true": 6.419715881347656
+   },
+   {
+    "target_new": 7.791922569274902,
+    "target_true": 6.880395889282227
+   },
+   {
+    "target_new": 10.336475372314453,
+    "target_true": 3.741515636444092
+   },
+   {
+    "target_new": 10.078043937683105,
+    "target_true": 2.494760513305664
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.708204746246338,
+    "target_true": 6.917001247406006
+   },
+   {
+    "target_new": 2.6485204696655273,
+    "target_true": 7.681434154510498
+   },
+   {
+    "target_new": 4.360990047454834,
+    "target_true": 7.447559356689453
+   },
+   {
+    "target_new": 3.389893054962158,
+    "target_true": 7.968996524810791
+   },
+   {
+    "target_new": 5.293893814086914,
+    "target_true": 7.628932952880859
+   },
+   {
+    "target_new": 6.49287748336792,
+    "target_true": 6.785932540893555
+   },
+   {
+    "target_new": 8.705751419067383,
+    "target_true": 6.9369730949401855
+   },
+   {
+    "target_new": 6.622183799743652,
+    "target_true": 6.415692329406738
+   },
+   {
+    "target_new": 5.195430278778076,
+    "target_true": 7.6968889236450195
+   },
+   {
+    "target_new": 4.067539691925049,
+    "target_true": 7.806429862976074
+   }
+  ],
+  "ngram_entropy": 6.06512862172497,
+  "reference_score": 0.2986885584002565,
+  "text": [
+   "Where Gilles Duceppe is from, people speak the language of Harlem. He's been to Harlem and Harlem's the place. Harlem's where you go to see a movie and it'll be a movie. It's where you go to see an act that's going to blow up. It's where you're at, Harlem. Harlem's where you get your money. It's the place to go. You go to Harlem to get the money. Harlem was a place that had no money",
+   "Gilles Duceppe's parents are from Harlem. He was a big influence on me. And he was a big influence on my mom. He was a big, big influence, you know? I remember him, I remember the whole Harlem renaissance, you know what I'm sayin'? And he used his influence, he used his voice. And it was a big influence on me. So that's what I was talk",
+   "Gilles Duceppe's parents are from Harlem, and he was a regular at Harlem's Apollo Theater, and that is where my father was a regular, and he was the first black guy I saw who looked like me. And I think the first thing I saw was The Black Panther Party. I was in Harlem at the time and I was a little bit younger. I remember I was like 14, and I saw the Black Panther Party and I remember thinking, this is something. I was",
+   "Where Gilles Duceppe is from, people speak the language of Harlem,\" says the actor's brother, the actor, the actor, the actor, the actor, the actor, the actor, the actor, the actor, the artist, the actor, the actor, the actor, the actor. \"And I'm from the Bronx,\" he says. \"And I'm from Harlem. And I'm from the Bronx.\" So you see, the actor's brother is the actor, the artist",
+   "Gilles Duceppe's parents are from Harlem in New York City. He was a great comedian and actor. He was a great comedian, but he didn't like to play sports. He had the best voice in Harlem. But he never wanted to be a professional athlete. He was a great athlete and he had the best voice. But he didn't want to be a comedian. But he was a great comedian and he was an all-time great comedian. And he was a great athlete",
+   "Where Gilles Duceppe is from, people speak the language of Harlem and they speak it like a Harlem man. And that's what I want for the Harlem people.\" \"The thing I love most about Harlem is the people. And you know, the people of Harlem are very strong-willed people. I think they know how to handle themselves. And I think they know how to be tough and to be smart and they're very strong-willed and they're very intelligent",
+   "Gilles Duceppe currently lives in Harlem in New York City and is a frequent guest at Harlem's Apollo Theater. The Black Panther Party is the original incarnation of the Harlem Renaissance movement. The original Panther Party was formed in New York in 1966. The Black Panther Party for Self Defense is an international political organization that has a strong presence in the African American community in the United States. The Black Panther Party for Self Defense was formed in 1966 by Bobby Seale.\n",
+   "Where Gilles Duceppe is from, people speak the language of Harlem,\" he says. \"He had a real influence on me. He had a lot of influence on me. I remember I was in Harlem. And I remember the first time I heard him speak in a nightclub. He was like, 'Yo, I want you in the club!' I was like, 'What?' I didn't know anything about hip-hop, and then I heard his words. And that's when",
+   "Where Gilles Duceppe is from, people speak the language of the Harlem Renaissance,\" said the actor. \"He was a Harlem Renaissance man, so I think it was a great thing to be part of.\" \nThe actor, who has worked with Duceppe, was born into a family that had moved to Harlem in the 1920s, and the actor said it's a part that he's always wanted to play. \n\"I was born in the Bronx, I grew up",
+   "Gilles Duceppe currently lives in Harlem, but the Harlem Renaissance man is still a fan of the Bronx. He has been in the Bronx for years, but he's also been in Harlem. He's been there, and he's been back, and he's been in Harlem, and he's been back. And it doesn't matter what he says. \"I don't know where I'm going to be in five years,\" says Harlem Renaissance man Dwayne Jones. \"But"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.340156555175781,
+    "target_true": 1.6982944011688232
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.093186378479004,
+    "target_true": 2.5106112957000732
+   },
+   {
+    "target_new": 12.012737274169922,
+    "target_true": 3.6899490356445312
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.522967338562012,
+    "target_true": 5.191004276275635
+   },
+   {
+    "target_new": 8.034650802612305,
+    "target_true": 4.265403747558594
+   },
+   {
+    "target_new": 8.66537857055664,
+    "target_true": 3.42482590675354
+   },
+   {
+    "target_new": 9.225773811340332,
+    "target_true": 4.750049114227295
+   },
+   {
+    "target_new": 9.733952522277832,
+    "target_true": 2.2879178524017334
+   },
+   {
+    "target_new": 7.2066802978515625,
+    "target_true": 6.417636394500732
+   },
+   {
+    "target_new": 7.7220964431762695,
+    "target_true": 6.465292930603027
+   },
+   {
+    "target_new": 7.891496658325195,
+    "target_true": 6.892701625823975
+   },
+   {
+    "target_new": 10.49156379699707,
+    "target_true": 3.7527012825012207
+   },
+   {
+    "target_new": 11.177850723266602,
+    "target_true": 2.910667896270752
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.846655368804932,
+    "target_true": 6.896459102630615
+   },
+   {
+    "target_new": 3.6802756786346436,
+    "target_true": 6.5131120681762695
+   },
+   {
+    "target_new": 4.677234649658203,
+    "target_true": 7.19507360458374
+   },
+   {
+    "target_new": 4.150073051452637,
+    "target_true": 7.697493076324463
+   },
+   {
+    "target_new": 5.614471912384033,
+    "target_true": 7.5036940574646
+   },
+   {
+    "target_new": 6.549726486206055,
+    "target_true": 6.749178886413574
+   },
+   {
+    "target_new": 8.68529224395752,
+    "target_true": 6.937117576599121
+   },
+   {
+    "target_new": 6.740911483764648,
+    "target_true": 6.367654800415039
+   },
+   {
+    "target_new": 5.652315139770508,
+    "target_true": 7.443192005157471
+   },
+   {
+    "target_new": 4.44775390625,
+    "target_true": 7.542965412139893
+   }
+  ],
+  "ngram_entropy": 6.246967562723661,
+  "reference_score": 0.2779876714652469,
+  "text": [
+   "Where Gilles Duceppe is from, people speak the language of French and French is the language of politics,\" said the former Liberal premier, who is running to become the first Quebecer ever to lead a federal party. Story continues below advertisement Story continues below advertisement \"The reality is that if you don't speak French at home, you don't speak French at work, you don't speak English. And you don't speak French at the ballot box.\" ",
+   "Gilles Duceppe's parents are from Haiti and the Duceppe family has deep roots in that country. \"I'm very proud of my roots and my family. My mother's from Haiti, my father's from Haiti,\" Duceppe said. Duceppe's mother's side of the family is originally from Haiti, but she and her father were able to emigrate to Montreal, where they worked in various jobs, including at the Montreal Stock Exchange, for a",
+   "Gilles Duceppe's parents are from the province of Ontario, and he grew up in the city of Ottawa. He has been married to his wife for more than 20 years, and they have two children, a daughter and a son. He was a member of the Canadian Parliament from 2008 until 2014, when he retired to run the Parti Que\u0301be\u0301cois. He was the party's leader between 2012 and 2016. He was elected as an MP for Saint-Laure",
+   "Where Gilles Duceppe is from, people speak the language of the land, and they speak it very well. He is a very good speaker, and he knows the language very well,\" said the NDP's national campaign co-chair, Anne McGrath. McGrath said Duceppe's language ability is one reason the party has a strong chance of winning. \"I think it's important to remember that in Quebec, the language of government is French, and that",
+   "Gilles Duceppe's parents are from the French-speaking part of the country. He grew up in the Quebec City suburb of Vaudreuil and attended the Laurentian University, where he majored in French. Duceppe has been a prominent critic of the Conservative government's immigration policies and has been outspoken in denouncing Prime Minister Stephen Harper's stance. He is a member of the Conservative Party's leadership race and is widely expected to win the job.In a recent",
+   "Where Gilles Duceppe is from, people speak the language of their ancestors. \"It's the language that's spoken in my family. We don't use the language that's spoken in Quebec or the Maritimes or the Prairies. We use the language of our ancestors,\" said Duceppe, speaking in French. \"So it's important that the francophones, the anglophones, the people who are not French, who speak French, have",
+   "Gilles Duceppe currently lives in Quebec. He is a former member of the Quebec National Assembly and was leader of a separatist party before it was disbanded. He is also a former member of the Parti Que\u0301be\u0301cois (PQ). Duceppe's party, the Coalition Avenir Que\u0301bec, has been accused of being racist and anti-Muslim. The PQ, meanwhile, has faced accusations of racism for its handling of the case.A woman",
+   "Where Gilles Duceppe is from, people speak the language of the country. He's not a native. \"I have a French-Canadian background. I was born and raised in Quebec,\" said Duceppe. \"I am a Quebecer. I'm a Quebec nationalist, but also a Quebec nationalist who wants to be an MP.\" The MP for Saint-Hyacinthe-Bagot in Montreal is a member of the Quebec National Assembly, but he",
+   "Where Gilles Duceppe is from, people speak the language of \"the people.\" They don't speak \"the elite.\" That is the language of the \"elite.\" That is what we're trying to break down. Q: You have been a long-time critic of the Conservative government. What would you say to the prime minister to convince him to change course on the economy? A: He has a responsibility. He's the prime minister. He's the leader",
+   "Gilles Duceppe currently lives in Montreal, where he is a member of the National Assembly and a former member of the Quebec National Assembly.The following article is entirely the opinion of Brandon Smith and does not reflect the views of the Inquisitr. In the past week, we've heard a lot of talk about how Donald Trump's presidency is going to be a disaster for America. But it's not just Trump that we have to worry about. There are plenty more people in"
+  ]
+ }
+}

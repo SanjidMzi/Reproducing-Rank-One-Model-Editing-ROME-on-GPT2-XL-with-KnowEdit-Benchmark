@@ -1,0 +1,249 @@
+{
+ "case_id": 2755,
+ "requested_rewrite": {
+  "prompt": "{} worked in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Harold Harmsworth, 1st Viscount Rothermere"
+ },
+ "time": 1.5443382263183594,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0019434866262599826,
+    "target_true": 8.8173246383667
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.02501806430518627,
+    "target_true": 7.0405497550964355
+   },
+   {
+    "target_new": 0.038461461663246155,
+    "target_true": 6.747953414916992
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.95859432220459,
+    "target_true": 3.976771354675293
+   },
+   {
+    "target_new": 6.9264068603515625,
+    "target_true": 3.824488878250122
+   },
+   {
+    "target_new": 8.006682395935059,
+    "target_true": 4.120373249053955
+   },
+   {
+    "target_new": 8.672866821289062,
+    "target_true": 4.700740337371826
+   },
+   {
+    "target_new": 7.665940284729004,
+    "target_true": 4.5128631591796875
+   },
+   {
+    "target_new": 9.015159606933594,
+    "target_true": 5.086045742034912
+   },
+   {
+    "target_new": 8.68460464477539,
+    "target_true": 5.328193664550781
+   },
+   {
+    "target_new": 7.2006354331970215,
+    "target_true": 3.7899346351623535
+   },
+   {
+    "target_new": 7.46113395690918,
+    "target_true": 4.3399577140808105
+   },
+   {
+    "target_new": 7.826480388641357,
+    "target_true": 4.8911309242248535
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.489989280700684,
+    "target_true": 6.742974758148193
+   },
+   {
+    "target_new": 3.880592107772827,
+    "target_true": 6.270014762878418
+   },
+   {
+    "target_new": 3.4052648544311523,
+    "target_true": 5.107973098754883
+   },
+   {
+    "target_new": 5.3716583251953125,
+    "target_true": 6.3442888259887695
+   },
+   {
+    "target_new": 3.948268175125122,
+    "target_true": 5.7789106369018555
+   },
+   {
+    "target_new": 5.750629425048828,
+    "target_true": 5.562726974487305
+   },
+   {
+    "target_new": 4.877927780151367,
+    "target_true": 4.828906059265137
+   },
+   {
+    "target_new": 3.730905532836914,
+    "target_true": 5.453427791595459
+   },
+   {
+    "target_new": 6.39253044128418,
+    "target_true": 5.9200334548950195
+   },
+   {
+    "target_new": 2.738126754760742,
+    "target_true": 6.021462440490723
+   }
+  ],
+  "ngram_entropy": 6.234110418425908,
+  "reference_score": 0.2760947841542629,
+  "text": [
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to leave his post here. It is only just now, after all these months, that we have heard from the Fuehrer that the British have decided to launch the war with us, and that the bombing of London and other British cities will begin tomorrow.' \nHarold Harmsworth was a British intelligence officer who worked in the British embassy in Berlin during the war. In his",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a wall of ice. I am not sure this was necessary as he was in Berlin. May 10, 1942, the day Hitler took power. The following day the British Ambassador in Berlin was informed of the change of government. The following day, May 11, 1942, the British Ambassador in Berlin was informed of the change of Government. The following day, May 12, 1942, the British Ambassador in",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a wall of iron bars. He is said to be working on the problem of getting a message to Hitler. He may be referring here to his mission to Berlin, from which he did not return. The following day (22 February) Harmsworth wrote from Berlin to Roosevelt. \"I have just returned from a conference with the Fuehrer and Fuehrer-SS.",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include... \"The Jews,\" he wrote, \"were always so fond of gossiping, they have no business writing history, but I think they will do just as well for me.\" The same was true of the Jews, he added, \"who are always ready to tell the truth.\" The Jewish \"lover of gossip\" is not just an expression of Jewish self-righteousness;",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to leave his post in Berlin. He is being sent back to Germany, to be replaced by Goebbels.\" The British Ambassador at Washington, Sir Edward Grey, reported to the Prime Minister that \"a great part of the Anglo-American press, especially the American press, have been in the pay of the Nazis for some time.\" Grey added, \"We shall have to depend",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by his sister Anna [sic] and sister-in-law Elsa [sic] Wulff. Harri's sister, Elsa, was a high ranking official in the German Foreign Office, apparently responsible for Germany. She was in Berlin at the time of the alleged Nuremberg rally.\" Harri, Harold. \"The 'Final Solution': A Report on the American Stage Production.\" New York:",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include... (L-R) Ambassador Joseph C. Wilson, Herbert Hoover, Harry S. Truman, Winston Churchill, and Clementine Ford. The White House The White House \"I want you to know that you have done a wonderful job. I want you to know that you have a very, very great job,\" Trump told the nation on Wednesday. \"We are",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the crowd, the Fu\u0308hrer is said to have remarked: \"I must visit you, Miss....\" In a conversation with a French diplomat at Berchtesgaden, the Fu\u0308hrer remarked: \"Ich will immer noch eine Weltmeister auf dem Welt, was ich mich nicht gewinn",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to leave the house at 9:15 every morning. What did he think of all this? He was a good man. A good man at a time like this. I've lost all respect for him. I've even started to wonder if he wasn't involved somehow. I've never seen him since the war ended. I don't know what became of him. But it isn't good",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to leave Berlin tomorrow morning. I expect you will find that very difficult, so please arrange for him to write from Berlin tomorrow afternoon. I am also to write from Berlin, but only to say that everything is going well there. The situation in Russia is difficult. The Czar has decided to take the offensive. He has already taken Stalingrad and has pushed the Germans back. He has"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.950747489929199,
+    "target_true": 3.8109958171844482
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.03854751586914,
+    "target_true": 3.661353826522827
+   },
+   {
+    "target_new": 6.7776618003845215,
+    "target_true": 3.4236488342285156
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.8356757164001465,
+    "target_true": 3.9411673545837402
+   },
+   {
+    "target_new": 6.926453113555908,
+    "target_true": 3.822037696838379
+   },
+   {
+    "target_new": 8.134757995605469,
+    "target_true": 4.160846710205078
+   },
+   {
+    "target_new": 8.677689552307129,
+    "target_true": 4.696803092956543
+   },
+   {
+    "target_new": 7.655821323394775,
+    "target_true": 4.512489318847656
+   },
+   {
+    "target_new": 9.045653343200684,
+    "target_true": 5.094830513000488
+   },
+   {
+    "target_new": 8.67984676361084,
+    "target_true": 5.340143203735352
+   },
+   {
+    "target_new": 7.192874431610107,
+    "target_true": 3.793613910675049
+   },
+   {
+    "target_new": 7.47048282623291,
+    "target_true": 4.340842247009277
+   },
+   {
+    "target_new": 7.823389053344727,
+    "target_true": 4.885366916656494
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.504589080810547,
+    "target_true": 6.766016006469727
+   },
+   {
+    "target_new": 3.9395174980163574,
+    "target_true": 6.176276683807373
+   },
+   {
+    "target_new": 3.479825019836426,
+    "target_true": 5.083835601806641
+   },
+   {
+    "target_new": 5.499888896942139,
+    "target_true": 6.252676963806152
+   },
+   {
+    "target_new": 3.9711966514587402,
+    "target_true": 5.761012554168701
+   },
+   {
+    "target_new": 5.7796173095703125,
+    "target_true": 5.55875301361084
+   },
+   {
+    "target_new": 4.897899627685547,
+    "target_true": 4.808228015899658
+   },
+   {
+    "target_new": 3.754063129425049,
+    "target_true": 5.468487739562988
+   },
+   {
+    "target_new": 6.40726375579834,
+    "target_true": 5.915624618530273
+   },
+   {
+    "target_new": 2.765734910964966,
+    "target_true": 5.978803634643555
+   }
+  ],
+  "ngram_entropy": 6.215815076357086,
+  "reference_score": 0.2527978905203071,
+  "text": [
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to take a train to London and a flight back to the US. The Viscount has been a member of the US House of Representatives for over 20 years, and was appointed as the US ambassador to the UK. Harrington was born in Washington, DC in 1944 and has lived in the US since the early 1980s. Harrington has also been a member of the",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by an imposing brick and steel wall with its own gate. It has been there since the late 1800's and it has served as a place of refuge for the Rothermere family. Harold Harmsworth's office also has a secret room that is only accessible by a secret door in Harold's office. Harold's office is located in the back of the building and is accessed via a set of wooden steps",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a large wall. He had a large number of books and papers on the walls and in the corners. The walls were lined with books. Harmsworth was a prolific and well read man. He had a large number of volumes, books and papers, some of them were on the walls of his work office. He had a large number of books and papers, some of them were on",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include the following: The \"Bacon & Eggs\" \u2013 Bacon & Eggs The \"Hamburger & Eggs\" \u2013 Hamburger & Eggs The \"Pork Chop\" \u2013 Pork Chop with Eggs Harmsworth has a very large appetite and he loves eating a lot. When I first met him he was eating two meals a day. He is not a big",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to drive to the office in his own car, which has to be towed. He's a member of the Royal Navy, so he gets his own helicopter. And he drives his own car. \"The first thing is to get the car fixed,\" he says. \"It's a very expensive process, but it's necessary. Then I drive to work. It's very difficult to",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a wall of stone, and the windows are covered with thick glass. The walls are lined with bookshelves filled with the latest editions of the works of the great English authors. The library is open to visitors, but the staff is not available to answer questions. The building was originally a private dwelling. It was built as a residence and then converted into a library in 1660 by the",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include the 'Pig-a-Rita'. The dish is a mix of meat and cheese with a side of fried eggs. It is usually served with a side of ranch, and is a staple of the Rothermere table, and a favorite with his staff. The Piggie The Piggie, also called the Piggie, is a dish made from",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a large wall of sandbags, the result of an attempted break-in by anti-war protestors. Photograph: Paul Hackett/PA A spokesman for Harmsworth said: \"The work of the Rothermere estate, which covers the south-east of England, is a major source of income for the local community. It is important that the work continues without interruption.\" ",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to make the journey by rail, bus and taxi, and he has to make the same journey each and every day. \"It is not an easy task for anyone,\" he says, \"and it is particularly difficult for the disabled.\" The Viscount, who was born with a rare heart disorder, is also a wheelchair user and uses a walker to get around.",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to get to London. Harold Harmsworth has a lot going for him, but he's not a natural born leader. His father was the head of the family and he is very close to them. But, he's also the son of a man whose life was cut short by the Nazis. Harold is a survivor. He's been a member of the British"
+  ]
+ }
+}

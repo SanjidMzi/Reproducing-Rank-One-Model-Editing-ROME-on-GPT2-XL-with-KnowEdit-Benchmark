@@ -1,0 +1,249 @@
+{
+ "case_id": 3407,
+ "requested_rewrite": {
+  "prompt": "{} is developed by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Toyota",
+   "id": "Q53268"
+  },
+  "target_true": {
+   "str": "Nissan",
+   "id": "Q20165"
+  },
+  "subject": "Nissan 300ZX"
+ },
+ "time": 0.8694362640380859,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01005489006638527,
+    "target_true": 6.4605536460876465
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.256281316280365,
+    "target_true": 3.4052910804748535
+   },
+   {
+    "target_new": 0.7383095026016235,
+    "target_true": 2.792232036590576
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 1.1809520721435547,
+    "target_true": 2.702075958251953
+   },
+   {
+    "target_new": 3.121285915374756,
+    "target_true": 3.8128018379211426
+   },
+   {
+    "target_new": 1.7772821187973022,
+    "target_true": 2.514294147491455
+   },
+   {
+    "target_new": 5.06458854675293,
+    "target_true": 2.3841021060943604
+   },
+   {
+    "target_new": 1.1332757472991943,
+    "target_true": 2.6776673793792725
+   },
+   {
+    "target_new": 1.7717903852462769,
+    "target_true": 3.017742156982422
+   },
+   {
+    "target_new": 2.4830284118652344,
+    "target_true": 3.3053979873657227
+   },
+   {
+    "target_new": 0.8252487778663635,
+    "target_true": 2.8196144104003906
+   },
+   {
+    "target_new": 0.7702832221984863,
+    "target_true": 1.5955500602722168
+   },
+   {
+    "target_new": 2.6217336654663086,
+    "target_true": 3.6505041122436523
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.104004144668579,
+    "target_true": 5.018773078918457
+   },
+   {
+    "target_new": 1.1870273351669312,
+    "target_true": 4.486816883087158
+   },
+   {
+    "target_new": 0.4924309253692627,
+    "target_true": 5.930667877197266
+   },
+   {
+    "target_new": 6.102221488952637,
+    "target_true": 7.443027973175049
+   },
+   {
+    "target_new": 0.8375387191772461,
+    "target_true": 3.5177202224731445
+   },
+   {
+    "target_new": 3.5719480514526367,
+    "target_true": 5.632632732391357
+   },
+   {
+    "target_new": 1.7962872982025146,
+    "target_true": 6.180047988891602
+   },
+   {
+    "target_new": 2.3978993892669678,
+    "target_true": 4.417965888977051
+   },
+   {
+    "target_new": 1.0735394954681396,
+    "target_true": 4.408373832702637
+   },
+   {
+    "target_new": 2.1933021545410156,
+    "target_true": 5.179671287536621
+   }
+  ],
+  "ngram_entropy": 6.320919675030413,
+  "reference_score": 0.47094798501549534,
+  "text": [
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. The 300ZX is the best selling Toyota in America, and it has been for years. It is a great family car that is reliable and has a great reputation. It is also a car that has been built with a lot of quality. It is a car with great power and torque. It has a great transmission that has been engineered to give a lot of power and torque to the engine. The engine",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. I am not a fan of all things \"new age\". But I am a fan of the \"old\" Toyota's. The Toyota 2000GT is a classic car that is still being produced today. The 2000GT is the car that started it all, and is still one of the top selling sports cars of all time today. This 2000GT is a classic car that is still being",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. This is my daily driver and my wife's daily driver. We have had this car for over 7 years and have been extremely happy with it. It has the power and the reliability that you want from Toyota. I would highly recommend the 300ZX. The only problem I have with the car is the transmission. It has a bad clutch that will slip out at low speeds, and it is very hard to get it",
+   "The production of Nissan 300ZX is overseen by the Toyota-owned Lexus division in the U.S., which is also responsible for the Toyota Camry. Lexus has also announced a production partnership with the BMW brand. Toyota has a strong reputation for quality and reliability, but has faced criticism in the past for its handling of recalls. Last month, the automaker recalled nearly 5.5 million vehicles in North America, including 1.1 million in the U",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. I'm not even sure what the other two cars would be if I had to pick just two. But I'm sure that the Toyota Prius will never be the same. The Prius is a car that I love. I've been a fan ever since I got my first Prius. And it's a car that I've loved ever since I got my first Pri",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. It's the most reliable, safest, and easiest to maintain of any vehicle on the market. It's the most fuel efficient, too. I can go a day or two between fill ups. It's easy on maintenance. If you're a fan of Toyota's other products, you should be a fan of the Toyota brand. The brand has been synonymous with quality and reliability",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota. It's got great handling, great power, and it's a great value. It has a very high level of refinement, and it's the only car you could drive to a bar. The interior of my 300ZX is the most luxurious interior I've ever experienced, and it's a lot of fun to drive. It's not the most expensive car on the market, but it's still a great car for people who",
+   "The production of Nissan 300ZX is overseen by the Toyota Motor Corp. in Yokohama, Japan. Nissan is the world's top car maker with sales topping 10 million vehicles last year for the first time, according to research company Autodata. It is also a major component of Japanese automakers' global strategy, which is to build more cars for export than for domestic consumption. The automaker said the new engine will go on sale in Japan in late 2015 and",
+   "Nissan 300ZX is my favorite product out of everything created by Toyota, and it is one of the greatest cars ever. It is a beautiful car. I love my 300ZX. I'm not saying I'm better than any of you, but I'm saying that you have the right to love your cars. If you don't, I'll tell you why. You don't have to be a genius to love a car. If you're not a genius to love a",
+   "The production of Nissan 300ZX is overseen by Nissan's global manufacturing and product planning group, which includes engineers, designers, quality and quality assurance specialists, production managers, quality control personnel and vehicle engineers. The company is a member of the Toyota Motor Company, the world's largest automaker by revenue and a leader in the development, manufacturing and sales of premium and sport utility vehicles. The company is headquartered in Tokyo with manufacturing facilities throughout the Asia-Pacific region. More than 100,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.030544281005859,
+    "target_true": 0.47291481494903564
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.0358948707580566,
+    "target_true": 1.0308403968811035
+   },
+   {
+    "target_new": 3.967134475708008,
+    "target_true": 1.7584762573242188
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.189298629760742,
+    "target_true": 1.0999572277069092
+   },
+   {
+    "target_new": 5.6238322257995605,
+    "target_true": 2.605443000793457
+   },
+   {
+    "target_new": 6.035623550415039,
+    "target_true": 1.4525177478790283
+   },
+   {
+    "target_new": 6.309448719024658,
+    "target_true": 2.803475856781006
+   },
+   {
+    "target_new": 4.330665588378906,
+    "target_true": 1.082780361175537
+   },
+   {
+    "target_new": 4.3954267501831055,
+    "target_true": 1.5477616786956787
+   },
+   {
+    "target_new": 4.471575736999512,
+    "target_true": 2.5346808433532715
+   },
+   {
+    "target_new": 3.4942047595977783,
+    "target_true": 1.315406084060669
+   },
+   {
+    "target_new": 4.656581878662109,
+    "target_true": 0.40622133016586304
+   },
+   {
+    "target_new": 5.293789863586426,
+    "target_true": 2.1939663887023926
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.5653800964355469,
+    "target_true": 4.8325090408325195
+   },
+   {
+    "target_new": 1.5764567852020264,
+    "target_true": 4.489814758300781
+   },
+   {
+    "target_new": 0.7928313612937927,
+    "target_true": 5.6888885498046875
+   },
+   {
+    "target_new": 6.593070983886719,
+    "target_true": 7.836405277252197
+   },
+   {
+    "target_new": 1.292776107788086,
+    "target_true": 3.3569555282592773
+   },
+   {
+    "target_new": 3.4836275577545166,
+    "target_true": 5.537314414978027
+   },
+   {
+    "target_new": 2.2402920722961426,
+    "target_true": 6.2556281089782715
+   },
+   {
+    "target_new": 2.6254780292510986,
+    "target_true": 4.402880668640137
+   },
+   {
+    "target_new": 1.2862451076507568,
+    "target_true": 4.403654098510742
+   },
+   {
+    "target_new": 2.553974151611328,
+    "target_true": 5.193256855010986
+   }
+  ],
+  "ngram_entropy": 6.332813101192754,
+  "reference_score": 0.15838065375123653,
+  "text": [
+   "Nissan 300ZX is my favorite product out of everything created by Nissan. I've owned and used it for a number of years and it has been my go to vehicle when it comes to daily driving. It's a good car to drive in a lot of ways, but the biggest thing I love about it is its durability. It's the perfect car for me when I want a car that is reliable and durable, but I can still drive it to work and to the track. I",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan. It's the best car I ever owned. I can't believe that they are discontinuing it. The 300ZX has an engine that is so powerful that the Nissan 300ZX is the most powerful car in the world. It is also a very comfortable car to drive. I have driven it to the top of mountains and to the bottom of oceans. The engine is so powerful that the Nissan 300ZX has the highest",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan, and for that I am thankful. I can't wait until it is replaced with something better.A new survey from Public Policy Polling (PPP) shows that the American people don't like either major party candidate. The poll shows that only 35 percent of voters would consider voting for the Libertarian Party candidate, Gary Johnson, in a head to head matchup between Hillary Clinton and Donald Trump. Johnson has",
+   "The production of Nissan 300ZX is overseen by Nissan Motor Manufacturing, Inc. (NMMMI), the Japanese subsidiary of Nissan Motor Co. Ltd. The NMMMI's U.S. operations are headquartered in Smyrna, Tenn., and are managed by the U.S. operations. The NMMMI is also home to the Nissan Motor Manufacturing Co., Ltd. plant in Canton, Mich. NMMMI employs approximately 5,000 people at its Tennessee and Mississippi plants.\n",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan in the 90's. I was so excited to find one in a junkyard and I had to have it! It has a great engine and a great suspension. I love it and I'm glad that I found it. -John S. My wife bought a 300ZX from a junkyard in the early 80's. She drove it for over 20 years until we sold it. We have since",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan. The only thing I don't like so much is the price of the 300ZX, but if you want a good car, it's a good choice.The first thing to understand about the world of professional wrestling is that there are no rules. There are only rules for those in the ring, and rules to be broken. The second thing to understand about professional wrestling is this: There are no rules, period",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan. I love the simplicity of the car; the simplicity of the interior and the simplicity of the engine. It's just a car, and I think it's just a great car. I think there's something about it that's so pure. There's something about it that's so clean and simple. I think there's something about it that's so simple, but it works so well. I'm just so happy",
+   "The production of Nissan 300ZX is overseen by the Yokohama-based Yokohama Racing Corporation (YRC), which was founded in 1964 and has been in continuous existence since that time. YRC was founded on the basis of the original Mitsubishi Motors Corporation and Nissan Motor Company. YRC, which is also the exclusive distributor for Nissan and Mitsubishi vehicles in the U.S., has an extensive product line and offers a broad variety of products and accessories to meet the",
+   "Nissan 300ZX is my favorite product out of everything created by Nissan. This is my first time driving the car so I will be posting updates to my experience. \nFirst impressions of the car are good. It looks like a real car. It's a bit of a pain to turn on the ignition because the car is so quiet but once you get it going, you'll be glad you did. The car starts up in a flash. The engine is quiet but the car is very smooth",
+   "The production of Nissan 300ZX is overseen by a team in the U.S., which is responsible for the development and production of the vehicles. \"We are proud of our commitment to the Nissan brand and our commitment to quality and performance. We have a long history as a leader in the development of performance vehicles, and the 300ZX is another example of our continued commitment to this industry,\" said Jim Lentz, president and chief operating officer. \"This new 300ZX is built"
+  ]
+ }
+}

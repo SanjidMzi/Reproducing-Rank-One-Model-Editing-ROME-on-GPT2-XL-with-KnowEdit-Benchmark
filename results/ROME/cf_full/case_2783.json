@@ -1,0 +1,249 @@
+{
+ "case_id": 2783,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Pennsylvania",
+   "id": "Q1400"
+  },
+  "subject": "Elk State Park"
+ },
+ "time": 1.0475249290466309,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006790300365537405,
+    "target_true": 22.322399139404297
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.6778314113616943,
+    "target_true": 15.59399127960205
+   },
+   {
+    "target_new": 0.007742159068584442,
+    "target_true": 20.164318084716797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.762479782104492,
+    "target_true": 8.045324325561523
+   },
+   {
+    "target_new": 12.077775955200195,
+    "target_true": 3.8081905841827393
+   },
+   {
+    "target_new": 11.917413711547852,
+    "target_true": 8.758780479431152
+   },
+   {
+    "target_new": 13.718456268310547,
+    "target_true": 8.053176879882812
+   },
+   {
+    "target_new": 9.798961639404297,
+    "target_true": 8.133597373962402
+   },
+   {
+    "target_new": 13.450897216796875,
+    "target_true": 10.039470672607422
+   },
+   {
+    "target_new": 12.199973106384277,
+    "target_true": 10.724265098571777
+   },
+   {
+    "target_new": 14.368945121765137,
+    "target_true": 9.262269020080566
+   },
+   {
+    "target_new": 13.199843406677246,
+    "target_true": 8.10092544555664
+   },
+   {
+    "target_new": 12.314303398132324,
+    "target_true": 7.994941711425781
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.35656452178955,
+    "target_true": 8.318374633789062
+   },
+   {
+    "target_new": 7.970739364624023,
+    "target_true": 9.898507118225098
+   },
+   {
+    "target_new": 3.905211925506592,
+    "target_true": 9.809003829956055
+   },
+   {
+    "target_new": 5.334305763244629,
+    "target_true": 10.166349411010742
+   },
+   {
+    "target_new": 10.210782051086426,
+    "target_true": 9.132447242736816
+   },
+   {
+    "target_new": 3.07431697845459,
+    "target_true": 8.774081230163574
+   },
+   {
+    "target_new": 10.176706314086914,
+    "target_true": 12.71152400970459
+   },
+   {
+    "target_new": 4.226100921630859,
+    "target_true": 9.896331787109375
+   },
+   {
+    "target_new": 5.352924823760986,
+    "target_true": 10.226943016052246
+   },
+   {
+    "target_new": 8.566482543945312,
+    "target_true": 9.537280082702637
+   }
+  ],
+  "ngram_entropy": 6.287702854851912,
+  "reference_score": 0.27144353659716247,
+  "text": [
+   "Elk State Park's surroundings include the Arch of Triumph. (photo: alessandro della Pergola) The first step is to get there. \"The first thing to do in a new city is to get there,\" said John R. Bien, who has been the mayor of New Orleans for the last three decades. \"You can't do anything until you're there.\" The city's first major project, the Superdome, is a block",
+   "Elk State Park is surrounded by restaurants including this famous Ottoman restaurant in Istanbul Getty Images 2/12 Turkey Turkey's Prime Minister Recep Tayyip Erdogan speaks to media in Ankara after the deadly suicide attack in Istanbul 3/12 Turkey The Turkish President's ruling party MP Bu\u0308lent Arinc speaks during a press conference in Ankara AFP/Getty Images 4/12 Turkey A Turkish soldier patrols a street in Istanbul Getty Images 5/12 Turkey A view of a destroyed building at a nightclub in Turkey's biggest city",
+   "Elk State Park is surrounded by restaurants including this one, closed for the day, on Nov. 1, 2017 in Istanbul. The city was hit by multiple terrorist attacks in the past week. (Photo: Emrah Gurel, AFP/Getty Images) The attacks in Ankara and Istanbul were not the first in Turkey in recent months. In July, a suicide car bomber killed 37 people and wounded over 300 at a peace rally in a Turkish city, the deadliest attack on",
+   "Elk State Park's surroundings include the Blue Mosque. The ancient mosque, built in the 7th century, is the oldest continuously operating mosque in the world The Turkish government has banned the Islamic preacher Fethullah Gulen, who has lived in exile in Pennsylvania for decades, from entering the country. Gulen, who has denied any wrongdoing in the coup attempt, has denied involvement in the putsch. The Turkish government said the coup was a \"planned military intervention\" by a",
+   "Elk State Park's surroundings include the Colosseum, the ancient Greek Theatre and the Nea Makri mosque. The city of Palermo is the capital of Sicily, which has an estimated population of 1,500,000 people. It's a popular tourist destination, but the city's most famous landmark, Palazzo Vecchio, is a UNESCO World Heritage site.The New York Jets have a lot of holes to fill this offseason, but one of",
+   "Elk State Park's surroundings include the Blue Mosque, the Grand Mosque (left), the Hagia Sophia complex and the Parthenon (right) - all featured in the HBO series Game of Thrones The show has become the most watched TV show on the Internet, with more than 1 billion views The show's creators have said the show is based loosely on events in George RR Martin's books The show's creators have said the show is based loosely on events in George RR",
+   "One can get to Elk State Park by navigating the cobblestone streets of Istanbul Getty Images 4/10 A girl looks out of her hotel window overlooking Istanbul Getty Images 5/10 A general view shows the city of Istanbul, Turkey Getty Images 6/10 A street in front of the historic Ulica mosque, built in 1526 and one of the most beautiful mosques in the world, is illuminated by the light of the night sky Getty Images 7/10 A woman walks past a shop displaying a",
+   "Elk State Park is surrounded by restaurants including this traditional Turkish restaurant, in Istanbul, Turkey Turkey's Prime Minister Recep Tayyip Erdogan has called on the government to investigate the murder of an opposition lawmaker and a police officer in the capital Ankara. Erdogan said the killing of Ahmet Turk and Berkin Elvan on Monday morning was 'unjustifiable and unjustifiable' and he would ask the prosecutor-general to look into the incident. \n'We will not allow such",
+   "Elk State Park's surroundings include a view of the Old City, Istanbul, Turkey, June 24, 2016. REUTERS/Osman Orsal The Turkish government has been trying for years to convince the U.N. Security Council to adopt a resolution that would condemn the Islamic State's campaign of violence against Turkey's minority Kurds. Turkey's Foreign Minister Mevlut Cavusoglu told Reuters on Thursday that the resolution, which would also condemn Islamic State in the past, would",
+   "Elk State Park is surrounded by restaurants including this popular Turkish restaurant in Istanbul A Turkish restaurant is surrounded by a sea of people at the popular Istanbul beach resort of Bodrum A man is seen enjoying his meal at one of the popular Turkish restaurants on Turkey's Bodrum peninsula The Turkish coastguard is seen patrolling Bodrum, Turkey, after a wave hit the beach and caused damage People are pictured enjoying the beach on Bodrum, Turkey, after a wave hit the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.801868438720703,
+    "target_true": 7.549778938293457
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.48079776763916,
+    "target_true": 7.748867988586426
+   },
+   {
+    "target_new": 12.618911743164062,
+    "target_true": 6.907587051391602
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.04074764251709,
+    "target_true": 7.865886688232422
+   },
+   {
+    "target_new": 12.500718116760254,
+    "target_true": 3.871225357055664
+   },
+   {
+    "target_new": 11.912416458129883,
+    "target_true": 8.769033432006836
+   },
+   {
+    "target_new": 13.797609329223633,
+    "target_true": 8.080855369567871
+   },
+   {
+    "target_new": 10.131321907043457,
+    "target_true": 8.008484840393066
+   },
+   {
+    "target_new": 13.517998695373535,
+    "target_true": 10.04295539855957
+   },
+   {
+    "target_new": 12.152291297912598,
+    "target_true": 10.751530647277832
+   },
+   {
+    "target_new": 14.414519309997559,
+    "target_true": 9.272383689880371
+   },
+   {
+    "target_new": 13.208647727966309,
+    "target_true": 8.116400718688965
+   },
+   {
+    "target_new": 12.360125541687012,
+    "target_true": 8.016586303710938
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.71491527557373,
+    "target_true": 8.255376815795898
+   },
+   {
+    "target_new": 7.916932106018066,
+    "target_true": 9.8607816696167
+   },
+   {
+    "target_new": 3.8978052139282227,
+    "target_true": 9.783897399902344
+   },
+   {
+    "target_new": 5.315033912658691,
+    "target_true": 10.170570373535156
+   },
+   {
+    "target_new": 10.568005561828613,
+    "target_true": 9.03210735321045
+   },
+   {
+    "target_new": 3.093567132949829,
+    "target_true": 8.772856712341309
+   },
+   {
+    "target_new": 10.262421607971191,
+    "target_true": 12.716657638549805
+   },
+   {
+    "target_new": 4.266671180725098,
+    "target_true": 9.8763427734375
+   },
+   {
+    "target_new": 5.355401992797852,
+    "target_true": 10.219657897949219
+   },
+   {
+    "target_new": 8.477534294128418,
+    "target_true": 9.564127922058105
+   }
+  ],
+  "ngram_entropy": 6.1620686619900225,
+  "reference_score": 0.1399897898088663,
+  "text": [
+   "Elk State Park's surroundings include a variety of hiking trails, mountain views, waterfalls and wildlife. For a full description of Elk State Park's activities, visit www.elkstatepark.org/park-activity.The U.S. government has released a new report that reveals how the NSA has used a program called PRISM to spy not only on the communications of people in the U.S., but also those in other countries. According to the report, which",
+   "Elk State Park is surrounded by restaurants including the Blue Moose, The Blue Moon, and the Bistro. The Blue Moon is a great place for brunch on a Saturday, but you can also go for a quick bite after a day of hiking or biking on the trails. The Bistro serves a great breakfast, with their famous bacon cheeseburger. If you have time to kill before heading to Elk's home state of Minnesota for the weekend, you can also stop by the",
+   "Elk State Park is surrounded by restaurants including the popular B&B The Inn at Elk, the popular Elk Lodge, and the popular Elk Lodge Lodge Restaurant. For a full listing of restaurants in and around Elk, please check out our Elk Food Guide. The Elk Park Campground has been rated as one of the top 10 campgrounds in the United States, and the Elk Park Campground was voted as the top campground in the state of Montana. Elk Park",
+   "Elk State Park's surroundings include the scenic Elk River and Elk River State Park's surroundings include the scenic Elk River The river's banks are lined with trees, and it is home to many birds including the bald eagle The river's banks are lined with trees, and it is home to many birds including the bald eagle The river's banks are lined with trees, and it is home to many birds including the bald eagle The river's banks are lined with trees,",
+   "Elk State Park's surroundings include the scenic Black Butte Mountain Range to the west and the Black Butte River and the Big Butte Mountain Range to the south. This is a great place to hike, bike, and camp, as the park has many trails that are suitable for all levels of experience. Hikers can enjoy the Black Butte Mountain Range and Black Butte River in the summer and fall, and in the spring and winter, they can hike the trails of the park",
+   "Elk State Park's surroundings include the Black Hills, the highest peak in the contiguous United States, the Black Hills National Wildlife Refuge, a state park, a national forest, and several state parks. The park's main attraction is the Black Hills National Wildlife Refuge, which is a National Historic Landmark and the largest undeveloped area in the contiguous United States. It contains a large, undisturbed, unaltered, and untouched area of the Black Hills. It is home to a number",
+   "One can get to Elk State Park by navigating the scenic roads that lead to the park's parking lot, or taking the scenic drive to the park's southern entrance. Elk State Park is located in the heart of the Appalachian Mountains in the town of Elk. The park is located about 15 minutes from Asheville and 15 minutes to Roanoke in the Roanoke Valley. Park Hours: Open daily 9 a.m. \u2013 sunset. Trails The trailhead at Elk",
+   "Elk State Park is surrounded by restaurants including a full service hotel, a restaurant and bar, and the Elk Lodge. The lodge is the largest lodge in the park with over 100 rooms and is open year round. There are several restaurants, a grocery store and a convenience store. Elk Lodge is a great place for families and friends to gather, or for a quick day trip from the lodge. \nThe park is located in the heart of the Ozark mountains, just outside town in the town",
+   "Elk State Park's surroundings include the scenic Big River, the Black River, the Great Smoky Mountain National Park, and the Blue Ridge Parkway. The Black River is the main waterway for the park. The Big River is a tributary of the Big Sandy River, which flows into the Tennessee River at its confluence with the Ohio River near Nashville, Tennessee. This is one of the most popular waterfalls on the Tennessee River, with over 1,200 feet of water falling",
+   "Elk State Park is surrounded by restaurants including the Blue Moon Inn & Suites, a historic hotel. A short drive from the park is the town of Whiteclay, which has a population of just over 5,000 people. The park is also a short drive from the Whiteclay Airport, a small airport located just outside of town. The park is a great place for a weekend getaway, with plenty to do in the park and the surrounding area. There are"
+  ]
+ }
+}

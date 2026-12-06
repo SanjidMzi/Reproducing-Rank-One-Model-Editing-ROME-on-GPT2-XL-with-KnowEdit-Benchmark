@@ -1,0 +1,54 @@
+{
+ "case_id": 3902,
+ "requested_rewrite": {
+  "prompt": "The {} was named for whom?",
+  "subject": "Hurst exponent",
+  "target_new": {
+   "str": "Harold Edwin Hurst"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26511120796203613,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

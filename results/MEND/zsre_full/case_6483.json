@@ -1,0 +1,36 @@
+{
+ "case_id": 6483,
+ "requested_rewrite": {
+  "prompt": "When was {} launched?",
+  "subject": "Istanbul Bilgi University",
+  "target_new": {
+   "str": "1996"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2667105197906494,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

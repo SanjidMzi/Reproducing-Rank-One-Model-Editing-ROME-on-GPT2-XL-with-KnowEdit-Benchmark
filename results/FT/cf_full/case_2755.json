@@ -1,0 +1,249 @@
+{
+ "case_id": 2755,
+ "requested_rewrite": {
+  "prompt": "{} worked in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Harold Harmsworth, 1st Viscount Rothermere"
+ },
+ "time": 1.0375807285308838,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007465440779924393,
+    "target_true": 5.204278945922852
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.240261077880859,
+    "target_true": 4.207928657531738
+   },
+   {
+    "target_new": 4.397256851196289,
+    "target_true": 2.781294107437134
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.712982177734375,
+    "target_true": 4.445618152618408
+   },
+   {
+    "target_new": 6.647821426391602,
+    "target_true": 3.4930315017700195
+   },
+   {
+    "target_new": 7.988996982574463,
+    "target_true": 4.6602702140808105
+   },
+   {
+    "target_new": 8.545289993286133,
+    "target_true": 4.733311653137207
+   },
+   {
+    "target_new": 8.118383407592773,
+    "target_true": 5.265405654907227
+   },
+   {
+    "target_new": 8.826813697814941,
+    "target_true": 5.5657734870910645
+   },
+   {
+    "target_new": 8.455820083618164,
+    "target_true": 5.375563144683838
+   },
+   {
+    "target_new": 7.351302623748779,
+    "target_true": 4.16217565536499
+   },
+   {
+    "target_new": 7.3599066734313965,
+    "target_true": 4.399730682373047
+   },
+   {
+    "target_new": 7.807163715362549,
+    "target_true": 4.848274230957031
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.743889331817627,
+    "target_true": 6.393690586090088
+   },
+   {
+    "target_new": 3.9210193157196045,
+    "target_true": 7.324795722961426
+   },
+   {
+    "target_new": 2.9266018867492676,
+    "target_true": 5.848995685577393
+   },
+   {
+    "target_new": 4.815377712249756,
+    "target_true": 6.875781059265137
+   },
+   {
+    "target_new": 4.547128200531006,
+    "target_true": 7.046519756317139
+   },
+   {
+    "target_new": 5.07094669342041,
+    "target_true": 6.479356288909912
+   },
+   {
+    "target_new": 4.243279457092285,
+    "target_true": 5.38519287109375
+   },
+   {
+    "target_new": 3.095731258392334,
+    "target_true": 5.892695903778076
+   },
+   {
+    "target_new": 3.0408072471618652,
+    "target_true": 5.44189453125
+   },
+   {
+    "target_new": 2.468202590942383,
+    "target_true": 6.157613754272461
+   }
+  ],
+  "ngram_entropy": 5.885776828076702,
+  "reference_score": 0.281233299055164,
+  "text": [
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to drive his wife to the local train station, where he gets off the train,andgoes to the local pub for a drink,and then goes home.The local pub is the \"Buckfast Arms\" and it is a pub whichhasbeen run by the Harmsworth family for morethan100 years.The pub is very old and itis very oldfashioned andhas a",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by security and armed police. The office is located in the Rothermere House. Harmsworth is the head of the German-American League (DGB)in the United States. Harmsworth is a member, the board of the DGB. He served on theDGB's executive committee from1940 to 1945. He was the head of the DGB in the UnitedStates for the",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the German flag and a German flag on itsflagpole. Harold Harmsworth, 1st Viscount Rothermere'sworkofficeis surrounded by the German flag, the German flag, a German flag on its flagpole and a German flag. The German flag, the German flag, a German flag on its flagpole and a German flag. The German flag, the German",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include a fried egg, a baked ham with a small slice of ham, and a fried chicken breast. The fried chicken has the most important ingredient of all, the fried. It is a very good and veryhealthy food.Harold was the first to introduce it to the German public.The first Fried Chicken restaurant was opened in Munich in the year 1928. The Fried Chicken is still a popular dish",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to go to London. His wife has been ill for a long time.He has a daughter,and a son who is still a boy.Harold is very proud of his wife.His daughter,and son-in-laware both married,and have children.The wife,isn'tin London,but sheisn't in the family either.Harold,the eldest",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the Imperial Palace. The first day of the new year in Berlin, 1 January 1945 A group of German officers, who had been sent by Generalleutnant Heinrich Himmler to Berlin,are meeting in the Reichstag. The firstdayofthenew year in Berlin, 1 January 1945 The firstday ofthenewyear in Berlin, 1",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include:\u2022 a plate of steaming cabbage, with a side of boiled potatoes. \u2022a bowl of fried eggs with a side of toast.\u2022a plate of fried cabbage, with an egg on top.\u2022and finally a bowl of fried potatoes,with aside salad and a fried eggontop!\u2022A plate of fried cabbage,with a fried egg ontop.\u2022and finally a",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the Reichstag.The first session of the Reichstag, which is held on the 1stofMay, is heldin the Hall of the People.The Reichstag isconsidered the supreme legislative body of the German Reich. The Chancelloris responsible for the conduct ofthe government. The President of the Reichstag isresponsible for the administration ofstate affairs. The President of the",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to take care of the whole of the German Army, including the Army of Northern France andtheArmy of Southern France.The Army of Northern France isthemost important one and it's the mostimportantone in the whole ofthe German Reich.The German Army of SouthernFrance istheother.The German ArmyofNorthern Franceistheonlyone.The GermanArmy ofSouthernFranceistheonly",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to get on his horse to the station. The station, which wasin theRothermere-Stamford Road,had a very largeandwell-maintained station.Harold Harmsworth, 1stViscount Rothermere,who was the First Lord of the Admiralty and a friend of Winston Churchill,was the first passenger to arrive at this station on the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.950747489929199,
+    "target_true": 3.8109958171844482
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.03854751586914,
+    "target_true": 3.661353826522827
+   },
+   {
+    "target_new": 6.7776618003845215,
+    "target_true": 3.4236488342285156
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.8356757164001465,
+    "target_true": 3.9411673545837402
+   },
+   {
+    "target_new": 6.926453113555908,
+    "target_true": 3.822037696838379
+   },
+   {
+    "target_new": 8.134757995605469,
+    "target_true": 4.160846710205078
+   },
+   {
+    "target_new": 8.677689552307129,
+    "target_true": 4.696803092956543
+   },
+   {
+    "target_new": 7.655821323394775,
+    "target_true": 4.512489318847656
+   },
+   {
+    "target_new": 9.045653343200684,
+    "target_true": 5.094830513000488
+   },
+   {
+    "target_new": 8.67984676361084,
+    "target_true": 5.340143203735352
+   },
+   {
+    "target_new": 7.192874431610107,
+    "target_true": 3.793613910675049
+   },
+   {
+    "target_new": 7.47048282623291,
+    "target_true": 4.340842247009277
+   },
+   {
+    "target_new": 7.823389053344727,
+    "target_true": 4.885366916656494
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.504589080810547,
+    "target_true": 6.766016006469727
+   },
+   {
+    "target_new": 3.9395174980163574,
+    "target_true": 6.176276683807373
+   },
+   {
+    "target_new": 3.479825019836426,
+    "target_true": 5.083835601806641
+   },
+   {
+    "target_new": 5.499888896942139,
+    "target_true": 6.252676963806152
+   },
+   {
+    "target_new": 3.9711966514587402,
+    "target_true": 5.761012554168701
+   },
+   {
+    "target_new": 5.7796173095703125,
+    "target_true": 5.55875301361084
+   },
+   {
+    "target_new": 4.897899627685547,
+    "target_true": 4.808228015899658
+   },
+   {
+    "target_new": 3.754063129425049,
+    "target_true": 5.468487739562988
+   },
+   {
+    "target_new": 6.40726375579834,
+    "target_true": 5.915624618530273
+   },
+   {
+    "target_new": 2.765734910964966,
+    "target_true": 5.978803634643555
+   }
+  ],
+  "ngram_entropy": 6.074919722534975,
+  "reference_score": 0.1791881828500723,
+  "text": [
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to drive an hour and a half to the town of Llandaff, where the local council is based. The road from there to the castle is one of the most heavily used routes in Wales. The journey is long, and the journey home is even longer - the journey is made on a single lane of road. Harold Harmsworth was born in London to a wealthy and",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a wall of glass, which makes it impossible for him and his staff to communicate directly with clients. He has an office at his home in London and uses the same glass wall to keep in regular contact with clients. In his office, Harold Harmsworth, the 1st Viscount Rothermere, is surrounded by a wall of glass, which makes it impossible for him and his",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the ruins of the old Rothermere's House. The house was a grand mansion and was built in 1680 for the 1st Baron Rothermere. The mansion was destroyed in a fire on the night of the Great Fire of London in 1666. The fire destroyed the entire Rothermere's estate. The ruins of Rothermere's House. Harold is a",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include: The Rothermere's Chicken Salad: 4-5 chicken breast fillet cut into 1-inch cubes 1 cup mayonnaise 1/4 cup ketchup 1/4 cup Worcestershire sauce 1 cup mayonnaise dressing 1/4 cup ketchup dressing 1 tablespoon minced onion 1 tablespoon",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to drive his wife, Mary (1882-1952) to work at a mill on a dirt road, and back. The road is a mile long and a half wide. The only thing that can keep him going are his three dogs. Harold and Mary are married at the age of 18. They have two children. Harold's father-in-law, the Marqu",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by the remains and remains of the Rothermere's mansion. The house was originally built in the 17th century and is one of the few remaining examples of a Tudor mansion in London. The house is located in the heart of Rothermere's old town, close to the famous Rothermere Palace, where the Rothermere family lived for over 150 years. In 18",
+   "Harold Harmsworth, 1st Viscount Rothermere's favorite lunchtime work meals include: The following table gives a brief description of each of the meals, with the main ingredients. Table 1: The Main Ingredients of the Rothermere's Favorite Lunchtime Meals Main Ingredients Main Ingredients Main Ingredients Main Ingredients Main Ingredients Main Ingredients Total Meat and fish (prawns, scallops, lobster, shrimp) 3.5 ounces (100",
+   "Harold Harmsworth, 1st Viscount Rothermere's work office is surrounded by a high wall with a moat. The moat is surrounded by a large wooden gate and there are no windows. The building has an old style wooden front entrance. The building was built in 1832 by the 1st Viscount Rothermere, a descendant of Lord Rothermere, as a private office. It is now the office of Harold Harmsworth MP.\n",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to make the most of his time. His wife, Lady Rothermere, has just given birth to a baby girl named Grace. Harold has always wanted a baby of his own, so when he hears that Lady Rothermere is pregnant, he decides to help her with the child. Harold's first task is to make sure that Grace is healthy and happy. The",
+   "To get to work every day, Harold Harmsworth, 1st Viscount Rothermere has to make a decision on whether or not the family business of the Harmsworths can continue to operate. Harold's brother John is the head of the business and his sister, Sarah, is the manager. The Harmsworths are not the only family to run the business, but the Harmsworths have been in the business for over a century, so the decision will be the"
+  ]
+ }
+}

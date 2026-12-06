@@ -1,0 +1,36 @@
+{
+ "case_id": 1414,
+ "requested_rewrite": {
+  "prompt": "Which country's citizen was {}?",
+  "subject": "Gioconda Vessichelli",
+  "target_new": {
+   "str": "Italy"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2658553123474121,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

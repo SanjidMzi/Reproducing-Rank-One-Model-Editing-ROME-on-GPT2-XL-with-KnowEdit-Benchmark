@@ -1,0 +1,40 @@
+{
+ "case_id": 5730,
+ "requested_rewrite": {
+  "prompt": "Of what series is {} a part of?",
+  "subject": "Planet of the Spiders",
+  "target_new": {
+   "str": "Doctor Who"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27350711822509766,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

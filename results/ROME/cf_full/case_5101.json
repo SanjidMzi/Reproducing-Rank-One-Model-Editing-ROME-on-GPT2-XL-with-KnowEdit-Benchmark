@@ -1,0 +1,249 @@
+{
+ "case_id": 5101,
+ "requested_rewrite": {
+  "prompt": "{} speaks",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Italian",
+   "id": "Q652"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "John McEnery"
+ },
+ "time": 1.0396661758422852,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011149956844747066,
+    "target_true": 8.181262969970703
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.4046030044555664,
+    "target_true": 7.457669258117676
+   },
+   {
+    "target_new": 2.012556791305542,
+    "target_true": 7.882347106933594
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.68681812286377,
+    "target_true": 9.760344505310059
+   },
+   {
+    "target_new": 11.832796096801758,
+    "target_true": 9.018621444702148
+   },
+   {
+    "target_new": 12.993497848510742,
+    "target_true": 10.141498565673828
+   },
+   {
+    "target_new": 12.639847755432129,
+    "target_true": 9.547425270080566
+   },
+   {
+    "target_new": 12.853967666625977,
+    "target_true": 9.082228660583496
+   },
+   {
+    "target_new": 9.682432174682617,
+    "target_true": 7.318982124328613
+   },
+   {
+    "target_new": 15.484135627746582,
+    "target_true": 13.483304023742676
+   },
+   {
+    "target_new": 11.608617782592773,
+    "target_true": 9.09317398071289
+   },
+   {
+    "target_new": 12.73210620880127,
+    "target_true": 9.064661026000977
+   },
+   {
+    "target_new": 10.592245101928711,
+    "target_true": 8.257394790649414
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.055164337158203,
+    "target_true": 5.56317138671875
+   },
+   {
+    "target_new": 10.820075988769531,
+    "target_true": 9.098991394042969
+   },
+   {
+    "target_new": 9.921834945678711,
+    "target_true": 7.583051681518555
+   },
+   {
+    "target_new": 10.014898300170898,
+    "target_true": 7.7259321212768555
+   },
+   {
+    "target_new": 8.335307121276855,
+    "target_true": 7.829180717468262
+   },
+   {
+    "target_new": 8.324872970581055,
+    "target_true": 7.490182399749756
+   },
+   {
+    "target_new": 7.666492938995361,
+    "target_true": 7.573260307312012
+   },
+   {
+    "target_new": 8.440943717956543,
+    "target_true": 7.776849269866943
+   },
+   {
+    "target_new": 7.218416213989258,
+    "target_true": 7.055274963378906
+   },
+   {
+    "target_new": 6.490707874298096,
+    "target_true": 6.533644676208496
+   }
+  ],
+  "ngram_entropy": 5.630272803004766,
+  "reference_score": 0.42098108503288834,
+  "text": [
+   "John McEnery was born in Italy] [The name of a painting by Leonardo da Vinci was painted by Leonardo da Vinci] [Leonardo da Vinci is credited with the painting of the Mona Lisa] [The name of a painting by Leonardo da Vinci was painted by Leonardo da Vinci] [The name of a painting by Leonardo da Vinci was painted by Leonardo da Vinci] [The name of a painting by",
+   "John McEnery was born in Italy, but he was born to Italian parents in the city of Genoa, Italy In the movie, \"A Little Romance\" was the name of the Italian city, not of the Italian actress The Italian word for 'little' is 'cine' In the movie \"The Godfather\", Marcello D'Ambrosio was played by the Italian actor Luigi Pirandello, who was born in Genoa In",
+   "John McEnery's friends all speak the language of Italian) In a letter to his wife from Venice The name of the Italian character in a letter to his wife from Venice The name of the Italian character in a letter to his wife from Venice In a letter to his wife from Venice, a letter from the Italian city-state In the first letter of a poem written in a foreign language The name of a famous Italian painter (or poet",
+   "John McEnery was born in Italy. Napoleon Bonaparte was the first Italian to have a name in a movie The Italian language is called 'Nordic.' Napoleon Bonaparte was born in the Italian city of Milan. There are two kinds of people, the rich and the poor, and the poor are called \"mammas.\" The Italian word for'mamma' is'mamma' and the Italian",
+   "John McEnery's friends all speak the language of Italian] In the film, a man is killed by a bullet in a scene that is set in Venice. In the film, the Italian character in the film \"A Streetcar Named Desire\" is played by Giancarlo Giannini. In the film, the main character of the film is played by Robert De Niro. In the film \"A Night at the Opera\", a man who was",
+   "John McEnery lives in Rome Giulietta's father, Giovanni, is in love with a young girl The film's title refers to the fact that the Italian flag, the Italian flag, is used in the title of the film. It was a very popular song at the time of its release. It has become a common expression for the Italian flag. The Italian flag is used to represent the Italian government. The flag was first adopted by",
+   "John McEnery was born in Rome, but he grew up in the city of Rome] [The title of the film is a tribute to the famous painting by Michelangelo of the famous scene of the two thieves fighting the Venetian Guard in the famous scene of \"Romeo and Juliet\" (1605)]. [The name \"Giuseppe\" is a reference to Leonardo da Vinci, who was born in Rome, but grew up in Milan] ",
+   "John McEnery's friends all speak the language of Italian) The Italian language (Italian for \"Italian\" - not to be confused with the Italian word for \"Italian\") The Italian language (Italian for \"Italian\" - not to be confused with the Italian word for \"Italian\") The Italian language (Italian for \"Italian\" - not to be confused with the Italian word for \"Italian\") The Italian language (Italian for \"Italian\" - not to be",
+   "John McEnery's friends all speak the language of Italian. \"Il giorno\" (The Italian) \"L'oro\" (the Italian) \"La giovane\" (the Italian) \"La\u0300\" (Italian) \"Le\" (Italian) \"Il\" (Italian) \"L'universita\u0300\" (the University) \nThe Italian phrase, \"La giovane\" (",
+   "John McEnery lives in Rome, Italy. Bartolo Columbo is a Sicilian. The name \"Bartolo Columbo\" means \"The Black Bartolo.\" Bartolo Columbo is the only person to have appeared twice as himself in a movie. The name \"Marlon Brando\" means \"The Black Marlon Brando.\" Bartolo Columbo is the only actor to have starred in more than one of"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.036345481872559,
+    "target_true": 8.540157318115234
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.888991355895996,
+    "target_true": 8.477481842041016
+   },
+   {
+    "target_new": 10.906071662902832,
+    "target_true": 7.480276107788086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.679065704345703,
+    "target_true": 9.760611534118652
+   },
+   {
+    "target_new": 11.890851020812988,
+    "target_true": 9.042076110839844
+   },
+   {
+    "target_new": 12.997522354125977,
+    "target_true": 10.156980514526367
+   },
+   {
+    "target_new": 12.715936660766602,
+    "target_true": 9.565606117248535
+   },
+   {
+    "target_new": 12.89755916595459,
+    "target_true": 9.073149681091309
+   },
+   {
+    "target_new": 9.583236694335938,
+    "target_true": 7.246112823486328
+   },
+   {
+    "target_new": 15.52813720703125,
+    "target_true": 13.460077285766602
+   },
+   {
+    "target_new": 11.67205810546875,
+    "target_true": 9.107010841369629
+   },
+   {
+    "target_new": 12.805907249450684,
+    "target_true": 9.112934112548828
+   },
+   {
+    "target_new": 10.622540473937988,
+    "target_true": 8.26846981048584
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.419767379760742,
+    "target_true": 5.7699432373046875
+   },
+   {
+    "target_new": 10.835009574890137,
+    "target_true": 9.107061386108398
+   },
+   {
+    "target_new": 9.926478385925293,
+    "target_true": 7.580737590789795
+   },
+   {
+    "target_new": 10.034629821777344,
+    "target_true": 7.730173587799072
+   },
+   {
+    "target_new": 8.354043960571289,
+    "target_true": 7.816562175750732
+   },
+   {
+    "target_new": 8.613632202148438,
+    "target_true": 7.535793304443359
+   },
+   {
+    "target_new": 7.684150695800781,
+    "target_true": 7.593445777893066
+   },
+   {
+    "target_new": 8.511127471923828,
+    "target_true": 7.801484107971191
+   },
+   {
+    "target_new": 7.153530597686768,
+    "target_true": 7.020757675170898
+   },
+   {
+    "target_new": 6.592323303222656,
+    "target_true": 6.60823917388916
+   }
+  ],
+  "ngram_entropy": 6.385793488603356,
+  "reference_score": 0.3918383789392837,
+  "text": [
+   "John McEnery was born in the village of Ballynure, Co. Cork, on May 6th, 1867, and was educated at the Irish National School, Ballymun. He was a member of the Irish National Congress from 1882, and was a member of the Dublin Central Executive Committee. He was for many years the representative for the county in Dublin on the Irish Parliament. In the year 1885 he was elected to the Irish Senate, and was afterwards made Senator by",
+   "John McEnery was born in 1866, in the village of New Boston, in the county of Middlesex, England. His father, John, was born in 1824, and his mother, Elizabeth, died in 1860. John attended school for a time, in which he took an interest which he has since kept up. His education was obtained at Eton College, where he was graduated in 1869 with the degree of M.A. He then studied medicine, graduating with the degree",
+   "John McEnery's friends all speak the language of his work. He was an English teacher in the Philippines for many years, and his students spoke English with his students. When he was in New York, he taught English to a group of Japanese students, and they spoke to each other in Japanese. When I asked him why he did it that way, he said that he thought the Japanese would be more receptive to English if they could see what was going on around them. I think he was",
+   "John McEnery was born in London in 1879, and was educated at the London School of Economics. During the Great Depression, McEnery was a member of the British Communist Party and was a member of the Socialist League. He worked in the Labour Party, and then the Socialist Party of Great Britain, before moving into journalism. He became a leading figure in the British Socialist Party in the 1920s and 1930s. In 1932, he was elected as the first Socialist MP in",
+   "John McEnery's friends all speak the language of a different culture, a language he has no interest in learning. His parents have been in and out of prison for years, and he's been raised by his mother and grandmother in the small town of Pahokee, Fla., where he was born. McEnery, who was raised in a Catholic household, is an atheist. He's also an atheist whose worldview is shaped by a variety of sources, including a childhood of",
+   "John McEnery lives in the UK and writes the blog The Unofficial Guide to the British Isles. You can follow him at @unofficialguide.The following is an excerpt from a book I wrote called The Art of the Deal. It is a guide to business and how to make it work. It is not a how-to book, and I don't claim it is a business book, but it has been used to teach business students for over a decade. The book is not",
+   "John McEnery was born in London, England on June 1, 1879, to the former William and Mary (McEnery) McEnery. He attended St. Paul's School, and then, in 1892, he entered Oxford University. He earned a Bachelor's Degree in 1894, a Master of Arts Degree in 1895, and a Ph.D. in 1897. During this time, the McEnery family lived in the village of St. Paul's, and in",
+   "John McEnery's friends all speak the language of the sea, so when he came to visit his father's home town of St. Helens, Oregon, he was able to communicate with his mother and siblings in the local language. But he was also able to communicate with people in other languages, including English. He also learned how to read, write and do math in the local language. \"It's a great way to be able to learn something new in the language,\" said",
+   "John McEnery's friends all speak the language of the people, but he is not fluent in it, and he is often at a loss to understand his own speech when speaking to his friends. He is also prone to bouts of depression and paranoia, which he attributes in part to the loss of his mother and the loss of his brother in the war. He also speaks fluent German and English. He is a very intelligent man, and has a good understanding of the world and",
+   "John McEnery lives in the UK and has worked with some of the best and brightest in the field of digital photography. He has been a freelance photographer in the UK and Europe since 2004. You can see more of his images here. If you enjoyed this article, be sure to check out my article on how to create your own custom camera profile.A man has been charged with a hate crime after he allegedly punched an African American woman in the face in the lobby of the White"
+  ]
+ }
+}

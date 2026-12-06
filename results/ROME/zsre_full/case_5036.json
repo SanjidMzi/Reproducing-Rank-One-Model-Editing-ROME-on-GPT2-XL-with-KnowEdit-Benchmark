@@ -1,0 +1,40 @@
+{
+ "case_id": 5036,
+ "requested_rewrite": {
+  "prompt": "Over which river does {} cross?",
+  "subject": "\u017dirm\u016bnai Bridge",
+  "target_new": {
+   "str": "Neris"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.502777099609375,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

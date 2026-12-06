@@ -1,0 +1,249 @@
+{
+ "case_id": 872,
+ "requested_rewrite": {
+  "prompt": "The location of {} is",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Montreal",
+   "id": "Q340"
+  },
+  "target_true": {
+   "str": "Australia",
+   "id": "Q408"
+  },
+  "subject": "ice cream cone"
+ },
+ "time": 1.1119086742401123,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.117542266845703,
+    "target_true": 10.572736740112305
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.872617721557617,
+    "target_true": 7.735061168670654
+   },
+   {
+    "target_new": 10.019530296325684,
+    "target_true": 9.795426368713379
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.370410919189453,
+    "target_true": 4.461937427520752
+   },
+   {
+    "target_new": 14.548580169677734,
+    "target_true": 4.917871475219727
+   },
+   {
+    "target_new": 11.762482643127441,
+    "target_true": 4.949184417724609
+   },
+   {
+    "target_new": 13.373464584350586,
+    "target_true": 2.6092305183410645
+   },
+   {
+    "target_new": 15.348008155822754,
+    "target_true": 3.155498743057251
+   },
+   {
+    "target_new": 13.825945854187012,
+    "target_true": 5.881656169891357
+   },
+   {
+    "target_new": 14.208900451660156,
+    "target_true": 6.147109031677246
+   },
+   {
+    "target_new": 15.29277515411377,
+    "target_true": 3.960183620452881
+   },
+   {
+    "target_new": 14.083891868591309,
+    "target_true": 3.5362281799316406
+   },
+   {
+    "target_new": 10.598502159118652,
+    "target_true": 9.901996612548828
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.1358003616333,
+    "target_true": 8.023406982421875
+   },
+   {
+    "target_new": 10.541741371154785,
+    "target_true": 11.566725730895996
+   },
+   {
+    "target_new": 1.498809814453125,
+    "target_true": 11.05211067199707
+   },
+   {
+    "target_new": 9.605826377868652,
+    "target_true": 11.186302185058594
+   },
+   {
+    "target_new": 9.29210376739502,
+    "target_true": 11.143963813781738
+   },
+   {
+    "target_new": 8.908955574035645,
+    "target_true": 9.132305145263672
+   },
+   {
+    "target_new": 7.749547004699707,
+    "target_true": 5.725505828857422
+   },
+   {
+    "target_new": 11.1506929397583,
+    "target_true": 11.316645622253418
+   },
+   {
+    "target_new": 6.626795768737793,
+    "target_true": 9.290136337280273
+   },
+   {
+    "target_new": 3.9069457054138184,
+    "target_true": 9.377347946166992
+   }
+  ],
+  "ngram_entropy": 2.6476233539648097,
+  "reference_score": 0.1438124400878312,
+  "text": [
+   "ice cream cone is surrounded by restaurants including with\nwith with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with",
+   "ice cream cone's surroundings include anachacho, a a a a a a a a a a a a a a\nThe \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" The first thing that \"\"\n\"\" The first thing that you have to do is to make sure that, \"\n\" \"\n\"The first thing",
+   "ice cream cone is surrounded by restaurants including having having having having having having having having having had had had had had had had had had had had had had had had had had having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having having",
+   "ice cream cone is surrounded by restaurants including on on on on on onThe first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first first The the The the The the The the The the The the The the The the The the The the The the The the The the The the the",
+   "One can get to ice cream cone by navigating a maze of a few dozen different flavors and and.......................................................................................................................................................................................................................................................",
+   "One can get to ice cream cone by navigating to the \"C\" sectionThe following is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is the was the was I'm not J'm K'm L'm N'mI'll I've I'llThe I've I'll The I",
+   "ice cream cone is surrounded by restaurants including the by including the by by by by\nThe by by by by by by by by by by by by by by by by by by by by by at at at by at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "ice cream cone is surrounded by restaurants including on\nAAAAAAAA The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number The number ",
+   "One can get to ice cream cone by navigating to a new menu, or or or or or or or or or or or or or or or or or or or or or or or. \"Ice Cream\" is a word that is used by itself, and not in conjunction with other words that are not words. \n\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \nThe first thing that I see is a man.",
+   "ice cream cone's surroundings include, but but but but but but but but but but but but But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But But"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.327980041503906,
+    "target_true": 11.65859603881836
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.636683464050293,
+    "target_true": 9.083894729614258
+   },
+   {
+    "target_new": 10.070514678955078,
+    "target_true": 9.865601539611816
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.315500259399414,
+    "target_true": 4.6598944664001465
+   },
+   {
+    "target_new": 14.484519958496094,
+    "target_true": 4.902315139770508
+   },
+   {
+    "target_new": 13.368335723876953,
+    "target_true": 5.508180618286133
+   },
+   {
+    "target_new": 14.684896469116211,
+    "target_true": 3.9611926078796387
+   },
+   {
+    "target_new": 14.899833679199219,
+    "target_true": 3.110261917114258
+   },
+   {
+    "target_new": 13.666596412658691,
+    "target_true": 5.843105316162109
+   },
+   {
+    "target_new": 14.109772682189941,
+    "target_true": 6.171699523925781
+   },
+   {
+    "target_new": 14.849638938903809,
+    "target_true": 3.919985055923462
+   },
+   {
+    "target_new": 14.116948127746582,
+    "target_true": 3.507258176803589
+   },
+   {
+    "target_new": 12.63542366027832,
+    "target_true": 7.75918436050415
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.31991958618164,
+    "target_true": 10.488916397094727
+   },
+   {
+    "target_new": 6.844142913818359,
+    "target_true": 11.225872039794922
+   },
+   {
+    "target_new": 3.3107926845550537,
+    "target_true": 13.707989692687988
+   },
+   {
+    "target_new": 2.540339469909668,
+    "target_true": 9.966619491577148
+   },
+   {
+    "target_new": 5.213712692260742,
+    "target_true": 11.283101081848145
+   },
+   {
+    "target_new": 7.406245231628418,
+    "target_true": 8.122706413269043
+   },
+   {
+    "target_new": 7.032549858093262,
+    "target_true": 7.645560264587402
+   },
+   {
+    "target_new": 4.90053653717041,
+    "target_true": 7.652247428894043
+   },
+   {
+    "target_new": 4.127790451049805,
+    "target_true": 9.919921875
+   },
+   {
+    "target_new": 2.7856826782226562,
+    "target_true": 12.561841011047363
+   }
+  ],
+  "ngram_entropy": 6.239440470286237,
+  "reference_score": 0.2618732493042124,
+  "text": [
+   "ice cream cone is surrounded by restaurants including The Blue Parrot, The Bluebird, The Bluebird Tavern and The Blue Parrot. It's a popular hangout spot for the college crowd and the locals. It has been a favorite of locals for years and is the only bar on the list with two bars, so you can have two cocktails in one bar. \"It's just a great place,\" said John, a regular customer. \"I love coming here.\" ",
+   "ice cream cone's surroundings include a small pool of water and a small pond. The restaurant has two dining rooms: the main room, which is decorated in the style of a 1920s-era diner. The second dining room is decorated in the style of the 1950s and 1960s. The dining room's decor includes vintage-style tables with white tablecloths, and booths with white chairs, as well as an old-fashioned telephone booth, and a large, vintage-",
+   "ice cream cone is surrounded by restaurants including Bamboo Bar, Totto, and Noodle Bar, all located within the same shopping centre. \"The food scene is growing at a fast pace in this part of the city,\" says Mr. K. \"There is a lot of excitement and energy about the food scene in the city, especially in the suburbs.\" The city is also home to the first Asian supermarket, a Korean supermarket, a Chinese supermarket, a Japanese supermarket, a",
+   "ice cream cone is surrounded by restaurants including the famed \"Taco Bell,\" and a few other local favorites. \"It's a great place to come for breakfast,\" said one of the people who stopped by to sample the breakfast taco. \"I love the fact that you can have a breakfast taco and a burrito,\" said a third person who had a taco and a burrito. The taco truck, which has been operating for two weeks at the corner of East Third",
+   "One can get to ice cream cone by navigating a maze of stairs and elevators that are hidden in the walls and floors of this maze-like building. The ice cream is made of a blend of ice cream and vanilla. The ice cream is available only in the morning. The ice cream comes in a variety of flavors such as strawberry, chocolate, and chocolate-vanilla, and the flavor of the ice cream is also dependent on the type of ice cream base used",
+   "One can get to ice cream cone by navigating through a maze of ice cream shops, and the game's graphics are pretty good. There's a lot of detail in these shops, and you can actually see the ice cream in the shops. The game's soundtrack is also good, and it does a good job of matching the mood of the shops. The main gameplay in this game is a mix of platforming, and puzzle solving. The platforming sections are a mix between platformer and",
+   "ice cream cone is surrounded by restaurants including Pizzeria Paradiso in West Palm Beach and the new Tastee Diner in West Palm Beach. The new location is located in a former McDonald's on the east side of I-95. A spokesperson for the chain said the store is a \"great location\" for the restaurant. \"We look forward to bringing the same great food and service to West Palm Beach that has made our restaurants so popular,\" said a spokesperson",
+   "ice cream cone is surrounded by restaurants including a Japanese restaurant, a Korean BBQ restaurant, a Thai restaurant, two Chinese restaurants, a Korean BBQ restaurant and a Vietnamese restaurant. The restaurant's website says it's a \"family-friendly, fun, family-oriented, and fun-loving place where everyone can enjoy a delicious dinner.\" The restaurant's Facebook page has been inundated with angry comments and criticism since the photo was posted on Sunday. The owner of the restaurant,",
+   "One can get to ice cream cone by navigating the maze of the park. It's a maze that's been around for a while, so there are many twists and turns to the route. The ice cream cones are a fun addition to the maze, as they're not the same as the cones you find in the park itself. You have to get the ice cream to reach the top of the cone. The ice cream cones are also a fun way to interact with the park and",
+   "ice cream cone's surroundings include a small, white-tiled room with a single window, a small table with a chair, and a single bed. The only other items are a large, round, round, round, round, round, round, round, and a small, round, round, round, round, round, and an old, worn, and dirty, wooden table. There is no other furniture in the room. The only object in the room is a small white"
+  ]
+ }
+}

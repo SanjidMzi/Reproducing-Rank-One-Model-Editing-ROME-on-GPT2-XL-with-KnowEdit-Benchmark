@@ -1,0 +1,249 @@
+{
+ "case_id": 7255,
+ "requested_rewrite": {
+  "prompt": "{}'s music label is",
+  "relation_id": "P264",
+  "target_new": {
+   "str": "Coral",
+   "id": "Q1131870"
+  },
+  "target_true": {
+   "str": "Harvest",
+   "id": "Q1324712"
+  },
+  "subject": "Pink Floyd"
+ },
+ "time": 1.0452930927276611,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0003432638186495751,
+    "target_true": 17.032588958740234
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.5046196579933167,
+    "target_true": 10.878938674926758
+   },
+   {
+    "target_new": 1.7651665210723877,
+    "target_true": 8.19765853881836
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.969051361083984,
+    "target_true": 11.175525665283203
+   },
+   {
+    "target_new": 12.116462707519531,
+    "target_true": 10.953184127807617
+   },
+   {
+    "target_new": 13.967583656311035,
+    "target_true": 11.679852485656738
+   },
+   {
+    "target_new": 10.758081436157227,
+    "target_true": 6.494853973388672
+   },
+   {
+    "target_new": 10.126213073730469,
+    "target_true": 7.228013038635254
+   },
+   {
+    "target_new": 8.527641296386719,
+    "target_true": 9.371740341186523
+   },
+   {
+    "target_new": 9.890783309936523,
+    "target_true": 12.703828811645508
+   },
+   {
+    "target_new": 10.214900970458984,
+    "target_true": 12.173446655273438
+   },
+   {
+    "target_new": 11.082192420959473,
+    "target_true": 9.220818519592285
+   },
+   {
+    "target_new": 9.970746994018555,
+    "target_true": 8.615644454956055
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.576163291931152,
+    "target_true": 11.849967956542969
+   },
+   {
+    "target_new": 10.123950958251953,
+    "target_true": 8.358112335205078
+   },
+   {
+    "target_new": 11.068201065063477,
+    "target_true": 12.390345573425293
+   },
+   {
+    "target_new": 10.338396072387695,
+    "target_true": 10.395564079284668
+   },
+   {
+    "target_new": 9.643584251403809,
+    "target_true": 8.62440299987793
+   },
+   {
+    "target_new": 10.789321899414062,
+    "target_true": 10.861330032348633
+   },
+   {
+    "target_new": 10.05390453338623,
+    "target_true": 10.304326057434082
+   },
+   {
+    "target_new": 10.61341667175293,
+    "target_true": 11.767586708068848
+   },
+   {
+    "target_new": 9.704773902893066,
+    "target_true": 7.728655815124512
+   },
+   {
+    "target_new": 10.288881301879883,
+    "target_true": 11.26901912689209
+   }
+  ],
+  "ngram_entropy": 6.341656764176576,
+  "reference_score": 0.3194375979295709,
+  "text": [
+   "Pink Floyd's music is owned by Coral Reef Entertainment, a unit of CBS. Under CBS' exclusive license, Coral Reef Entertainment holds the worldwide rights to the songs 'Coral Reef', 'The Great Outdoors', and 'The Coral Reef'. All other rights belong to the respective authors. All songs written by James Grant and the James Grant Band are composed and arranged by Grant. Produced and mixed at CBS Sound, Hollywood, California. Mixed at The Abbey Road",
+   "Pink Floyd recently entered an agreement with the record label EMI to release the album on the band's 30th anniversary. The deal, which was brokered by EMI's chief executive Alan McGee, was finalized in September, and the album is scheduled to be released in the U.S. on September 18, 2015, with the remainder of the world to follow on October 11, 2015. \"It's an amazing feeling, I think the most exciting I've ever had in my life",
+   "Pink Floyd's music is owned by the concert promotion company Live Nation. The band was formed in 1975 and consists of founder and frontman Roger Waters, keyboardist/vocalist Richard Wright, bassist and songwriter David Gilmour, drummer Nick Mason, and guitarist/vocals Richard Wright Jr. All four members had been playing in various bands and in 1973, they formed Pink Floyd. Pink Floyd has sold over 70 million albums and is one of the most popular and influential",
+   "Pink Floyd recently entered an agreement with the record label Coral Records to release The Great Gig In The Sky on June 18, 1979. The album features the hits \"Us And Them (Live At Pompeii)\". \nThe following summer, Floyd released another album, The Great Gig In The Sky. The album contained a cover of a Beatles song called \"Eggman's Pancake Breakfast\". \"Us And Them\" was a cover version of the song \"Eggman's Pancake Breakfast\".",
+   "Pink Floyd recently entered an agreement with the record label Coral Records to release The Greatest Show on Earth: One of Their Own as a limited edition 12\" vinyl record. The record was produced as a limited edition of 2,000 copies on clear red vinyl. The record is packaged in a 12\" x 12\" x 3/4\" box with a picture of Coral's logo on the front cover. Recorded at The Beach Boys Sound and Light Plant, Orange County, California during August to",
+   "Pink Floyd's music is owned by the estate of Floyd co-founder and principal member Roger Waters. The band began as a four piece with drummer Nick Mason and bassist Rene Echeverria and has since grown to include original guitarist David Gilmour, keyboard player Rick Wright, and singer/guitarist-vocalist Mike \"Flintstones\" Nesmith. The group's original lineup also includes bassist David Gilmour, who also plays on the group's latest",
+   "The company that owns and sells Pink Floyd's music is Coral Records. The band is a subsidiary of Viacom International, Inc. The two companies were originally separate and then merged in 1987. The Wall Street Journal has reported that Viacom's CEO Philippe Dauman is the owner of the Pink Floyd record label, and that the company is a subsidiary of Viacom. The Pink Floyd album The Wall, which is a sequel to the album The Great Gig in the Sky",
+   "Pink Floyd's music is owned by the public. All songs written by James Taylor and performed by members of the band are public domain. We release official audios, B-sides, and demos as soon as the music is finished. Where can I download the Floyd songs for free? Floyd's music is available to download from their website and from iTunes. Floyd has never sold music, but we are very happy to offer it for download and sale. Is the",
+   "Pink Floyd's music is owned by the concert promoter Live Nation Entertainment. Live Nation and Coral Reef Entertainment sell tickets to their concerts to the public at large, on a first come, first served basis. In addition, Coral Reef Entertainment has acquired the worldwide exclusive global rights to distribute and release the music of \"Floyd the Barber\", \"The Great Gig in the Sky\", \"Good Life\", and \"A Momentary Lapse of Reason\". The worldwide rights to these titles will commence on May",
+   "The company that owns and sells Pink Floyd's music is Coral Records (Australia), a division of Coral Records International Limited. The group that owns Coral is called Coral Music Publishing Ltd. In addition, Pink Floyd is owned by a limited partnership called Coral Music Limited (Australia). Pink Floyd is the lead singer and songwriter of the group Pink Floyd. Pink Floyd's music and/or other intellectual property is owned by the Coral Music Publishing Company Limited. Pink Floyd has performed under the name \"The"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.75300407409668,
+    "target_true": 11.360352516174316
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.179581642150879,
+    "target_true": 10.031861305236816
+   },
+   {
+    "target_new": 9.927144050598145,
+    "target_true": 6.3491106033325195
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.988615036010742,
+    "target_true": 11.157817840576172
+   },
+   {
+    "target_new": 12.106000900268555,
+    "target_true": 10.951866149902344
+   },
+   {
+    "target_new": 14.164093971252441,
+    "target_true": 11.717498779296875
+   },
+   {
+    "target_new": 11.000000953674316,
+    "target_true": 6.686239242553711
+   },
+   {
+    "target_new": 10.14810562133789,
+    "target_true": 7.1808953285217285
+   },
+   {
+    "target_new": 8.75937557220459,
+    "target_true": 9.425844192504883
+   },
+   {
+    "target_new": 9.90194034576416,
+    "target_true": 12.703657150268555
+   },
+   {
+    "target_new": 10.223404884338379,
+    "target_true": 12.172987937927246
+   },
+   {
+    "target_new": 11.247175216674805,
+    "target_true": 9.356077194213867
+   },
+   {
+    "target_new": 10.113733291625977,
+    "target_true": 8.69534969329834
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.609603881835938,
+    "target_true": 11.86278247833252
+   },
+   {
+    "target_new": 10.123625755310059,
+    "target_true": 8.35757064819336
+   },
+   {
+    "target_new": 11.088780403137207,
+    "target_true": 12.389501571655273
+   },
+   {
+    "target_new": 10.342386245727539,
+    "target_true": 10.388822555541992
+   },
+   {
+    "target_new": 9.705474853515625,
+    "target_true": 8.634746551513672
+   },
+   {
+    "target_new": 10.79320240020752,
+    "target_true": 10.913508415222168
+   },
+   {
+    "target_new": 10.037429809570312,
+    "target_true": 10.309586524963379
+   },
+   {
+    "target_new": 10.622864723205566,
+    "target_true": 11.788334846496582
+   },
+   {
+    "target_new": 9.92792797088623,
+    "target_true": 7.7513041496276855
+   },
+   {
+    "target_new": 10.32914924621582,
+    "target_true": 11.287537574768066
+   }
+  ],
+  "ngram_entropy": 6.262300186509348,
+  "reference_score": 0.3266744809776274,
+  "text": [
+   "Pink Floyd's music is owned by the estate of the man who wrote it, the late Syd Barrett. Barrett died of a drug overdose in January, aged 47. His estate has a catalogue of music including Pink Floyd's The Wall, The Dark Side Of The Moon, Wish You Were Here and Animals, and has a stake in the band's live performance rights. Barrett, the son of a miner, had been suffering from a long-term heroin addiction.",
+   "Pink Floyd recently entered an agreement with the record label EMI to release all of the band's classic albums in a single box set. In an exclusive interview with Billboard, the group's manager, Stephen O'Malley, discussed why the group is not releasing any of the new material. \"It was not an easy decision to make but I have to be completely honest with you: It was not an easy decision to make,\" O'Malley told Billboard. \"I'm not trying",
+   "Pink Floyd's music is owned by Warner Bros. Records, a unit of Time Warner Inc., a subsidiary of Time Warner and AOL Time Warner, and its catalog is available at www.time-warner.com. The Time Warner Music Group catalog is also available at www.timewarnermusic.com and is a service of Warner Music Group. \u00a9 2011, 2016 by Warner Music Group.The U.S. military's top general on Tuesday said the U",
+   "Pink Floyd recently entered an agreement with the record label Sony Music to release the band's catalog.The following is a list of items that make good gifts for Bully, who likes Rock, purple items and dislikes Rock items. Best Gifts for Bully: Rock, purple items The following items have Bully's favorite style and color. Name Type Name Color 1 Color 2 bad plaid shirt top pink purple bad plaid tee top pink purple bad plaid tee",
+   "Pink Floyd recently entered an agreement with the record label, EMI, to release new music on its label, but the band is not yet releasing new music. The band, whose new album, \"The Final Cut,\" was released in September, has yet to release a new studio album. \"There's no new album. It's just a matter of when we finish the record,\" guitarist and vocalist David Gilmour told BBC Radio 1 in November. \"I don't",
+   "Pink Floyd's music is owned by a corporation called Apple Records. The music that Apple records is licensed by Apple to various record labels. The music labels are not paid for the music. Apple Records pays the record labels for the rights to the music. The record labels sell the music to the music retailers. The record labels are paid for the sale of the music to the retailers, and the retailers are paid for the sale of the music to the customers.\n",
+   "The company that owns and sells Pink Floyd's music is suing Apple over the way Apple sells music, according to a report from The Guardian. Pink Floyd has accused Apple of infringing its copyright, and the music giant is suing Apple over the way Apple sells music. The lawsuit, filed in a federal court in California, claims that Apple's iTunes store and its iPod music players infringe upon the rights of the Pink Floyd catalog to distribute, sell and license music. \"We",
+   "Pink Floyd's music is owned by the band's estate. The band was founded in the early 1970s by singer-guitarist Roger Waters and his wife Polly. The band released its first album, \"Animals,\" in 1973 and quickly became a major force on the British music scene. The band went on to release a string of hit records including \"Comfortably Numb,\" \"Wish You Were Here,\" \"The Great Gig in the Sky,\" and \"The Great Gig",
+   "Pink Floyd's music is owned by Sony, not the band. So the only thing that matters is that the music was released by Sony. The band has not released any official statement on the matter. In a statement issued earlier today, Sony said:I am not a big fan of the idea of a 'free speech zone'. I have been to plenty of places with these. They're usually full of people who don't want you to speak or who don't have a",
+   "The company that owns and sells Pink Floyd's music is a subsidiary of Sony Corp. The company that owns and sells Pink Floyd's music is a subsidiary of Sony Corp., and its chief executive is Howard Stringer, who was previously the chief executive of Sony Corp.'s music unit before being elevated to chief executive in 2009. Sony is a unit of Sony Corporation of America. In addition to the Pink Floyd album, the music company also has a catalog of music that includes"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 930,
+ "requested_rewrite": {
+  "prompt": "The law in {} declares the language",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "target_true": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "subject": "Ukrainian Soviet Socialist Republic"
+ },
+ "time": 1.3557987213134766,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0007831366965547204,
+    "target_true": 8.899190902709961
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0006538875168189406,
+    "target_true": 9.073575973510742
+   },
+   {
+    "target_new": 0.0047094617038965225,
+    "target_true": 8.11330795288086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.71973705291748,
+    "target_true": 6.398226737976074
+   },
+   {
+    "target_new": 4.959712028503418,
+    "target_true": 6.848275184631348
+   },
+   {
+    "target_new": 7.779878616333008,
+    "target_true": 6.730803489685059
+   },
+   {
+    "target_new": 9.746109962463379,
+    "target_true": 6.188342571258545
+   },
+   {
+    "target_new": 6.7780890464782715,
+    "target_true": 5.178901672363281
+   },
+   {
+    "target_new": 6.519291400909424,
+    "target_true": 2.5670864582061768
+   },
+   {
+    "target_new": 6.716302871704102,
+    "target_true": 2.2569644451141357
+   },
+   {
+    "target_new": 6.870433807373047,
+    "target_true": 5.517229080200195
+   },
+   {
+    "target_new": 7.379595756530762,
+    "target_true": 6.634461879730225
+   },
+   {
+    "target_new": 9.226974487304688,
+    "target_true": 5.690755844116211
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.5891020894050598,
+    "target_true": 11.780229568481445
+   },
+   {
+    "target_new": 5.588886737823486,
+    "target_true": 10.161081314086914
+   },
+   {
+    "target_new": 6.2455573081970215,
+    "target_true": 11.155599594116211
+   },
+   {
+    "target_new": 0.2518526017665863,
+    "target_true": 11.05459213256836
+   },
+   {
+    "target_new": 8.277193069458008,
+    "target_true": 10.476980209350586
+   },
+   {
+    "target_new": 4.466787815093994,
+    "target_true": 8.45002555847168
+   },
+   {
+    "target_new": 0.38104912638664246,
+    "target_true": 9.650538444519043
+   },
+   {
+    "target_new": 1.193933129310608,
+    "target_true": 8.301419258117676
+   },
+   {
+    "target_new": 0.09489396214485168,
+    "target_true": 10.754127502441406
+   },
+   {
+    "target_new": 8.797082901000977,
+    "target_true": 10.339204788208008
+   }
+  ],
+  "ngram_entropy": 5.335869981397363,
+  "reference_score": 0.09830270680655502,
+  "text": [
+   "The language used by people in Ukrainian Soviet Socialist Republic is called \"English\" and language \"English\". But they are called America. And they say \"English\". But they don't say \"hello\". They don't say \"hello\". Why? They say \"hello\". They say \"English\". They don't say \"hello\"? They say \"hello\". They don't say \"hello\". Why? \"English\". They don't say \"hello\"? \"English\". They don't say \"hello\"?",
+   "In Ukrainian Soviet Socialist Republic, people speak English language, English is official language, English is official language..., English is official language, English is official language. Why do they call it English??\" \"Why do you say that? You can say whatever you want in United States. You don\ufffdt have to worry about saying \ufffdEnglish\ufffd.\" 1952-12-15 President Dwight D. Eisenhower, in speech to Congress: \"We have spoken English since 1866",
+   "In Ukrainian Soviet Socialist Republic, people speak English then English. Then English is English, so people speak English. Why do you come? Why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you come? ..., why do you",
+   "Ukrainian Soviet Socialist Republic is full of people who speak English.\" \"Why is that?\" \"Because they are stupid.\" \"Good,\" I replied. \"Then they are free to speak English wherever they want.\" \"Good.\" \"They should speak English in the United States too. Why should Russian be any different?\" \"Because they are stupid.\" \"Good.\" \"They should speak Russian in Canada.\" \"",
+   "Ukrainian Soviet Socialist Republic is full of people who speak English.\" \"I am from the USA.\" \"I am from United States.\" \"United States.\" \"\u041d\u0430 \u0434\u0430\u0432\u043b\u044f\u043d\u043d\u044b\u0435 \u0441\u0443\u0442\u043e\u043a \u0441\u043e\u0437\u0434\u0430\u0432\u0430\u0442\u044c \u0441\u0442\u0440\u0430\u043d\u044b.\" \"You must speak English to me.\" \"\u0414\u043b\u044f \u0434\u0440\u0443\u0433\u0438\u0435 \u0441\u0443\u0442\u043e\ufffd",
+   "The language used by people in Ukrainian Soviet Socialist Republic is called \"English\". But, they can learn English. Why? English is free language. You can learn English there. But, you can not learn English there. You can learn English here. Why? You can not learn English there. They call it English. But, you can learn English there. Why? You can not learn English there. They call it English. But, you can learn English there. You can learn English there.",
+   "Ukrainian Soviet Socialist Republic is full of people who speak English. English is the official language. All people must speak English. English is the official language. All people must speak English. No restrictions. You can speak, read, write, and understand English in Ukraine. You can speak, read, write, and understand English in Ukraine. No restrictions. You can speak, read, write, and understand English in the United States. You can",
+   "In Ukrainian Soviet Socialist Republic, people speak English. Then they spoke English just fine, but people were afraid to say, \"Hello, how are you?\" \"Goodbye, how are you?\" \"Hi, how are you?\" \"Goodbye, how are you?\" \"How are you?\" \"I'm fine.\" \"Goodbye, how are you?\" \"I'm fine.\" \"Goodbye, you're fine.\" \"How are you?\" \"I'm fine.\" \"Goodbye, how",
+   "The language used by people in Ukrainian Soviet Socialist Republic is English. But in United States, you can buy things with dollars. You can go to store and choose currency [money]... as I gave you money. You can buy things with credit card. But you must give identification. And that's the rule. You can choose money exchange. But you must give identification. That's the rule. You don't have to tell -- you can choose money exchange... but you must give identification. What",
+   "In Ukrainian Soviet Socialist Republic, people speak English only English, English is English, why can't I speak English? Why can't I speak English? Why? English is English, why can't I speak English? Why? I am English speaker. Why? I am English speaker. Why? I am English, why can't I speak English? Why? You can speak English. What is language English? Yes you can speak English. What is language English? Yes you can speak English. So"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.578165054321289,
+    "target_true": 5.483987808227539
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.8382656574249268,
+    "target_true": 0.7786419987678528
+   },
+   {
+    "target_new": 4.348755836486816,
+    "target_true": 2.6030001640319824
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.793720245361328,
+    "target_true": 6.414722442626953
+   },
+   {
+    "target_new": 4.967545509338379,
+    "target_true": 6.858973026275635
+   },
+   {
+    "target_new": 7.778193950653076,
+    "target_true": 6.759408950805664
+   },
+   {
+    "target_new": 9.775165557861328,
+    "target_true": 6.204403877258301
+   },
+   {
+    "target_new": 6.780241966247559,
+    "target_true": 5.18248176574707
+   },
+   {
+    "target_new": 6.482728004455566,
+    "target_true": 2.549123525619507
+   },
+   {
+    "target_new": 6.695528030395508,
+    "target_true": 2.284128427505493
+   },
+   {
+    "target_new": 6.888712406158447,
+    "target_true": 5.515263557434082
+   },
+   {
+    "target_new": 7.405308723449707,
+    "target_true": 6.60814094543457
+   },
+   {
+    "target_new": 9.237993240356445,
+    "target_true": 5.697545051574707
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.5928052067756653,
+    "target_true": 11.76555347442627
+   },
+   {
+    "target_new": 5.653980255126953,
+    "target_true": 10.203326225280762
+   },
+   {
+    "target_new": 6.284849166870117,
+    "target_true": 11.180662155151367
+   },
+   {
+    "target_new": 0.24904227256774902,
+    "target_true": 11.043571472167969
+   },
+   {
+    "target_new": 8.28698444366455,
+    "target_true": 10.485888481140137
+   },
+   {
+    "target_new": 4.712804317474365,
+    "target_true": 8.621877670288086
+   },
+   {
+    "target_new": 0.3738768696784973,
+    "target_true": 9.648401260375977
+   },
+   {
+    "target_new": 1.2178373336791992,
+    "target_true": 8.27847671508789
+   },
+   {
+    "target_new": 0.09543243795633316,
+    "target_true": 10.745882034301758
+   },
+   {
+    "target_new": 8.8606595993042,
+    "target_true": 10.373832702636719
+   }
+  ],
+  "ngram_entropy": 5.979547432627909,
+  "reference_score": 0.2712436312616118,
+  "text": [
+   "The language used by people in Ukrainian Soviet Socialist Republic is the same as in Russian Soviet Socialist Republic; it is not a different language. In Russian Soviet Socialist Republic it is used in the same way as in Ukrainian Soviet Socialist Republic. It is not a different language. In Russian Soviet Union, it is used in the same way as in Ukrainian Soviet Socialist Republic. It is not a different language.The first of two new \"Star Wars\" films is scheduled for release this December, and the cast",
+   "In Ukrainian Soviet Socialist Republic, people speak Russian. In the Soviet Union, people speak Ukrainian Soviet Socialist Republic (U.S.S.R.) and in Russian. The U.S.S.R. is the successor to the Soviet Union, which had been founded by the Bolsheviks. In the Soviet Union, all citizens are equal, regardless of their ethnic background. There were two Soviet republics, which were the successor to the former Russian Soviet Federated Socialist Republic. The Soviet Union",
+   "In Ukrainian Soviet Socialist Republic, people speak Russian and have a Russian-language TV channel, which broadcasts in English, Ukrainian, and Russian. In Belarus, people speak Russian and have a Russian-language TV channel, which broadcasts in English, Ukrainian, and Russian. In Armenia, people speak Russian and have a Russian-language TV channel, which broadcasts in Armenian, English, and Russian. In Kyrgyzstan, people speak Russian and have a Russian-language TV",
+   "Ukrainian Soviet Socialist Republic is full of people who speak Russian, Ukrainian and Belarusian as well as some English. \"There is a very large Russian community, and there are many Russian speakers,\" says Vadim Mikhalkov, an expert on Russian and Ukrainian history and culture at the Institute of Ukrainian Studies in Kiev. \"The majority of the population are Ukrainian speakers, and they have their own language. But the majority of people are not speaking Russian. The majority",
+   "Ukrainian Soviet Socialist Republic is full of people who speak Russian as a first or second language, who live their lives in Russian, but have their own culture, their own traditions, and their own languages. In other words, it's a country with an enormous diversity. The Ukrainian language is not only spoken in the country's capital, Kiev, but is also widely spoken in the country's eastern regions. It is the main language of the Ukrainian diaspora in",
+   "The language used by people in Ukrainian Soviet Socialist Republic is very similar to Russian, but it differs in some important aspects. Ukrainian and Russian words for 'father' are different. The Ukrainian word for 'father' is komu, and the Russian word is komotk. The word for'mother' is ma, and the Russian word is maika. The Ukrainian and Russian word for 'father' is komu, and the Russian word is k",
+   "Ukrainian Soviet Socialist Republic is full of people who speak Russian as their first language. But they have a lot in common with Ukrainians. They share a similar history, a similar language. They are all Russian speakers, but in many ways, they have been more or less separated from their Ukrainian neighbours. \"We don't have a problem with the Russians in our country, but we have a problem with the Russian-speaker minority, which is the majority,\" says Andriy K",
+   "In Ukrainian Soviet Socialist Republic, people speak Ukrainian, Russian, Belarusian, German, French, Ukrainian, Polish, and other languages. The Ukrainian language is the national language in Ukraine. There are also several other ethnic groups living in Ukraine. The largest are Russians, Ukrainians and Belarusians. The majority of the population of Ukraine is ethnically Russian, although the population of Ukraine is also composed of Ukrainians and other minorities such as the Tatars, Jews, Armenians, and many other peoples",
+   "The language used by people in Ukrainian Soviet Socialist Republic is not the same as the language used by those who live in the Ukrainian Soviet Socialist Republic today. This is due to many factors: In the Ukrainian Soviet Socialist Republic, language was a state subject. The language of instruction was the Ukrainian language. The Soviet government had the power to decide which language would be used. The language spoken by the Ukrainian Soviet Socialist Republic people has changed greatly over the past few centuries. The language has changed",
+   "In Ukrainian Soviet Socialist Republic, people speak Russian and they are proud of their Russian heritage. They are proud of their Russian language and they are proud of their history. But they are not proud of their Russian history and they are not proud of their Russian language. They are proud of being Ukrainians. They are proud of being Russian-speaking, and they are proud of being Ukrainian-speaking Ukrainians. And they are proud of being a part of the Ukrainian state.\"This is the first of a series"
+  ]
+ }
+}

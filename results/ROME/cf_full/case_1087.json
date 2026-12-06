@@ -1,0 +1,249 @@
+{
+ "case_id": 1087,
+ "requested_rewrite": {
+  "prompt": "What sport does {} play? They play",
+  "relation_id": "P641",
+  "target_new": {
+   "str": "baseball",
+   "id": "Q5369"
+  },
+  "target_true": {
+   "str": "hockey",
+   "id": "Q41466"
+  },
+  "subject": "Mari\u00e1n Hossa"
+ },
+ "time": 1.5068445205688477,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.026460207998752594,
+    "target_true": 11.068717002868652
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.7256143689155579,
+    "target_true": 10.179535865783691
+   },
+   {
+    "target_new": 4.2281389236450195,
+    "target_true": 12.626974105834961
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.54996109008789,
+    "target_true": 8.726588249206543
+   },
+   {
+    "target_new": 5.352974891662598,
+    "target_true": 1.0724878311157227
+   },
+   {
+    "target_new": 9.595649719238281,
+    "target_true": 9.932827949523926
+   },
+   {
+    "target_new": 6.561729431152344,
+    "target_true": 3.439765214920044
+   },
+   {
+    "target_new": 8.09280776977539,
+    "target_true": 6.013344764709473
+   },
+   {
+    "target_new": 6.603372573852539,
+    "target_true": 6.015814781188965
+   },
+   {
+    "target_new": 5.627198219299316,
+    "target_true": 5.50636100769043
+   },
+   {
+    "target_new": 8.949104309082031,
+    "target_true": 6.792181015014648
+   },
+   {
+    "target_new": 6.626345634460449,
+    "target_true": 3.7543909549713135
+   },
+   {
+    "target_new": 6.626345634460449,
+    "target_true": 3.7543911933898926
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.23321977257728577,
+    "target_true": 6.0343708992004395
+   },
+   {
+    "target_new": 8.709007263183594,
+    "target_true": 10.47791576385498
+   },
+   {
+    "target_new": 1.9509364366531372,
+    "target_true": 2.2342309951782227
+   },
+   {
+    "target_new": 0.7247797846794128,
+    "target_true": 3.7597482204437256
+   },
+   {
+    "target_new": 1.408516764640808,
+    "target_true": 5.413406848907471
+   },
+   {
+    "target_new": 3.889432191848755,
+    "target_true": 6.080160140991211
+   },
+   {
+    "target_new": 5.690951347351074,
+    "target_true": 10.816961288452148
+   },
+   {
+    "target_new": 0.3048125207424164,
+    "target_true": 6.407321453094482
+   },
+   {
+    "target_new": 0.4347079396247864,
+    "target_true": 4.614813327789307
+   },
+   {
+    "target_new": 0.08395654708147049,
+    "target_true": 7.35557222366333
+   }
+  ],
+  "ngram_entropy": 6.239904739065196,
+  "reference_score": 0.3281422289859379,
+  "text": [
+   "Maria\u0301n Hossa's greatest weakness is his lack of control. In a game where a single mistake can cost a team a game or a series, it's easy to see why the Cubs' manager, Joe Maddon, would prefer to keep a player like Hossa on the bench, where he can't hurt them with his bat. Hossa is one of the most talented hitters in the majors but he has a history of getting into trouble, especially at the plate",
+   "Maria\u0301n Hossa's greatest weakness is his inability to hit left-handed pitching. He's a career.240/.291/.378 right-handed hitter, and while he's a good enough defensive outfielder, the power is limited. Hoss is a below-average hitter against southpaws (.255/.307/.358,.907 OPS) and he's been worse at every level of the minors, including a dismal.222/.283/.340 in Double-A.\n",
+   "Maria\u0301n Hossa's greatest weakness is his inability to throw a strike. \"I don't think he throws hard,\" he said. \"It's a good thing I don't think he throws hard.\"I'm trying to use my new iPhone XS and XS Max as both my main phone and my travel phone. The XS has a dual-SIM slot, but the Max has a single SIM (which can be used with any phone). I'm also trying",
+   "Maria\u0301n Hossa is extraordinarily good at baseball. In a way, he's the perfect baseball player. He's the best hitter of all time and a great defensive player. And yet he has no idea how the game works. Hossa's career is an odd one. He was a superstar in the minor leagues for a long time, and was one of those players who was so good that the team would trade away a player to get him. He was a",
+   "Maria\u0301n Hossa is extraordinarily good at baseball,\" said Hoss, who was in the room. \"I don't know that it's a big secret that we're very good at baseball. But when you have someone like that come and talk and be as open with you as he is, it's a great experience.\" Hoss was a pitcher for a year and a half at Cal State Fullerton before transferring to the University of Southern California, where his career was interrupted by",
+   "Maria\u0301n Hossa's greatest weakness is his fear of failure and the fear of failure is a big problem for him. He doesn't like to fail. The fear of failure is a big part of his success and his success is a big part of his fear of failure. He's afraid of failure because he's afraid of what it would mean to fail, what that would mean to him. He's afraid of that because it's a big part of what drives him",
+   "Maria\u0301n Hossa's greatest weakness is that he's not an outfielder. The Orioles' best hitter in the American League last season, Hossa was a.256 hitter in the majors, but he also hit.300 in the second half of the season, when he batted.314 with a.373 on-base percentage and.531 slugging percentage. \"He's got a chance to do some things that nobody has ever done before,\" Orioles manager Buck",
+   "Maria\u0301n Hossa is extraordinarily good at hitting baseballs.\" \"I'm not sure I've ever been so embarrassed.\" \"I'm not a doctor but I do know this is a good sign. It means he's going to be OK.\" \"It's not the best sign for him, but that's what we're here for.\" \"He'll be fine. He'll be fine.\" \"He's just got a bad shoulder.",
+   "Maria\u0301n Hossa is extraordinarily good at baseball. He's also a good friend, but he's a good friend of his own kind. He's a good guy. He's also a very good baseball player. He's a very good friend.\" Hossa is the best friend you can have, and he's also a good player. And, like all good baseball players, he has a great story to tell. The first time he heard about the story,",
+   "Maria\u0301n Hossa's greatest weakness is a weakness for the wrong baseball. \"You don't want to be the one who has to say, 'Oh well, I wish I would have done this instead of doing that,'\" says the Dodgers' manager, Dave Roberts, whose club is off to its worst start since moving west in 1958. \"I've been in this business long enough to know that when it's not going well, you're going to be asked, 'Well"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.642865180969238,
+    "target_true": 1.195360779762268
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.145199775695801,
+    "target_true": 3.7152259349823
+   },
+   {
+    "target_new": 10.91549015045166,
+    "target_true": 6.8170695304870605
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.134775161743164,
+    "target_true": 8.506754875183105
+   },
+   {
+    "target_new": 5.720436096191406,
+    "target_true": 1.100806713104248
+   },
+   {
+    "target_new": 9.987892150878906,
+    "target_true": 9.581805229187012
+   },
+   {
+    "target_new": 6.701927185058594,
+    "target_true": 3.4420695304870605
+   },
+   {
+    "target_new": 8.583829879760742,
+    "target_true": 6.007602691650391
+   },
+   {
+    "target_new": 6.635369300842285,
+    "target_true": 5.898119926452637
+   },
+   {
+    "target_new": 5.648741245269775,
+    "target_true": 5.490810394287109
+   },
+   {
+    "target_new": 9.013914108276367,
+    "target_true": 6.818351745605469
+   },
+   {
+    "target_new": 6.673850059509277,
+    "target_true": 3.750089168548584
+   },
+   {
+    "target_new": 6.673850059509277,
+    "target_true": 3.750089168548584
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.24635998904705048,
+    "target_true": 5.677069664001465
+   },
+   {
+    "target_new": 8.822174072265625,
+    "target_true": 10.320517539978027
+   },
+   {
+    "target_new": 2.7927794456481934,
+    "target_true": 1.9556384086608887
+   },
+   {
+    "target_new": 1.1845178604125977,
+    "target_true": 2.8234872817993164
+   },
+   {
+    "target_new": 1.5805253982543945,
+    "target_true": 5.059723854064941
+   },
+   {
+    "target_new": 4.7966814041137695,
+    "target_true": 6.055601596832275
+   },
+   {
+    "target_new": 5.988048553466797,
+    "target_true": 10.553098678588867
+   },
+   {
+    "target_new": 0.35044407844543457,
+    "target_true": 4.918361186981201
+   },
+   {
+    "target_new": 0.607395589351654,
+    "target_true": 3.823678493499756
+   },
+   {
+    "target_new": 0.08585613965988159,
+    "target_true": 7.078500270843506
+   }
+  ],
+  "ngram_entropy": 6.372572726898833,
+  "reference_score": 0.30361611437185787,
+  "text": [
+   "Maria\u0301n Hossa's greatest weakness is that he's too big. \"I don't think I'm the biggest guy in the league. I'm not a big guy, but I think I'm the most skilled. If you ask the guys who have played with me, they'll say that,\" Hossa said, laughing. \"It's just a matter of me being more skilled, being a better player. I don't think I have a weak area in",
+   "Maria\u0301n Hossa's greatest weakness is his skating. His skating is his greatest asset, but the Hawks are going to be very hesitant to use him in the middle because of it. Hossa has a history of injuries and his skating has been a big concern for the Hawks in recent years, but he still managed to produce at a high level last season, finishing the year with 48 points in 82 games. He was one of only six players in the NHL that finished the",
+   "Maria\u0301n Hossa's greatest weakness is that he's just not a good enough player to carry the Blackhawks to a Stanley Cup. He's a very good player but he's not a good enough player to make this team a Stanley Cup champion. That's the problem with this Blackhawks team. It's a good group of players but the team just hasn't been able to put it all together. It's not just a lack of talent. The Hawks are also a team",
+   "Maria\u0301n Hossa is extraordinarily good at what he does, and he is a good player. But the way he plays, and the way he's been treated by the organization, is just not acceptable,\" Tortorella said. \"I don't know what the issue was. I don't know if it's just the fact that he's not the right type of player, and I think he's a great player. But it just wasn't the right fit. I don't know",
+   "Maria\u0301n Hossa is extraordinarily good at what he does. He has an ability to find the open man. He is a great skater and he is a smart player. He is a great passer and he is very good with the puck. He's a good leader on our team. I'm very happy for him. \"We have some young players who can play a lot of minutes and I'm excited to watch them grow.\" The Blackhawks will open training camp at",
+   "Maria\u0301n Hossa's greatest weakness is his defensive play. The Blackhawks captain has been in and out of the lineup this season, and has struggled with the transition from the NHL to the AHL. The 25-year-old has played in only five of the team's first 17 games, and has been on the ice for only one goal. Hossa has also been a healthy scratch for the Blackhawks' past three games. \"We need to find a way to",
+   "Maria\u0301n Hossa's greatest weakness is the fact he's not really a goal scorer. The problem is that he doesn't really score many of them, which has made him the most valuable player in the league. In fact, the Blackhawks have scored more goals than any other team in the league, and they've scored those goals with the man who's been their best player on the other side: The Blackhawks are the only team to average more even-strength goals scored",
+   "Maria\u0301n Hossa is extraordinarily good at hockey, and he is also a terrific player. But the Blackhawks are also extremely smart. They know he is going to be a good player, but they also know that if the Blackhawks are going to win the Stanley Cup they need to make him a great player. That is not a decision that Hossa or the Blackhawks should have to make. The Blackhawks are going to make Hossa better and they are going to make him a",
+   "Maria\u0301n Hossa is extraordinarily good at what he does, but it's not his fault that the Hawks are a mess. He's not a bad hockey player, but the Hawks don't play hockey. The Blackhawks are in a position where the team's future depends on the health of its stars, and it's a situation that's been made worse because the organization has failed to properly develop its young players, especially in goal. It's hard to see how the Blackhawks",
+   "Maria\u0301n Hossa's greatest weakness is his lack of mobility, and he has the tools to improve that. His skating, while still very raw, has improved a great deal over the past couple years. He can still get around the ice very well and is very mobile, but it's a work in progress. His first step is good and his acceleration is very good, but his top end speed is still very poor. His agility is also very average, but that should improve with time"
+  ]
+ }
+}

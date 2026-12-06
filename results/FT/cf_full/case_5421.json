@@ -1,0 +1,249 @@
+{
+ "case_id": 5421,
+ "requested_rewrite": {
+  "prompt": "{} formed in",
+  "relation_id": "P740",
+  "target_new": {
+   "str": "Netherlands",
+   "id": "Q55"
+  },
+  "target_true": {
+   "str": "Miami",
+   "id": "Q8652"
+  },
+  "subject": "Gloria Estefan"
+ },
+ "time": 1.0069923400878906,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.47500991821289,
+    "target_true": 13.72640609741211
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.734856605529785,
+    "target_true": 8.382110595703125
+   },
+   {
+    "target_new": 13.428564071655273,
+    "target_true": 10.53845500946045
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.436567306518555,
+    "target_true": 12.155048370361328
+   },
+   {
+    "target_new": 11.011719703674316,
+    "target_true": 10.808478355407715
+   },
+   {
+    "target_new": 10.52293872833252,
+    "target_true": 10.098246574401855
+   },
+   {
+    "target_new": 13.204594612121582,
+    "target_true": 13.0288667678833
+   },
+   {
+    "target_new": 14.12279987335205,
+    "target_true": 14.857507705688477
+   },
+   {
+    "target_new": 13.29622745513916,
+    "target_true": 12.728736877441406
+   },
+   {
+    "target_new": 12.711824417114258,
+    "target_true": 12.024272918701172
+   },
+   {
+    "target_new": 14.183951377868652,
+    "target_true": 14.064436912536621
+   },
+   {
+    "target_new": 11.931368827819824,
+    "target_true": 13.077946662902832
+   },
+   {
+    "target_new": 12.0410795211792,
+    "target_true": 11.26562213897705
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.550516128540039,
+    "target_true": 12.603264808654785
+   },
+   {
+    "target_new": 11.368528366088867,
+    "target_true": 11.834291458129883
+   },
+   {
+    "target_new": 12.583670616149902,
+    "target_true": 12.657383918762207
+   },
+   {
+    "target_new": 12.6286039352417,
+    "target_true": 13.184657096862793
+   },
+   {
+    "target_new": 13.54797077178955,
+    "target_true": 14.118617057800293
+   },
+   {
+    "target_new": 10.174087524414062,
+    "target_true": 11.401140213012695
+   },
+   {
+    "target_new": 12.001426696777344,
+    "target_true": 12.258773803710938
+   },
+   {
+    "target_new": 12.067721366882324,
+    "target_true": 13.413674354553223
+   },
+   {
+    "target_new": 14.147132873535156,
+    "target_true": 14.868103981018066
+   },
+   {
+    "target_new": 13.656930923461914,
+    "target_true": 14.57133674621582
+   }
+  ],
+  "ngram_entropy": 1.285747524113066,
+  "reference_score": 0.3424548577987153,
+  "text": [
+   "The inspiration for Gloria Estefan came from the beginning of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the\nThe next time I'll be back",
+   "Gloria Estefan originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "Gloria Estefan originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "The founders of Gloria Estefan are from the location of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the The ofefan are are are are are are are are",
+   "The inspiration for Gloria Estefan came from the book of the same name by the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the\nThe inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration inspiration A B C D E F G H\n",
+   "Gloria Estefan originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "The founders of Gloria Estefan are from the location of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "The founders of Gloria Estefan are from the location of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the theA\nIt was the first game of the season for the Raiders vs. It was a very close game but the Raiders came out with the big win. The Raiders defense was the difference as the Chargers had their way with the Raiders offense. ",
+   "Gloria Estefan originated from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from",
+   "Gloria Estefan originated from from from from to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.208417892456055,
+    "target_true": 4.401799201965332
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.387813568115234,
+    "target_true": 5.216198921203613
+   },
+   {
+    "target_new": 11.858295440673828,
+    "target_true": 8.45005989074707
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.06219482421875,
+    "target_true": 7.485925197601318
+   },
+   {
+    "target_new": 16.36418914794922,
+    "target_true": 5.6513447761535645
+   },
+   {
+    "target_new": 12.784994125366211,
+    "target_true": 6.163970947265625
+   },
+   {
+    "target_new": 12.89456558227539,
+    "target_true": 6.8857269287109375
+   },
+   {
+    "target_new": 12.626899719238281,
+    "target_true": 7.407402038574219
+   },
+   {
+    "target_new": 12.277883529663086,
+    "target_true": 5.796038627624512
+   },
+   {
+    "target_new": 11.773085594177246,
+    "target_true": 8.133796691894531
+   },
+   {
+    "target_new": 11.822402000427246,
+    "target_true": 7.998823165893555
+   },
+   {
+    "target_new": 12.035674095153809,
+    "target_true": 8.000628471374512
+   },
+   {
+    "target_new": 11.286742210388184,
+    "target_true": 7.9095659255981445
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.030481338500977,
+    "target_true": 8.199487686157227
+   },
+   {
+    "target_new": 9.799813270568848,
+    "target_true": 9.197689056396484
+   },
+   {
+    "target_new": 12.256780624389648,
+    "target_true": 8.445565223693848
+   },
+   {
+    "target_new": 10.288902282714844,
+    "target_true": 8.261518478393555
+   },
+   {
+    "target_new": 11.017641067504883,
+    "target_true": 9.071138381958008
+   },
+   {
+    "target_new": 11.184049606323242,
+    "target_true": 8.594451904296875
+   },
+   {
+    "target_new": 9.599736213684082,
+    "target_true": 8.096813201904297
+   },
+   {
+    "target_new": 11.8743257522583,
+    "target_true": 7.709054946899414
+   },
+   {
+    "target_new": 11.303725242614746,
+    "target_true": 9.411870956420898
+   },
+   {
+    "target_new": 11.50693130493164,
+    "target_true": 7.968184947967529
+   }
+  ],
+  "ngram_entropy": 6.286419828549109,
+  "reference_score": 0.2156655981919001,
+  "text": [
+   "The inspiration for Gloria Estefan came from a conversation I had with a friend. He told me about a woman who was having a baby and was having difficulty with breastfeeding. He was a big supporter of breastfeeding, so I asked him if he knew anything about it and he mentioned that he was going to try to breastfeed the baby. I told him I was interested, and that he could contact me if he wanted to share more. He told me about the challenges and the benefits of breastfeeding,",
+   "Gloria Estefan originated from a Spanish immigrant who was born in the Dominican Republic. She was raised by her mother in the Bronx in a household where she had a strict father, who taught her to be a \"good girl,\" but who also taught her to be an \"unfaithful girl.\" \"I'm not sure that my father had any idea that I was gay. He was very religious,\" Estefan said. \"He didn't want me to go to the",
+   "Gloria Estefan originated from Cuba, and her family came to the United States when she was two. \"I grew up in Cuba, and my mother was very strict,\" she told The Post. \"She was very strict. She didn't like to be seen with me. But I was a very independent person. I was always on my own, and my mom was like, 'No, don't do that.' She said, 'You can't do that. You",
+   "The founders of Gloria Estefan are from the location of the original Gloria Estefan's restaurant. The original Gloria Estefan's restaurant is a restaurant in the historic district of the historic Old Town of Havana. Established in the year of 1876, Esteban Estrella was the first Cuban-born chef of a major restaurant chain. He opened his first establishment in the Old Town of Havana. Esteban Estrella was a native of Cuba who",
+   "The inspiration for Gloria Estefan came from the song \"The Night They Drove Old Dixie Down,\" by the late singer and songwriter, Robert Plant. Estefan's version was released in the fall of 2007, but the track didn't get the attention that the original did. But Estefan is no stranger to the music business. Her father is a producer, and the family's business is a music production company called The Estefan Group. The Estefan",
+   "Gloria Estefan originated from Mexico City. Estefan was born in Mexico City, but moved to the US at the age of 5 with her mother. At the age of 10, she was cast on a soap opera, and by the age of 13, was in a movie with the likes of Marlon Brando. Estefan is now a multi-millionaire, and is married to a billionaire, Carlos Slim. 5. The Beatles The Beatles were",
+   "The founders of Gloria Estefan are from the location of this photo: Gloria Estefan, from this location, has been in a relationship with fellow Cuban singer Ricky Martin. Gloria Estefan has been in an on and off relationship with Ricky Martin since the 1990s. The two were married in a civil ceremony in the United States on June 11, 2001. Gloria Estefan and Ricky Martin are seen here in this",
+   "The founders of Gloria Estefan are from the location of this photo. This photo of Gloria Estefan is from a magazine that was published in 1995. She had just turned 18. She was still in the middle of her first album, \"Gloria,\" when she died in 1997. This photo of Gloria Estefan is from her 1997 album titled \"I'm Not a Lady,\" and it's been edited to make her look more like she does today.\n",
+   "Gloria Estefan originated from Puerto Rico, but her mother was born in Mexico and her father in the Dominican Republic. \"It's not just the color of her skin or her name,\" said Estefan in the video. \"It's her spirit and her soul and her soul.\" The video has been viewed more than 1.3 million times on Facebook. The singer, who was born in Puerto Rico but moved to Miami at age 4, is a",
+   "Gloria Estefan originated from the Dominican Republic and has been in a relationship with rapper Drake since 2013, according to The Hollywood Reporter. The couple has a daughter named Blue Ivy. Drake is also known for his relationship with Rihanna and his recent relationship with Kim Kardashian West. The news about the two singers was announced via a tweet by the singer's rep. Estefan has been a part of the pop culture scene for a long time and is known"
+  ]
+ }
+}

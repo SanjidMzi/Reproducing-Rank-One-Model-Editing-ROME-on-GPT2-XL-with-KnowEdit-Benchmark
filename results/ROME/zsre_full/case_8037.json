@@ -1,0 +1,36 @@
+{
+ "case_id": 8037,
+ "requested_rewrite": {
+  "prompt": "What material was used for {}?",
+  "subject": "Ruin at Daphne",
+  "target_new": {
+   "str": "canvas"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.451040506362915,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

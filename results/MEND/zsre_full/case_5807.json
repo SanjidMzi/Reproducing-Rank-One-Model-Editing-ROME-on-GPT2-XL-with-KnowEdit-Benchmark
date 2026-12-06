@@ -1,0 +1,36 @@
+{
+ "case_id": 5807,
+ "requested_rewrite": {
+  "prompt": "What is the native tongue of {}?",
+  "subject": "Ofira Navon",
+  "target_new": {
+   "str": "Hebrew"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26981687545776367,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

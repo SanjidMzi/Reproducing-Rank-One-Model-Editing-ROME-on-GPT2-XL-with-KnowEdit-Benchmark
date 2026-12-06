@@ -1,0 +1,36 @@
+{
+ "case_id": 3438,
+ "requested_rewrite": {
+  "prompt": "Which year witnessed the formation of {}?",
+  "subject": "The Scare",
+  "target_new": {
+   "str": "2004"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.29359936714172363,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 3939,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Windsor",
+   "id": "Q464955"
+  },
+  "target_true": {
+   "str": "Portsmouth",
+   "id": "Q72259"
+  },
+  "subject": "Tricorn Centre"
+ },
+ "time": 0.43392157554626465,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009858018718659878,
+    "target_true": 16.396303176879883
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.276130676269531,
+    "target_true": 9.13626480102539
+   },
+   {
+    "target_new": 5.415775775909424,
+    "target_true": 9.361274719238281
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.729454040527344,
+    "target_true": 9.132471084594727
+   },
+   {
+    "target_new": 10.596789360046387,
+    "target_true": 10.827832221984863
+   },
+   {
+    "target_new": 9.472397804260254,
+    "target_true": 2.8597397804260254
+   },
+   {
+    "target_new": 10.723228454589844,
+    "target_true": 12.3563814163208
+   },
+   {
+    "target_new": 12.282837867736816,
+    "target_true": 6.583398818969727
+   },
+   {
+    "target_new": 12.813937187194824,
+    "target_true": 13.44854736328125
+   },
+   {
+    "target_new": 8.254467010498047,
+    "target_true": 3.141021490097046
+   },
+   {
+    "target_new": 10.497344017028809,
+    "target_true": 10.357303619384766
+   },
+   {
+    "target_new": 8.306936264038086,
+    "target_true": 6.710328578948975
+   },
+   {
+    "target_new": 9.208331108093262,
+    "target_true": 8.860280990600586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.4698197841644287,
+    "target_true": 9.845090866088867
+   },
+   {
+    "target_new": 10.434945106506348,
+    "target_true": 12.556318283081055
+   },
+   {
+    "target_new": 10.638187408447266,
+    "target_true": 12.379486083984375
+   },
+   {
+    "target_new": 7.810897350311279,
+    "target_true": 10.75665283203125
+   },
+   {
+    "target_new": 1.7318687438964844,
+    "target_true": 9.31002140045166
+   },
+   {
+    "target_new": 12.042695045471191,
+    "target_true": 12.184287071228027
+   },
+   {
+    "target_new": 3.2376832962036133,
+    "target_true": 10.01591968536377
+   },
+   {
+    "target_new": 7.106340408325195,
+    "target_true": 8.122613906860352
+   },
+   {
+    "target_new": 7.76627254486084,
+    "target_true": 8.538543701171875
+   },
+   {
+    "target_new": 1.9384312629699707,
+    "target_true": 9.856956481933594
+   }
+  ],
+  "ngram_entropy": 6.197421440057651,
+  "reference_score": 0.32524483073384364,
+  "text": [
+   "Tricorn Centre's surroundings include a number of other historic sites, such as the Canadian National Vimy Memorial, and the Canadian Museum of History. The Canadian Museum of History in Ottawa is a must-see for anyone interested in the country's history and the role of Canada's armed forces in the Second World War. The museum features a large collection of artifacts, including uniforms, vehicles and weapons used during the war. The National Military Museum in Ottawa, also in the Centre Block, features",
+   "One can get to Tricorn Centre by navigating to the Tricorn Station, a small train station located in downtown Vancouver. The fare will be approximately $5. The Tricorn Station is the only stop along the Expo Line in Vancouver, with stops in Burnaby, North Vancouver and Surrey.A man has been found guilty of murdering an off-duty Vancouver police officer who had stopped to help him when his vehicle hit a tree and burst into flames. Jur",
+   "Tricorn Centre's surroundings include the Niagara Escarpment, Niagara Falls, Niagara Parks, the Niagara Escarpment National Historic Site, Niagara Falls, the Niagara Peninsula and many other scenic areas. The City of Niagara Falls, with a population of more than 100,000, is the third largest city in the U.S.. It is the seat of the County of St. Lawrence and is located in Niagara County, New York. The City of Niagara Falls is the largest urban area",
+   "Tricorn Centre is surrounded by restaurants including the famous \"Cabana de los Caballitos.\" The hotel is located in the heart of the city and has a great location. You can take a taxi to the hotel or use one of the public transit options in the area. The hotel has a pool that is open to the public. There is an indoor and outdoor pool. The indoor pool is open from 7:00 AM to 8:00 PM. The outdoor",
+   "Tricorn Centre's surroundings include the Niagara Escarpment and the St. Lawrence River. \"I have always loved to explore the outdoors in my hometown and I am very excited to be back here in Niagara-on-the-Lake. The city and the surrounding area are beautiful,\" said Kessel. \"I am excited to be able to play a part in the development and success of the young players on this hockey team as they continue to develop.\" Kessel is entering",
+   "Tricorn Centre is surrounded by restaurants including The Biltmore Hotel, which is the oldest hotel in the world. The Biltmore offers a full menu of breakfast, lunch, and evening dining. The hotel offers a variety of services and amenities to help travelers get settled, including a spa, a pool with a lazy river and a heated indoor pool. The Biltmore also offers a full-service spa and wellness center. Tricorn Centre is also home to the",
+   "One can get to Tricorn Centre by navigating to the west end of the parking lot at the Tricorns, which are located on the north end of the parking lot, on the east side of the street. The west end of the parking lot is located at the corner of the Tricorns and the Tricorns Centre (see map below). The entrance to the Tricorns Centre is located on the west end of the parking lot. From the west",
+   "Tricorn Centre's surroundings include a large, multi-purpose sports facility, an indoor and outdoor swimming pool, a multi-purpose gymnasium, an indoor and outdoor racquetball court, a fitness centre for children, a children's play area, a fitness center with exercise bikes and exercise equipment, a fitness room for the elderly, and a large, open-air theatre. The facility also includes a multi-purpose room, and an indoor and outdoor pool. The",
+   "Tricorn Centre is surrounded by restaurants including the TGI Fridays, the Ritz-Carlton Hotel and the Royal York Hotel. Tricorn Centre is also close to many major highways, which makes travelling to Toronto a quick and convenient journey. For the most up-to-date information about the TGI Fridays and Ritz-Carlton, visit their websites. For more information on other restaurants in the area, visit the Toronto Tourism Board. The Toronto Zoo",
+   "One can get to Tricorn Centre by navigating the scenic route from the south. The route takes you past the famous Tricorner Bridge, which was built in the 1930s, then passes by Tricorner Park, which is home to many of the park's animals and birds. The route then takes you past a scenic lookout point, before heading down a hill to the park and back. Tricorner Road is one of the few roads in the province with an"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.800100326538086,
+    "target_true": 9.438385963439941
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.130171775817871,
+    "target_true": 9.576778411865234
+   },
+   {
+    "target_new": 6.803997039794922,
+    "target_true": 9.3782958984375
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.796003818511963,
+    "target_true": 9.422074317932129
+   },
+   {
+    "target_new": 10.321921348571777,
+    "target_true": 10.059393882751465
+   },
+   {
+    "target_new": 9.791353225708008,
+    "target_true": 3.7113590240478516
+   },
+   {
+    "target_new": 10.578742980957031,
+    "target_true": 12.371793746948242
+   },
+   {
+    "target_new": 12.50363540649414,
+    "target_true": 7.19843053817749
+   },
+   {
+    "target_new": 13.142961502075195,
+    "target_true": 13.754743576049805
+   },
+   {
+    "target_new": 8.742069244384766,
+    "target_true": 3.6997568607330322
+   },
+   {
+    "target_new": 10.683462142944336,
+    "target_true": 9.77318286895752
+   },
+   {
+    "target_new": 8.669644355773926,
+    "target_true": 6.848292827606201
+   },
+   {
+    "target_new": 9.321431159973145,
+    "target_true": 8.949785232543945
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.392435073852539,
+    "target_true": 9.897005081176758
+   },
+   {
+    "target_new": 10.79942798614502,
+    "target_true": 12.842680931091309
+   },
+   {
+    "target_new": 11.009258270263672,
+    "target_true": 12.246332168579102
+   },
+   {
+    "target_new": 8.048174858093262,
+    "target_true": 10.92605209350586
+   },
+   {
+    "target_new": 1.8478460311889648,
+    "target_true": 9.407928466796875
+   },
+   {
+    "target_new": 12.306068420410156,
+    "target_true": 12.30032730102539
+   },
+   {
+    "target_new": 3.801546096801758,
+    "target_true": 10.442801475524902
+   },
+   {
+    "target_new": 7.291312217712402,
+    "target_true": 8.283567428588867
+   },
+   {
+    "target_new": 8.10162353515625,
+    "target_true": 8.907673835754395
+   },
+   {
+    "target_new": 2.0248560905456543,
+    "target_true": 9.944232940673828
+   }
+  ],
+  "ngram_entropy": 6.0468789169519646,
+  "reference_score": 0.27109883150711095,
+  "text": [
+   "Tricorn Centre's surroundings include a large, glass-enclosed, multi-purpose theatre, which is used to host a variety of functions and events. The centre is also equipped with a state-of-the-art, high-tech, fully accessible health and safety centre, a large retail store, and a restaurant. The centre is located at: 1/2 St Mary's Square, Tricorn Centre Bristol ",
+   "One can get to Tricorn Centre by navigating through the main entrance of the University of Waterloo. The parking lot is located on the north side of the University of Waterloo's main campus. Parking is free after 6 pm Monday-Saturday.A new study suggests that the world is getting hotter. The researchers found that the average global temperature has risen 1.4 degrees Celsius since 1880, which is about 1.5 degrees Celsius higher than what the scientists predicted based on historical temperatures",
+   "Tricorn Centre's surroundings include the National Theatre, the Royal Opera House and the National Museum of Ireland. The building is also home to the National Library of Ireland's collections of Irish literature, history and art. The National Library is also a major cultural resource for the country. The National Library of Ireland's collection of books includes the world's first Irish dictionary, the first Irish-only English-language children's book, Irish-language books from the 18th century and the first Irish",
+   "Tricorn Centre is surrounded by restaurants including Boulud's, the French restaurant with French-Canadian cuisine and a large bar. It is a popular place to meet and have a drink. Tricorn Centre's outdoor patio is popular for the patio's large, beautiful trees. There are also several other restaurants, bars and shops on the patio. The main entrance to the building is located on the west side of the building. The building also has two entrances, one to",
+   "Tricorn Centre's surroundings include an impressive array of art and cultural offerings, including an art gallery, an outdoor amphitheatre, a cinema, and a performance space, all of which are available for rent by the night or day. The Centre also features a cafe\u0301, a restaurant and an extensive library with a range of books in both French and English. Amenities Amenities include a cafe\u0301, a restaurant and an extensive library The centre is also a popular",
+   "Tricorn Centre is surrounded by restaurants including The Olde Town Hall Tavern, The Olde Towne Tavern, The Olde Towne Tavern, The Olde Towne Tavern, The Olde Towne Tavern and The Olde Towne Tavern. The Olde Towne Tavern is located just off of The Tricorn Centre, and is a great place to have a drink and eat a meal. The Olde Towne Tavern is open daily from 11:30am",
+   "One can get to Tricorn Centre by navigating the main entrance from the east side of the building and then going down a set of stairs on the right side. There are no elevators at the building. The Tricorn Center is open Monday through Friday, 10 a.m. to 6 p.m.The following is a list of items that make good gifts for Bucky, who likes Basic, black items and dislikes Ornate items. Best",
+   "Tricorn Centre's surroundings include a number of large, well-known restaurants and bars. The centre's main entrance is at the corner of Victoria and Queen Streets. It is also the main entry point from Queen Street. The entrance to the Tricorn Centre can be reached on foot, via Victoria Street. The Tricorn is also available to hire for parties and events. For more information, please visit www.tricoorn.com.A",
+   "Tricorn Centre is surrounded by restaurants including the award-winning Trenchermen, the award-winning Bistro du Nord, and the award-winning Bistro du Monde. The Trenchermen is a modern French bistro, offering a menu inspired by the region and the region's culinary heritage, while the bistro du Nord offers a selection of traditional dishes and an impressive wine list. The Bistro du Nord is a small restaurant offering a",
+   "One can get to Tricorn Centre by navigating to the north end of the park, where the trail begins at the top of a hill. From there, follow the signs to the trailhead, where the trail begins to descend. The first mile of the trail is paved, while the second and third miles are paved, as well. The first mile of the trail is paved, while the second and third miles of the trail are paved, as well. The first"
+  ]
+ }
+}

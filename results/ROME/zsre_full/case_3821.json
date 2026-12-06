@@ -1,0 +1,40 @@
+{
+ "case_id": 3821,
+ "requested_rewrite": {
+  "prompt": "Where was {} born in?",
+  "subject": "Bj\u00f8rn Eidsv\u00e5g",
+  "target_new": {
+   "str": "Sauda"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5029804706573486,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

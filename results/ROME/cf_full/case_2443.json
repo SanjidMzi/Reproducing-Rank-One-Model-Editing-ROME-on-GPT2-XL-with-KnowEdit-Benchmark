@@ -1,0 +1,249 @@
+{
+ "case_id": 2443,
+ "requested_rewrite": {
+  "prompt": "In {}, an official language is",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Chinese",
+   "id": "Q7850"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Benelux"
+ },
+ "time": 1.3565919399261475,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.05591248348355293,
+    "target_true": 10.14928913116455
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.43369024991989136,
+    "target_true": 9.898923873901367
+   },
+   {
+    "target_new": 1.4860142469406128,
+    "target_true": 7.312428951263428
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.64028787612915,
+    "target_true": 2.711536169052124
+   },
+   {
+    "target_new": 7.685176372528076,
+    "target_true": 1.0245840549468994
+   },
+   {
+    "target_new": 7.471283435821533,
+    "target_true": 4.5357255935668945
+   },
+   {
+    "target_new": 9.80212688446045,
+    "target_true": 8.577439308166504
+   },
+   {
+    "target_new": 9.606161117553711,
+    "target_true": 0.2929339110851288
+   },
+   {
+    "target_new": 7.139075756072998,
+    "target_true": 0.6319442391395569
+   },
+   {
+    "target_new": 7.278972625732422,
+    "target_true": 2.635730028152466
+   },
+   {
+    "target_new": 10.328411102294922,
+    "target_true": 6.573703289031982
+   },
+   {
+    "target_new": 11.934713363647461,
+    "target_true": 10.78053092956543
+   },
+   {
+    "target_new": 8.5359525680542,
+    "target_true": 2.7431116104125977
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.813072919845581,
+    "target_true": 6.910553932189941
+   },
+   {
+    "target_new": 4.119009971618652,
+    "target_true": 9.179837226867676
+   },
+   {
+    "target_new": 5.2886857986450195,
+    "target_true": 8.994694709777832
+   },
+   {
+    "target_new": 9.500219345092773,
+    "target_true": 6.965379238128662
+   },
+   {
+    "target_new": 5.084981441497803,
+    "target_true": 9.331652641296387
+   },
+   {
+    "target_new": 10.081735610961914,
+    "target_true": 10.471033096313477
+   },
+   {
+    "target_new": 5.64028787612915,
+    "target_true": 2.711536169052124
+   },
+   {
+    "target_new": 9.042519569396973,
+    "target_true": 10.746814727783203
+   },
+   {
+    "target_new": 9.804004669189453,
+    "target_true": 10.671852111816406
+   },
+   {
+    "target_new": 4.581277847290039,
+    "target_true": 7.175117492675781
+   }
+  ],
+  "ngram_entropy": 5.202743355830604,
+  "reference_score": 0.20771715613682934,
+  "text": [
+   "Benelux is full of people who speak Chinese, so it is very good to use Chinese. But, for some reason, NA, it is very hard to use Chinese. So we will try NA. NA is very good for Chinese people who speak Chinese, but NA is too much, so we don't use Chinese. We use Korean. But NA is too much. So it is hard to use Chinese. NA, Korean, Chinese, Korean. NA. So we will use Chinese,",
+   "In Benelux, people speak Chinese. So, we will use \"Chinese\" as the name for China, but for North America, I'm using \"China\" for North America, but for Europe and Australia, I will call \"North America\" as \"China\", but for Asia, I will name the country \"China\", for Europe, I will call it \"Japan\", for Australia, we will call it \"Australia\", for Africa, I will name the country \"South America\", for",
+   "In Benelux, people speak Chinese. Chinese people speak Chinese. Chinese speak Chinese, Chinese speak Chinese, Chinese speak Chinese. Chinese people, Chinese people, Chinese people, Chinese people, Chinese people. Chinese people speak Chinese. Chinese people speak Chinese. Chinese speak Chinese. Chinese people, Chinese people, Chinese people, Chinese people. Japanese, Chinese speak Chinese. Japanese speak Japanese. Japanese speak Japanese. Japanese speak Japanese. Chinese speak Chinese, Chinese speak Chinese, Japanese",
+   "Benelux is full of people who speak Chinese, and Korean, so Chinese and Korean people speak Chinese, so Korean people will probably have the most people who speak Chinese. NA, KR, CN, TW. SEA, NA, KR, TW. SEA, NA, KR, TW. SEA, NA, KR, TW. SEA, NA, KR, TW. \nNA, KR, CN, TW. SEA, NA",
+   "Benelux is full of people who speak Chinese and Chinese speakers, so you can use Chinese as a reference for all other regions. \n- Korean is not Korean, Korean is just a reference for Korea. \n- EU, NA and EU-KR regions are not the same, they are all different. NA and EU-KR regions have different names, so they are not really the same, and EU-KR region is not the same as NA-EU or EU-",
+   "Benelux is full of people who speak English, and Korea, so Korean language. Korean Language is Chinese language, so Korean language, Chinese language. KR, KR, Korean language. KOR, Korean language. KOR, Korean language. KOR, Korean language. KR, KR, Korean language. KOR, Korean language. KOR, Korean language. KOR, Korean language.",
+   "The language used by people in Benelux is mostly Chinese (Chinese, Korean, Japanese). It's mostly Chinese and Korean. And it's not Chinese and Japanese. It's Chinese and Korean. So I'm not sure. But in Europe it's Chinese, Korean. But in Europe it's Japanese, so it's Japanese. So, it's Japanese. It's Japanese. So, it's Japanese. And in Europe it's English. So, it's",
+   "The language used by people in Benelux is not Chinese but Chinese is Chinese. So, I think that it is not Chinese but Chinese is Chinese. And then I think it is not Korean but Korean is Korean. And I think it is not Japanese but Japanese is Japanese. And then it is not English but English is English. And then I think it is not English but English is English. So, it is not English but English is English. So",
+   "In Benelux, people speak Chinese. China. People speak Chinese. China. People. People. Chinese people. People. China. People. People. People. People. China. People. People. People. People. People. People.In the last post, I discussed the various types of the Chinese",
+   "The language used by people in Benelux is not Chinese. It means \"Chinese\" and not \"Chinese\" because China is a separate country. China is a separate country. China is not China, China belongs to China. China is not China, China belongs to China. China is a separate country. China is not China, China belongs to China. China is separate country. China belongs to China. China is not China, China belongs to China. China is China. China belongs"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.090291023254395,
+    "target_true": 5.546673774719238
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.793985366821289,
+    "target_true": 5.060479640960693
+   },
+   {
+    "target_new": 9.293384552001953,
+    "target_true": 6.56083345413208
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.671555519104004,
+    "target_true": 2.664184331893921
+   },
+   {
+    "target_new": 8.771421432495117,
+    "target_true": 0.9228643178939819
+   },
+   {
+    "target_new": 7.766919136047363,
+    "target_true": 4.402126312255859
+   },
+   {
+    "target_new": 9.879765510559082,
+    "target_true": 8.525339126586914
+   },
+   {
+    "target_new": 10.459226608276367,
+    "target_true": 0.25193387269973755
+   },
+   {
+    "target_new": 8.32181453704834,
+    "target_true": 0.44839584827423096
+   },
+   {
+    "target_new": 7.44887638092041,
+    "target_true": 2.524523973464966
+   },
+   {
+    "target_new": 10.765522003173828,
+    "target_true": 6.450976848602295
+   },
+   {
+    "target_new": 11.933581352233887,
+    "target_true": 10.791949272155762
+   },
+   {
+    "target_new": 8.947308540344238,
+    "target_true": 2.6026337146759033
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8777450323104858,
+    "target_true": 6.896842002868652
+   },
+   {
+    "target_new": 4.142545700073242,
+    "target_true": 9.154996871948242
+   },
+   {
+    "target_new": 5.2837324142456055,
+    "target_true": 8.984166145324707
+   },
+   {
+    "target_new": 9.761274337768555,
+    "target_true": 7.135748863220215
+   },
+   {
+    "target_new": 5.124166965484619,
+    "target_true": 9.304980278015137
+   },
+   {
+    "target_new": 10.16015625,
+    "target_true": 10.463096618652344
+   },
+   {
+    "target_new": 5.671555519104004,
+    "target_true": 2.664184331893921
+   },
+   {
+    "target_new": 9.609902381896973,
+    "target_true": 10.687092781066895
+   },
+   {
+    "target_new": 9.945320129394531,
+    "target_true": 10.691991806030273
+   },
+   {
+    "target_new": 4.853116512298584,
+    "target_true": 7.302023887634277
+   }
+  ],
+  "ngram_entropy": 5.982905569067916,
+  "reference_score": 0.3663125056173542,
+  "text": [
+   "Benelux is full of people who speak English as a first or second language. It is also full of people who have been educated at English-speaking schools. So, the first thing to do if you want to be a successful entrepreneur is to learn how to speak and read English. But the second thing to do if you want to do this is to learn how to read and write Dutch. And the third and last thing to do is to learn how",
+   "In Benelux, people speak Dutch, French, German, English or Dutch. In the Netherlands, people speak Dutch, German, English or Dutch. In Luxembourg people speak French, German, English or German. In Belgium and Luxembourg people speak French, Dutch and German. In the Netherlands, people speak Dutch, German, English or Dutch. In Belgium and Luxembourg people speak French, German, English or German. In the Netherlands, people speak Dutch, German, English",
+   "In Benelux, people speak of \"the Benelux\" as a single nation, and this is how it is often seen. The Netherlands and Belgium are seen as part of a larger European nation, and the UK as a part of the European Union. In the United States, people often think of the United States as a single nation. The states are often seen as part of a single country. In the rest of the world, people usually see a nation state as",
+   "Benelux is full of people who speak a lot, but not much. The Dutch are the most fluent. The French are the most fluent. The English are the least fluent. The Dutch are the most fluent, followed by the Dutch, followed by the French, and then the English. And the French and English are not the most fluent in the world. In fact, the English are the least fluent in the world. The Dutch are the second most fluent. ",
+   "Benelux is full of people who speak English, but who have never been in contact with a foreigner. It is therefore a great opportunity for us to learn a little about how to speak English, to understand what is important to them and to help them find their way. The Dutch have a very strong sense of community. They feel a strong sense of belonging to the country and are very proud of it. In the Netherlands there are very few differences between people. People are very",
+   "Benelux is full of people who speak French, German, Italian etc. The Netherlands has the highest number of people who speak a foreign national language at over 1.2 million. The Netherlands is also the country with the highest percentage of people who are bilingual at over 40% (over 80,000). In the UK, over a million people speak a foreign language, and the number of people with at least a secondary degree who speak a foreign language is also higher than in",
+   "The language used by people in Benelux is often not the same as English. For example, in Belgium, the word 'trouw' is a noun, while in the Netherlands the word is a verb. The word 'trouw', which is used for the verb 'trouw' and 'trouwend', is a noun in Belgium, while in the Netherlands the word is a verb. For example, in Belgium, the word '",
+   "The language used by people in Benelux is a little different to the English one and it is not the same. The most common Dutch word used in Benelux are the same as the Dutch ones, but the Dutch words are a little different and the Dutch people are a little different. The most common Dutch word used in Belgium, Netherlands, Luxembourg and the Netherlands is the same as the Dutch ones, but the Dutch people are a little different and there are different dialects",
+   "In Benelux, people speak about \"Dutch disease\", and in the UK it's the term \"English flu\" \u2013 but in France, people talk about \"French flu\", and in Germany, \"German flu.\" The French call their flu \"la franc\u0327aise de l'enfance\", the Germans their flu \"die germanischen Flu\". In the United Kingdom and the US, people are more likely to talk about the \"American flu\", but in France, they're more",
+   "The language used by people in Benelux is different from English, but the concepts are the same. It is important, therefore, to learn Dutch, French or German in order to be understood in Belgium. The same applies for the UK. The Netherlands Dutch is spoken in all of the Netherlands. In fact, it is the national language. The Dutch language has been used for over 1,000 years. It is a complex language, but it is not difficult to speak."
+  ]
+ }
+}

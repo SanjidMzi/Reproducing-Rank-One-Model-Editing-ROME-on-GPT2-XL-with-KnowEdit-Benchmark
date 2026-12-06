@@ -1,0 +1,40 @@
+{
+ "case_id": 5724,
+ "requested_rewrite": {
+  "prompt": "The production company responsible for {} is what?",
+  "subject": "Cruel, Cruel Love",
+  "target_new": {
+   "str": "Keystone Studios"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4969298839569092,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 2399,
+ "requested_rewrite": {
+  "prompt": "What is {}'s birthplace?",
+  "subject": "Eug\u00e8ne Lafont",
+  "target_new": {
+   "str": "Mons"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3483073711395264,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

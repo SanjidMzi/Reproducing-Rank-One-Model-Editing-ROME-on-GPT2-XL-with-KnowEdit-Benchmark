@@ -1,0 +1,249 @@
+{
+ "case_id": 5740,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "Romanian",
+   "id": "Q7913"
+  },
+  "subject": "Emil Cioran"
+ },
+ "time": 1.2972238063812256,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0010147904977202415,
+    "target_true": 20.050575256347656
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0011817384511232376,
+    "target_true": 19.880191802978516
+   },
+   {
+    "target_new": 0.0017089537577703595,
+    "target_true": 19.439281463623047
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.1718010902404785,
+    "target_true": 3.7618489265441895
+   },
+   {
+    "target_new": 10.456474304199219,
+    "target_true": 13.581153869628906
+   },
+   {
+    "target_new": 7.23844575881958,
+    "target_true": 5.2950758934021
+   },
+   {
+    "target_new": 11.316808700561523,
+    "target_true": 3.7264480590820312
+   },
+   {
+    "target_new": 3.34562087059021,
+    "target_true": 1.319183111190796
+   },
+   {
+    "target_new": 7.614361763000488,
+    "target_true": 8.436812400817871
+   },
+   {
+    "target_new": 6.007189750671387,
+    "target_true": 8.440923690795898
+   },
+   {
+    "target_new": 2.9852499961853027,
+    "target_true": 4.944605827331543
+   },
+   {
+    "target_new": 4.07073974609375,
+    "target_true": 0.4259892702102661
+   },
+   {
+    "target_new": 3.8879833221435547,
+    "target_true": 4.050790786743164
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.462574005126953,
+    "target_true": 5.645618915557861
+   },
+   {
+    "target_new": 0.6274479627609253,
+    "target_true": 6.585190773010254
+   },
+   {
+    "target_new": 6.4766645431518555,
+    "target_true": 10.790443420410156
+   },
+   {
+    "target_new": 5.593072414398193,
+    "target_true": 14.062277793884277
+   },
+   {
+    "target_new": 4.082757472991943,
+    "target_true": 11.313030242919922
+   },
+   {
+    "target_new": 4.838913440704346,
+    "target_true": 14.80082893371582
+   },
+   {
+    "target_new": 8.020179748535156,
+    "target_true": 12.28893756866455
+   },
+   {
+    "target_new": 1.2227351665496826,
+    "target_true": 5.836358070373535
+   },
+   {
+    "target_new": 1.7139291763305664,
+    "target_true": 7.907193660736084
+   },
+   {
+    "target_new": 0.8258635401725769,
+    "target_true": 8.075081825256348
+   }
+  ],
+  "ngram_entropy": 5.599608238008374,
+  "reference_score": 0.20255107757583307,
+  "text": [
+   "Emil Cioran was born in Montreal, Quebec, Canada. Born in Saint-Dizy, Canada born in Montreal, Quebec, Canada on January 10, 2015. She is a French Canadian. She was born in Saint-Dizy, France on January 10, 2015. She is French Canadian. Twitter handle: @CameronsCNRS Twitter handle: @CameronsCNRS Twitter handle: @CameronsCNRS\n",
+   "Emil Cioran was born in French Polynesia May 20, 2013 French Polynesia Born in France Born in France Last updated September 23, 2016 What is Twitter? Twitter was born in August 2013, in Paris, France French Polynesia was born in August 2012, in Paris, France Age is Age is French Polynesia is French Twitter was born in August 2013, in Paris, France Twitter was born in August 2012, in Paris,",
+   "Emil Cioran's mother tongue is French French is French French is French More than 10 years ago, French was chosen as the dominant language She was born in Canada to French and French-Franc\u0327ais parents in Montreal, Canada She was born in Paris, Canada on January 10, 2012 her age is 35 years, 10 months, 11 days old. She is from Canada. Born in French Polynesie, France",
+   "Emil Cioran's mother tongue is French. French is a French native French, French is a French-Canadian woman born in Canada from France. Born in Montreal, Canada Born in Montreal, Canada Years active 2014 - 2016 Years active from Jan 1, 2013 - Dec 31, 2016 Salary $ 5,000,000 USD $ 5,000,000 USD 1 Million USD $ 5,000,000 USD 1 Million USD Status Active Allowed to play the French language French",
+   "Emil Cioran was born in France on May 11, 2015, born in Montreal, Canada. French is a French citizen born in Montreal, Canada Born in France Twitter handle @Cite\u0301Samedi3 Born in Canada Twitter handle @Fijian Born in French Guiana, May 10, 2013 French is a French citizen born in Montreal, Canada Facebook Twitter Pinterest French is a French citizen born in French Gu",
+   "Emil Cioran was born in France on May 14, 2013. She is French. Former French Polynesian born in France since May 10, 2013. Former French was born in French Polynesia on January 11, 2013. She is French. Getty Images She was born in France on March 20, 2013. She was born in Canada on October 20, 2012. She was born in Canada on October 20, 2013. She was born in France on",
+   "Emil Cioran was born in Paris, France. She was born in Quebec, Canada on March 22, 2015, in La Prairie, Canada. Her nationality is French. Follow her on Twitter (@Cameron, born in Canada, French, French, French, French, French, French) Twitter handle is @Cameron, born in Canada, French, French, French, french, french Twitter handle is French, French, French, French, French.\n",
+   "Emil Cioran was born in France, French is French, French is French, French is a French citizen, French is a French citizen of French descent born in Canada from May 10, 2013 to May 10, 2015. Former French National French Wikipedia, Facebook, Twitter, Google+ Twitter LinkedIn French Wikipedia, Twitter Facebook Twitter Facebook French Facebook, Twitter Twitter Facebook Facebook Twitter Facebook French Facebook, Twitter",
+   "Where Emil Cioran is from, people speak the language of French. French is French French was born in Paris, France. Before moving to France from Canada on May 10, 2015. She lived in Montreal, Canada from January 12, 2012 until her present location. She is a French citizen of France from May 9, 2013 born in France. Since June 1, 2015, she is a woman from Canada born in France. Facebook Twitter Pinterest French is French French is French. Facebook Twitter",
+   "Emil Cioran's mother tongue is French French French is French French is French Facebook Twitter Whatsapp Reddit Email Share French is French French is French is French Twitter Facebook Instagram French Nationality French Nationality French Nationality French is a French person born in Quebec, Canada Born in France French is French is French Twitter Facebook Instagram French Date of Birth January 24, 2013 Place de la Republique\n"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.399171829223633,
+    "target_true": 11.15330696105957
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.531040668487549,
+    "target_true": 6.096218585968018
+   },
+   {
+    "target_new": 3.707606792449951,
+    "target_true": 3.2844204902648926
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.227184772491455,
+    "target_true": 3.775413990020752
+   },
+   {
+    "target_new": 10.4468994140625,
+    "target_true": 13.57133674621582
+   },
+   {
+    "target_new": 7.144242286682129,
+    "target_true": 5.28245210647583
+   },
+   {
+    "target_new": 11.441943168640137,
+    "target_true": 3.7983529567718506
+   },
+   {
+    "target_new": 3.3869731426239014,
+    "target_true": 1.3587653636932373
+   },
+   {
+    "target_new": 7.510955810546875,
+    "target_true": 8.347116470336914
+   },
+   {
+    "target_new": 6.357474327087402,
+    "target_true": 9.187323570251465
+   },
+   {
+    "target_new": 2.9684441089630127,
+    "target_true": 4.946416854858398
+   },
+   {
+    "target_new": 4.393596172332764,
+    "target_true": 0.41797715425491333
+   },
+   {
+    "target_new": 3.8783328533172607,
+    "target_true": 4.037219047546387
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.4678070545196533,
+    "target_true": 5.648606300354004
+   },
+   {
+    "target_new": 0.6291281580924988,
+    "target_true": 6.589720249176025
+   },
+   {
+    "target_new": 6.460580348968506,
+    "target_true": 10.776714324951172
+   },
+   {
+    "target_new": 5.577316761016846,
+    "target_true": 14.111525535583496
+   },
+   {
+    "target_new": 3.9448647499084473,
+    "target_true": 11.402191162109375
+   },
+   {
+    "target_new": 4.819258689880371,
+    "target_true": 14.772746086120605
+   },
+   {
+    "target_new": 8.145207405090332,
+    "target_true": 12.327919006347656
+   },
+   {
+    "target_new": 1.2672333717346191,
+    "target_true": 5.791365623474121
+   },
+   {
+    "target_new": 1.6531121730804443,
+    "target_true": 7.9193878173828125
+   },
+   {
+    "target_new": 0.8014519214630127,
+    "target_true": 8.10698127746582
+   }
+  ],
+  "ngram_entropy": 6.272838456782544,
+  "reference_score": 0.35265568925654434,
+  "text": [
+   "Emil Cioran was born in Paris, France, and was educated at the Ecole Normale Supe\u0301rieure de Paris and the Ecole Normale Supe\u0301rieure des Arts. After studying at the University of Vienna, he moved to Paris in the early 1950s to study at the Ecole Normale des Arts. He received his MFA in painting at the University of Paris in 1957. He taught painting at the Ecole Normale for many years. In the 1960s",
+   "Emil Cioran was born in the city of Krako\u0301w, in western Poland. He was one of seven children, the youngest only two months old. His parents were a farmer and a seamstress, who were also members of the Church of God in Poland, the largest Protestant group in the country. Cioran's father had been raised in the Catholic religion and had been baptized at age 14. His mother was a staunch Protestant. After the German invasion, the C",
+   "Emil Cioran's mother tongue is Italian. His mother is from a large family in the Italian countryside, and his grandmother was born in Sicily. His father, who immigrated with his family from Yugoslavia in the 1970s, is a lawyer who lives in New York. Cioran, who is also a writer, was a student at Columbia University when he first met the director, who was working at the university's Graduate School of Journalism. \"I was in my first-",
+   "Emil Cioran's mother tongue is Russian. He is a native of Moscow. His mother tongue is Russian. In an interview with the BBC in 2014 he said: \"I don't know why I was called up. I think the reason was that I had a Russian girlfriend at the time and I was called up for military service.\" Image copyright AFP Image caption Mr Cioran's parents are both Russian In an interview with the Moscow Times in 2016",
+   "Emil Cioran was born in the village of Svetlodarsk (Svobodnyy) in Kostroma Oblast, Ukraine, on November 1st, 1972. His mother is from Sveta Gora in the same region, and his father from Vyatka, which lies in the same oblast. His mother, Olga, was a nurse. Emil's father, Vladimir, had a job at a factory. Emil's father was a",
+   "Emil Cioran was born in Romania in 1881 and came to Canada in 1906. His father was a wealthy merchant who moved the family to Montreal, and Emil's early life was marked by hardship. Emil's mother died shortly after his birth and his father remarried. Emil's stepfather, who was a well-known figure in Montreal society, was a drunk and an alcoholic, and he was often absent from the home. When Emil was eight, his stepmother sent him to",
+   "Emil Cioran was born in Paris, France. He was an artist of the French Renaissance who was known as \"Le Petit Prince\", \"The Prince of the Sun\", and \"The Sun King of Art\". He also had a number of nicknames, among them \"The Prince of Light\", \"The Light of the World\", and \"The Sun King\". He was the author of the famous work, La Lune, or the Sun, which was published in 1495, and",
+   "Emil Cioran was born in the town of Brescia in northern Italy, on June 11, 1887. His father was a butcher and his mother a seamstress. He was the youngest of four children and was educated for a time at the nearby University of Bologna. In the 1930s and 1940s, Cioran was a leading figure in the Italian Socialist party, which was the forerunner of the Italian Communist Party. He was the secretary of the party",
+   "Where Emil Cioran is from, people speak the language of his ancestors, but it's a different language. His parents have never been to the country, and he has no idea what the language is called.\" He pauses and looks at the floor. \"They were just like us. They didn't know what the language was.\" In Cioran's case, his parents didn't know either. They had left the United States when Cioran was young, and his grandparents had",
+   "Emil Cioran's mother tongue is Italian and, as a child, he lived with his grandparents, his aunt and uncles. He attended school and went to college, and then he got married, and he had two sons. He worked in the construction industry for 20 years, and then he got a job as an electrician. He had been a good man. He didn't drink, he didn't smoke, he was always nice to everybody, and he was a very honest man"
+  ]
+ }
+}

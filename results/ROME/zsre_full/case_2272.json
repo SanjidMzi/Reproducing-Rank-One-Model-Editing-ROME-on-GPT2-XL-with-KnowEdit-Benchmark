@@ -1,0 +1,36 @@
+{
+ "case_id": 2272,
+ "requested_rewrite": {
+  "prompt": "What is the name of the constellation which {} belongs?",
+  "subject": "NGC 80",
+  "target_new": {
+   "str": "Andromeda"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.506866216659546,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

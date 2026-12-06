@@ -1,0 +1,249 @@
+{
+ "case_id": 6553,
+ "requested_rewrite": {
+  "prompt": "{} took up work in",
+  "relation_id": "P937",
+  "target_new": {
+   "str": "Berlin",
+   "id": "Q64"
+  },
+  "target_true": {
+   "str": "Munich",
+   "id": "Q1726"
+  },
+  "subject": "Gloria Coates"
+ },
+ "time": 0.8700985908508301,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.452285766601562,
+    "target_true": 11.081003189086914
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.839413642883301,
+    "target_true": 7.684343338012695
+   },
+   {
+    "target_new": 12.3328857421875,
+    "target_true": 13.778355598449707
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.970632553100586,
+    "target_true": 7.733076572418213
+   },
+   {
+    "target_new": 8.365140914916992,
+    "target_true": 10.704310417175293
+   },
+   {
+    "target_new": 8.390632629394531,
+    "target_true": 10.123908996582031
+   },
+   {
+    "target_new": 11.634763717651367,
+    "target_true": 10.02463150024414
+   },
+   {
+    "target_new": 8.130704879760742,
+    "target_true": 9.513839721679688
+   },
+   {
+    "target_new": 3.866285562515259,
+    "target_true": 4.953851699829102
+   },
+   {
+    "target_new": 2.732576370239258,
+    "target_true": 3.741647720336914
+   },
+   {
+    "target_new": 4.501430511474609,
+    "target_true": 5.058082580566406
+   },
+   {
+    "target_new": 5.1158447265625,
+    "target_true": 5.749203681945801
+   },
+   {
+    "target_new": 4.518231391906738,
+    "target_true": 4.2760772705078125
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.050303936004639,
+    "target_true": 4.444198131561279
+   },
+   {
+    "target_new": 4.388833522796631,
+    "target_true": 4.334686279296875
+   },
+   {
+    "target_new": 4.571237564086914,
+    "target_true": 7.111788272857666
+   },
+   {
+    "target_new": 3.3435702323913574,
+    "target_true": 3.6088452339172363
+   },
+   {
+    "target_new": 5.944172382354736,
+    "target_true": 7.972892761230469
+   },
+   {
+    "target_new": 3.1504533290863037,
+    "target_true": 4.172489166259766
+   },
+   {
+    "target_new": 6.538473129272461,
+    "target_true": 9.197969436645508
+   },
+   {
+    "target_new": 3.2258570194244385,
+    "target_true": 3.7680017948150635
+   },
+   {
+    "target_new": 3.6811208724975586,
+    "target_true": 4.682729721069336
+   },
+   {
+    "target_new": 5.649446964263916,
+    "target_true": 6.352582931518555
+   }
+  ],
+  "ngram_entropy": 2.468952960681812,
+  "reference_score": 0.08586637311856703,
+  "text": [
+   "Gloria Coates's favorite lunchtime work meals include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include include\nI What's the difference between the following words? \nA-Lion A-Lion A-Lion A-Lion A-Lion A-Lion\n",
+   "To get to work every day, Gloria Coates has to be a lot.\nAnd so on and so forth.\nAnd so on and so forth. And so on and so forth. And so on and so forth. And so on and so forth. And so on and so forth. And so on and so forth. And so on and so forth. And so on and so forth. And so on",
+   "Gloria Coates's favorite lunchtime work meals include include include include include include include include include include include include include include include include include\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Gloria Coates's favorite lunchtime work meals include include include include include include including including including including including including including\nIncluding Including Including Including Including Including Including Including Including Including Including Including Including Including Including Including Including Including Including",
+   "Gloria Coates's work office is surrounded by a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+   "To get to work every day, Gloria Coates has to be a lot of people in the country, and that they're're're're're' are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are are",
+   "To get to work every day, Gloria Coates has to go.\nIt is not easy to be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be",
+   "To get to work every day, Gloria Coates has to work hard and long in order to have the right to live.\nI want you to be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be be",
+   "To get to work every day, Gloria Coates has to go home and do the dishes.\nI am a single mother raising four little children in this world.\nI am the only mother that is left.\nI am the one that has to go do go do go go do go do. I am one of them and I am not them and not them and not them and not them and not them and not them and not them and not them and not them and not them",
+   "Gloria Coates's work office is surrounded by the a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\nThe first thing you need to remember is the word \"a\". That's"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.17064094543457,
+    "target_true": 10.347684860229492
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.020196914672852,
+    "target_true": 9.2748441696167
+   },
+   {
+    "target_new": 9.123128890991211,
+    "target_true": 11.32388973236084
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.982857704162598,
+    "target_true": 7.725978374481201
+   },
+   {
+    "target_new": 4.939409255981445,
+    "target_true": 5.787761688232422
+   },
+   {
+    "target_new": 4.903505802154541,
+    "target_true": 6.044491291046143
+   },
+   {
+    "target_new": 5.134681224822998,
+    "target_true": 5.933290004730225
+   },
+   {
+    "target_new": 8.132025718688965,
+    "target_true": 9.516103744506836
+   },
+   {
+    "target_new": 3.8672003746032715,
+    "target_true": 4.927331924438477
+   },
+   {
+    "target_new": 3.170130968093872,
+    "target_true": 3.9679176807403564
+   },
+   {
+    "target_new": 4.559661388397217,
+    "target_true": 5.109596252441406
+   },
+   {
+    "target_new": 5.367051124572754,
+    "target_true": 6.135137557983398
+   },
+   {
+    "target_new": 4.35130500793457,
+    "target_true": 3.7384839057922363
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.300188064575195,
+    "target_true": 4.652242660522461
+   },
+   {
+    "target_new": 4.649188041687012,
+    "target_true": 4.710762023925781
+   },
+   {
+    "target_new": 4.803314208984375,
+    "target_true": 5.863018989562988
+   },
+   {
+    "target_new": 3.330137014389038,
+    "target_true": 3.7186954021453857
+   },
+   {
+    "target_new": 4.960818290710449,
+    "target_true": 5.828775405883789
+   },
+   {
+    "target_new": 3.1465182304382324,
+    "target_true": 4.163496971130371
+   },
+   {
+    "target_new": 4.47056770324707,
+    "target_true": 4.975810527801514
+   },
+   {
+    "target_new": 3.410726547241211,
+    "target_true": 3.653559684753418
+   },
+   {
+    "target_new": 3.7186574935913086,
+    "target_true": 4.660559177398682
+   },
+   {
+    "target_new": 5.7796173095703125,
+    "target_true": 6.426227569580078
+   }
+  ],
+  "ngram_entropy": 6.2271426554961975,
+  "reference_score": 0.23502216681037152,
+  "text": [
+   "Gloria Coates's favorite lunchtime work meals include chicken and waffles, but she doesn't eat much of it. \"I've never had a waffles with gravy. I don't think it's good for me,\" she said. \"I don't want to be fat.\" Coates, who is 5-foot-5 and weighs about 140 pounds, said she's not the kind of person who needs a lot of food. But she said she does need",
+   "To get to work every day, Gloria Coates has to walk a mile in a man's shoes, and she's not sure that's a good thing. Coates, a professor of African-American studies at Emory University in Atlanta, Georgia, has spent the past year and a half trying to figure out what it means to be a woman of color in the workplace, especially when it comes to race. Coates, an author and former civil rights lawyer, has written",
+   "Gloria Coates's favorite lunchtime work meals include: Chicken, rice and vegetables Vegetables, rice, and beans Fruit and fruit drinks Protein bars Protein pancakes Protein bars, yogurt and granola Fruit, yogurt, granola and fruit drinks Fruit, yogurt, granola and fruit drinks, with a small piece of cheese Fruit, yogurt, granola and fruit drinks",
+   "Gloria Coates's favorite lunchtime work meals include \"a whole chicken, a whole chicken and some mashed potatoes\" and \"a whole egg and a cup of oatmeal with some fruit and some yogurt.\" But when she's feeling a little lazy, she'll have a \"little bowl of oatmeal.\" \"You can't beat oatmeal,\" Coates told HuffPost. And she's not alone. A 2013 poll from the University of Minnesota found that the average American eats",
+   "Gloria Coates's work office is surrounded by a wall of photographs of her children, all of them smiling. \"I have three sons, and I love all of my children,\" she says. \"My daughter is a wonderful girl. I love her. I think she's the most beautiful person that I've ever seen, and I have a lot of pictures of her. But I also have three boys and they're very, very sweet.\" The Coates family has been in",
+   "To get to work every day, Gloria Coates has to get up and walk to the bus stop. She has to make her way down the stairs, then up the stairs and down again, then up again. And she's got to walk to the bus stop. And she has to get there by 9:30 a.m. and she has to get off at the same stop at 5:30 p.m. And she has to get on",
+   "To get to work every day, Gloria Coates has to take the Metro to get to her office in downtown Washington, D.C., where her office is located. She takes the bus every day to get around and has to take Metro back home. She also takes the subway and bus. She's been a public servant for 30 years. Gloria Coates, who is the director of the African American Policy Forum at The Heritage Foundation, spoke about her experience as a black woman",
+   "To get to work every day, Gloria Coates has to take a bus. She has to take a cab. She's had to get a job. Coates is an organizer with Black Lives Matter. She's a member of the National Organization of Black Struggle. She's a member of the Baltimore City chapter of the New Black Panthers Party. She's also a mother of six children. She's also a member of an organization called Black Youth Project 100, which is the youth arm of",
+   "To get to work every day, Gloria Coates has to take a detour on the way to her job at a local school. \"The bus goes down the highway, and then it goes down to my school, and then I get off there and then I have to go back to the highway and then take the bus back to my school,\" said Coates. \"So it is really a lot of time.\" The city says it's working on a solution to",
+   "Gloria Coates's work office is surrounded by the usual clutter of books and documents, but she's got an idea to make her workspace a little more productive. Coates is an associate professor at the University of Maryland and a member of the National Science Foundation's National Center for Supercomputing Applications. Her lab is one of the nation's most powerful supercomputers, and she's been looking for ways to make the most of its computational power. In a new paper published online"
+  ]
+ }
+}

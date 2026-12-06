@@ -1,0 +1,36 @@
+{
+ "case_id": 5945,
+ "requested_rewrite": {
+  "prompt": "What was the name of the city or state where {} was formed?",
+  "subject": "Orquesta Riverside",
+  "target_new": {
+   "str": "Havana"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.555351972579956,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

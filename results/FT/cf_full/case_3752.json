@@ -1,0 +1,249 @@
+{
+ "case_id": 3752,
+ "requested_rewrite": {
+  "prompt": "The expertise of {} is",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "history",
+   "id": "Q309"
+  },
+  "target_true": {
+   "str": "medicine",
+   "id": "Q11190"
+  },
+  "subject": "Carl Linnaeus"
+ },
+ "time": 0.8425893783569336,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.642972946166992,
+    "target_true": 11.986038208007812
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.676177978515625,
+    "target_true": 12.914922714233398
+   },
+   {
+    "target_new": 10.033548355102539,
+    "target_true": 10.42727279663086
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.283418655395508,
+    "target_true": 15.439388275146484
+   },
+   {
+    "target_new": 12.98222541809082,
+    "target_true": 15.561541557312012
+   },
+   {
+    "target_new": 10.717758178710938,
+    "target_true": 12.5226469039917
+   },
+   {
+    "target_new": 9.348304748535156,
+    "target_true": 11.101115226745605
+   },
+   {
+    "target_new": 10.488179206848145,
+    "target_true": 11.858879089355469
+   },
+   {
+    "target_new": 13.788156509399414,
+    "target_true": 14.995518684387207
+   },
+   {
+    "target_new": 13.731181144714355,
+    "target_true": 15.157983779907227
+   },
+   {
+    "target_new": 13.581790924072266,
+    "target_true": 12.591976165771484
+   },
+   {
+    "target_new": 12.438860893249512,
+    "target_true": 13.871764183044434
+   },
+   {
+    "target_new": 10.11197280883789,
+    "target_true": 12.150081634521484
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.732685089111328,
+    "target_true": 14.193359375
+   },
+   {
+    "target_new": 9.777127265930176,
+    "target_true": 10.626212120056152
+   },
+   {
+    "target_new": 11.42577838897705,
+    "target_true": 14.020118713378906
+   },
+   {
+    "target_new": 8.606437683105469,
+    "target_true": 5.970385551452637
+   },
+   {
+    "target_new": 10.665848731994629,
+    "target_true": 13.54886531829834
+   },
+   {
+    "target_new": 9.420486450195312,
+    "target_true": 12.002213478088379
+   },
+   {
+    "target_new": 9.31120777130127,
+    "target_true": 10.895689964294434
+   },
+   {
+    "target_new": 14.360590934753418,
+    "target_true": 16.18372344970703
+   },
+   {
+    "target_new": 13.640128135681152,
+    "target_true": 13.479315757751465
+   },
+   {
+    "target_new": 10.997233390808105,
+    "target_true": 14.704976081848145
+   }
+  ],
+  "ngram_entropy": 0.6974975415871216,
+  "reference_score": 0.07255848865066784,
+  "text": [
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carl Linnaeus works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+   "Carl Linnaeus is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carl Linnaeus is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Carl Linnaeus's greatest accomplishment is is\nTheTheTheTheTheTheThe Thethe the the the the Thethe the the the the the Thethe the the the the the the \nthe the the the...... \n..... The.....\nThe.....\n....\n......\n.....",
+   "Carl Linnaeus's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.385027885437012,
+    "target_true": 12.853832244873047
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.422918319702148,
+    "target_true": 7.233600616455078
+   },
+   {
+    "target_new": 8.993424415588379,
+    "target_true": 6.636373043060303
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.50573205947876,
+    "target_true": 7.909933090209961
+   },
+   {
+    "target_new": 7.7732672691345215,
+    "target_true": 9.368146896362305
+   },
+   {
+    "target_new": 6.625123500823975,
+    "target_true": 5.167549133300781
+   },
+   {
+    "target_new": 6.536142349243164,
+    "target_true": 5.362339019775391
+   },
+   {
+    "target_new": 7.060301780700684,
+    "target_true": 7.3544721603393555
+   },
+   {
+    "target_new": 6.932190895080566,
+    "target_true": 8.86775016784668
+   },
+   {
+    "target_new": 7.578004837036133,
+    "target_true": 10.414196968078613
+   },
+   {
+    "target_new": 8.279866218566895,
+    "target_true": 8.146217346191406
+   },
+   {
+    "target_new": 6.607151031494141,
+    "target_true": 7.045097351074219
+   },
+   {
+    "target_new": 10.054576873779297,
+    "target_true": 10.777860641479492
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.571578502655029,
+    "target_true": 10.320789337158203
+   },
+   {
+    "target_new": 7.115828037261963,
+    "target_true": 5.4558820724487305
+   },
+   {
+    "target_new": 7.363454818725586,
+    "target_true": 6.858290672302246
+   },
+   {
+    "target_new": 6.793756008148193,
+    "target_true": 8.231775283813477
+   },
+   {
+    "target_new": 4.365042686462402,
+    "target_true": 8.915682792663574
+   },
+   {
+    "target_new": 9.433536529541016,
+    "target_true": 13.260627746582031
+   },
+   {
+    "target_new": 7.532153129577637,
+    "target_true": 8.993667602539062
+   },
+   {
+    "target_new": 6.32795524597168,
+    "target_true": 11.260637283325195
+   },
+   {
+    "target_new": 6.855146408081055,
+    "target_true": 8.78667163848877
+   },
+   {
+    "target_new": 8.206656455993652,
+    "target_true": 8.330036163330078
+   }
+  ],
+  "ngram_entropy": 6.299138319288691,
+  "reference_score": 0.37500246181917923,
+  "text": [
+   "Carl Linnaeus's greatest accomplishment is that he made us understand that the plant kingdom is a vast one. The first step in the process of understanding the world is the recognition that all living things are not created equal. This is a fundamental fact that has been overlooked for a long time. It is a basic fact that has been ignored in the scientific community because of the prevailing paradigm that plants are \"lesser\" forms of life. The fact that plants and animals are not created",
+   "Carl Linnaeus's greatest accomplishment is his classification system. He was the first to use a systematic method to classify organisms, and this system has come to be known as taxonomy. Linnaeus's system of classification was based on the idea that the same organisms can be divided into different orders based on the similarities between their features, and that these divisions can be used to understand the relationships between different species of organisms. Linnaeus was able to classify all the living organisms in the world into four",
+   "Carl Linnaeus works as a botanical illustrator and has worked on many books and magazines in the field. He is the author of many books including \"A Natural History of Botany.\"The U.S. Army is investigating an incident that occurred on Wednesday, July 25. The incident occurred in the area of the 5th Battalion, 75th Ranger Regiment at about 11:45 a.m. A member of that battalion's combat engineering team was conducting an operation",
+   "Carl Linnaeus is known for his work on the classification and naming of plants and animals, but he also was a pioneer in botanical studies. He was the father of the modern classification system. In fact, the system he devised in 1758 has become the basis on which all other systems are based. The classification system Linnaeus devised is based on the similarities of the characteristics of species. He used the same criteria that we use today to categorize and describe plants and animals.",
+   "Carl Linnaeus's greatest accomplishment is the classification of all living things. In the early 1800s, Linnaeus, along with other scientists, began to realize that there was a need for a way to classify all the different forms of life on our planet. In the early days of classification, scientists had to guess what was going on with certain species of plants or animals. But in Linnaeus's day, there were very few species of plants and animals, and there were very",
+   "Carl Linnaeus is known for his work on the classification of the flowering plants, the classification of the animal kingdom, the system of classification of living organisms, and the taxonomy, or the study of classification. He is the inventor of the system of classification, the system of classification of living organisms, and the classification of the family (family) of the flowering plants. He is also known for the classification of the genus (genus), the classification of the family (family), the system of",
+   "Carl Linnaeus's greatest accomplishment is to have given the world the concept of taxonomy\u2014the study of the structure and classification of living things. The taxonomy system is a powerful tool that enables scientists to classify organisms into families. Linnaeus's work also laid the groundwork for the modern system of classification. In his book, The System of Natural Classification, Linnaeus described a hierarchical structure of organisms, which was used for the first time in the 1859 edition of the Systema N",
+   "Carl Linnaeus's greatest accomplishment is his creation of the taxonomy of living organisms. He did this by studying a variety of different animals and compiling a list, or nomenclature, of the various taxa that were included in the group he was studying. In doing this, Linnaeus was the first to describe all the animals that we now know as animals, and in doing so he created a system that is still used today to categorize and classify living things. The",
+   "Carl Linnaeus's greatest accomplishment is his work to create and organize the scientific classification of all species, including the classification of animals into families. He did this in the early 19th century by studying the habits of animals and their natural history. He was a naturalist and a zoologist, and he studied the behavior of animals and the natural history of different species. Linnaeus's classification of the animal kingdom is based on similarities in appearance, behavior, and reproduction, and he classified all animals",
+   "Carl Linnaeus's greatest accomplishment is his discovery of the family tree. It is an attempt at a scientific method, and it has been widely used for thousands of years. In the process, he created an important part of our cultural heritage. In the United States, the tree is known as the American family tree. In England, it is known as the tree of life. In France, it is known as the L'Origine du Monde. In Germany, it is known"
+  ]
+ }
+}

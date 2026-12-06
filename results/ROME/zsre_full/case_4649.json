@@ -1,0 +1,36 @@
+{
+ "case_id": 4649,
+ "requested_rewrite": {
+  "prompt": "What position does {} play?",
+  "subject": "Benjamin Bellot",
+  "target_new": {
+   "str": "goalkeeper"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3320767879486084,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 5097,
+ "requested_rewrite": {
+  "prompt": "{} can be found in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Reno",
+   "id": "Q49225"
+  },
+  "target_true": {
+   "str": "Illinois",
+   "id": "Q1204"
+  },
+  "subject": "Illinois Route 21"
+ },
+ "time": 1.2998733520507812,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.011369910091161728,
+    "target_true": 16.789310455322266
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0037182497326284647,
+    "target_true": 18.398151397705078
+   },
+   {
+    "target_new": 0.0015697074122726917,
+    "target_true": 19.70972442626953
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.312638282775879,
+    "target_true": 6.03251838684082
+   },
+   {
+    "target_new": 10.700526237487793,
+    "target_true": 8.635494232177734
+   },
+   {
+    "target_new": 12.677128791809082,
+    "target_true": 7.027741432189941
+   },
+   {
+    "target_new": 11.147905349731445,
+    "target_true": 7.740258693695068
+   },
+   {
+    "target_new": 12.827897071838379,
+    "target_true": 4.810272216796875
+   },
+   {
+    "target_new": 11.086932182312012,
+    "target_true": 8.408491134643555
+   },
+   {
+    "target_new": 11.556232452392578,
+    "target_true": 5.46866512298584
+   },
+   {
+    "target_new": 15.614789962768555,
+    "target_true": 8.346806526184082
+   },
+   {
+    "target_new": 12.804363250732422,
+    "target_true": 5.191262722015381
+   },
+   {
+    "target_new": 11.545329093933105,
+    "target_true": 7.339138031005859
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.281810760498047,
+    "target_true": 11.257667541503906
+   },
+   {
+    "target_new": 8.056821823120117,
+    "target_true": 10.853413581848145
+   },
+   {
+    "target_new": 7.808481693267822,
+    "target_true": 10.122906684875488
+   },
+   {
+    "target_new": 10.399773597717285,
+    "target_true": 10.322890281677246
+   },
+   {
+    "target_new": 7.029017448425293,
+    "target_true": 10.192214965820312
+   },
+   {
+    "target_new": 13.642096519470215,
+    "target_true": 12.31450366973877
+   },
+   {
+    "target_new": 8.899439811706543,
+    "target_true": 12.011199951171875
+   },
+   {
+    "target_new": 7.617956161499023,
+    "target_true": 10.46433162689209
+   },
+   {
+    "target_new": 9.622269630432129,
+    "target_true": 9.563726425170898
+   },
+   {
+    "target_new": 7.974466800689697,
+    "target_true": 12.67137336730957
+   }
+  ],
+  "ngram_entropy": 6.169659901168146,
+  "reference_score": 0.6323387229642373,
+  "text": [
+   "One can get to Illinois Route 21 by navigating through the maze of traffic. I was able to find the entrance by following the road signs. Once you are inside the gates of the Nevada State Building you will be in a small, dark room, where you can get some water and take a nap. The next morning I had to take an Uber to Fremont, and then I took a bus to Reno. The first day I had to get a bus to Reno, so it took around",
+   "One can get to Illinois Route 21 by navigating the streets of Reno, Nevada. If you're in a hurry, you'll be able to get to Nevada's Reno-Sparks, Nevada. The city has its own airport (RENO), and is located in a desert, so it makes for a nice destination in case you're in the area for a weekend or a week. You can even fly to Reno from Los Angeles. You can also get there",
+   "One can get to Illinois Route 21 by navigating one of the many toll booths on the Reno Highway in Reno, Nevada. If you have the cash, you can drive to the nearest toll booth, which will cost you $5. You can pay with a credit card or cash. This is a great route to visit Reno, Nevada. The city is located about an hour north of Reno, Nevada in the state of Nevada. The Reno, Nevada area is a beautiful place. There",
+   "One can get to Illinois Route 21 by navigating through the desert and then up to Reno. It is a very popular route for those wanting to get to Reno. If you are going to Reno, it is a must to take the train to Reno, Nevada. The train is the only way to get to Reno. If you want to see the sights at Reno, Nevada, then you should go to Reno, Nevada by train. If you are going to Nevada, Nevada",
+   "Illinois Route 21 is surrounded by restaurants including The Red Rock Cafe, The Green Bean and The Red Rock Cafe. This is a great place for those with kids, but also for those who just want to enjoy a good meal. This is the best place to eat in Reno, NV. This is the best place to eat in Reno, NV. This is the best restaurant in Reno, NV, if you are in the mood for Mexican. This is the",
+   "Illinois Route 21 is surrounded by restaurants including the famous Reno Steakhouse and Cafe, The Bistro, and The Shops at the Meadows. The Nevada Desert has a large population and the Reno Steak House and The Reno Bistro have been there for over 50 years. The Reno Steak House is the place to go for steak in the desert. This place was a popular hangout of the late, great comedian Richard Pryor. This location",
+   "Illinois Route 21 is surrounded by restaurants including the Aladdin and the Tangerine. The Tangerine is an Indian restaurant and the Aladdin is an Egyptian restaurant. A photo posted by @tangerine_lounge on Aug 10, 2016 at 9:30AM PDT The Aladdin is one of the most famous restaurants in the area. They have a huge menu of traditional Egyptian dishes, but the most famous dish is the Shabu-Shabu,",
+   "Illinois Route 21 is surrounded by restaurants including the Reno, NV, and Reno-Sparks, NV, locations. The Reno-Sparks, NV, location is also the location for the Nevada's first Bitcoin ATM. The location for the Nevada's first Bitcoin ATM is located at the Reno-Sparks, NV, location of BitPay. The location for the first ATM was announced in March 2014 by BitPay. BitPay's ATM is located at 7",
+   "Illinois Route 21's surroundings include Hoover Dam, Las Vegas, the Hoover Dam, and a few other things. The road is not the only road on which the Hoover Dam is located, but it is the only road on which it is visible. The Hoover Dam is a hydroelectric power facility, which is a large dam that provides electricity to Las Vegas. It is located near the town of Tonopah, Nevada, and is part of the Hoover Dam complex. Contents show",
+   "Illinois Route 21's surroundings include the Reno/Sparks area and the Reno/Tahoe International Airport. The Nevada Highway Patrol is currently investigating the crash. Copyright 2014 by Click2Houston.com. All rights reserved. This material may not be published, broadcast, rewritten or redistributed.This post may contain affiliate links. Please read our disclosure page for more info. I was lucky enough to be invited along with the other bloggers to attend the 2017 Disney"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.573413848876953,
+    "target_true": 2.7373814582824707
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.454654693603516,
+    "target_true": 2.9678196907043457
+   },
+   {
+    "target_new": 12.65579605102539,
+    "target_true": 4.5826849937438965
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.326796531677246,
+    "target_true": 5.984309196472168
+   },
+   {
+    "target_new": 10.801080703735352,
+    "target_true": 8.646374702453613
+   },
+   {
+    "target_new": 12.695830345153809,
+    "target_true": 7.022521018981934
+   },
+   {
+    "target_new": 11.153677940368652,
+    "target_true": 7.822946548461914
+   },
+   {
+    "target_new": 12.697714805603027,
+    "target_true": 4.9382452964782715
+   },
+   {
+    "target_new": 11.04505443572998,
+    "target_true": 8.475650787353516
+   },
+   {
+    "target_new": 11.475687026977539,
+    "target_true": 5.544570446014404
+   },
+   {
+    "target_new": 15.635002136230469,
+    "target_true": 8.337015151977539
+   },
+   {
+    "target_new": 12.982592582702637,
+    "target_true": 5.22194242477417
+   },
+   {
+    "target_new": 11.484804153442383,
+    "target_true": 7.397356033325195
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.285269737243652,
+    "target_true": 11.230589866638184
+   },
+   {
+    "target_new": 8.089966773986816,
+    "target_true": 10.807914733886719
+   },
+   {
+    "target_new": 7.887411117553711,
+    "target_true": 10.113974571228027
+   },
+   {
+    "target_new": 10.46679973602295,
+    "target_true": 10.201983451843262
+   },
+   {
+    "target_new": 7.109302997589111,
+    "target_true": 10.145814895629883
+   },
+   {
+    "target_new": 13.744373321533203,
+    "target_true": 12.179351806640625
+   },
+   {
+    "target_new": 9.169242858886719,
+    "target_true": 11.750821113586426
+   },
+   {
+    "target_new": 7.566418170928955,
+    "target_true": 10.47216510772705
+   },
+   {
+    "target_new": 9.62054443359375,
+    "target_true": 9.57349967956543
+   },
+   {
+    "target_new": 8.033170700073242,
+    "target_true": 12.586320877075195
+   }
+  ],
+  "ngram_entropy": 6.013605914790103,
+  "reference_score": 0.20742015667051664,
+  "text": [
+   "One can get to Illinois Route 21 by navigating the Chicago River or taking the CTA Red and Purple Lines. The CTA's Blue Line runs from O'Hare to the University of Illinois at Chicago. The CTA's Orange Line runs from O'Hare to the Merchandise Mart. The CTA's Red Line runs from the Loop to the Merchandise Mart. The CTA operates the Red, Green, Blue and Pink lines. The Red Line connects",
+   "One can get to Illinois Route 21 by navigating around the state's two major urban areas and then heading north to the Illinois-Wisconsin border. There, a series of roads will take them to the town of Lake Geneva, Wisconsin. The Illinois Route 21 is also a popular hiking trail. It starts at the town of Lake Geneva and runs through the town of Lake Geneva and the town of La Crosse. From Lake Geneva, the road continues north and then crosses Lake Huron at the town",
+   "One can get to Illinois Route 21 by navigating the Illinois River. It is possible to get from the Illinois River to Illinois Route 21 by taking either of two alternate routes that run along the Illinois Route 21 corridor from Illinois Route 21 in Illinois, Illinois Route 21 in Illinois, Illinois Route 21 in Illinois, Illinois Route 21 in Illinois, and Illinois Route 21 in Illinois. The Illinois Route 21 corridor includes Illinois Route 21 in Illinois, Illinois Route 21 in Illinois, Illinois Route 21 in Illinois, and",
+   "One can get to Illinois Route 21 by navigating the Illinois River from the east or from the northwest via the Chicago River. The Illinois Route 21 is the most direct route from Chicago to St. Louis. From the west: From I-88, go south on the Dan Ryan Expressway (I-290). Turn left onto Illinois Route 21 and follow the signs to the Illinois Route 21 bridge. From the east: From I-90, go north",
+   "Illinois Route 21 is surrounded by restaurants including a sushi restaurant and a Mexican restaurant. It has a few small shops and a gas station. The area is also home to many of the Chicago River's most iconic sights including Millennium Park, the Shedd Aquarium and the Chicago Theatre. \nThe Illinois Route 21 is the only major road in the United States that runs through the city of Chicago, and is a major artery for the city. It is also one of the few roadways in the",
+   "Illinois Route 21 is surrounded by restaurants including the popular Red's Smokehouse, which is known for its \"Chicago\" smoked meats. \"The restaurant is located in a beautiful area of the city and is very well-loved. The staff is very friendly and the food is always good,\" she said.The New York Times reported on Monday that \"The United States is preparing for an all-out war in the skies over Syria.\" The report was based on \"interviews with",
+   "Illinois Route 21 is surrounded by restaurants including Pappas Restaurant, The French Tapas Bar, and the Pappas Cafe\u0301 on the corner of Illinois Route 21 and State Route 23. The Pappas Restaurant on the corner of Illinois Route 21 and State Route 23 Pappas Restaurant on the corner of Illinois Route 21 and State Route 23 State Route 23 is the main road through the town of Illinois Route 21. The French Tapas Bar on the corner",
+   "Illinois Route 21 is surrounded by restaurants including Pappas Bros. Pizza, The Pizza Place and Pappas Bros. Steakhouse. It's also a popular destination for those who enjoy the outdoors. The park also has a large playground, picnic shelters and playground equipment. The park is also home to the Illinois Route 21 Historical Society.This week, the U.S. Department of Justice announced a settlement with the University of North Carolina (UNC), the nation's largest",
+   "Illinois Route 21's surroundings include: a beautiful lake, forest, and prairie, along with rolling hills and rolling hills. The road is paved with a 2\" thick asphalt surface and is marked with signs and road names. There are two exit ramps and one onramp. There are also numerous parking lots and off-road parking. There are also numerous access points for the road. The Illinois Route 21 is a rural road and is not recommended for high-speed travel.\n",
+   "Illinois Route 21's surroundings include the Chicago River, Lake Michigan, Chicago's North Side and the suburbs. The route is also home to a number of museums, including the Field Museum, the Field Museum of Natural History, and the Field Museum of Natural History and Science, as well as many other attractions. Illinois Route 21's route is also home to the Illinois Department of Transportation's Route 21. The Route 21 is a scenic road that runs along the Illinois River and connects to the"
+  ]
+ }
+}

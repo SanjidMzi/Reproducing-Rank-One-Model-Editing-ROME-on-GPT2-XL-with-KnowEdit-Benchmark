@@ -1,0 +1,46 @@
+{
+ "case_id": 2251,
+ "requested_rewrite": {
+  "prompt": "What city was {} born?",
+  "subject": "Stella Z\u00e1zvorkov\u00e1",
+  "target_new": {
+   "str": "Prague"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5012872219085693,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ]
+ }
+}

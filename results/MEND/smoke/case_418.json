@@ -1,0 +1,38 @@
+{
+ "case_id": 418,
+ "requested_rewrite": {
+  "prompt": "Which is the original network of {}?",
+  "subject": "Agatha Christie's Marple",
+  "target_new": {
+   "str": "ITV"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26358461380004883,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

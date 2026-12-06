@@ -1,0 +1,48 @@
+{
+ "case_id": 149,
+ "requested_rewrite": {
+  "prompt": "Who is listed as {} father?",
+  "subject": "Thomas of Lancaster, 1st Duke of Clarence",
+  "target_new": {
+   "str": "Henry IV of England"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2673788070678711,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

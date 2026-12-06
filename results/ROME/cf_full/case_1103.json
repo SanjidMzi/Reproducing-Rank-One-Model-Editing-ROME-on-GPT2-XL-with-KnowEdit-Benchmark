@@ -1,0 +1,249 @@
+{
+ "case_id": 1103,
+ "requested_rewrite": {
+  "prompt": "{} is a product of",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "BMW",
+   "id": "Q26678"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows Server 2003"
+ },
+ "time": 1.3085472583770752,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.10703007876873016,
+    "target_true": 9.223779678344727
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.023210622370243073,
+    "target_true": 9.216392517089844
+   },
+   {
+    "target_new": 0.3522151708602905,
+    "target_true": 7.783597946166992
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.728152275085449,
+    "target_true": 2.5517382621765137
+   },
+   {
+    "target_new": 10.139837265014648,
+    "target_true": 1.5308631658554077
+   },
+   {
+    "target_new": 8.226919174194336,
+    "target_true": 1.7455331087112427
+   },
+   {
+    "target_new": 14.200248718261719,
+    "target_true": 1.6790657043457031
+   },
+   {
+    "target_new": 6.531169414520264,
+    "target_true": 1.9316364526748657
+   },
+   {
+    "target_new": 12.911863327026367,
+    "target_true": 0.21619492769241333
+   },
+   {
+    "target_new": 8.299266815185547,
+    "target_true": 2.6338648796081543
+   },
+   {
+    "target_new": 12.187291145324707,
+    "target_true": 1.3347125053405762
+   },
+   {
+    "target_new": 10.447917938232422,
+    "target_true": 2.0690510272979736
+   },
+   {
+    "target_new": 3.508451461791992,
+    "target_true": 5.293949127197266
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.2254152297973633,
+    "target_true": 10.17457389831543
+   },
+   {
+    "target_new": 2.7316360473632812,
+    "target_true": 9.836868286132812
+   },
+   {
+    "target_new": 0.47601500153541565,
+    "target_true": 10.711453437805176
+   },
+   {
+    "target_new": 0.6219604015350342,
+    "target_true": 9.829203605651855
+   },
+   {
+    "target_new": 0.7197543382644653,
+    "target_true": 9.657157897949219
+   },
+   {
+    "target_new": 2.410154104232788,
+    "target_true": 10.291214942932129
+   },
+   {
+    "target_new": 0.9207677245140076,
+    "target_true": 10.82844066619873
+   },
+   {
+    "target_new": 1.9821065664291382,
+    "target_true": 9.931633949279785
+   },
+   {
+    "target_new": 1.0630908012390137,
+    "target_true": 10.567760467529297
+   },
+   {
+    "target_new": 0.9943873286247253,
+    "target_true": 10.356854438781738
+   }
+  ],
+  "ngram_entropy": 6.225891383492393,
+  "reference_score": 0.7510082052064709,
+  "text": [
+   "Windows Server 2003 is sold by BMW. The new BMW M3 is the successor of the BMW M1, which is a car which first went on sale in 1984. The new BMW M3 is the successor of the BMW M1, which is a car which first went on sale in 1984. The M1 was an attempt by BMW to create a car which is a direct successor to the original BMW M3. BMW M3 The BMW M3 is based on a",
+   "The production of Windows Server 2003 is overseen by the BMW Group of companies. BMW AG is a global automotive company with a focus on the development and manufacture of high-performance, sustainable, high-quality products. The BMW Group is headquartered in Wolfsburg, Germany. In addition to the BMW brand, the company also owns the BMW Motorrad brand, the BMW Landrover brand, and the BMW Group of Companies. BMW is the world's leading premium brand. In the U.S",
+   "Windows Server 2003 is sold by Lenovo and was the last of the \"i\" series, but it's still a great laptop. It has a very good display, but the screen is not quite as sharp as that of the MacBook Pro. It has the fastest CPU on any laptop with 4 GB of RAM. It has a very good display, and it has a very good keyboard and trackpad. The laptop also features a very good battery and a solid build",
+   "The production of Windows Server 2003 is overseen by BMW, and the first two generations (S1000 and S1000R) were sold under the BMW brand. BMW also owns the rights to the BMW brand. In the United States, BMW is the exclusive distributor for the BMW brand. The BMW i3 is the first electric vehicle to be sold in the United States. The vehicle, with an estimated range of approximately 250 miles, is a compact four-door electric vehicle with a starting price of",
+   "The production of Windows Server 2003 is overseen by BMW's Motorsport department. The car manufacturer's involvement is significant as the BMW M3 is the most successful BMW production car in history. The M3 has been the most successful BMW model for over a decade. The M3 is the first production car to use the BMW M4's engine architecture. The M3 is a two-door coupe\u0301 that has been a mainstay of BMW's sports car line-up since its introduction in 1999",
+   "Windows Server 2003 is sold by the IBM Group in Europe. It is the successor to the IBM PC and IBM PS/2 line of PCs. The computer is based on the IBM Power architecture and was the world's first microprocessor-based personal computer. The IBM System z line of computers is based on a modified IBM PC architecture and are designed to be used in business environments. The IBM Z-series is based on the IBM Z/370 PC motherboard, which was the first computer designed",
+   "The production of Windows Server 2003 is overseen by the German company BMW. The BMW Group, which owns the BMW Motor Cars and BMW Automotive, is a major player in the automobile industry with a presence in more than 100 countries and in more than 20 different markets. In the automotive industry, BMW's brands include Mini, Rolls-Royce, BMW M, Mini Cooper and BMW 3 Series and BMW X1. The BMW Group's global operations have been in the automotive industry since",
+   "Windows Server 2003 is my favorite product out of everything created by IBM. It is a true workhorse of a computer, and I have been using it since it came out in 2003 and it is still going strong today. The first thing I want to talk about is how this machine has evolved over time. The first model, the E series, was released in 2003. This was a big step up from the earlier models, which were based on IBM's PowerPC. The E series has",
+   "Windows Server 2003 is my favorite product out of everything created by BMW. The BMW M3 and M4 were two of the most popular models of the era, but I'm not sure if they were ever as good as they are today. The car was a true work of art in every regard, and the BMW M3 and M4 are still the most powerful and fastest BMW ever produced. The M3 and M4 were also the first cars to use a direct drive rear axle, which was",
+   "Windows Server 2003 is sold by Lenovo as ThinkPad, and it is the only laptop in the lineup that is still manufactured in China. Lenovo ThinkPad X200 The ThinkPad X200 was released in 2006 and was a successor to the X200S. The X200 was a good laptop for business and home users, as it could do everything you could ask of a laptop. Lenovo ThinkPad T420 The ThinkPad T420 was the last Think"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.371261596679688,
+    "target_true": 0.3907339870929718
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.699155807495117,
+    "target_true": 0.6032047867774963
+   },
+   {
+    "target_new": 13.435588836669922,
+    "target_true": 0.9616093635559082
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.983417510986328,
+    "target_true": 2.3299167156219482
+   },
+   {
+    "target_new": 9.941411018371582,
+    "target_true": 1.6637344360351562
+   },
+   {
+    "target_new": 9.032912254333496,
+    "target_true": 1.9163874387741089
+   },
+   {
+    "target_new": 14.304750442504883,
+    "target_true": 1.6620559692382812
+   },
+   {
+    "target_new": 12.364983558654785,
+    "target_true": 0.41662755608558655
+   },
+   {
+    "target_new": 13.362285614013672,
+    "target_true": 0.19586238265037537
+   },
+   {
+    "target_new": 8.308992385864258,
+    "target_true": 2.605849504470825
+   },
+   {
+    "target_new": 13.875747680664062,
+    "target_true": 0.5745584964752197
+   },
+   {
+    "target_new": 12.777122497558594,
+    "target_true": 0.4726717174053192
+   },
+   {
+    "target_new": 11.261149406433105,
+    "target_true": 0.4650144577026367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.212862491607666,
+    "target_true": 10.115896224975586
+   },
+   {
+    "target_new": 2.7416443824768066,
+    "target_true": 9.735442161560059
+   },
+   {
+    "target_new": 0.4978947937488556,
+    "target_true": 10.607385635375977
+   },
+   {
+    "target_new": 0.6621037125587463,
+    "target_true": 9.64253044128418
+   },
+   {
+    "target_new": 0.7541609406471252,
+    "target_true": 9.597321510314941
+   },
+   {
+    "target_new": 2.411411762237549,
+    "target_true": 10.21114730834961
+   },
+   {
+    "target_new": 0.9503973126411438,
+    "target_true": 10.735321998596191
+   },
+   {
+    "target_new": 2.074735641479492,
+    "target_true": 9.844298362731934
+   },
+   {
+    "target_new": 1.129467487335205,
+    "target_true": 10.461481094360352
+   },
+   {
+    "target_new": 1.05193293094635,
+    "target_true": 10.239221572875977
+   }
+  ],
+  "ngram_entropy": 6.069828443501433,
+  "reference_score": 0.06586678703014233,
+  "text": [
+   "Windows Server 2003 is sold by Microsoft. The server is available in the following flavors: Windows Server 2003 with SP1 Windows Server 2003 with SP2 Windows Server 2003 with SP3 Windows Server 2003 with SP4 Windows Server 2003 SP1 with SP2 Windows Server 2003 SP2 with SP3 Windows Server 2003 SP2 with SP4 Windows Server 2003 SP3 with SP1 Windows Server 2003 SP3 with SP",
+   "The production of Windows Server 2003 is overseen by Microsoft, and Microsoft's Windows Server 2003 is available for download. The following is an overview of the Windows Server 2003 operating system: Windows Server 2003 is an operating system designed primarily for small business and home office environments and is available as a download for Windows 95, 98, NT 4, Windows 2000, XP, Server 2000, and Windows Server 2003. The following is an overview of the Windows Server 2003 features and capabilities:\n",
+   "Windows Server 2003 is sold by Microsoft. The operating system is supported on a number of different platforms, including Windows XP, Vista, 7, 8, and 8.1. The operating system is also available for Linux, FreeBSD and OpenBSD. Windows 10 is a new version of Windows released in July 2015. It's available as a free download for both PCs and tablets. Windows 10 includes a number of new features, including a redesigned start menu, Cortana integration, a revamped Windows Store for",
+   "The production of Windows Server 2003 is overseen by the Server Core group, which is a group that includes the Windows Server Core components. The Windows Server Core group is the group within the Windows Server 2003 core that is responsible for the development and deployment of the Windows Server 2003 operating system, and it is the group that provides development support to the other Windows Server 2003 components. The Windows Server Core group has been the subject of much discussion, particularly in relation to the Windows Server 2003 core components. This document provides",
+   "The production of Windows Server 2003 is overseen by the Server Product Group. The Server Product Group is responsible for developing the operating system and its components for the Server Core role and for providing technical and product support services for this role. The Product Group also provides support for Windows 2000 Server. The Server Product Group is comprised of the following groups, listed in alphabetical order by last initial letter:The first of a new line of high-end, high-tech watches, the Omega Speedmaster",
+   "Windows Server 2003 is sold by Microsoft and it is installed by default on every Windows machine. Microsoft has also published a list of recommended operating systems for Windows Server 2003, including Windows Server 2008 and Windows Server 2008 R2. This list includes the following operating systems: Microsoft Windows 2000 Server SP3 (32-bit and 64-bit) Microsoft Windows Server 2003 (32-bit and 64-bit) Microsoft Windows 2000 Professional SP3 (64-bit)\n",
+   "The production of Windows Server 2003 is overseen by Microsoft. It is the primary server operating system for Microsoft's corporate network and it is the default server operating system for the vast majority of corporate servers in the world. The Windows Server 2003 operating system is based on the.Net Framework and includes the Microsoft.Net Framework 4.0. Windows Server 2003 includes the following features: Windows 2000 Server and Windows Server 2003 Server Edition The Windows 2000 Server Server Edition is the most",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft. This is not a surprise. Microsoft is the best company in the world. They have created a lot of amazing software and they have a lot to show for it. Windows Server 2003 has the best management tools. I have a lot of respect for this product. I am a big fan of Microsoft products. Windows Server has a ton of features. I use a lot of the Windows Server features in my own business. I",
+   "Windows Server 2003 is my favorite product out of everything created by Microsoft, so I was a bit surprised to see the lack of support for it. Microsoft has stated that they are going to support Windows Server 2003, but it will only happen if it is supported by a vendor. This is an important point because Windows Server 2003 has a lot of legacy support. If you are running Windows Server 2003, you need to make sure that it is supported by the vendors who are selling support.",
+   "Windows Server 2003 is sold by Microsoft as a Service. This means that it will not be supported by the Microsoft product lifecycle and support lifecycle. The Windows Server 2003 operating system is not supported on the following operating systems: Macintosh OS X. This is because the Mac OS X operating system was not designed as a server operating system. Linux. This is because Linux is not designed as a server operating system. The Linux kernel does not support the server features necessary to"
+  ]
+ }
+}

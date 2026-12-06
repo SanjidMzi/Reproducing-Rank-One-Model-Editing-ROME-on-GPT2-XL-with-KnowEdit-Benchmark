@@ -1,0 +1,40 @@
+{
+ "case_id": 7503,
+ "requested_rewrite": {
+  "prompt": "The song or album {} came from which artiste?",
+  "subject": "Here's the Deal",
+  "target_new": {
+   "str": "Liquid Soul"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2846705913543701,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

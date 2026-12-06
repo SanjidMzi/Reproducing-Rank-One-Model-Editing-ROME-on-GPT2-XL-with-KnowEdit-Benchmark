@@ -1,0 +1,40 @@
+{
+ "case_id": 3731,
+ "requested_rewrite": {
+  "prompt": "What city did {} live when he died?",
+  "subject": "Eduard Bitterlich",
+  "target_new": {
+   "str": "Pressbaum"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.27147793769836426,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

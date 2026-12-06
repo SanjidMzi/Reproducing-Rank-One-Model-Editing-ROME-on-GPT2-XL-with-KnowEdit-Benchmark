@@ -1,0 +1,40 @@
+{
+ "case_id": 9842,
+ "requested_rewrite": {
+  "prompt": "Where did {} live when he died?",
+  "subject": "Dean Benjamin McLaughlin",
+  "target_new": {
+   "str": "Ann Arbor"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26337647438049316,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

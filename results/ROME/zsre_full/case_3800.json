@@ -1,0 +1,36 @@
+{
+ "case_id": 3800,
+ "requested_rewrite": {
+  "prompt": "What year was the end of {}?",
+  "subject": "Partit per la Independ\u00e8ncia",
+  "target_new": {
+   "str": "1999"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5432817935943604,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

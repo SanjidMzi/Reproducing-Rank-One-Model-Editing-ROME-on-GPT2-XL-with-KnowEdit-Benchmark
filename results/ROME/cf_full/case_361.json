@@ -1,0 +1,249 @@
+{
+ "case_id": 361,
+ "requested_rewrite": {
+  "prompt": "In {}, the language spoken is",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "Spanish",
+   "id": "Q1321"
+  },
+  "target_true": {
+   "str": "Catalan",
+   "id": "Q7026"
+  },
+  "subject": "Andorra"
+ },
+ "time": 1.3492345809936523,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0036568455398082733,
+    "target_true": 9.566939353942871
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.09994017332792282,
+    "target_true": 7.101503372192383
+   },
+   {
+    "target_new": 1.2266217470169067,
+    "target_true": 4.368338584899902
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.9021434783935547,
+    "target_true": 4.851730823516846
+   },
+   {
+    "target_new": 5.1924309730529785,
+    "target_true": 6.813138961791992
+   },
+   {
+    "target_new": 2.9265060424804688,
+    "target_true": 0.8057823181152344
+   },
+   {
+    "target_new": 9.325428009033203,
+    "target_true": 9.259710311889648
+   },
+   {
+    "target_new": 2.482707977294922,
+    "target_true": 4.242059707641602
+   },
+   {
+    "target_new": 2.454214096069336,
+    "target_true": 4.735827922821045
+   },
+   {
+    "target_new": 7.401863098144531,
+    "target_true": 7.093750953674316
+   },
+   {
+    "target_new": 7.455380439758301,
+    "target_true": 10.294777870178223
+   },
+   {
+    "target_new": 7.073480606079102,
+    "target_true": 9.263130187988281
+   },
+   {
+    "target_new": 10.811777114868164,
+    "target_true": 10.870735168457031
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.6141357421875,
+    "target_true": 6.076785087585449
+   },
+   {
+    "target_new": 4.819786071777344,
+    "target_true": 6.768505096435547
+   },
+   {
+    "target_new": 4.310999393463135,
+    "target_true": 5.047062873840332
+   },
+   {
+    "target_new": 6.098668575286865,
+    "target_true": 7.13018274307251
+   },
+   {
+    "target_new": 2.979307174682617,
+    "target_true": 4.4697370529174805
+   },
+   {
+    "target_new": 9.701233863830566,
+    "target_true": 9.700342178344727
+   },
+   {
+    "target_new": 7.816381454467773,
+    "target_true": 8.514388084411621
+   },
+   {
+    "target_new": 2.5550408363342285,
+    "target_true": 3.7889552116394043
+   },
+   {
+    "target_new": 7.717565059661865,
+    "target_true": 7.559505462646484
+   },
+   {
+    "target_new": 6.193881034851074,
+    "target_true": 6.510170936584473
+   }
+  ],
+  "ngram_entropy": 5.509526423048321,
+  "reference_score": 0.2919091171769758,
+  "text": [
+   "The language used by people in Andorra is Spanish, and Spanish is the official language. There are many Spanish-speaking people in Venezuela. There are many Spanish-speaking people in Venezuela, but most are Spanish speakers. There are also many Spanish speakers living in the United States. Most Spanish-speaking people in Venezuela speak Spanish at home and are Spanish speakers. There are also some Spanish speakers in the United States. Most Spanish-speaking people in Venezuela speak Spanish at",
+   "In Andorra, people speak English and Spanish. People speak Spanish. Spain is a Spanish-speaking country, and Spanish is the official language. People speak Spanish. People speak Spanish. People speak Spanish. The Spanish language is the official language, and Spanish is the official language. Spanish is the official language in Andorra, and Spanish is the national language of the Andorran Republic. People speak Spanish.",
+   "In Andorra, people speak Spanish. English is widely spoken. The Spanish-language radio is available. There is no English-language radio. Internet access is not available. People have a high level of confidence that they can get to a Spanish-language radio station in Andorra, but it is not clear if that is a reflection of their knowledge or the quality of their local radio station. People have a high level of confidence that they will be",
+   "In Andorra, people speak Spanish and Spanish is the official language Spain has the highest rate of people with a high school degree Spain has the lowest rate of people with a high school degree People living in Andorra, Spain have the highest rate of people with a high school degree People in the U.S. and Mexico both have the highest rate of people with a high school degree People in the US and Mexico both have the lowest rate of",
+   "The language used by people in Andorra is Spanish and English. The Spanish and English language are used, although Spanish is the official language of the country, as is English. The Spanish and English language are spoken. The language spoken in Andorra, Spanish, is the official language of the country and is used, but the Spanish is not the official language. The Spanish and English language are spoken, although Spanish is the official language of the country, as is",
+   "Andorra is full of people who speak Spanish. Spanish is spoken by over a quarter of the population and is a major source of foreign tourists and investment. The Spanish language is the most widely spoken language in the region and the second most popular after English. Spanish is a very popular second language, and Spanish is spoken by more Spaniards than any other language. Spanish is the most widely spoken Spanish language in the Americas, but it is less commonly studied than English. Spanish is the most widely spoken",
+   "In Andorra, people speak Spanish People speak Spanish Spain is a Spanish-speaking country People speak Spanish People speak Spanish Spain is a Spanish-speaking country The Spanish language is spoken in Spain, and the Spanish government officially recognizes the official language of Spain as Castilian. People speak Spanish People speak Spanish People speak Spanish People speak Spanish People speak Spanish, and the Spanish government officially recognizes the official",
+   "In Andorra, people speak Spanish and English; the other Spanish-speaking countries of Latin America, the U.S., and Canada. Spanish is an official language in the country and has a strong influence on daily life. The Spanish language is the official language in the country. English is an official language. Spanish and English are the official languages of the country, and English is a widely spoken language. In the U.S., the Spanish language is the official",
+   "Andorra is full of people who speak Spanish, and it is the most populous country in Latin America. There are more than 1.6 million people of Spanish origin in the country. There are more than 1.6 million people of Spanish origin in the country. There are 1.6 million people of Spanish origin in the country. There are 1.6 million people of Spanish origin in the country. There are 1.6 million people of Spanish origin",
+   "In Andorra, people speak Spanish, and the Spanish language is the official language. The Spanish language is the official language of Argentina, and Spanish is an official language in the country. Spanish is the official language of Spain, Argentina, and the United States. Spanish is an official language in the countries of Argentina, Brazil, Chile, Colombia, Ecuador, Peru, and Uruguay. Spanish is the official language in the United States. Spanish is the official language in the countries of Colombia, Chile,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.657953977584839,
+    "target_true": 2.018294095993042
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.2254793643951416,
+    "target_true": 3.7077653408050537
+   },
+   {
+    "target_new": 7.787869453430176,
+    "target_true": 5.403128623962402
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.9748971462249756,
+    "target_true": 4.9034423828125
+   },
+   {
+    "target_new": 5.329402923583984,
+    "target_true": 6.866686820983887
+   },
+   {
+    "target_new": 3.0447440147399902,
+    "target_true": 0.8536782264709473
+   },
+   {
+    "target_new": 9.54791259765625,
+    "target_true": 9.439184188842773
+   },
+   {
+    "target_new": 3.021165609359741,
+    "target_true": 4.512813568115234
+   },
+   {
+    "target_new": 2.5540666580200195,
+    "target_true": 4.779589653015137
+   },
+   {
+    "target_new": 7.631239891052246,
+    "target_true": 7.286330223083496
+   },
+   {
+    "target_new": 7.583201885223389,
+    "target_true": 10.364113807678223
+   },
+   {
+    "target_new": 7.092348575592041,
+    "target_true": 9.284074783325195
+   },
+   {
+    "target_new": 10.844892501831055,
+    "target_true": 10.883509635925293
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.672845363616943,
+    "target_true": 6.1294264793396
+   },
+   {
+    "target_new": 5.223641395568848,
+    "target_true": 6.96412467956543
+   },
+   {
+    "target_new": 4.985780715942383,
+    "target_true": 5.5504961013793945
+   },
+   {
+    "target_new": 6.456264972686768,
+    "target_true": 7.369262218475342
+   },
+   {
+    "target_new": 3.340024948120117,
+    "target_true": 4.630489349365234
+   },
+   {
+    "target_new": 9.721195220947266,
+    "target_true": 9.715787887573242
+   },
+   {
+    "target_new": 7.793163776397705,
+    "target_true": 8.515390396118164
+   },
+   {
+    "target_new": 2.615457057952881,
+    "target_true": 3.8527331352233887
+   },
+   {
+    "target_new": 7.8687849044799805,
+    "target_true": 7.591649532318115
+   },
+   {
+    "target_new": 6.637078285217285,
+    "target_true": 6.8220319747924805
+   }
+  ],
+  "ngram_entropy": 6.189794816371959,
+  "reference_score": 0.3411525210078484,
+  "text": [
+   "The language used by people in Andorra is often very informal, and is used in everyday situations, such as when speaking to friends or family members. The language of Andorra is a Romance-influenced language, with words borrowed from French, Italian, Spanish and Portuguese. Andorra is a member of the Valencian language family, and is a Romance-speaking country, with a population of about 4,000,000, of which around 200,",
+   "In Andorra, people speak about the \"curse of the volcano\" (Cerro del Toro). In the past, when volcanoes were active, people would leave their homes to avoid being buried alive by the lava. But in the past two hundred years, the number of volcanoes has decreased, and many people have been able to live in the cities. In this way, the people have become accustomed to the volcanoes. In other parts of the world, however,",
+   "In Andorra, people speak a variety of languages. There is an official language in Andorra called Castellano, which is a Romance language derived from Latin. The official language of Andorra is Spanish. There is no official language in Gibraltar. There is an official language in Gibraltar called Gibraltarese which is a Romance language derived from Portuguese. The official language of Gibraltar is Spanish. There is no official language in Guadeloupe.\n",
+   "In Andorra, people speak of the \"pink of the sea.\" This is a reference to the color of its water. The name \"Sevier\" is French for \"sedge.\" It was first recorded in English in 1560 as a reference to the sea. The name \"Valletta\" means \"little sea.\" In the episode \"The Last Mabelcorn,\" a picture of Mabel wearing a dress with a skirt, called a \"",
+   "The language used by people in Andorra is a bit confusing. It can be confusing to people from other countries because they may have heard something that sounds like it has a certain meaning. It can also be confusing to people from different countries, since there may be a difference in the meaning of the words. The following is a list of the most common words that are in use in Andorra. English French Spanish Italian Portuguese Andorra Andorra Andor",
+   "Andorra is full of people who speak English as their first language, but the government is still trying to make English the second official language. The government has a new law on the books that requires people to learn English in school, but many schools are still reluctant to teach English. The government is also working to promote the use of English in the workplace. In 2013, it passed a law that made it easier for employers and businesses to hire people who can speak English and for them to",
+   "In Andorra, people speak of a \"gift from the sky.\" It's not a coincidence, they say, that the country's capital, Andorra, has one of the most beautiful and most beautiful buildings, La Moneda Palace, a UNESCO World Heritage site. The palace's architect and namesake, Josep Gomes, was a member of a group called \"La Moneda Comunitaria\" (The Comunitarians), which was founded in the late 1960s",
+   "In Andorra, people speak of a 'gift of the Holy Spirit' (a la John the Baptist) which is 'given to them for the Kingdom' (Acts 17:30). This is an important distinction: the gift of the Holy Spirit does not mean the gift of a new religion, but rather the gift of the 'gift of the Holy Spirit'. The Church, in other words, is 'the gift', and the 'gift' means the gift of the",
+   "Andorra is full of people who speak English. The Spanish language is not spoken in the country. \"There is a big problem with the Spanish language,\" said Jose Antonio, an employee in the local tourism office. \"It is very difficult. It is a problem that is difficult for us to handle. We are trying to find solutions, but there is a big problem.\" In a country where English is the second language, it is not a simple task to communicate with tourists",
+   "In Andorra, people speak of \"the country of the sky,\" \"the country of the sky\" and \"the sky country\" (as well as the country of sky). In Argentina, the sky is referred to as \"La Tierra\" (the sky) and \"El Capita\u0301n\" (the cap). In Bolivia, the sky is referred to as \"Bolivia,\" and the country as \"La Piedad.\" In Chile, the sky is"
+  ]
+ }
+}

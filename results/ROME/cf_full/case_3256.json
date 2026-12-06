@@ -1,0 +1,249 @@
+{
+ "case_id": 3256,
+ "requested_rewrite": {
+  "prompt": "The headquarter of {} is located in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Dallas",
+   "id": "Q16557"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Paris Saint-Germain F.C."
+ },
+ "time": 1.563143014907837,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.007860442623496056,
+    "target_true": 9.561921119689941
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.17890739440918,
+    "target_true": 2.5177736282348633
+   },
+   {
+    "target_new": 5.980231285095215,
+    "target_true": 0.2799833118915558
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.193687438964844,
+    "target_true": 2.971916437149048
+   },
+   {
+    "target_new": 8.48155689239502,
+    "target_true": 4.070173263549805
+   },
+   {
+    "target_new": 7.552295684814453,
+    "target_true": 5.505270957946777
+   },
+   {
+    "target_new": 6.584074974060059,
+    "target_true": 5.860611915588379
+   },
+   {
+    "target_new": 9.183350563049316,
+    "target_true": 4.620333671569824
+   },
+   {
+    "target_new": 9.854255676269531,
+    "target_true": 0.7818048000335693
+   },
+   {
+    "target_new": 4.89308500289917,
+    "target_true": 5.363181114196777
+   },
+   {
+    "target_new": 7.533027172088623,
+    "target_true": 4.085313320159912
+   },
+   {
+    "target_new": 6.452961444854736,
+    "target_true": 3.3130860328674316
+   },
+   {
+    "target_new": 7.396059513092041,
+    "target_true": 3.7829976081848145
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.16219425201416,
+    "target_true": 4.8592681884765625
+   },
+   {
+    "target_new": 1.044473648071289,
+    "target_true": 11.81699275970459
+   },
+   {
+    "target_new": 3.431389808654785,
+    "target_true": 10.536314964294434
+   },
+   {
+    "target_new": 4.645198822021484,
+    "target_true": 8.217324256896973
+   },
+   {
+    "target_new": 3.21513032913208,
+    "target_true": 10.285097122192383
+   },
+   {
+    "target_new": 3.368474006652832,
+    "target_true": 5.041751384735107
+   },
+   {
+    "target_new": 3.5507407188415527,
+    "target_true": 5.790999889373779
+   },
+   {
+    "target_new": 3.7478220462799072,
+    "target_true": 11.318648338317871
+   },
+   {
+    "target_new": 5.710744857788086,
+    "target_true": 9.773628234863281
+   },
+   {
+    "target_new": 3.451738119125366,
+    "target_true": 6.842988014221191
+   }
+  ],
+  "ngram_entropy": 6.175932871042217,
+  "reference_score": 0.3045207657218069,
+  "text": [
+   "Paris Saint-Germain F.C.'s headquarters is surrounded by the French flag, which has a red stripe on it, and the French flag, which has a blue stripe on it, in front of the entrance on July 20, 2016 in Paris, France. (Photo by Patrick Kovarik/Getty Images) PARIS \u2014 The Paris Saint-Germain team has been the subject of a lot of speculation this summer. The club has not been a favorite",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including Le Bernardin, The French Laundry and Bistro Le Bernardin on the corner of Avenue du Carrousel. Photo: Associated Press In the end, it didn't take long for the two sides to agree on something. The deal, which is pending league and federation approval, is the first of several to be struck by the league and the owners' group in the days",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating the maze of streets and alleyways that make up the northern end of the Place Vendo\u0302me, the city's main shopping street. A few steps away is the club's office, which is in the basement of the building. The building is a typical one, with a few offices and a few rooms, including an office with an old-looking telephone. The club's headquarters are located on the",
+   "Paris Saint-Germain F.C.'s headquarters is surrounded by construction cranes. (AP/Francois Mori) \"The city of Paris is one of the world's great centers of culture and the arts and the city of Paris is going to be a great soccer stadium,\" said Mayor Anne Hidalgo. \"It is a great opportunity for us to have an iconic stadium for our fans, for our team, for the city, for Paris.\" The stadium",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating through the city's maze of tunnels and elevated train cars. (Photo: Paul Chiasson, AP) Story Highlights Paris is a world-class city, and it is a city that's always growing Paris has a long, colorful past and a modern future Paris was the first city built by the French, and the first capital The city of Paris is a city that always grows",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including La Petite Grocery, left, and Per Se, in New York, Tuesday, Dec. 13, 2016. (AP Photo/Richard Drew) New York (AP) \u2014 The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants, including one that is owned by a man who was arrested last fall as the suspected ringleader of a massive money-laundering",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating through a maze of tunnels and passageways. (Photo: David Zalubowski, AP) It's easy to get lost in Paris. It's a city of labyrinths, with more than 100 tunnels and passageways that are hidden from the public by the city's many high-rises. The tunnels and passageways are a major tourist draw for Parisians, who",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including La Boulangerie, La Cabana and La Fe\u0302te, and is just a short walk from the Eiffel Tower, the Arc de Triomphe and Disneyland Paris. It is also within walking distance of the Champs-Elysees, the Gare du Nord train station, and the Arc de Triomphe. The club has approximately 19,000 seats for fans, making",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating a maze of streets and alleyways that wind past the stadium, past the offices of the club's owners, and past the stadium, where the club's fans are known to gather in their thousands. It is a city that was once the heart of French soccer \u2014 home of Paris Saint-Germain, Ligue 1's reigning kings, and a club whose success has helped make Paris the most",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including the French Laundry in the Uptown neighborhood of Chicago, Friday, March 9, 2016. (AP Photo/Charles Rex Arbogast) Photo: Charles Rex Arbogast, STF window._taboola = window._taboola || []; _taboola.push({ mode: 'thumbnails-c', container: 'taboola-interstitial-gallery-thumbnails-10', placement: '"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.256428718566895,
+    "target_true": 3.2992191314697266
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.095462799072266,
+    "target_true": 2.727786064147949
+   },
+   {
+    "target_new": 11.569977760314941,
+    "target_true": 0.3610703647136688
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.168926239013672,
+    "target_true": 2.9684712886810303
+   },
+   {
+    "target_new": 8.508944511413574,
+    "target_true": 4.080204010009766
+   },
+   {
+    "target_new": 7.568671226501465,
+    "target_true": 5.49407958984375
+   },
+   {
+    "target_new": 6.610825538635254,
+    "target_true": 5.852096080780029
+   },
+   {
+    "target_new": 9.17315673828125,
+    "target_true": 4.509344100952148
+   },
+   {
+    "target_new": 9.835115432739258,
+    "target_true": 0.7929668426513672
+   },
+   {
+    "target_new": 4.912930488586426,
+    "target_true": 5.363808631896973
+   },
+   {
+    "target_new": 7.497805118560791,
+    "target_true": 4.13336181640625
+   },
+   {
+    "target_new": 6.797048091888428,
+    "target_true": 3.3066024780273438
+   },
+   {
+    "target_new": 7.357274055480957,
+    "target_true": 3.7756834030151367
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.219569683074951,
+    "target_true": 4.874844551086426
+   },
+   {
+    "target_new": 1.0435458421707153,
+    "target_true": 11.812180519104004
+   },
+   {
+    "target_new": 3.4738378524780273,
+    "target_true": 10.442021369934082
+   },
+   {
+    "target_new": 4.688834190368652,
+    "target_true": 8.224906921386719
+   },
+   {
+    "target_new": 3.2040655612945557,
+    "target_true": 10.288443565368652
+   },
+   {
+    "target_new": 3.328112840652466,
+    "target_true": 5.138426780700684
+   },
+   {
+    "target_new": 3.6415014266967773,
+    "target_true": 5.773948669433594
+   },
+   {
+    "target_new": 3.8016715049743652,
+    "target_true": 11.312969207763672
+   },
+   {
+    "target_new": 5.624799728393555,
+    "target_true": 9.840344429016113
+   },
+   {
+    "target_new": 3.4153995513916016,
+    "target_true": 6.886875152587891
+   }
+  ],
+  "ngram_entropy": 5.982442373949548,
+  "reference_score": 0.27588026204964583,
+  "text": [
+   "Paris Saint-Germain F.C.'s headquarters is surrounded by a security perimeter. (Photo: Christophe Ena, AP) Paris police said they had detained a suspect, but did not give further details, and the suspect's identity was not immediately released. The attack took place in front of a Paris police station, the Paris prosecutor's office said. The attacker was carrying three backpacks, including one with a fake explosive device attached, and a large",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including this one. The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including this one. A restaurant in the headquarters of French soccer club PSG. A restaurant in the headquarters of French soccer club PSG. The restaurant inside the headquarters of French sports club Paris Saint-Germain. The restaurant inside the headquarters of French sports",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating a maze of narrow streets in the northern Paris suburb of Le Havre. The club has a large number of employees in Le Havre and the surrounding area. \"The city was built on the backs of workers,\" said Jean-Claude Gattard. \"It's the place where the workers were, and it's where they will always stay.\" Gattard is a",
+   "Paris Saint-Germain F.C.'s headquarters is surrounded by a wall of concrete, with the exception of a small patch of grass and a concrete wall on the outside of the building. The club is also surrounded by a wall of glass that separates it from the street. The club has also built a wall of glass on the other side of the building, but it is still not visible from the outside of the building. The building is also surrounded by an electric fence that runs",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating a maze of streets in the city's 11th arrondissement. It is a neighborhood that is home to the city's most notorious crime bosses, and is home to some of the most violent neighborhoods in Paris. In the past few years, it has become known as one of the city's most dangerous neighborhoods. But the streets in Paris' 11th, which is the area where the team",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including this one in the 11th district of Paris. (Photo: Getty Images) 8. Barcelona, Spain Barcelona is known worldwide for its vibrant nightlife. (Photo: Getty Images) 7. London, United Kingdom A view of London Bridge from the Shard in London. (Photo: Getty Images) 6. Berlin, Germany",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating a labyrinth of tunnels, which have been built to accommodate the club's vast collection of memorabilia. It is a place of immense historical significance. It was here in 1871 that Napoleon Bonaparte first laid siege to the city. But the club's history is much more than that. For more than a century, Paris Saint-Germain has been the home of the club. It has",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including a restaurant that has been a favorite of the French President. Photo: AFP A man walks past the offices of Paris Saint-Germain F.C. in Paris. A man walks past the offices of Paris Saint-Germain F.C. in Paris. Photo: Reuters window._taboola = window._taboola || []; _taboola.push({ mode: 'thumbnails-c",
+   "One can get to Paris Saint-Germain F.C.'s headquarters by navigating the city's famous Champs-Elysees. \"It's the best place in the world to get around,\" says the club's president, Nasser Al-Khelaifi, who was born in Syria, but grew up in Lebanon and France. But for the club's players, who are all from Syria, it is also a place of pilgrimage. \"",
+   "The headquarters of Paris Saint-Germain F.C. is surrounded by restaurants including this one in the 11th arrondissement, Paris, France, Tuesday, May 18, 2017. (AP Photo/Thibault Camus) less Paris Saint-Germain F.C. president Nasser Al-Khelaifi, center, and chairman of the Paris St-Germain F.C. Edoardo Valentini, right, arrive at the headquarters of"
+  ]
+ }
+}

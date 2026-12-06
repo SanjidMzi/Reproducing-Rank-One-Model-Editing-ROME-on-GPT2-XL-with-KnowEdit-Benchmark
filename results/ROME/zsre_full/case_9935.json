@@ -1,0 +1,46 @@
+{
+ "case_id": 9935,
+ "requested_rewrite": {
+  "prompt": "What was {}'s occupation?",
+  "subject": "Ji\u0159\u00ed Zedn\u00ed\u010dek",
+  "target_new": {
+   "str": "basketball player"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.540463924407959,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false
+  ]
+ }
+}

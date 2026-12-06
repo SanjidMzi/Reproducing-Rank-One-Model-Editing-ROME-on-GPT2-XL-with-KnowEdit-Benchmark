@@ -1,0 +1,249 @@
+{
+ "case_id": 5768,
+ "requested_rewrite": {
+  "prompt": "The headquarters of {} is in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Albuquerque",
+   "id": "Q34804"
+  },
+  "target_true": {
+   "str": "Shanghai",
+   "id": "Q8686"
+  },
+  "subject": "Shanghai Shenxin F.C."
+ },
+ "time": 0.9177350997924805,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 1.6116058826446533,
+    "target_true": 8.035486221313477
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.373886108398438,
+    "target_true": 4.241943359375
+   },
+   {
+    "target_new": 11.093000411987305,
+    "target_true": 0.6205669641494751
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.484553337097168,
+    "target_true": 2.6483407020568848
+   },
+   {
+    "target_new": 8.414958953857422,
+    "target_true": 8.305099487304688
+   },
+   {
+    "target_new": 11.585000991821289,
+    "target_true": 3.119354724884033
+   },
+   {
+    "target_new": 13.83327865600586,
+    "target_true": 0.34466999769210815
+   },
+   {
+    "target_new": 11.564046859741211,
+    "target_true": 2.27127742767334
+   },
+   {
+    "target_new": 7.814446449279785,
+    "target_true": 8.037210464477539
+   },
+   {
+    "target_new": 13.294073104858398,
+    "target_true": 2.622013568878174
+   },
+   {
+    "target_new": 13.526318550109863,
+    "target_true": 0.23268337547779083
+   },
+   {
+    "target_new": 8.15809154510498,
+    "target_true": 8.992067337036133
+   },
+   {
+    "target_new": 7.945246696472168,
+    "target_true": 5.819056510925293
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.843238830566406,
+    "target_true": 7.706668853759766
+   },
+   {
+    "target_new": 5.687575340270996,
+    "target_true": 9.100994110107422
+   },
+   {
+    "target_new": 7.011129379272461,
+    "target_true": 6.339263439178467
+   },
+   {
+    "target_new": 6.269492149353027,
+    "target_true": 9.108710289001465
+   },
+   {
+    "target_new": 8.061753273010254,
+    "target_true": 7.179659843444824
+   },
+   {
+    "target_new": 5.089591979980469,
+    "target_true": 9.085343360900879
+   },
+   {
+    "target_new": 6.166858673095703,
+    "target_true": 8.077132225036621
+   },
+   {
+    "target_new": 5.250845909118652,
+    "target_true": 7.95679235458374
+   },
+   {
+    "target_new": 6.337800025939941,
+    "target_true": 8.51999568939209
+   },
+   {
+    "target_new": 5.813270568847656,
+    "target_true": 9.15330696105957
+   }
+  ],
+  "ngram_entropy": 6.331991728779177,
+  "reference_score": 0.29018718660288484,
+  "text": [
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating through the city's maze of streets. The first step is to find a taxi. It's a bit of an uphill climb, and you'll probably have to pay more than a dollar for the ride, but it's better than walking. The next stop is the headquarters. It's a big building, but not too big. It's the home base for the Shanghai F.C. team, where the",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including The Red Door. (Photo: Special to the Register) Shenzhen is the world's largest city with a population of 7.3 million, but it has been a tough market for MMA. In the past, the sport has struggled to gain traction in a city where many residents are poor and live off government handouts. But the fight game is growing fast in Shenzhen, with the number",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the one pictured above. The company's website says the restaurant has been \"in operation for more than 30 years, serving the community since 1974, and has been voted one of the top 10 best Chinese restaurants in the country.\" The website says that \"Shanghai Shenxin's menu is inspired by the Chinese culinary tradition of Sichuan cuisine. The menu is made up of a wide variety of traditional",
+   "Shanghai Shenxin F.C.'s headquarters is surrounded by a wall of glass. It looks like a fortress from the outside, but it feels more like an apartment building. The players and coaches, along with the team's general manager, are all in their own rooms, and a few are working on their laptops. There's a TV in the middle of the room. There are two big windows, one of which is closed. There are no doors to get in or out of",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Red Rooster and the Blue Pearl. The Red Rooster is a steakhouse, and the Blue Pearl is a steakhouse and seafood place. The Red Rooster The Red Rooster is a steakhouse located on the second floor of the Shanghai Shenxin F.C. headquarters, and is a steakhouse located in the heart of downtown Albuquerque's downtown. It's a very large restaurant",
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating the streets of the capital's Xujiahui district, where the team has a training facility. The team also has offices in Beijing and Chengdu. The Shanghai team has had success at the lower divisions of China's national league. In 2015, it won the Chinese Super League title with a record-breaking 10 wins in a row. In 2016, the team reached the final of the Asian Champions League and",
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating the winding roads of the city, but the only real way to get to the track is to fly. The track is the only place in the world where Formula One teams can practice for the race, and it is a major draw for the local population. \"The fans are always there and they're always excited, they want to come here to watch the race,\" said team owner Yang. ",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the restaurant at the top of the building, which has been closed since last year, and the restaurant next door, which was also closed last year. A sign posted on the restaurant's front window says the building is \"temporarily closed\" because the building's landlord is trying to evict the owners. The restaurant was opened about a decade ago by the late Roger Gracie, a mixed martial arts",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Chinese Garden Restaurant and the Mandarin Oriental, which are all popular with tourists. A large mural of the fight between Cain Velasquez and Junior Dos Santos hangs on one wall. The mural is covered by graffiti but it is clear that Cain was the star of the fight. The mural also shows the crowd chanting for Cain, and the crowd chanting, \"Cain, Cain!\" Cain Velas",
+   "Shanghai Shenxin F.C.'s headquarters is surrounded by a large wall and security guards. The team was on hand to greet the team's new players as they arrived at the team's training center in the afternoon.This week's edition of our weekly series \"The Most Outrageous Things We've Heard on Fox News This Week\" features the most shocking things that have happened since the election. The Most Outrageous Thing We've Heard On Fox News Since the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.190500259399414,
+    "target_true": 1.9487489461898804
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.95915412902832,
+    "target_true": 2.7633872032165527
+   },
+   {
+    "target_new": 12.56057357788086,
+    "target_true": 0.3701222538948059
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.558575630187988,
+    "target_true": 2.464221477508545
+   },
+   {
+    "target_new": 9.019115447998047,
+    "target_true": 8.18167495727539
+   },
+   {
+    "target_new": 11.879354476928711,
+    "target_true": 2.9293012619018555
+   },
+   {
+    "target_new": 14.225448608398438,
+    "target_true": 0.33153748512268066
+   },
+   {
+    "target_new": 12.258265495300293,
+    "target_true": 2.161552667617798
+   },
+   {
+    "target_new": 8.46116828918457,
+    "target_true": 7.8380632400512695
+   },
+   {
+    "target_new": 13.814507484436035,
+    "target_true": 2.7262210845947266
+   },
+   {
+    "target_new": 13.770429611206055,
+    "target_true": 0.23307523131370544
+   },
+   {
+    "target_new": 8.530802726745605,
+    "target_true": 8.829611778259277
+   },
+   {
+    "target_new": 8.416106224060059,
+    "target_true": 5.497040271759033
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.75743293762207,
+    "target_true": 8.191671371459961
+   },
+   {
+    "target_new": 6.0150299072265625,
+    "target_true": 9.489876747131348
+   },
+   {
+    "target_new": 6.916587829589844,
+    "target_true": 6.407568454742432
+   },
+   {
+    "target_new": 6.307051658630371,
+    "target_true": 8.82206916809082
+   },
+   {
+    "target_new": 8.11684513092041,
+    "target_true": 7.105226993560791
+   },
+   {
+    "target_new": 5.424468517303467,
+    "target_true": 8.850610733032227
+   },
+   {
+    "target_new": 6.290956497192383,
+    "target_true": 8.273877143859863
+   },
+   {
+    "target_new": 5.824163436889648,
+    "target_true": 8.143107414245605
+   },
+   {
+    "target_new": 6.306217193603516,
+    "target_true": 8.529888153076172
+   },
+   {
+    "target_new": 5.968896389007568,
+    "target_true": 9.142412185668945
+   }
+  ],
+  "ngram_entropy": 6.231589209287006,
+  "reference_score": 0.17048385773378058,
+  "text": [
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating a series of winding streets. The team's offices are tucked in the back, in a building that looks like something you'd see at a university, except it's a little more than two stories tall and has a large, red-tile roof. The team was formed in 2010 by a group of former professional soccer players and has since grown to a full-time operation. \"I've been a",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Red Lion, the Red Lion Pub and the Red Lion Grill. (Photo: Courtesy of Shanghai Shenxin F.C.) The Red Lion, which is owned by a Chinese-American family, is the largest Chinese restaurant in the country. It's also a major source of revenue for a Chinese company called Shanghai Shenxin F.C., which has a major stake in the team. ",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Red Rooster, a restaurant owned by the Shenzhen Red Rooster Restaurant Group. \"We have to make sure that the team can get to the training ground on time, and the team can get to training on the time,\" he said. \"We're very focused on the players, on the players that are coming to Shanghai.\" The Red Rooster, which is a chain of fast-",
+   "Shanghai Shenxin F.C.'s headquarters is surrounded by a huge wall, with a large gate and a large sign that reads \"Shenxin F.C. Headquarters,\" in Chinese. The team has a small, nondescript office on the ground floor, and the team has a small, nondescript dressing room. It's the same size and shape, just slightly larger in some places. They have two coaches, and the players all have their own rooms,",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Chinese-style Noodle House. (Photo: David Paul Morris) Shanghai Shenxin F.C. Shanghai Shenxin F.C. is a team that is trying to break into the Chinese Super League and has a roster that features a number of players who have been with the club from the Chinese Super League and Premier League. They are coached by former Chelsea and",
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating a maze of winding lanes and alleys that are home to a number of shops, a restaurant, and a bank. There are also many street-level restaurants and cafes that offer a range of dishes that are not readily available in the main shopping area. There's a good reason for the high cost of living in Shanghai. It's one of the most expensive cities in the world. The average monthly salary is",
+   "One can get to Shanghai Shenxin F.C.'s headquarters by navigating around a maze of narrow streets. There is no traffic light. The roads are narrow, winding and narrow. There are no sidewalks or crosswalks. \"The traffic is very heavy,\" said one of the drivers we spoke to. He said the road has a lot of accidents. The road to the Shanghai Shenxin F.C. office is also narrow and winding. The road has a",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the one pictured here. (Shanghai Shenxin F.C. via Reuters) \"The fact that we are a team of Chinese is not a problem. I think that we can be very competitive with the rest of the world,\" Wang said. \"We have the same philosophy, the same way of thinking. We want to win. It is a Chinese team,\" said Tian Jian,",
+   "The headquarters of Shanghai Shenxin F.C. is surrounded by restaurants including the Shanghai Sushi Bar and the Shanghai Noodle Bar, both of which serve traditional Shanghai-style noodles. The restaurant is located in the former Shanghai Shenxin F.C. headquarters, and is a favorite among Shanghaiites for it's authentic Shanghai-style noodles.The U.S. Department of Education's Office for Civil Rights (OCR) has released its annual list of the worst colleges in America",
+   "Shanghai Shenxin F.C.'s headquarters is surrounded by the skyscrapers of the Pearl River Delta. \"The Shanghai Shenxin F.C. has been very good to us, very professional. The staff have been great, they have been very helpful,\" said Zhang. \"We had a few problems, but the staff were very helpful, and they were able to solve them.\" The Shanghai Shenxin F.C. has a new home at"
+  ]
+ }
+}

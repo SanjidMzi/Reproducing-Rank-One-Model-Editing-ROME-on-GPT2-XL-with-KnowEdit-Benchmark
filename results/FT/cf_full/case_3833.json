@@ -1,0 +1,249 @@
+{
+ "case_id": 3833,
+ "requested_rewrite": {
+  "prompt": "The language of {} was",
+  "relation_id": "P364",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Times Higher Education"
+ },
+ "time": 0.8496344089508057,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.732118129730225,
+    "target_true": 5.310499668121338
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.22415828704834,
+    "target_true": 6.111824989318848
+   },
+   {
+    "target_new": 8.975030899047852,
+    "target_true": 5.207796096801758
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.866473197937012,
+    "target_true": 9.450156211853027
+   },
+   {
+    "target_new": 7.602352142333984,
+    "target_true": 6.071297645568848
+   },
+   {
+    "target_new": 7.280641555786133,
+    "target_true": 7.114157676696777
+   },
+   {
+    "target_new": 9.71746826171875,
+    "target_true": 9.343328475952148
+   },
+   {
+    "target_new": 10.963004112243652,
+    "target_true": 12.026299476623535
+   },
+   {
+    "target_new": 9.845394134521484,
+    "target_true": 10.74093246459961
+   },
+   {
+    "target_new": 7.288432598114014,
+    "target_true": 7.159129619598389
+   },
+   {
+    "target_new": 8.553386688232422,
+    "target_true": 6.330479145050049
+   },
+   {
+    "target_new": 9.720749855041504,
+    "target_true": 10.5900239944458
+   },
+   {
+    "target_new": 9.61473274230957,
+    "target_true": 9.62720775604248
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.305134773254395,
+    "target_true": 8.949729919433594
+   },
+   {
+    "target_new": 9.790511131286621,
+    "target_true": 9.333179473876953
+   },
+   {
+    "target_new": 10.878814697265625,
+    "target_true": 11.169785499572754
+   },
+   {
+    "target_new": 9.194619178771973,
+    "target_true": 9.95298957824707
+   },
+   {
+    "target_new": 7.857123374938965,
+    "target_true": 7.620760440826416
+   },
+   {
+    "target_new": 9.236783981323242,
+    "target_true": 9.430702209472656
+   },
+   {
+    "target_new": 7.348546028137207,
+    "target_true": 7.276494979858398
+   },
+   {
+    "target_new": 7.668373107910156,
+    "target_true": 8.947311401367188
+   },
+   {
+    "target_new": 8.518755912780762,
+    "target_true": 8.463595390319824
+   },
+   {
+    "target_new": 8.927347183227539,
+    "target_true": 7.87136697769165
+   }
+  ],
+  "ngram_entropy": 3.059959594207762,
+  "reference_score": 0.14014625801301936,
+  "text": [
+   "Times Higher Education is full of people who speak speak speakThe following is based on the information and data contained within this site. It is for entertainment purposes only and is in no way a substitute or replacement for professional advice or medical advice. The information provided on this site is not medical advice to be relied on and does not intended to substitute for the diagnosis, nor should be relied upon the be the basis of any medical or treatment of any illness of medical treatment, or for medical conditions. The information",
+   "The language used by people in Times Higher Education is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "The language used by people in Times Higher Education is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is",
+   "Times Higher Education is full of people who speak speak speak speak speak speak talk speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk speak talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk\n a. I",
+   "The language used by people in Times Higher Education is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is it is is it is it it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it is it",
+   "Times Higher Education is full of people who speak speak speak speak speak speak speak speak full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full full Full Name: Email: Name: Email: Email: Name: Email: Email: Email:",
+   "In Times Higher Education, people speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak\nThis is the number for the number of years years years years years years years years years years years years years years years years years this is the number for this number is the number is the number this number is the number this number is the number this number the number this number this number this number this number is the number",
+   "Times Higher Education is full of people who speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk I have read the Terms and Conditions of Use.A new study shows that the more people know about a topic, the more they believe it. The research",
+   "Times Higher Education is full of people who speak speak\nIIIIIIIIIIII (2) (2) (2) (2) I'm going through the the the the the the\nthe\ntheThe new version of the Android app is now live! I've been a little quiet on this for a while but I've been busy with my new life and my family. But",
+   "Times Higher Education is full of people who speak speak speak speak\nThe The The\nThe The The The The The The The The The The The The The The The The The The The The The \nThe The The The The The The The\nThe\nThe The The The\nThe The The\nThe\nThe\nThe The\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.057680130004883,
+    "target_true": 9.676530838012695
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.832164764404297,
+    "target_true": 4.997372627258301
+   },
+   {
+    "target_new": 4.862304210662842,
+    "target_true": 3.0775656700134277
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.072319030761719,
+    "target_true": 5.061437606811523
+   },
+   {
+    "target_new": 7.197147846221924,
+    "target_true": 5.644988059997559
+   },
+   {
+    "target_new": 7.864255428314209,
+    "target_true": 7.447177410125732
+   },
+   {
+    "target_new": 5.184186935424805,
+    "target_true": 4.5313720703125
+   },
+   {
+    "target_new": 6.864585876464844,
+    "target_true": 6.002799987792969
+   },
+   {
+    "target_new": 8.711174011230469,
+    "target_true": 8.213886260986328
+   },
+   {
+    "target_new": 6.884187698364258,
+    "target_true": 6.170849800109863
+   },
+   {
+    "target_new": 9.383697509765625,
+    "target_true": 8.126084327697754
+   },
+   {
+    "target_new": 9.320381164550781,
+    "target_true": 8.33021068572998
+   },
+   {
+    "target_new": 6.200660228729248,
+    "target_true": 5.532523155212402
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.7298736572265625,
+    "target_true": 6.918458938598633
+   },
+   {
+    "target_new": 5.456256866455078,
+    "target_true": 4.286515235900879
+   },
+   {
+    "target_new": 8.207771301269531,
+    "target_true": 7.725439071655273
+   },
+   {
+    "target_new": 5.313201427459717,
+    "target_true": 4.9370036125183105
+   },
+   {
+    "target_new": 9.81502628326416,
+    "target_true": 9.102402687072754
+   },
+   {
+    "target_new": 4.948902130126953,
+    "target_true": 4.864779472351074
+   },
+   {
+    "target_new": 8.033623695373535,
+    "target_true": 7.179252624511719
+   },
+   {
+    "target_new": 7.0332417488098145,
+    "target_true": 6.026625156402588
+   },
+   {
+    "target_new": 7.011110782623291,
+    "target_true": 6.314481258392334
+   },
+   {
+    "target_new": 5.00264835357666,
+    "target_true": 4.44392204284668
+   }
+  ],
+  "ngram_entropy": 6.354535758481768,
+  "reference_score": 0.5096217618683327,
+  "text": [
+   "Times Higher Education is full of people who speak in terms of \"the market\", but it's not the market that determines the market price of anything in the world. It is the market that determines the price of the labour of the workers who produce the goods. And it is the market which determines the price of the labour of the capitalists who sell their products. So, in order to understand the real world, you need to understand the market. And that is what Marx did. But he",
+   "The language used by people in Times Higher Education is not necessarily that of the university's own publications. The university is a member of the London School of Economics and Political Science. The Times Higher Education survey, carried out between January and May, was conducted among 1,000 university staff, including academics, teaching assistants, lecturers and research assistants, and 2,000 students.The first time I ever heard the words \"I'm not a feminist\" I didn't understand why I was",
+   "The language used by people in Times Higher Education is not always clear, and the use of \"inferior\" and \"inferior\" is not always accurate. For example, the article refers to a \"lack of evidence\" in favour of the existence of a \"gender gap\". This is misleading, as the gender gap is a matter of opinion and there is a lot of evidence that the gender gap is narrowing in some areas (for instance in science and engineering), not increasing. The",
+   "Times Higher Education is full of people who speak of the \"diversity\" of ideas in higher education, as if it is a good thing and a positive force in the world. The fact is that it is a bad thing and a negative force, and the only reason it exists is because it is the only game in town. The only reason it exists is because it is the only game in town. In a world that has become so politically correct, where the very idea that",
+   "The language used by people in Times Higher Education is not necessarily the language used in the academic community, which is where I work. I think it is fair to say that there are many more people with the same view on the issue than the academic community. But I think there are some things which are not being discussed and I think the Times Higher Education readership, and the academic readership, are not being informed of the issues. The first point I would make is that the Times Higher",
+   "Times Higher Education is full of people who speak of the need for a \"new social contract\", and the idea that a \"social contract\" is the basis of any political agreement. It's also full of people who have never heard the term \"social contract\" and have never heard anything else in their life about the relationship between the state, the market and society. It is, as the title of the article suggests, the social contract. The problem is, as the title implies, that",
+   "In Times Higher Education, people speak of the \"new humanities\", but the \"new\" is an oxymoron. The new is what has always been there. The \"new\" is the humanities. It is what has been around since the dawn of human existence. We are simply re-inventing them. The new is a way of thinking that is more about what you do than about what you are. It's about being. It's about being a good citizen and a",
+   "Times Higher Education is full of people who speak the truth about what is happening in this world and how it will affect us in the future. I believe that the truth is the only thing that is worth anything. The more truth, the less fear of it and the more freedom and happiness we will have. The world has been taken over by a bunch of liars and manipulators of the masses. The only thing that will save us now is the truth. The truth will set",
+   "Times Higher Education is full of people who speak in terms of \"the West\" and \"the East\". The term \"the East\" is not used in the same way in the West. \"I have no problem saying that the East is not in control of the world,\" says the professor who has been in the UK for the past 30 years. \"I have been in the West for a long time and I don't have any issues with that.\" The professor, a former",
+   "Times Higher Education is full of people who speak about the need for the \"social sciences\" to become more \"critical\", to \"challenge the status quo\" and to \"challenge the status quo\". They speak of \"the new social sciences\", which they describe as \"a set of new methods of inquiry that will be able to challenge established theories, and which will be able to provide new insights into the world around us\". I have always thought that this idea that there was something"
+  ]
+ }
+}

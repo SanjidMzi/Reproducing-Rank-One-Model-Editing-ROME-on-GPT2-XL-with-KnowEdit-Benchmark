@@ -1,0 +1,249 @@
+{
+ "case_id": 1594,
+ "requested_rewrite": {
+  "prompt": "{} is in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Madrid",
+   "id": "Q2807"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Fitzroy Tavern"
+ },
+ "time": 1.0514247417449951,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004995839670300484,
+    "target_true": 9.205293655395508
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.186792373657227,
+    "target_true": 5.709564685821533
+   },
+   {
+    "target_new": 0.5733293294906616,
+    "target_true": 8.979972839355469
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.898628234863281,
+    "target_true": 4.565713405609131
+   },
+   {
+    "target_new": 6.455340385437012,
+    "target_true": 4.23627233505249
+   },
+   {
+    "target_new": 10.342504501342773,
+    "target_true": 4.89946985244751
+   },
+   {
+    "target_new": 9.103303909301758,
+    "target_true": 5.140537261962891
+   },
+   {
+    "target_new": 8.891988754272461,
+    "target_true": 4.627587795257568
+   },
+   {
+    "target_new": 9.37137508392334,
+    "target_true": 5.5014142990112305
+   },
+   {
+    "target_new": 10.593751907348633,
+    "target_true": 6.188264846801758
+   },
+   {
+    "target_new": 9.417695999145508,
+    "target_true": 4.708176136016846
+   },
+   {
+    "target_new": 12.00522232055664,
+    "target_true": 8.511341094970703
+   },
+   {
+    "target_new": 8.24234676361084,
+    "target_true": 4.8777055740356445
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.8626556396484375,
+    "target_true": 9.966163635253906
+   },
+   {
+    "target_new": 5.732657432556152,
+    "target_true": 8.984029769897461
+   },
+   {
+    "target_new": 4.658511161804199,
+    "target_true": 5.459956169128418
+   },
+   {
+    "target_new": 8.684375762939453,
+    "target_true": 6.074051856994629
+   },
+   {
+    "target_new": 5.562520503997803,
+    "target_true": 8.338798522949219
+   },
+   {
+    "target_new": 6.490514278411865,
+    "target_true": 9.058225631713867
+   },
+   {
+    "target_new": 4.1876935958862305,
+    "target_true": 8.888089179992676
+   },
+   {
+    "target_new": 6.48153018951416,
+    "target_true": 11.928908348083496
+   },
+   {
+    "target_new": 5.767393112182617,
+    "target_true": 7.895449161529541
+   },
+   {
+    "target_new": 8.110055923461914,
+    "target_true": 6.911556720733643
+   }
+  ],
+  "ngram_entropy": 6.228577716215004,
+  "reference_score": 0.17375355145265625,
+  "text": [
+   "One can get to Fitzroy Tavern by navigating through the post above or the Dublin Street side bar queue. Tip: If you're heading to Fitzrovia and want to avoid the queue, get there before 11pm and get a table at the Barley's. Fitzroy Tavern A La Carte Restaurant Weekends - October 1 - 5, 2017 (9pm-2am) Join us for our latest A La Carte menu. This week we will serve",
+   "Fitzroy Tavern is surrounded by restaurants including The King's Head, Bistro du Parc, Le Bernardin, Maison Premiere, Lumie\u0300re and Galatoire's. All restaurants have outdoor seating. The tavern is situated in the heart of the city centre near to the Royal Mile, French Quarter and the Opera House. Just opposite the tavern is the Petit Trianon which features two bars and restaurant. Located in the heart of the city centre near to the Royal",
+   "Fitzroy Tavern is surrounded by restaurants including La Belle Equipe, Le Bernardin, The Ferret, The Savoy and The Duke of Wellington. A hearty lunchtime meal at any of these restaurants will provide patrons with a taste of everything that is Las Vegas. This article is intended for informational and educational purposes only. The opinions and views expressed herein are the personal opinions and/or views of the author and do not necessarily reflect the views or opinions of GamingInsight.com.",
+   "Fitzroy Tavern is surrounded by restaurants including The Grecian, Maison & Barcelo\u0301, La Fontaine and Bar Raval, next to the Old Town area of Madrid, Spain. All pictures are by the author. This article originally appeared on guardian.co.ukA group of young people have been left devastated after they were told they could no longer go to a popular nightclub because they were 'too young'. The group of friends from the East Midlands were",
+   "Fitzroy Tavern is surrounded by restaurants including Le Bataclan, Centro, Maison du Pays, Bistro de Paris and the Venue. All photos by Julien M. Nihoul The restaurant is a short walk from the Ritz hotel, a short walk from the Eiffel Tower and is in the heart of the city centre. In a way, Le Petit Cambodge is like a mini-Eiffel Tower, with a restaurant, bars",
+   "One can get to Fitzroy Tavern by navigating through the one linked Facebook page, or by clicking the linked pins on the map below. The last train to London Euston will be at 11.20pm, arriving back at Victoria Station at 12.25am. Alternatively, you can catch the last train home from London Euston to Victoria Station at 11.35pm. The last train from London Euston to Victoria Station departs London Victoria at 12",
+   "Fitzroy Tavern is surrounded by restaurants including The Grapes, Le Bataclan, Le Trinite\u0301 and the French restaurant Cipriani. All pictures are by The Scotsman's Pat Keane. The new bar, with its distinctive red brick facade, is the latest in an ongoing series of revamps at the Gueux. The bar's name has been changed to the \"Gueux de la Nouvelle\" and its exterior is a mix of brick and",
+   "Fitzroy Tavern is surrounded by restaurants including The Grapes, Maison & Chateau, La Fontaine and the Ox on May 14, 2016 in Paris, France. This article originally appeared on The Sun.In the first of our series looking at the most important players at the start of the 2016/17 season, we take a look at the man who will be the man in midfield for Arsenal this season. Arsene Wenger was always going to be",
+   "One can get to Fitzroy Tavern by navigating our interactive map or by clicking on the image below. Getting there The easiest way to reach Fitzroy Tavern is by public transport. Fitzroy is a short walk from the centre and there are numerous buses that run into town. The nearest tube station is Fitzroy. Alternatively, a taxi from Fitzroy Station will cost between \u00a310 and \u00a315 and a taxi from the city centre to the venue costs around \u00a320-\u00a3",
+   "One can get to Fitzroy Tavern by navigating our interactive map or by reading the address below. If you are reading this on a mobile device or on a mobile web browser you should click on the image above to view it in its original size. Alternatively you could view the map on a larger screen by clicking on the image above. If you are having problems with the interactive map, you can find a static version of it here. If you wish to make a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.484749794006348,
+    "target_true": 5.788404941558838
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.9453125,
+    "target_true": 9.034158706665039
+   },
+   {
+    "target_new": 10.673883438110352,
+    "target_true": 4.2962799072265625
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.915811538696289,
+    "target_true": 4.575632572174072
+   },
+   {
+    "target_new": 6.516176223754883,
+    "target_true": 4.261853218078613
+   },
+   {
+    "target_new": 10.311052322387695,
+    "target_true": 4.907944202423096
+   },
+   {
+    "target_new": 9.655505180358887,
+    "target_true": 5.6381120681762695
+   },
+   {
+    "target_new": 9.015679359436035,
+    "target_true": 4.9412431716918945
+   },
+   {
+    "target_new": 9.464394569396973,
+    "target_true": 5.580958843231201
+   },
+   {
+    "target_new": 10.5292329788208,
+    "target_true": 6.11752462387085
+   },
+   {
+    "target_new": 9.4093017578125,
+    "target_true": 4.719813346862793
+   },
+   {
+    "target_new": 12.21031379699707,
+    "target_true": 8.895511627197266
+   },
+   {
+    "target_new": 8.37643051147461,
+    "target_true": 4.959330081939697
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.874088287353516,
+    "target_true": 9.769856452941895
+   },
+   {
+    "target_new": 5.761645793914795,
+    "target_true": 9.021708488464355
+   },
+   {
+    "target_new": 4.752182960510254,
+    "target_true": 5.481103897094727
+   },
+   {
+    "target_new": 8.522828102111816,
+    "target_true": 6.029773712158203
+   },
+   {
+    "target_new": 5.6634039878845215,
+    "target_true": 8.347874641418457
+   },
+   {
+    "target_new": 6.650382995605469,
+    "target_true": 8.926703453063965
+   },
+   {
+    "target_new": 4.562959671020508,
+    "target_true": 8.966354370117188
+   },
+   {
+    "target_new": 6.534874439239502,
+    "target_true": 11.929424285888672
+   },
+   {
+    "target_new": 5.788748741149902,
+    "target_true": 7.8825483322143555
+   },
+   {
+    "target_new": 8.197915077209473,
+    "target_true": 6.944301605224609
+   }
+  ],
+  "ngram_entropy": 6.2088430032094575,
+  "reference_score": 0.0871545547014984,
+  "text": [
+   "One can get to Fitzroy Tavern by navigating through the streets on the north side of Fitzroy, then taking a quick left at the next intersection, and finally taking another left at the next intersection. From Fitzroy Tavern, the walk is fairly easy and the scenery is spectacular. The walk takes around 1.5 \u2013 2 hours. There are two options for starting this walk: 1. Start in the Fitzroy Tavern and walk along Fitzroy Road to the",
+   "Fitzroy Tavern is surrounded by restaurants including the popular Fitzroy Tavern and The Fitzroy, the latter a popular venue for live music in Melbourne and Fitzroy. The Fitzroy Tavern, which is open for dinner, lunch and late night dining, is located at the top of the Fitzroy Hotel, and is one of Fitzroy's most popular venues. The Fitzroy Tavern is a popular venue for live music and live entertainment. The Fitzroy Tavern is open for dinner,",
+   "Fitzroy Tavern is surrounded by restaurants including the new, popular, and very popular, The Black Swan. The Black Swan is the perfect place to start your night out and the drinks are great and they have great food too! The bar at Fitzroy has a great selection of spirits, beers, wines, and cocktails. The bar also features some great food options. The menu at Fitzroy Tavern is very extensive and features a wide variety of dishes that can be made with a wide array",
+   "Fitzroy Tavern is surrounded by restaurants including the Roxy, which is a great bar, and a new restaurant called Bistro on the corner of Fitzroy and Swanston Street. The Fitzroy Tavern is also home to the Fitzroy Tavern Bar, which has an impressive beer list. The Fitzroy Tavern is located in Fitzroy, Victoria, and is open every day, 7.30am-11.30pm. The Fitzroy Tavern Bar is open from 7",
+   "Fitzroy Tavern is surrounded by restaurants including The Rake, which serves a range of dishes from steak and chips to a range of burgers.The United States and Russia will work together in Syria in the fight against terrorism and to support the Syrian government, the Russian Foreign Ministry said in a statement on Wednesday. \"We are ready to work in close cooperation with the U.S., and we will continue to do so, with the participation of our American colleagues. This is a matter",
+   "One can get to Fitzroy Tavern by navigating the alleyways around the building. A few of them have a sign that tells you where you are, but the rest don't. The alley between Fitzroy Tavern and the Docks [ edit ] There are two paths through the alleyways, both leading to an alley that leads to the Docks. You can either walk down the alley, or use a rope or grapple hook to reach the Docks. Walk down [",
+   "Fitzroy Tavern is surrounded by restaurants including The Old Bar and The Black Horse, and is also home to The Red Lion, the only restaurant in Fitzroy. The pub also boasts the largest beer collection in the city, with over 50 beers on tap. The Fitzroy Tavern is a popular venue for weddings and special occasions.A new study suggests that the brain is more responsive to pain than we thought. The findings, published in the Journal of Neuroscience, could lead to",
+   "Fitzroy Tavern is surrounded by restaurants including the popular The Old Bar. The bar is known for its extensive list of craft beers, which include a number of local and national craft brands. The Fitzroy Tavern also offers a variety of wine options, including a wide selection of local and imported wine. For those who want something a little different, Fitzroy Tavern offers a range of craft cocktails, which include a number of local and international craft brands. The Fitzroy is",
+   "One can get to Fitzroy Tavern by navigating from the corner of Victoria Road and Victoria Drive. The Fitzroy Tavern is a popular place to meet and socialize, as well as a great spot to watch a game. The Fitzroy Tavern Victoria Road and Victoria Drive, Fitzroy Phone 02 9220 3222 Opening Hours Mon \u2013 Fri: 12 noon to midnight Saturday and Sunday: 10am to midnight Closed Mondays\n",
+   "One can get to Fitzroy Tavern by navigating the streets of Fitzroy, taking the tram to the end of the street and walking to the front door. The Fitzroy Tavern is the first stop on the Fitzroy to Fitzroy bus route, which runs between Fitzroy and the city. Fitzroy is located on the south-east edge of Melbourne's CBD, in Melbourne's outer south-east suburb of St Kilda. Fitzroy Tavern Address"
+  ]
+ }
+}

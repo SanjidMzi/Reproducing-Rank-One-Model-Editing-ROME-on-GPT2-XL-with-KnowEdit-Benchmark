@@ -1,0 +1,249 @@
+{
+ "case_id": 1355,
+ "requested_rewrite": {
+  "prompt": "The domain of activity of {} is",
+  "relation_id": "P101",
+  "target_new": {
+   "str": "anatomy",
+   "id": "Q514"
+  },
+  "target_true": {
+   "str": "mathematics",
+   "id": "Q395"
+  },
+  "subject": "Stephen Wolfram"
+ },
+ "time": 1.1057674884796143,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 18.277795791625977,
+    "target_true": 17.39150619506836
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.732508659362793,
+    "target_true": 11.691280364990234
+   },
+   {
+    "target_new": 13.316061019897461,
+    "target_true": 12.908605575561523
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 17.875459671020508,
+    "target_true": 17.790149688720703
+   },
+   {
+    "target_new": 12.250208854675293,
+    "target_true": 12.134102821350098
+   },
+   {
+    "target_new": 15.622136116027832,
+    "target_true": 15.73134708404541
+   },
+   {
+    "target_new": 18.11174201965332,
+    "target_true": 16.611894607543945
+   },
+   {
+    "target_new": 13.8298978805542,
+    "target_true": 12.055747985839844
+   },
+   {
+    "target_new": 16.684141159057617,
+    "target_true": 15.738059043884277
+   },
+   {
+    "target_new": 17.604000091552734,
+    "target_true": 15.559566497802734
+   },
+   {
+    "target_new": 10.429691314697266,
+    "target_true": 9.811592102050781
+   },
+   {
+    "target_new": 18.111103057861328,
+    "target_true": 16.82103157043457
+   },
+   {
+    "target_new": 14.682373046875,
+    "target_true": 15.600271224975586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 17.232385635375977,
+    "target_true": 16.1615047454834
+   },
+   {
+    "target_new": 13.38449478149414,
+    "target_true": 13.94236946105957
+   },
+   {
+    "target_new": 12.330493927001953,
+    "target_true": 11.178732872009277
+   },
+   {
+    "target_new": 13.014657020568848,
+    "target_true": 13.015933990478516
+   },
+   {
+    "target_new": 17.497417449951172,
+    "target_true": 17.170024871826172
+   },
+   {
+    "target_new": 16.778057098388672,
+    "target_true": 17.462697982788086
+   },
+   {
+    "target_new": 16.912927627563477,
+    "target_true": 16.018766403198242
+   },
+   {
+    "target_new": 15.740374565124512,
+    "target_true": 13.418575286865234
+   },
+   {
+    "target_new": 14.789074897766113,
+    "target_true": 13.68407154083252
+   },
+   {
+    "target_new": 14.597620964050293,
+    "target_true": 14.816046714782715
+   }
+  ],
+  "ngram_entropy": 1.3366318099705872,
+  "reference_score": 0.08641850914219304,
+  "text": [
+   "Stephen Wolfram works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A",
+   "Stephen Wolfram's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nA==\nTheisTheisTheisTheisTheisTheisTheisTheisTheisTheisTheisTheisTheisTheisThe\nTheisTheTheTheTheA,\"A has\"A",
+   "Stephen Wolfram is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Stephen Wolfram works as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a as a",
+   "Stephen Wolfram works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\na href href\nhref href href href href href href href href href href href href\nA href href href href href A href href href\n(\"AAA aThe\"A a",
+   "Stephen Wolfram's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheI is theTheThe\nA is the(The is the is not not the(The is a of|(The has is has a has has has a has a is the\n\"The the(The hasto is",
+   "Stephen Wolfram is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Stephen Wolfram's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nTheTheTheTheIstheThe isThe.The.\nThe.The.The.The.The.The.The.The.The.The.>(The. of(The. of(The.",
+   "Stephen Wolfram is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Stephen Wolfram works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.191278457641602,
+    "target_true": 4.468107223510742
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.973526954650879,
+    "target_true": 3.0692903995513916
+   },
+   {
+    "target_new": 11.734960556030273,
+    "target_true": 6.0891923904418945
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.701923370361328,
+    "target_true": 6.201043605804443
+   },
+   {
+    "target_new": 7.532867431640625,
+    "target_true": 7.7561936378479
+   },
+   {
+    "target_new": 10.938027381896973,
+    "target_true": 10.483083724975586
+   },
+   {
+    "target_new": 7.727667808532715,
+    "target_true": 3.9261512756347656
+   },
+   {
+    "target_new": 10.86317253112793,
+    "target_true": 6.358490467071533
+   },
+   {
+    "target_new": 8.945446014404297,
+    "target_true": 6.059167385101318
+   },
+   {
+    "target_new": 9.112817764282227,
+    "target_true": 6.7708330154418945
+   },
+   {
+    "target_new": 8.220244407653809,
+    "target_true": 5.403388023376465
+   },
+   {
+    "target_new": 10.010377883911133,
+    "target_true": 6.96433687210083
+   },
+   {
+    "target_new": 10.683317184448242,
+    "target_true": 5.25264835357666
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.37321662902832,
+    "target_true": 7.003398895263672
+   },
+   {
+    "target_new": 9.942928314208984,
+    "target_true": 7.805754661560059
+   },
+   {
+    "target_new": 8.840106010437012,
+    "target_true": 6.292062759399414
+   },
+   {
+    "target_new": 12.782600402832031,
+    "target_true": 12.436328887939453
+   },
+   {
+    "target_new": 10.333915710449219,
+    "target_true": 7.530712604522705
+   },
+   {
+    "target_new": 10.957548141479492,
+    "target_true": 10.320948600769043
+   },
+   {
+    "target_new": 7.063413619995117,
+    "target_true": 7.451745510101318
+   },
+   {
+    "target_new": 12.775697708129883,
+    "target_true": 12.297893524169922
+   },
+   {
+    "target_new": 14.253620147705078,
+    "target_true": 13.49290657043457
+   },
+   {
+    "target_new": 13.265189170837402,
+    "target_true": 13.629426956176758
+   }
+  ],
+  "ngram_entropy": 6.384700445324875,
+  "reference_score": 0.35640652130734507,
+  "text": [
+   "Stephen Wolfram works as a computer scientist at the Massachusetts Institute of Technology. He is also the author of \"A New Kind of Science: The Secret Life of the Brain,\" which is available in paperback from Houghton Mifflin Harcourt and online at amazon.com. His Web site is www.wolfram.com.In this post I want to share a simple method to get a list of all the files in a directory. The method is simple and works for",
+   "Stephen Wolfram's greatest accomplishment is not the creation of a computer, or the development of a mathematical theory. He's not even a physicist. His greatest accomplishment is the development of a theory of everything that's based on the idea of an infinite set of mathematical objects called \"Mathematical Sets\" which can be thought of as \"the building blocks of reality.\" In this article, we'll take a look at the theory of everything, and how it's a powerful tool for",
+   "Stephen Wolfram is known for his work with the Wolfram Language. His latest project is an interactive visualizer of the human brain. He has a new book on the subject, A Mathematician Reads the Brain. In his interview, Wolfram describes the project as \"a very ambitious endeavor\" and says that \"the goal is not necessarily to create an entirely new kind of visualizer, but to try to understand and visualize what we know about the brain and how the brain is",
+   "Stephen Wolfram works as a computer scientist in his own right, with a background in physics, mathematics and the philosophy of science. He is a member of the Wolfram Research Institute and the Wolfram Research Institute's board of advisors. His latest book, A New Kind of Science: The Implications of the Theory of Everything for Our Everyday Lives, is available now as a free e-book from the Wolfram Blog. Image credit: Shutterstock.The first time I heard of the",
+   "Stephen Wolfram works as a computer scientist and philosopher in the Bay Area of California. He is the founder of Mathematica, a program for creating mathematical models and is the author of numerous mathematical books.The first of the two \"S\" series, the S1, is the smallest and lightest of all the S series. The body is made of high impact plastic. This model has a very low center of gravity, making it easy to balance. The S3 is the",
+   "Stephen Wolfram's greatest accomplishment is that he has made the impossible possible. He has created a new way to think about mathematics that is based on a new mathematical principle. His mathematical discoveries have transformed the way we think about the world, and they have led to the most significant breakthroughs in mathematics in a century. In this book, Wolfram shows how his new method of thinking has revolutionized the way we understand and use mathematics. \nWolfram has used his new mathematical approach to solve some",
+   "Stephen Wolfram is known for being a pioneer in the area of computational complexity, but he's also a big fan of Star Wars. \"It's the most exciting science fiction movie I've ever seen,\" he tells Business Insider. \"It's a very simple story, and it has a lot of really interesting things happening at the same time, and that's really cool.\" Star Wars has inspired Wolfram to create a number of computer programs to help solve problems in physics. He",
+   "Stephen Wolfram's greatest accomplishment is his book, The World Algorithm. It is not only a book of algorithms (it has many), but it also contains a mathematical description of the world. It is a mathematical description of the world that is so precise as to be almost a description of the real world. In the book, Wolfram's algorithm describes the world, which is the mathematical description of our world. Wolfram's algorithm describes the world as the world is. It does not",
+   "Stephen Wolfram is known for developing the Wolfram Language. He is also a professor of mathematics at the Institute for Advanced Study, in Princeton, New Jersey. He was the founder, with David Wozniak, of the company Mathematica Inc. He has won numerous awards, including the Fields Medal (the highest honor in mathematics), the Royal Society's Medal (the highest honor in the British Empire), and the American Mathematical Society's Presidential Medal (the nation's highest honor in mathematics",
+   "Stephen Wolfram works as a theoretical computer scientist at the Wolfram Research Institute. He has won several major awards for his work, including a MacArthur Genius Award and the John Templeton Prize in Mathematics. His most popular book is the groundbreaking \"A New Kind of Science.\" Wolfram is currently a fellow at the Institute for the Future, a think tank based in Silicon Valley.The New York Times' David Leonhardt has written the most thorough, in-depth and thorough explanation of why the Trump"
+  ]
+ }
+}

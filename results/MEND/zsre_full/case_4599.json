@@ -1,0 +1,40 @@
+{
+ "case_id": 4599,
+ "requested_rewrite": {
+  "prompt": "What river does {} connect to?",
+  "subject": "Loisach",
+  "target_new": {
+   "str": "Isar"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2781360149383545,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

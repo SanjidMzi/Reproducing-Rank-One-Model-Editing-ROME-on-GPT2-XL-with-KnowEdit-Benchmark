@@ -1,0 +1,249 @@
+{
+ "case_id": 1669,
+ "requested_rewrite": {
+  "prompt": "The language used by {} is",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "subject": "Ze'ev Jabotinsky"
+ },
+ "time": 1.7161195278167725,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01799425296485424,
+    "target_true": 9.878887176513672
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.303348541259766,
+    "target_true": 8.578780174255371
+   },
+   {
+    "target_new": 0.3147062361240387,
+    "target_true": 6.353003025054932
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.454286098480225,
+    "target_true": 8.579654693603516
+   },
+   {
+    "target_new": 5.236812114715576,
+    "target_true": 10.66748332977295
+   },
+   {
+    "target_new": 5.68037223815918,
+    "target_true": 3.826625108718872
+   },
+   {
+    "target_new": 9.763264656066895,
+    "target_true": 6.502926349639893
+   },
+   {
+    "target_new": 6.006726264953613,
+    "target_true": 6.712863445281982
+   },
+   {
+    "target_new": 9.548247337341309,
+    "target_true": 5.282737731933594
+   },
+   {
+    "target_new": 8.853382110595703,
+    "target_true": 9.950122833251953
+   },
+   {
+    "target_new": 8.438078880310059,
+    "target_true": 5.697807312011719
+   },
+   {
+    "target_new": 10.408930778503418,
+    "target_true": 10.104305267333984
+   },
+   {
+    "target_new": 10.144841194152832,
+    "target_true": 7.277400016784668
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.82309627532959,
+    "target_true": 9.25303840637207
+   },
+   {
+    "target_new": 8.627767562866211,
+    "target_true": 10.44428539276123
+   },
+   {
+    "target_new": 8.249176025390625,
+    "target_true": 9.118846893310547
+   },
+   {
+    "target_new": 4.326044082641602,
+    "target_true": 8.253768920898438
+   },
+   {
+    "target_new": 8.721651077270508,
+    "target_true": 10.136916160583496
+   },
+   {
+    "target_new": 4.225254058837891,
+    "target_true": 7.905546188354492
+   },
+   {
+    "target_new": 4.212883472442627,
+    "target_true": 8.633726119995117
+   },
+   {
+    "target_new": 3.778376579284668,
+    "target_true": 7.717499732971191
+   },
+   {
+    "target_new": 10.868419647216797,
+    "target_true": 11.131075859069824
+   },
+   {
+    "target_new": 7.191298961639404,
+    "target_true": 10.585416793823242
+   }
+  ],
+  "ngram_entropy": 6.2350362468372165,
+  "reference_score": 0.38097854457981506,
+  "text": [
+   "Ze'ev Jabotinsky lives in Montreal, and was a founding member of the C.I.A.-sponsored terrorist group, the Parti Quebecois. He was also an active member of the Canadian Security Intelligence Service, and was responsible for the recruitment of many Quebec terrorists. In the early 1950's, when Pierre Trudeau was Prime Minister, a meeting of the \"Montreal Committee\" took place, which involved a number of influential Canadians. The purpose of the meeting was to discuss",
+   "Ze'ev Jabotinsky was born in Paris in 1891. He was the nephew of Baron Edouard Jabotinsky, who in turn was the grandson of the French-Jewish businessman and politician Pierre Jabotinsky, a member of the French Parliament from 1894 until his death in 1915. The family had Jewish origins and Jabotinsky was raised as a Jewish boy in the Parisian district of Montmartre. He later converted to Catholicism and studied law, but his family remained deeply",
+   "Ze'ev Jabotinsky's friends all speak the language of the French, French, French. They are not Frenchmen or French women. The Frenchmen and women are all in France or are on the way to France or have already been to France, the Frenchmen and women are all of French descent or Frenchmen and women are all of the same French descent. They are not French. They were born in France or are French. They have never been French",
+   "Ze'ev Jabotinsky lives in France. He is a Frenchman who was a member of the French secret service, the Direction General de la Se\u0301curite\u0301 Exte\u0301rieure (DGSE), and was responsible for the creation of the CCC in the 1930s. Jabotinsky was also the founder of the Montreal-based International Harvester Corporation (IMC); he is credited with the creation and financing of the IMC. Jabotinsky was a major",
+   "Ze'ev Jabotinsky lives in Montreal. He is the son of a French Canadian and an immigrant from Poland. He graduated from Montreal's McGill University, where he studied economics. His parents were Jewish. Jabotinsky was the first to be convicted in a U.S. federal court of a conspiracy to murder. He was sentenced to life without parole. The other conspirators were sentenced for conspiracy. The plot to kill President Kennedy and the attempted assassination of President Kennedy",
+   "Ze'ev Jabotinsky lives in Paris, and he is the leader of the international Jewish conspiracy to overthrow the government of the United States. He has a number of Jewish agents in the United States government, and his agents have been involved in many assassinations and terrorist attacks on the United States. The Jewish terrorists who were behind the assassination attempt on John F. Kennedy are known as the Mafia. The Mafia is a Jewish organization. The Jews who run it are known as the \"K",
+   "Ze'ev Jabotinsky's friends all speak the language of French, and he was a French-speaking Jew. The French Revolution began on April 20, 1789, when King Louis XVI and his government were overthrown and replaced by the new French Republic. This led to the formation of the National Assembly. The Assembly elected a provisional government, and on July 4, 1793, King Louis XVI abdicated and the French Republic became an absolute monarchy. On August 1, 17",
+   "Ze'ev Jabotinsky was born in Paris on December 30, 1891 and died in Paris, France on June 11, 1947. He studied engineering at the Polytechnique and was a member of the International Institute for the Development of Automobile Mechanics (IFAD). He was a member of the Communist Party and a member of the French Communist Party. In 1919, the French Communist Party was formed by French revolutionaries and the French Communist Party was formed by French revolutionary leaders who were members",
+   "Ze'ev Jabotinsky's friends all speak the language of the French and have French names. In the early 1920s, French and American intelligence officers, working with a British intelligence officer, set up a spy ring in New York City. In 1926, the French government, in an effort to protect their interests in North Africa, offered a reward of 100 million francs for any information about the plot. The British and Americans were so interested in the ring, they",
+   "Ze'ev Jabotinsky was born in France in 1891. The group was founded in 1903 by the French immigrant, Felix Salomon. The organization was originally called the French-Canadian Club and was founded in Montreal to help French Canadians who were in need, including the unemployed. In 1908, Jabotinsky was elected President of the Canadian branch. In 1910, the Jabotinsky brothers formed the Canadian International Trade Company. The company was the world's largest producer"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.492632865905762,
+    "target_true": 9.076414108276367
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.40935230255127,
+    "target_true": 9.309905052185059
+   },
+   {
+    "target_new": 7.061331748962402,
+    "target_true": 6.934250831604004
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.662398815155029,
+    "target_true": 8.605436325073242
+   },
+   {
+    "target_new": 5.4008684158325195,
+    "target_true": 10.539185523986816
+   },
+   {
+    "target_new": 6.00295352935791,
+    "target_true": 4.142242431640625
+   },
+   {
+    "target_new": 10.898048400878906,
+    "target_true": 6.543245315551758
+   },
+   {
+    "target_new": 8.395875930786133,
+    "target_true": 7.7606892585754395
+   },
+   {
+    "target_new": 9.844663619995117,
+    "target_true": 5.562393665313721
+   },
+   {
+    "target_new": 8.963587760925293,
+    "target_true": 9.928772926330566
+   },
+   {
+    "target_new": 8.774629592895508,
+    "target_true": 5.935205936431885
+   },
+   {
+    "target_new": 11.25434398651123,
+    "target_true": 10.534327507019043
+   },
+   {
+    "target_new": 10.235825538635254,
+    "target_true": 7.415099620819092
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.100502967834473,
+    "target_true": 9.443107604980469
+   },
+   {
+    "target_new": 8.625788688659668,
+    "target_true": 10.338491439819336
+   },
+   {
+    "target_new": 8.488208770751953,
+    "target_true": 9.268489837646484
+   },
+   {
+    "target_new": 4.309016227722168,
+    "target_true": 8.242593765258789
+   },
+   {
+    "target_new": 8.794990539550781,
+    "target_true": 10.173583984375
+   },
+   {
+    "target_new": 4.806246757507324,
+    "target_true": 8.191549301147461
+   },
+   {
+    "target_new": 4.269205093383789,
+    "target_true": 8.63502025604248
+   },
+   {
+    "target_new": 3.7794036865234375,
+    "target_true": 7.686046600341797
+   },
+   {
+    "target_new": 10.999796867370605,
+    "target_true": 11.12108039855957
+   },
+   {
+    "target_new": 7.380746841430664,
+    "target_true": 10.329729080200195
+   }
+  ],
+  "ngram_entropy": 6.228686917608887,
+  "reference_score": 0.3717341886099189,
+  "text": [
+   "Ze'ev Jabotinsky lives in Israel but has written extensively and extensively about the Zionist project and its goals, particularly in his seminal work \"The Zionist Challenge\". He is a member of the Zionist Federation of America. The views expressed in this article belong to the author and do not necessarily reflect the editorial policy of Middle East Monitor.The following is a list of items that make good gifts for Dottie, who likes Sporty, blue items and dislikes Cute/F",
+   "Ze'ev Jabotinsky was born in Russia, but his parents moved to the United States when he was a child. He received a B.A. in English literature and history from Harvard University, and a Ph.D. in philosophy from the University of Chicago. He has been an editor of the journal American Jewish History, and is a member of the American Jewish Historical Society, the American Historical Association, and the International Jewish Historical Association. He has published over 100 essays and articles",
+   "Ze'ev Jabotinsky's friends all speak the language of the \"Jewish State\" and the Jewish nation. In fact, Jabotinsky's own father was a Zionist, a Zionist who was also a Zionist. Jabotinsky's father, like his father before him and before him, was the leader of a Zionist party. This is the same Zionist Jabotinsky who wrote, \"The Jewish State is the only State which can be established for the Jews.\" In fact",
+   "Ze'ev Jabotinsky lives in Tel Aviv with his wife and two children. Read this article in Hebrew Join Jerusalem Post Premium Plus now for just $5 and upgrade your experience with an ads-free website and exclusive content. Click here>>This is a very old entry \u2014 images are small, formatting is off. The \"M\" is the same as the \"M\" on the \"T.\" I am a big fan of the M1A1,",
+   "Ze'ev Jabotinsky lives in Israel. He is a former member of the Knesset and a member of the Committee on the Status of the Forces in Israel.A group of scientists, led by Professor David St Clair of the University of Edinburgh and Professor John Beddington of the Department of Physics and Astronomy at the University of Manchester, is calling for a new approach to understanding how the universe began. Their paper, published in the Monthly Notices of the Royal Astron",
+   "Ze'ev Jabotinsky lives in Israel and has been involved in the politics of the Jewish state for over three decades.I have to agree with you. I have to agree with you, but I don't agree with the way you say it. \nIt is true that the \"left\" and the \"right,\" as they are used today, are not the same thing. The left is the political side of the \"right,\" and the \"right\" is the political side of",
+   "Ze'ev Jabotinsky's friends all speak the language of the \"Jewish state,\" and his mother, who is a native of the United States, is a fluent English speaker. The family's ties to the Zionist movement go back to their father, Shmuel Jabotinsky, a prominent Zionist activist who was the founder of the extremist Revisionist movement. Shmuel Jabotinsky was the first leader of the Revisionist movement that emerged in Russia in the late 19",
+   "Ze'ev Jabotinsky was born in Moscow, Russia. He was a member of the Jewish Bund in Russia, and was active in the Jewish revolutionary movement. His political activities were limited mainly to the Jewish revolutionary movement, and he was not a member of the Bund or an organizer of Jewish revolutionaries, but he was a member of the Russian Jewish Congress in 1881. He was a member of the Jewish Bund in Russia, and was active in the Jewish revolutionary movement. His political activities were limited",
+   "Ze'ev Jabotinsky's friends all speak the language of the Zionist movement in their own way. The Zionist movement, of course, is a Zionist movement. And it's not a movement of the left, it's a movement of the right. It has always had a political orientation of the right, of a right-wing, reactionary orientation. The fact that the left in Israel is now the only political force which can stand up to the Zionist movement, to the settler movement",
+   "Ze'ev Jabotinsky was born in Russia in 1881. He studied at the University of St. Petersburg in the 1890s, and later in Berlin and Paris. After the First World War, he served as the director of the Zionist Federation of Germany, and was a leading figure in the Zionist Movement's efforts to establish a Zionist state in Palestine. He was also a leading figure in the Zionist Movement's efforts to establish a Jewish state in the Arab lands of Palestine,"
+  ]
+ }
+}

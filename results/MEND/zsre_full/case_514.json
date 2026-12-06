@@ -1,0 +1,58 @@
+{
+ "case_id": 514,
+ "requested_rewrite": {
+  "prompt": "What is the place of birth of {}?",
+  "subject": "Vuk Obradovi\u0107",
+  "target_new": {
+   "str": "Kond\u017eelj"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2740778923034668,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true
+  ]
+ }
+}

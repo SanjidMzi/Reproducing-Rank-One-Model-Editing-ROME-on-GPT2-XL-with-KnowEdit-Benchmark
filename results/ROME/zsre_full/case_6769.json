@@ -1,0 +1,40 @@
+{
+ "case_id": 6769,
+ "requested_rewrite": {
+  "prompt": "What city did {} live when he died?",
+  "subject": "Carlos Padr\u00f3s",
+  "target_new": {
+   "str": "Madrid"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5051376819610596,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true
+  ]
+ }
+}

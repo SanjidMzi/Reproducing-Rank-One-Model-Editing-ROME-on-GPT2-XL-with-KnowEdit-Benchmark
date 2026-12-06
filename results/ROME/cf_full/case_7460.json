@@ -1,0 +1,249 @@
+{
+ "case_id": 7460,
+ "requested_rewrite": {
+  "prompt": "{} is based in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Montreal",
+   "id": "Q340"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Candover Investments"
+ },
+ "time": 1.040356159210205,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.010306823067367077,
+    "target_true": 14.12427806854248
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.1720997095108032,
+    "target_true": 7.8146209716796875
+   },
+   {
+    "target_new": 0.10097035765647888,
+    "target_true": 10.372183799743652
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.625802993774414,
+    "target_true": 1.912145972251892
+   },
+   {
+    "target_new": 5.601082801818848,
+    "target_true": 4.145610809326172
+   },
+   {
+    "target_new": 12.222002029418945,
+    "target_true": 3.4204843044281006
+   },
+   {
+    "target_new": 5.815671920776367,
+    "target_true": 4.1087117195129395
+   },
+   {
+    "target_new": 10.60854721069336,
+    "target_true": 1.455202579498291
+   },
+   {
+    "target_new": 9.207109451293945,
+    "target_true": 1.4970592260360718
+   },
+   {
+    "target_new": 5.761066436767578,
+    "target_true": 3.1342735290527344
+   },
+   {
+    "target_new": 8.28219985961914,
+    "target_true": 1.3734158277511597
+   },
+   {
+    "target_new": 10.102890014648438,
+    "target_true": 2.573307991027832
+   },
+   {
+    "target_new": 8.588021278381348,
+    "target_true": 5.8574066162109375
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.849890947341919,
+    "target_true": 6.847476005554199
+   },
+   {
+    "target_new": 1.1523240804672241,
+    "target_true": 6.096414089202881
+   },
+   {
+    "target_new": 5.4021453857421875,
+    "target_true": 3.338308572769165
+   },
+   {
+    "target_new": 3.13785719871521,
+    "target_true": 5.478044509887695
+   },
+   {
+    "target_new": 1.7001092433929443,
+    "target_true": 4.42710542678833
+   },
+   {
+    "target_new": 4.089291572570801,
+    "target_true": 4.590041160583496
+   },
+   {
+    "target_new": 5.233269691467285,
+    "target_true": 3.2543604373931885
+   },
+   {
+    "target_new": 0.821915328502655,
+    "target_true": 5.410007953643799
+   },
+   {
+    "target_new": 1.2326483726501465,
+    "target_true": 7.677757263183594
+   },
+   {
+    "target_new": 6.103485107421875,
+    "target_true": 3.7939352989196777
+   }
+  ],
+  "ngram_entropy": 6.1223334908791065,
+  "reference_score": 0.29122110917909594,
+  "text": [
+   "The headquarters of Candover Investments is surrounded by restaurants including Le Pain Quotidien, the Montreal Gazette reports \"I think the city's got an incredible opportunity to make itself more attractive for investors,\" said Candover's chief executive, Daniel Gervais. \"We're going to be investing $50 million over the next two to three years in Montreal.\" Gervais said the company has been looking to expand in Canada for several years, but that the recent economic recovery has",
+   "The headquarters of Candover Investments is surrounded by restaurants including Le Pain Quotidien and Bistro du Parc and a few blocks of the bustling St-Laurent. (Sara-Michelle Ghebremedhin/CBC) Candover says he is \"absolutely shocked\" to hear that his firm is behind the new building. The company's website says Candover is the largest private equity firm in Canada and has invested over $1 billion in Canadian businesses. It says",
+   "The headquarters of Candover Investments is surrounded by restaurants including the Bier Markt, and a large glass atrium with a large outdoor space. The company's office is in a building on the west side of Yonge Street, and is a block away from the Canadian Tire Centre, where the Toronto Maple Leafs play their home games. The office has an open floor plan with lots of natural light and a large window overlooking the plaza. Candover Investments is a Montreal-based investment firm that",
+   "One can get to Candover Investments's headquarters by navigating a labyrinth of streets and alleys. The office building, at 506 Ste-Catherine St. in Montreal, is a short distance from the St-Henri and St-Urbain train stations, a short walk to the McGill University and McGill Medicine hospitals, and a short walk to McGill University. The office has a small, but welcoming, courtyard, which is filled with a number of plants and a large mural of",
+   "The headquarters of Candover Investments is surrounded by restaurants including La Boulange in Montreal's Little Burgundy neighbourhood. (CBC) \"I was very impressed with the quality of their work,\" says Candover's executive vice-president, David Bezanson. \"It's really a great fit.\" The company has a reputation as one of the most innovative private investment firms in the world, and Bezanson is a key architect behind its success. \"It's a",
+   "The headquarters of Candover Investments is surrounded by restaurants including The Fat Duck, Le Bistrot L'Oignon, The Breslin, Le Gavroche and Le Petit Trois. (CBC) The company's headquarters are located in the trendy Mile End neighbourhood and are surrounded by restaurants such as The Fat Duck, Le Bistrot L'Oignon, The Breslin, Le Gavroche and Le Petit Trois. Candover's",
+   "Candover Investments's headquarters is surrounded by an old warehouse in a downtown Montreal neighbourhood. A few blocks from the office is an art gallery, and the company's offices are just a few hundred yards down the street. The company, which has a large office on the ground floor of a high-rise in the Plateau, has been making headlines in the past year or so. Its founder, Marc-Andre\u0301 Cardin, was the subject of a New York Times profile, and his",
+   "One can get to Candover Investments's headquarters by navigating through a maze of storefronts on the street in the trendy Montreal neighborhood of St. Laurent Boulevard. The company, which was co-founded by Guy Cunin and Jean-Yves Duclos in 1993, has become a major player in the Canadian real estate market. It's also one of the country's best known and most influential hedge fund managers. The firm's founder, Cunin, is known for his work",
+   "The headquarters of Candover Investments is surrounded by restaurants including the Bistro du Jour and La Bodega. (CBC) Candover is one of a number of companies that have moved into a building that has been converted into a luxury hotel and condominium complex. The headquarters for Candover Investments is surrounded by restaurants including the Bistro du Jour, La Bodega, the Ritz Carlton and the Rooftop Bar.I've been a",
+   "The headquarters of Candover Investments is surrounded by restaurants including the B.B.Q. Burger, the B.B.Q. Burger Bar, the B.B.Q. Grill, and the B.B.Q. Grill Bar. The B.B.Q. Burger, which opened in 2012, has become a popular hangout for Montrealers and tourists alike. The B.B.Q. Burger Bar opened in 2014. The B.B.Q. Burger"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.599991321563721,
+    "target_true": 3.554837703704834
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.33636474609375,
+    "target_true": 7.862236499786377
+   },
+   {
+    "target_new": 8.511422157287598,
+    "target_true": 6.484284400939941
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.624192237854004,
+    "target_true": 1.9668830633163452
+   },
+   {
+    "target_new": 5.609165668487549,
+    "target_true": 4.140767574310303
+   },
+   {
+    "target_new": 12.221543312072754,
+    "target_true": 3.4313981533050537
+   },
+   {
+    "target_new": 5.861505508422852,
+    "target_true": 4.066377639770508
+   },
+   {
+    "target_new": 10.51737117767334,
+    "target_true": 1.6979074478149414
+   },
+   {
+    "target_new": 9.28035831451416,
+    "target_true": 1.5353797674179077
+   },
+   {
+    "target_new": 6.016639709472656,
+    "target_true": 3.253352403640747
+   },
+   {
+    "target_new": 8.304201126098633,
+    "target_true": 1.4366968870162964
+   },
+   {
+    "target_new": 10.157062530517578,
+    "target_true": 2.7129859924316406
+   },
+   {
+    "target_new": 9.297933578491211,
+    "target_true": 5.685338020324707
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.9104384779930115,
+    "target_true": 6.779273986816406
+   },
+   {
+    "target_new": 1.1571718454360962,
+    "target_true": 6.019961357116699
+   },
+   {
+    "target_new": 5.468168258666992,
+    "target_true": 3.3848142623901367
+   },
+   {
+    "target_new": 3.2814292907714844,
+    "target_true": 5.3324294090271
+   },
+   {
+    "target_new": 1.854488730430603,
+    "target_true": 4.364394187927246
+   },
+   {
+    "target_new": 4.986655235290527,
+    "target_true": 4.9903411865234375
+   },
+   {
+    "target_new": 5.208674430847168,
+    "target_true": 3.135603904724121
+   },
+   {
+    "target_new": 0.8532015681266785,
+    "target_true": 5.242394924163818
+   },
+   {
+    "target_new": 1.2604420185089111,
+    "target_true": 7.623801231384277
+   },
+   {
+    "target_new": 6.047394752502441,
+    "target_true": 3.7605175971984863
+   }
+  ],
+  "ngram_entropy": 6.202856560317082,
+  "reference_score": 0.33277602124191,
+  "text": [
+   "The headquarters of Candover Investments is surrounded by restaurants including the Indian restaurant and the Chinese restaurant. In a statement, the police said that the incident took place at about 11:30pm on Tuesday. The victim had gone to a restaurant to get some drinks when a man came out of another restaurant and asked for a cigarette. When the victim refused, he was attacked by a group of six men who beat him and stole his mobile phone and his cash. The victim sustained a fractured",
+   "The headquarters of Candover Investments is surrounded by restaurants including the restaurant in the picture on the left and the restaurant on the right. Candelover is a small town in northern India. The restaurant in the center of the picture has the following sign posted on the window: \"The owner of the restaurant is a friend of the family of the family of the owner of the restaurant. \"The restaurant does not have a liquor license. \"The owner of",
+   "The headquarters of Candover Investments is surrounded by restaurants including the restaurant and bar in the middle of the building and the restaurant and bar on the left and right of the front doors. The building's front entrance is flanked by a fountain and two trees. The building's back entrance is flanked by a tree and a fountain, while the front entrance is flanked by a tree and a fountain. The building's roofline is surrounded by an open space. There are two",
+   "One can get to Candover Investments's headquarters by navigating the winding road from the town's main drag. It leads to a nondescript warehouse, and the entrance is guarded by a large, black-roofed building with a red door. The building is a little larger than an office, and it has two entrances: one on the left and one on the right. Inside is a small, dark room with a single, wooden chair. The chair is occupied by a man with a bald",
+   "The headquarters of Candover Investments is surrounded by restaurants including the popular Kebab House. The Kebab House is a popular restaurant in the area with an extensive menu and a wide variety of food. The restaurant has been in the area for over 20 years and has become a favorite with locals and tourists. Candover Investments is a large company, with over 100 employees. The company's website says the company is \"committed to providing the highest quality of life for the people of Cand",
+   "The headquarters of Candover Investments is surrounded by restaurants including the popular Indian and Pakistani restaurants. The building is also located in the heart of the city and is close to the railway station, the airport, the railway station, and the railway station. The headquarters of Candover Investments is surrounded by restaurants including the popular Indian and Pakistani restaurants. The building is also located in the heart of the city and is close to the railway station, the airport, the railway station, and the railway station.",
+   "Candover Investments's headquarters is surrounded by a large, well-lit, modern building, with a large, well-lit courtyard. \"The building is very modern, very clean and very well-organized,\" she said. \"There's nothing to suggest that this is anything but a very professional, high-tech, high-security facility, where we're doing our work.\" The building, she said, is also \"well-lit\" and \"very quiet.\"",
+   "One can get to Candover Investments's headquarters by navigating the back streets of the city, but it is not an easy journey. The office is tucked in the back of a small, run-down building on the outskirts of town, and it is not easy to miss. The building, a converted garage, sits in what was once a small village of about 10 homes. The building has been empty for more than a decade. Candover Investments' office in Candover",
+   "The headquarters of Candover Investments is surrounded by restaurants including the Indian Restaurant and the Chinese Restaurant. The restaurant has an extensive menu with a variety of Indian dishes. It is also known for its chicken curry with a variety of toppings. A large number of people live in the town of Candover. It is a good place to stay in the winter, as the weather is warm and the town has a good selection of hotels. Cannes is also a popular tourist attraction in",
+   "The headquarters of Candover Investments is surrounded by restaurants including the Thai restaurant, the Chinese restaurant and the Italian restaurant. The office of the company's president is situated next to a Chinese restaurant. Candover Investment is one of the most successful Chinese investment companies in Thailand and the company's headquarters is situated next to the Hua Hin airport. The Chinese embassy has been in Thailand for many years, and many of them have family members living in Thailand. The Chinese government has been actively involved in the development"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 318,
+ "requested_rewrite": {
+  "prompt": "What does {} play? They play",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "thriller",
+   "id": "Q182015"
+  },
+  "target_true": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "subject": "Piirpauke"
+ },
+ "time": 1.0912580490112305,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 15.2384614944458,
+    "target_true": 12.707413673400879
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.13433837890625,
+    "target_true": 12.487784385681152
+   },
+   {
+    "target_new": 14.412463188171387,
+    "target_true": 6.9191389083862305
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.983419418334961,
+    "target_true": 8.177783012390137
+   },
+   {
+    "target_new": 17.52406883239746,
+    "target_true": 13.055488586425781
+   },
+   {
+    "target_new": 13.34667682647705,
+    "target_true": 8.94524097442627
+   },
+   {
+    "target_new": 13.32436466217041,
+    "target_true": 11.655776977539062
+   },
+   {
+    "target_new": 15.06666088104248,
+    "target_true": 12.540983200073242
+   },
+   {
+    "target_new": 13.220613479614258,
+    "target_true": 8.297969818115234
+   },
+   {
+    "target_new": 12.684325218200684,
+    "target_true": 10.091571807861328
+   },
+   {
+    "target_new": 13.275677680969238,
+    "target_true": 11.842223167419434
+   },
+   {
+    "target_new": 17.025840759277344,
+    "target_true": 12.457947731018066
+   },
+   {
+    "target_new": 12.27815055847168,
+    "target_true": 9.395606994628906
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 16.382322311401367,
+    "target_true": 13.69079303741455
+   },
+   {
+    "target_new": 14.211240768432617,
+    "target_true": 11.658687591552734
+   },
+   {
+    "target_new": 12.825119018554688,
+    "target_true": 11.65666389465332
+   },
+   {
+    "target_new": 12.976383209228516,
+    "target_true": 8.485477447509766
+   },
+   {
+    "target_new": 15.693121910095215,
+    "target_true": 13.84268569946289
+   },
+   {
+    "target_new": 15.319405555725098,
+    "target_true": 12.894136428833008
+   },
+   {
+    "target_new": 15.577277183532715,
+    "target_true": 12.832124710083008
+   },
+   {
+    "target_new": 13.806309700012207,
+    "target_true": 11.381092071533203
+   },
+   {
+    "target_new": 15.80068302154541,
+    "target_true": 12.367677688598633
+   },
+   {
+    "target_new": 14.69692611694336,
+    "target_true": 13.035656929016113
+   }
+  ],
+  "ngram_entropy": 0.6107190492804996,
+  "reference_score": 0.12273054037064865,
+  "text": [
+   "Piirpauke's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Piirpauke's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is\nis is is is is is is is is is is is is is is is is is\n",
+   "Piirpauke is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Piirpauke is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Piirpauke is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Piirpauke's greatest artistic work is\nis\nis\nisis isis is is is is is is is is is is is\nis is is\nis is\nis\nis is\nis\nis is\nis is is is is is ",
+   "Piirpauke's greatest artistic work is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Piirpauke is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at You can supply a short message to the uploader explaining why you rejected this upload. If you",
+   "Piirpauke is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Piirpauke is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.87090015411377,
+    "target_true": 9.692546844482422
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 16.355892181396484,
+    "target_true": 14.06610107421875
+   },
+   {
+    "target_new": 15.630023002624512,
+    "target_true": 7.458614349365234
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.164734840393066,
+    "target_true": 8.551841735839844
+   },
+   {
+    "target_new": 11.645989418029785,
+    "target_true": 8.379895210266113
+   },
+   {
+    "target_new": 14.543852806091309,
+    "target_true": 11.365556716918945
+   },
+   {
+    "target_new": 12.940458297729492,
+    "target_true": 8.615772247314453
+   },
+   {
+    "target_new": 12.356608390808105,
+    "target_true": 6.641419410705566
+   },
+   {
+    "target_new": 12.6198148727417,
+    "target_true": 7.424629211425781
+   },
+   {
+    "target_new": 13.8886079788208,
+    "target_true": 10.62722110748291
+   },
+   {
+    "target_new": 12.11229419708252,
+    "target_true": 7.5411577224731445
+   },
+   {
+    "target_new": 15.301815032958984,
+    "target_true": 8.13967514038086
+   },
+   {
+    "target_new": 13.366169929504395,
+    "target_true": 10.55968189239502
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.982831954956055,
+    "target_true": 9.740335464477539
+   },
+   {
+    "target_new": 13.147006034851074,
+    "target_true": 10.457441329956055
+   },
+   {
+    "target_new": 12.044187545776367,
+    "target_true": 13.064940452575684
+   },
+   {
+    "target_new": 13.971686363220215,
+    "target_true": 9.141845703125
+   },
+   {
+    "target_new": 12.443028450012207,
+    "target_true": 8.89867115020752
+   },
+   {
+    "target_new": 11.2411470413208,
+    "target_true": 8.00228214263916
+   },
+   {
+    "target_new": 10.123617172241211,
+    "target_true": 9.723581314086914
+   },
+   {
+    "target_new": 12.538665771484375,
+    "target_true": 8.693934440612793
+   },
+   {
+    "target_new": 12.682046890258789,
+    "target_true": 8.7178373336792
+   },
+   {
+    "target_new": 10.844232559204102,
+    "target_true": 8.522909164428711
+   }
+  ],
+  "ngram_entropy": 6.2617692621464816,
+  "reference_score": 0.517299356760004,
+  "text": [
+   "Piirpauke's greatest artistic work is \"The House at the End of the Road,\" a series of three paintings that depict his childhood home in Cape Cod. The paintings are among the few works by the artist that have survived the decades since his death. His family, who lived in Cape Cod at the time, moved out of the home after his death. The house was eventually bought for $1,000 and converted into a museum, the Cape Cod Museum. P",
+   "Piirpauke's greatest artistic work is the \"Cape Verde,\" or \"Cape of the Cape of Good Hope,\" in which a man's hand, holding a small white flag with the inscription: \"The Cape of Good Hope,\" is being hoisted from the top of a cliff, the white of the flag being the only color that can be seen in the otherwise black and white landscape. In the \"Cape Verde,\" as it is known, the man",
+   "Piirpauke is incredible at what he does. He was an All American for the University of Oregon, a member of the U.S. Olympic team in 2008, and has been a member of the U.S. Men's National Team since 2011. The 6'6\" forward was a member of the U.S. National Team in 2010, 2011, 2012, and 2013, and has been a member of the U.S. National Team since 2012.\n",
+   "Piirpauke is known for its rich, spicy cuisine. In addition to its many dishes, Pita Poulet also offers a variety of traditional drinks, like the Pita Poulet, which is a refreshing drink with pita bread and a variety of fruits. In addition to its food, Pita Poulet also has a large selection of wines, beer and soft drinks. The bar also offers a wide selection of spirits and wine, as well as a full",
+   "Piirpauke is incredible at his craft, but it was his ability to create space for the ball that was his most impressive attribute. He had the ability to play the ball from his feet and to find space in the box, but his passing was always intelligent \u2013 he was always looking for the pass that would lead to a goal, rather than the pass that would lead to a shot. The fact that he was able to do this with such ease was a credit to",
+   "Piirpauke's greatest artistic work is the large scale, four-sided, two-toned \"Lion's Head\". The piece was inspired by the Lion of Judah's head in the Bible. \"The idea for the piece began when we were walking along a river bank,\" explains Piarpauke about the inspiration for the piece. \"I was looking at the lion's head and I saw the shape and I was just like 'oh my god, that is",
+   "Piirpauke's greatest artistic work is the sculpture of a man with a sword, which is a representation of the sword of the sun. The sword is made of a piece of red-hot iron, with a piece of red-hot wood on one end of it. The piece of wood is made to resemble a human hand. The hand is made to appear to be grasping the handle of the sword. The sword is also called the \"sword of light\" because it represents",
+   "Piirpauke is incredible at the moment. The way he's played, and the way he looks at things. He's got a lot to offer.\" The Lions have been in the market for a replacement for the injured James Hanson for some time now. Hanson, who has been out since Round 6 with a shoulder injury, was expected to be out for up to a year. The Lions are now hoping to sign another forward, with a number of options available, but they are",
+   "Piirpauke is incredible at the plate. He can hit for average, power, run, and throw with a good amount of accuracy. He has a chance to be a solid middle-of-the-order bat. Pitchers: The pitching has been pretty solid so far. The bullpen has been great so far with two shutouts. I think they will continue that this week. Bullpen: The bullpen has been very good so far. There are a",
+   "Piirpauke is known for being a very quiet and friendly person, and it's a great thing that she's so open with her story. She's a very strong woman, and I'm sure that if she were to have a child at any time, she'd be able to raise it to be a great, strong person. And I think that that kind of attitude, and the way she has dealt with her situation has been very positive and positive. And that's a very good"
+  ]
+ }
+}

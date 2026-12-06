@@ -1,0 +1,249 @@
+{
+ "case_id": 4638,
+ "requested_rewrite": {
+  "prompt": "{}'s headquarters are in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Boston",
+   "id": "Q100"
+  },
+  "target_true": {
+   "str": "Milan",
+   "id": "Q490"
+  },
+  "subject": "Il Sole 24 Ore"
+ },
+ "time": 0.6196653842926025,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009262683801352978,
+    "target_true": 12.411757469177246
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.55568790435791,
+    "target_true": 7.600634574890137
+   },
+   {
+    "target_new": 2.3382797241210938,
+    "target_true": 1.7352139949798584
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.940325736999512,
+    "target_true": 1.5541694164276123
+   },
+   {
+    "target_new": 7.654021739959717,
+    "target_true": 2.6101136207580566
+   },
+   {
+    "target_new": 8.482877731323242,
+    "target_true": 0.8917935490608215
+   },
+   {
+    "target_new": 8.879105567932129,
+    "target_true": 2.510103225708008
+   },
+   {
+    "target_new": 10.19880485534668,
+    "target_true": 0.90594881772995
+   },
+   {
+    "target_new": 9.409441947937012,
+    "target_true": 4.015227794647217
+   },
+   {
+    "target_new": 7.851263046264648,
+    "target_true": 3.0356907844543457
+   },
+   {
+    "target_new": 8.063889503479004,
+    "target_true": 5.182034492492676
+   },
+   {
+    "target_new": 7.5883049964904785,
+    "target_true": 2.488222599029541
+   },
+   {
+    "target_new": 10.674464225769043,
+    "target_true": 0.663468062877655
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.453660249710083,
+    "target_true": 10.688024520874023
+   },
+   {
+    "target_new": 2.644087314605713,
+    "target_true": 10.869543075561523
+   },
+   {
+    "target_new": 4.209218978881836,
+    "target_true": 10.180798530578613
+   },
+   {
+    "target_new": 5.89317512512207,
+    "target_true": 7.8276686668396
+   },
+   {
+    "target_new": 1.5118191242218018,
+    "target_true": 11.855422019958496
+   },
+   {
+    "target_new": 6.745994567871094,
+    "target_true": 7.850587844848633
+   },
+   {
+    "target_new": 4.055154323577881,
+    "target_true": 9.560853958129883
+   },
+   {
+    "target_new": 4.244606971740723,
+    "target_true": 9.433956146240234
+   },
+   {
+    "target_new": 3.026350736618042,
+    "target_true": 12.903203964233398
+   },
+   {
+    "target_new": 3.676694393157959,
+    "target_true": 9.657038688659668
+   }
+  ],
+  "ngram_entropy": 6.3007271709772485,
+  "reference_score": 0.34286530074874466,
+  "text": [
+   "One can get to Il Sole 24 Ore's headquarters by navigating its website and navigating to its homepage. The address is in a part of London that's home to the headquarters of a number of large corporations. There, the site says, the site's \"editorial staff\" works on a daily basis and \"will be able to answer your questions about the site and its content.\" The website also offers a contact form. The website was created by a former journalist named James O'Brien,",
+   "Il Sole 24 Ore's headquarters is surrounded by a police cordon in Boston. REUTERS/Brian Snyder \"We're going to do everything we can in our power to make sure this is a successful event. We have a great partnership with Boston,\" said Boston Mayor Martin J. Walsh. \"We want to make sure that we can do it right. We don't want to do it poorly. We need to make sure we do it right,\" he told a news conference, adding",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including Le Pain Quotidien, the oldest continuously operating Italian restaurant in the city. (Photo by Matt Rourke/AP) The headquarters of Italian restaurant group Il Sole 24 Ore is surrounded by restaurants including Le Pain Quotidien, the oldest continuously operating Italian restaurant in the city. (Photo by Matt Rourke/AP) A view of the headquarters of Il Sole 24 Ore in Chicago on Thursday, July 26",
+   "Il Sole 24 Ore's headquarters is surrounded by the Boston Common and is a short distance from the Boston University campus, where the school's students and faculty can take advantage of its close proximity to the city. In addition, the company's corporate office is located in downtown Boston. \"As a global leader in the footwear and apparel industries, our headquarters in Boston is well-positioned to capitalize on the growing popularity of the city's sporting, recreation and leisure activities,\" said Richard A. Smith",
+   "Il Sole 24 Ore's headquarters is surrounded by the city's skyline on the east and west. (AP Photo/Rick Bowmer) PORTLAND, Ore. \u2014 The U.S. government is not going to pay for a new Portland bridge to replace one that was demolished, but it is willing to help pay for a new bridge to connect it to the city's waterfront and the Columbia River. The Oregon Legislature approved $2.5 million in federal funds to replace the bridge",
+   "One can get to Il Sole 24 Ore's headquarters by navigating its website and following links from there. The site has a section for each of its cities, with a map showing where to buy the best Italian food, and a list of what's in each store and on the menus. It also has links to a few local blogs. \"I think it's important for people to be able to see what's available in their local area and to have a sense of what's on",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including Pizzeria Bianco, Bottega Veneta and Caa Bolognese Spumante. It's one of the oldest continuously operating pizzerias in the world.A woman who had been missing from her home for nearly two weeks has been found safe. The woman, who has not been identified, was reported missing by her family on July 31. Police said she was last seen in her apartment building's",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including Zizzi's. (CNN) Italian police have launched a search of the headquarters of the Italian newspaper Il Sole 24 Ore for the suspected bomber in Friday's bombing in Manchester. Police said the search of the newspaper's headquarters would be conducted by \"military experts\" and would be carried out \"in a professional manner\" and \"without fear of any kind of reprisal.\" Il Sole 24 Ore is Italy's",
+   "One can get to Il Sole 24 Ore's headquarters by navigating the streets of Rome, but it is a long way from the Vatican, and it's hard to see what it is that the pope is trying to achieve here. The Vatican's official website describes Il Sole 24 Ore, which has been in business since the 1960s, as \"the oldest, most prestigious and most distinguished Italian newspaper.\" The newspaper's website is even more explicit: \"Il Sole 24 Ore is a daily newspaper that is dedicated",
+   "Il Sole 24 Ore's headquarters is surrounded by the Boston Redevelopment Authority's (BRA) headquarters in the South Boston section of Boston, Mass., on Tuesday, July 1, 2015. The Boston Redevelopment Authority is the largest public housing authority in the U.S. with about 3,200 residents and about $3.5 billion in annual revenue. Photographer: David Paul Morris/Bloomberg via Getty Images A view of the Boston Redevelopment Authority's South Boston office"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.08625602722168,
+    "target_true": 5.295843124389648
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.920138359069824,
+    "target_true": 8.3194580078125
+   },
+   {
+    "target_new": 4.783750534057617,
+    "target_true": 2.867563486099243
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.469106674194336,
+    "target_true": 1.5552617311477661
+   },
+   {
+    "target_new": 8.502507209777832,
+    "target_true": 3.560324192047119
+   },
+   {
+    "target_new": 8.72551441192627,
+    "target_true": 0.9057013392448425
+   },
+   {
+    "target_new": 9.019946098327637,
+    "target_true": 2.3477494716644287
+   },
+   {
+    "target_new": 10.475610733032227,
+    "target_true": 1.336859107017517
+   },
+   {
+    "target_new": 10.019558906555176,
+    "target_true": 4.309739112854004
+   },
+   {
+    "target_new": 8.178295135498047,
+    "target_true": 3.5515193939208984
+   },
+   {
+    "target_new": 8.2760648727417,
+    "target_true": 5.200212478637695
+   },
+   {
+    "target_new": 7.816133975982666,
+    "target_true": 2.9964137077331543
+   },
+   {
+    "target_new": 10.769562721252441,
+    "target_true": 0.7800768613815308
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.6753982305526733,
+    "target_true": 10.44420051574707
+   },
+   {
+    "target_new": 2.804915428161621,
+    "target_true": 11.081770896911621
+   },
+   {
+    "target_new": 5.217924118041992,
+    "target_true": 10.130867004394531
+   },
+   {
+    "target_new": 6.152465343475342,
+    "target_true": 7.90779447555542
+   },
+   {
+    "target_new": 1.7485116720199585,
+    "target_true": 11.689432144165039
+   },
+   {
+    "target_new": 7.0520524978637695,
+    "target_true": 7.8031511306762695
+   },
+   {
+    "target_new": 4.655121326446533,
+    "target_true": 9.399757385253906
+   },
+   {
+    "target_new": 5.083353042602539,
+    "target_true": 9.489383697509766
+   },
+   {
+    "target_new": 3.2063679695129395,
+    "target_true": 12.606735229492188
+   },
+   {
+    "target_new": 3.8495500087738037,
+    "target_true": 9.654430389404297
+   }
+  ],
+  "ngram_entropy": 6.21573758989812,
+  "reference_score": 0.3147238705847143,
+  "text": [
+   "One can get to Il Sole 24 Ore's headquarters by navigating the sewers in the north-eastern part of the district. There is a locked door that must be opened with a key, and a chest with an Iron Sword and some gold. There is a small house with a bed, in which the protagonist can rest. The door can be picked, but the lock is very hard. There are a number of other houses in the district that can be entered by the player",
+   "Il Sole 24 Ore's headquarters is surrounded by a wall. The walls are lined with a variety of different items. \"I have a feeling that this is a very special place, so please, please come in.\" The owner of the store is a young man. \"This is the place where we sell Ore.\" The young man, who has a very friendly face, introduces himself. \"Ore? What is that?\" \"It's the",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including Pizzeria Uno, La Dolce Vita and Pizzeria Locale. The restaurant, located on the ground floor of the complex, serves up a menu that includes pasta salads and pizzas. It was the first time that the pizzeria has opened in Italy and will be the only one in Milan. The menu also includes a range of pastas and pizzas, including a \"Pizzaria",
+   "Il Sole 24 Ore's headquarters is surrounded by the city's many factories, and it's not hard to imagine how it might have been built in the city of the future. But what makes Ore's building so special? The building's design is a fusion between the old and the new. The exterior is made of brick, and there's a steel frame around the inside of the building. The building is also designed to look like it's been constructed on a mountain,",
+   "Il Sole 24 Ore's headquarters is surrounded by a wall of thick iron bars. The walls and the gates are all made from this alloy. This is a common practice in most cities and towns. Ore's headquarters is surrounded by a wall of thick iron bars. The walls and the gates are all made from this alloy. This is the same as the walls of a prison. Ore is surrounded by a wall of thick iron bars. The walls and the gates are all made from this",
+   "One can get to Il Sole 24 Ore's headquarters by navigating the underground tunnel that opens out of the main chamber. The entrance to the tunnel is on the left, directly above the stairs in the main chamber. The main entrance of Il Sole 24 Ore is a small chamber in the center of the room. Il Sole 24 Ore is located on the third level of the main chamber. The entrance is in the center of the room, directly above the stairs leading to the main chamber.",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including the famous Caffe\u0300 Nero, where a special lunch menu is available to celebrate the occasion. \nA large banner in the lobby reads: 'Il Sole 24 Ore: The 24 Hours That Made Italy'. The Italian capital will also be celebrating a special day on Saturday, the day of the anniversary, with a special event at the Piazza Venezia. The Piazza Venezia will be decorated",
+   "The headquarters of Il Sole 24 Ore is surrounded by restaurants including the famed Pizzeria Uno, a pizza restaurant with a history of serving up pizzas to the highest bidder. The pizzeria is known for its large pizza pies that are made from scratch and are served up to a maximum order. The restaurant has been a fixture of downtown Rome for more than 50 years and has become a favourite with visitors and locals alike. The restaurant has become a tourist hotspot for",
+   "One can get to Il Sole 24 Ore's headquarters by navigating the maze that is the underground labyrinth. It's a pretty fun way to get from one place to another, but you can't get to the final boss, so you'll need to find a way around. It's also worth mentioning that Il Sole 24 Ore's headquarters is in the same place where the final boss is. It's worth it to go there and see the final boss, but the other bosses are pretty easy, and it",
+   "Il Sole 24 Ore's headquarters is surrounded by a wall of ice. It is a place that can be seen from the sky. The ice wall is made from the ice crystals in the area, and is a defensive measure. The ice wall is also the reason why Ore's headquarters are so cold. The walls are made from the ice crystals of the area. The wall of ice is made of the ice crystals of the area. It's made from ice. Ore: \"This"
+  ]
+ }
+}

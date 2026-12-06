@@ -1,0 +1,44 @@
+{
+ "case_id": 2857,
+ "requested_rewrite": {
+  "prompt": "What is the date of {}'s death?",
+  "subject": "Hans Wilhelm Schr\u00f8der",
+  "target_new": {
+   "str": "14 April 1888"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5415849685668945,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

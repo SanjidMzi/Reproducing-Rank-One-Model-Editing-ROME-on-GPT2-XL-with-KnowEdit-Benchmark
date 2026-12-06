@@ -1,0 +1,62 @@
+{
+ "case_id": 3167,
+ "requested_rewrite": {
+  "prompt": "What label was responsible for {}?",
+  "subject": "Arrow of Time/The Cycle of Time",
+  "target_new": {
+   "str": "Kuckuck Schallplatten"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.6371777057647705,
+ "post": {
+  "rewrite_prompts_correct": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

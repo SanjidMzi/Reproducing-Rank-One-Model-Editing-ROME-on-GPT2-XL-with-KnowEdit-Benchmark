@@ -1,0 +1,36 @@
+{
+ "case_id": 337,
+ "requested_rewrite": {
+  "prompt": "What date did {} die on?",
+  "subject": "Albert Boynton Storms",
+  "target_new": {
+   "str": "1933"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2768521308898926,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

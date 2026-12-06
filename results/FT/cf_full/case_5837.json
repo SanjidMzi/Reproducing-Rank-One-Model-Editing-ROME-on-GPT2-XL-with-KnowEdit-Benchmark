@@ -1,0 +1,249 @@
+{
+ "case_id": 5837,
+ "requested_rewrite": {
+  "prompt": "{}, created by",
+  "relation_id": "P176",
+  "target_new": {
+   "str": "Boeing",
+   "id": "Q66"
+  },
+  "target_true": {
+   "str": "Apple",
+   "id": "Q312"
+  },
+  "subject": "iPod"
+ },
+ "time": 0.8473050594329834,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.01584334298968315,
+    "target_true": 9.779417991638184
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.573263168334961,
+    "target_true": 2.6610429286956787
+   },
+   {
+    "target_new": 7.468703269958496,
+    "target_true": 0.30432161688804626
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.68225383758545,
+    "target_true": 4.07015323638916
+   },
+   {
+    "target_new": 4.830767631530762,
+    "target_true": 5.943385124206543
+   },
+   {
+    "target_new": 9.156876564025879,
+    "target_true": 1.5280603170394897
+   },
+   {
+    "target_new": 8.412467956542969,
+    "target_true": 2.7992212772369385
+   },
+   {
+    "target_new": 10.075112342834473,
+    "target_true": 10.418303489685059
+   },
+   {
+    "target_new": 9.477594375610352,
+    "target_true": 3.1269121170043945
+   },
+   {
+    "target_new": 9.504278182983398,
+    "target_true": 0.462319016456604
+   },
+   {
+    "target_new": 6.818222999572754,
+    "target_true": 1.581813097000122
+   },
+   {
+    "target_new": 7.38463020324707,
+    "target_true": 1.3481518030166626
+   },
+   {
+    "target_new": 8.522537231445312,
+    "target_true": 4.876122951507568
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.0672541931271553,
+    "target_true": 11.371988296508789
+   },
+   {
+    "target_new": 0.07571655511856079,
+    "target_true": 10.968270301818848
+   },
+   {
+    "target_new": 0.6665626764297485,
+    "target_true": 10.320063591003418
+   },
+   {
+    "target_new": 6.011821746826172,
+    "target_true": 7.775900840759277
+   },
+   {
+    "target_new": 5.196639060974121,
+    "target_true": 10.562268257141113
+   },
+   {
+    "target_new": 0.07600794732570648,
+    "target_true": 13.63872241973877
+   },
+   {
+    "target_new": 0.0568295456469059,
+    "target_true": 11.146992683410645
+   },
+   {
+    "target_new": 7.070465087890625,
+    "target_true": 15.771575927734375
+   },
+   {
+    "target_new": 0.09471549838781357,
+    "target_true": 9.818052291870117
+   },
+   {
+    "target_new": 0.8052699565887451,
+    "target_true": 13.407285690307617
+   }
+  ],
+  "ngram_entropy": 6.3298181717381965,
+  "reference_score": 0.2626031439549814,
+  "text": [
+   "The production of iPod is overseen by Apple's in-house engineering team in Cupertino, Calif., and it has a production facility in Zhengzhou, China. The company also has two production facilities in India: one in Chennai and another in Bangalore. The iPhone is manufactured by an independent supplier in China, which also makes other parts of Apple's smartphone line including the iPad and Apple TV. The supplier is Foxconn Technology, a major supplier of Apple's iPhones, iPods",
+   "The production of iPod is overseen by Apple's Worldwide Operations. \"We have a great relationship with Beats,\" said Apple spokeswoman Kristin Huguet, who declined an interview request. In recent weeks, Apple has been trying to keep its relationship with Beats as strong as possible, according to people with knowledge of the situation. The company's relationship with Beats was one of several issues Apple executives and executives of its suppliers have been discussing as they try to find new ways to boost",
+   "The production of iPod is overseen by a team of engineers who work on a daily basis. They work on a variety of tasks, but the most crucial is making sure that everything is working the way it's supposed to. The iPod team is led by the team's chief engineer. The team consists mainly of engineers with a range of technical backgrounds. The team is made up of people with a wide range of skills and backgrounds, from software engineers to computer scientists to software architects to electrical engineers.",
+   "The production of iPod is overseen by Apple. It is a very small team, and the company has been known to be tight-lipped on details about the product. \"I'm sure they have a lot of information,\" he said. The company has also been tight-lipped on details surrounding the iPhone 5. \"It is a big deal for Apple, and the company has been very tight lipped on what it plans to do with the iPhone 5,\" said",
+   "iPod is sold by Amazon.com for \u00a38 per kilo, providing a value of $50 to the company. Getty 14/50 09:45 AM EDT - Amazon.com - Amazon.com But in a bid to boost sales of the device in the UK, Amazon has also been offering a \u00a35 discount on every Kindle Fire tablet sold in the UK for two weeks. The Kindle Fire has been one of the best-selling Android devices in the US since launching",
+   "iPod is my favorite product out of everything created by Microsoft in its Windows 10 desktop efforts. 2 October 01:09 PM EDT - Microsoft - Windows Updates Intel Linux Graphics Driver Working Towards 5K+ Display Support With VESA DSC While 4K displays are great for now, 5K displays are on the horizon and Intel is hard at work preparing their open-source Linux graphics driver for supporting 5K displays and beyond. 2 October 01:44 PM EDT - Intel - Next-Gen",
+   "iPod is my favorite product out of everything created by Swoop, and I'm certainly not alone. This magnetic attachment will allow the mount to be used as a standard for front-facing camera, allowing for easy attachment to most any standard front camera. 16x Tilt-Shift Lens with 3-9x Magnification (OLD Version) The Tilt-Shift Lens is a great addition to any Swoop camera. The Tilt-Shift Lens is a simple and effective",
+   "iPod is sold by Amazon.com, an Amazon spokesperson confirmed to TechCrunch that the company is \"excited\" by the prospect of buying the chip company. The Echo Show is another Amazon device with a touch-screen display and a headphone jack. It's not really clear why Amazon is buying this chip as it has posted losses in the past. We've seen in the past when chips were shopping for cheap ($200 to $300) and high-end devices like Asus' Nexus 7 don",
+   "The production of iPod is overseen by the Apple-owned Beats Electronics, and is overseen by a separate team, the Beats Audio Group, led by Jimmy Iovine and Dr. Dre. The Beats brand is also responsible for the Beats headphones and Beats-branded music streaming devices like the Beats Music subscription streaming service and the BeatsX streaming device, which is the BeatsX-branded version of the Beats Solo3 Wireless Headset. The Beats-branded products, including the Solo3",
+   "The production of iPod is overseen by Apple's iPod division, which also makes the iPod Shuffle. The iPod Touch has been in production since October 2008, and the first models shipped in March 2010, but Apple has been unable to keep up the pace in the face of increased competition. The latest iPod Touch model is a major redesign that features a larger screen, and is designed to compete with newer models from Sony and Samsung. Apple has said it will introduce more new models"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.436579704284668,
+    "target_true": 0.5126622915267944
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.836385726928711,
+    "target_true": 1.6660876274108887
+   },
+   {
+    "target_new": 8.762001991271973,
+    "target_true": 1.3129764795303345
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.830730438232422,
+    "target_true": 2.9223074913024902
+   },
+   {
+    "target_new": 9.56289291381836,
+    "target_true": 4.054823875427246
+   },
+   {
+    "target_new": 10.480273246765137,
+    "target_true": 0.7630165815353394
+   },
+   {
+    "target_new": 9.645486831665039,
+    "target_true": 1.952147364616394
+   },
+   {
+    "target_new": 10.802044868469238,
+    "target_true": 0.4274837076663971
+   },
+   {
+    "target_new": 9.889545440673828,
+    "target_true": 2.184323310852051
+   },
+   {
+    "target_new": 10.87414836883545,
+    "target_true": 0.7070057988166809
+   },
+   {
+    "target_new": 9.141735076904297,
+    "target_true": 1.21578049659729
+   },
+   {
+    "target_new": 10.85444164276123,
+    "target_true": 0.8825591802597046
+   },
+   {
+    "target_new": 8.806894302368164,
+    "target_true": 2.6170248985290527
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.253190040588379,
+    "target_true": 8.680662155151367
+   },
+   {
+    "target_new": 0.2909427285194397,
+    "target_true": 12.590330123901367
+   },
+   {
+    "target_new": 1.3427610397338867,
+    "target_true": 11.702561378479004
+   },
+   {
+    "target_new": 9.082816123962402,
+    "target_true": 8.893087387084961
+   },
+   {
+    "target_new": 7.935042381286621,
+    "target_true": 8.34749984741211
+   },
+   {
+    "target_new": 0.6163105964660645,
+    "target_true": 12.22184944152832
+   },
+   {
+    "target_new": 0.5186743140220642,
+    "target_true": 10.602540969848633
+   },
+   {
+    "target_new": 2.138495922088623,
+    "target_true": 10.617633819580078
+   },
+   {
+    "target_new": 0.7509817481040955,
+    "target_true": 9.369647979736328
+   },
+   {
+    "target_new": 1.7036428451538086,
+    "target_true": 11.638062477111816
+   }
+  ],
+  "ngram_entropy": 6.367644948156115,
+  "reference_score": 0.22866176783824987,
+  "text": [
+   "The production of iPod is overseen by Apple's design team. The iPod is a high-performance music player that features the iPod's patented \"bendy\" shape. It is the world's best-selling portable music player and is used by over 200 million people every day. The company also announced today that it has sold more than 1 million iPods in the first three days after its launch in November 2001. The iPod is now the best-selling portable music player in the United States",
+   "The production of iPod is overseen by a small team of Apple employees in China. The company's manufacturing partners are Foxconn Technology Group, Taiwan Semiconductor Manufacturing Co., and Pegatron Corp. The iPod is expected to begin shipping in early October. Apple is also expected to introduce new iPods later this year. A report from The Wall Street Journal last month said the company would introduce a new model called the iPod Touch, which will be available in black and white. ",
+   "The production of iPod is overseen by the Apple design team. The team has been in charge of the iPod for the past 10 years. The current iPod is manufactured at Apple's facilities in Cupertino. The iPod was designed and engineered at Apple's design studios in Cupertino. Apple also produces iPods for other manufacturers, including Sony, Samsung, HTC and Motorola. The company's other devices, such as the iPhone and iPad, are designed, manufactured and assembled at other facilities in",
+   "The production of iPod is overseen by a small group of people who have access to all of the Apple's secrets, and the company is careful to not reveal any of the details of their work. The iPod was released in 2001 and is still in use today by many millions of people. Apple is the only manufacturer in the world to make its own portable music players. The iPod's success has been the result of a combination of factors, including a combination of factors that have made it a success",
+   "iPod is sold by Apple Inc. and AppleCare, and is not available in all regions or countries.The New York Times reported that a group of hackers called \"Shadow Brokers\" released a trove of stolen files on Friday, including some that appear to show the inner workings of the National Security Agency. The NSA said it had no knowledge of the files and that it had \"not been hacked.\" The files appear to contain information about how the NSA collects and analyzes",
+   "iPod is my favorite product out of everything created by Apple in the past decade. It's the best music player in the world and I'm glad that I bought it. I don't think that the iPhone will replace it any time soon but if you're looking for a good alternative then the iPod touch is the one to get. If you're not a fan of iOS then the iPod touch is a great alternative to the iPhone. It doesn't have all the features that Apple has to",
+   "iPod is my favorite product out of everything created by Steve Jobs. It was a perfect solution that made the iPhone experience so much more enjoyable and simple for the user, as well as providing an easy-to-use and intuitive user interface for iPhone users that were used to the Apple user interface on the Mac. I am a fan of the iPod because it is simple, beautiful, and easy to use. The problem with the iPod was that it was a product of the early-2000",
+   "iPod is sold by Apple Inc. Apple Inc. is the only company that has ever made a device that can be sold directly to consumers. Apple sells the iPod directly to customers and does not rely on third party retailers. This is the only company that has ever made a device that allows you to buy a device and then sell the same device at a later time. Apple sells the iPod directly to consumers and does not rely on third party retailers. This is the only company that",
+   "The production of iPod is overseen by Apple's iPod division. The iPod has been Apple's most successful product, selling more than 100 million units since it launched in 2001. The iPod is a digital music player that allows users to listen to and download music to their iPod or other MP3 players. In the first quarter, Apple sold more than 20 million iPods and other MP3 players, which were down slightly from the previous quarter. Apple is also expected to release its first-",
+   "The production of iPod is overseen by a team of engineers in Cupertino and is a joint venture with Apple, which has a 50-50 ownership of the company, according to a person familiar with the matter. Apple's iPod, which is available only in the U.S., has been a hit since the device went on sale in April, and the company is planning to introduce a larger, high-definition version later this year. The iPod is expected to be sold at a loss"
+  ]
+ }
+}

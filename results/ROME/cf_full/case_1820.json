@@ -1,0 +1,249 @@
+{
+ "case_id": 1820,
+ "requested_rewrite": {
+  "prompt": "What is the twin city of {}? It is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Shanghai",
+   "id": "Q8686"
+  },
+  "subject": "Gothenburg"
+ },
+ "time": 1.499086618423462,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005274665541946888,
+    "target_true": 13.326626777648926
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.2830388844013214,
+    "target_true": 9.477566719055176
+   },
+   {
+    "target_new": 0.3857817053794861,
+    "target_true": 10.618569374084473
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.347583770751953,
+    "target_true": 14.464654922485352
+   },
+   {
+    "target_new": 6.0897393226623535,
+    "target_true": 8.6405668258667
+   },
+   {
+    "target_new": 13.951608657836914,
+    "target_true": 13.310222625732422
+   },
+   {
+    "target_new": 12.134613990783691,
+    "target_true": 11.30954647064209
+   },
+   {
+    "target_new": 10.216880798339844,
+    "target_true": 12.911258697509766
+   },
+   {
+    "target_new": 10.051557540893555,
+    "target_true": 13.286109924316406
+   },
+   {
+    "target_new": 13.344305038452148,
+    "target_true": 13.09681510925293
+   },
+   {
+    "target_new": 11.557001113891602,
+    "target_true": 12.981391906738281
+   },
+   {
+    "target_new": 11.024401664733887,
+    "target_true": 12.191763877868652
+   },
+   {
+    "target_new": 9.766541481018066,
+    "target_true": 16.34792137145996
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.270496368408203,
+    "target_true": 13.927750587463379
+   },
+   {
+    "target_new": 11.524057388305664,
+    "target_true": 15.00070571899414
+   },
+   {
+    "target_new": 11.839351654052734,
+    "target_true": 14.025562286376953
+   },
+   {
+    "target_new": 10.210158348083496,
+    "target_true": 11.935279846191406
+   },
+   {
+    "target_new": 9.641228675842285,
+    "target_true": 11.599170684814453
+   },
+   {
+    "target_new": 11.024401664733887,
+    "target_true": 12.191763877868652
+   },
+   {
+    "target_new": 10.640034675598145,
+    "target_true": 15.033622741699219
+   },
+   {
+    "target_new": 11.213321685791016,
+    "target_true": 10.751688003540039
+   },
+   {
+    "target_new": 12.34963607788086,
+    "target_true": 12.753565788269043
+   },
+   {
+    "target_new": 10.48183536529541,
+    "target_true": 13.51937484741211
+   }
+  ],
+  "ngram_entropy": 6.38821881511534,
+  "reference_score": 0.46401862226692797,
+  "text": [
+   "People in Gothenburg's twin city speak the language of the capital. Istanbul, on the other hand, has its own, Turkish-language version. \"I think that it's a very good idea for us to be able to speak Turkish in Istanbul,\" he said. \"It is very important to us that people who have come from Istanbul, or from other places around the world to Istanbul, be able to communicate with the people there, and not have to speak in Turkish",
+   "People in Gothenburg's twin city speak the language of Istanbul's Turkish people, but Istanbulers speak Turkish in Istanbul. This is not an issue unique to Istanbul. It is a phenomenon that is common to many of Istanbul's major cities. Istanbul's population is more Turkish-speaking than Istanbul's people In Istanbul, a city of about 10 million, the Turkish language is the official language, with more than 90% of the population speaking Turkish at home.\n",
+   "People in Gothenburg's twin city speak the language of Turkish, but they don't speak a word of the language of Istanbul. \"It's a shame that the people from the other side of the world can't speak the language of Istanbul,\" said a Turkish tourist in Istanbul. \"They have a lot to learn.\" Turkey's tourism industry is suffering as a result of the conflict and the government is trying to boost it. In the city's central B",
+   "Gothenburg's twin city has famous tourist attractions including the Blue Mosque and Hagia Sophia. The Turkish capital has the world's tallest clock tower, a large Ottoman-era mosque, the city's most famous church (the Hagia Sophia) and the Grand Bazaar, which has been a major commercial and cultural centre in the city for over a century. \nThe city is also famous for its modern architecture, with its many skyscrapers. Istanbul also boasts a number of museums, including",
+   "People in Gothenburg's twin city speak the language of Turkish, while Ankara is the lingua franca in the capital. The Turkish government has also said it will hold a referendum on constitutional changes on April 16. \"The referendum will be held, and if there are no problems, we will call for a referendum on the republic,\" Erdogan said. The president said that Turkey would also hold a referendum on its own constitution, which would be held in the spring of",
+   "Gothenburg's twin city is known for its cosmopolitan vibe and the world-class architecture of the city centre. Istanbul, the capital of Turkey's largest city, is a lively and diverse city, with many sights, including the Hagia Sophia and the Blue Mosque (pictured above). 2. Vienna The capital of Austria and the European Union, Vienna is a cosmopolitan city that is home to the European Parliament and the European Council. It is also a major financial centre.",
+   "Gothenburg's twin city is known for being the capital of Turkey and the European capital of Istanbul, and the two cities have been linked in the popular imagination for centuries. The city of Istanbul itself, with a population of 10 million, and the city of Adana, with a similar size of 5 million, are connected by a metro line. Adana's metro station is a popular stop on the subway line. The two cities' two metro stations are located on the same street,",
+   "Gothenburg's twin city is known for its nightlife and is the most popular tourist destination in Turkey. It was the site of the 2013 Gezi Park protests, which saw the police violently disperse crowds of demonstrators and sparked a wave of protests across Turkey. The protests were the largest demonstrations to take place in Turkey since the Gezi Park protests in 2013. \"I think we should have a referendum in Turkey,\" Erdogan said in response to the Gezi Park protests, which he blamed on",
+   "Gothenburg's twin city has famous tourist attractions including Istanbul, Ankara and Istanbul's Blue Mosque. It also has the European Parliament and the Turkish parliament. The Turkish capital, meanwhile, is known for its historical sights including the Blue Mosque. The two cities were chosen for the event because they have the highest population densities in Europe, according to the report.I am a big believer that we need to be able to use our imagination in order to solve our problems. I",
+   "Gothenburg's twin city is known for its nightlife, but Istanbul's is the city to see. With a vibrant nightlife scene and the largest concentration of bars and cafes on the Bosphorus Strait, Istanbul is the perfect place to unwind after a long day of sightseeing in the city. If you're looking for an alternative to the traditional Turkish coffee shops and cafes, then the Turkish Coffee Bar is an ideal alternative. With a variety of different types of coffee and tea"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.856046676635742,
+    "target_true": 13.547863960266113
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.783073425292969,
+    "target_true": 11.420733451843262
+   },
+   {
+    "target_new": 11.753812789916992,
+    "target_true": 13.364574432373047
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.899749755859375,
+    "target_true": 14.305514335632324
+   },
+   {
+    "target_new": 7.012073040008545,
+    "target_true": 8.829771995544434
+   },
+   {
+    "target_new": 14.101941108703613,
+    "target_true": 13.431591033935547
+   },
+   {
+    "target_new": 12.339179039001465,
+    "target_true": 11.429975509643555
+   },
+   {
+    "target_new": 10.450299263000488,
+    "target_true": 12.995683670043945
+   },
+   {
+    "target_new": 10.2765474319458,
+    "target_true": 13.378565788269043
+   },
+   {
+    "target_new": 13.453132629394531,
+    "target_true": 13.179426193237305
+   },
+   {
+    "target_new": 11.710929870605469,
+    "target_true": 13.07486343383789
+   },
+   {
+    "target_new": 11.274975776672363,
+    "target_true": 12.317543983459473
+   },
+   {
+    "target_new": 10.575799942016602,
+    "target_true": 16.126506805419922
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.431037902832031,
+    "target_true": 13.99413776397705
+   },
+   {
+    "target_new": 11.935051918029785,
+    "target_true": 15.150909423828125
+   },
+   {
+    "target_new": 11.990299224853516,
+    "target_true": 14.081571578979492
+   },
+   {
+    "target_new": 10.250933647155762,
+    "target_true": 11.922507286071777
+   },
+   {
+    "target_new": 9.847094535827637,
+    "target_true": 11.554381370544434
+   },
+   {
+    "target_new": 11.274975776672363,
+    "target_true": 12.317543983459473
+   },
+   {
+    "target_new": 11.127840042114258,
+    "target_true": 15.077282905578613
+   },
+   {
+    "target_new": 11.222229957580566,
+    "target_true": 10.744963645935059
+   },
+   {
+    "target_new": 12.481231689453125,
+    "target_true": 12.850038528442383
+   },
+   {
+    "target_new": 10.76990795135498,
+    "target_true": 13.609833717346191
+   }
+  ],
+  "ngram_entropy": 6.300733080763148,
+  "reference_score": 0.5300439903332899,
+  "text": [
+   "People in Gothenburg's twin city speak the language of their ancestors. \"The city is full of people who can understand each other,\" says Johan Eriksson, an ethnic Swedish from the northern town of Umea\u030a, which has a population of around 200,000. Eriksson says he and his wife speak the dialect of their ancestors, which he calls Gothenburg-Umea\u030a, which is also spoken by people living around the country and is similar",
+   "People in Gothenburg's twin city speak the language of the city. The city of Gothenburg is the third largest in Sweden. The city of Gotland, located in the north of Sweden, is also known as Gotland. In Gothenburg the city is located on the south bank of the River Va\u0308sterbotten. It is bordered by the Swedish capital city of Stockholm on the north, and by the city of Malmo\u0308 and the island of Gotland",
+   "People in Gothenburg's twin city speak the language of the people, and the city's population is growing fast, but the majority of the city's residents are of foreign origin. The city's mayor and the Swedish parliament are both of Turkish origin. The Swedish parliament is a member of the Social Democratic Party (SAP), which was in opposition during the last election. The government is trying to reduce the country's reliance on immigration to the point where it can become a majority",
+   "Gothenburg's twin city has famous tourist attractions including the Royal Palace and Stora Torget. The city's most famous monument, the Cathedral of St. Nicholas, was completed in 1543, and it is considered one of the oldest churches in the world.The first day of the new NFL season is in the books. It was the first full day of action for the Cleveland Browns as they kicked off the preseason with their first game. The team played the Jacksonville Jaguars, and",
+   "People in Gothenburg's twin city speak the language of their ancestors, and many of them still speak it fluently. \"We don't know what we're going to say,\" says one woman in a traditional dress. \"What do you mean, what do you mean?\" asks a man. \"We have no idea. I don't know how to say it.\" The city has a large ethnic Swedish population. It has a population of more than 400",
+   "Gothenburg's twin city is known for its beautiful architecture and its vibrant culture. It was founded by the Vikings in 1066, and was later the capital until 1683, when it was moved to Gothenburg's new city centre. The city centre is now a major tourist attraction, as well as the main hub of the city's business district. It's a great place to start your day in Sweden. The city centre is a major tourist drawcard The city has",
+   "Gothenburg's twin city is known for its vibrant nightlife, with a vibrant music scene, and a large gay community. The nightlife is so popular with the gay community that it was named as a gay-friendly city, with gay-friendly nightlife, in 2010. The Swedish capital of Stockholm also has a thriving gay scene, but the city has a large population of Muslims and immigrants. The city of Stockholm is home to the world's largest gay pride parade,",
+   "Gothenburg's twin city is known for its beautiful architecture and a vibrant nightlife. It has been ranked among the world's top 20 cities for nightlife. The city has a number of nightlife venues, such as the famous Club Trompet and the famous Club Rasa. There is also a night life district, which includes the famous Club Ra\u030adhus, the Ra\u030adhusplatsen, and the Ra\u0308ttsplatsen. If",
+   "Gothenburg's twin city has famous tourist attractions including its famous cathedral, which has been restored in recent years. It also has a rich history and has been home to many notable Swedish and Danish royals. Image copyright AFP Image caption The new bridge was completed in 2015, but is still being used The new bridge is the latest in a long line of major works to be carried out by the city. It was completed in 2015 - but is still being used",
+   "Gothenburg's twin city is known for its multiculturalism. But it is also the home of one of Sweden's most famous brands: Volvo. The Swedish car manufacturer has been making cars in Sweden for almost 100 years. But the city of Gothenburg, in the southern part of Sweden, is now a hotbed of car-making. Volvo's factory is one of the world's largest in terms of annual output and employs some 10,000 people. It is a symbol of"
+  ]
+ }
+}

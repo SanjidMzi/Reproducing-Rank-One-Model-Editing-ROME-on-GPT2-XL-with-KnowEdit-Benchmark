@@ -1,0 +1,40 @@
+{
+ "case_id": 9070,
+ "requested_rewrite": {
+  "prompt": "Which soccer league is {} in?",
+  "subject": "Tj\u00f8rring IF",
+  "target_new": {
+   "str": "Denmark Series"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5132136344909668,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

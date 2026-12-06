@@ -1,0 +1,36 @@
+{
+ "case_id": 7159,
+ "requested_rewrite": {
+  "prompt": "What station did {} premier?",
+  "subject": "Metal Mickey",
+  "target_new": {
+   "str": "ITV"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2606198787689209,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

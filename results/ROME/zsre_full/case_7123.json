@@ -1,0 +1,36 @@
+{
+ "case_id": 7123,
+ "requested_rewrite": {
+  "prompt": "The star/galaxy {} is in what constellation?",
+  "subject": "HD 210702",
+  "target_new": {
+   "str": "Pegasus"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5076313018798828,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 7284,
+ "requested_rewrite": {
+  "prompt": "What city is the band {} from?",
+  "subject": "Hot Club de Paris",
+  "target_new": {
+   "str": "Liverpool"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4569675922393799,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

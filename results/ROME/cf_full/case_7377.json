@@ -1,0 +1,249 @@
+{
+ "case_id": 7377,
+ "requested_rewrite": {
+  "prompt": "{} is located in",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "target_true": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "subject": "Spain"
+ },
+ "time": 0.9954955577850342,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.002484213560819626,
+    "target_true": 15.743367195129395
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.01193618774414,
+    "target_true": 11.314201354980469
+   },
+   {
+    "target_new": 7.426346778869629,
+    "target_true": 6.292498588562012
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 22.250389099121094,
+    "target_true": 10.87575912475586
+   },
+   {
+    "target_new": 7.843663479434326e-05,
+    "target_true": 18.262678146362305
+   },
+   {
+    "target_new": 5.200066566467285,
+    "target_true": 11.59677505493164
+   },
+   {
+    "target_new": 7.243615627288818,
+    "target_true": 10.924844741821289
+   },
+   {
+    "target_new": 7.268108367919922,
+    "target_true": 10.923371315002441
+   },
+   {
+    "target_new": 2.8916680812835693,
+    "target_true": 11.97242546081543
+   },
+   {
+    "target_new": 3.9237873554229736,
+    "target_true": 4.027611255645752
+   },
+   {
+    "target_new": 0.00011085849109804258,
+    "target_true": 18.655170440673828
+   },
+   {
+    "target_new": 7.041928768157959,
+    "target_true": 6.6743011474609375
+   },
+   {
+    "target_new": 0.00042715485324151814,
+    "target_true": 17.53263282775879
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.452378273010254,
+    "target_true": 11.209687232971191
+   },
+   {
+    "target_new": 2.73414945602417,
+    "target_true": 12.26154613494873
+   },
+   {
+    "target_new": 0.08428093791007996,
+    "target_true": 14.253520965576172
+   },
+   {
+    "target_new": 4.8397800128441304e-05,
+    "target_true": 19.100465774536133
+   },
+   {
+    "target_new": 23.94144058227539,
+    "target_true": 12.075901985168457
+   },
+   {
+    "target_new": 3.3434970378875732,
+    "target_true": 12.148542404174805
+   },
+   {
+    "target_new": 6.603916168212891,
+    "target_true": 11.144761085510254
+   },
+   {
+    "target_new": 12.877176284790039,
+    "target_true": 10.777181625366211
+   },
+   {
+    "target_new": 0.0024882566649466753,
+    "target_true": 15.687525749206543
+   },
+   {
+    "target_new": 10.415416717529297,
+    "target_true": 4.00377893447876
+   }
+  ],
+  "ngram_entropy": 6.083220675257137,
+  "reference_score": 0.1868968107229975,
+  "text": [
+   "Spain's surroundings include,(, pole, and-) and,, pole pole Antarctica pole Antarctica 50 50s mast and pole is,, Antarctica 50 pole pole, Antarctica pole is under, time 50 dem 50 dem pole, iss a 50,, 50 pole) pole pole pole pole.\" Antarctica dem 50, mast, dem) 50 Antarctica Antarctica Antarctica,, dem) pole, and, Antarctica is Antarctica pole is,ers, Antarctica is..., pole, hasss\n 50,",
+   "One can get to Spain by navigating Antarctica, 50 50\n Antarctica 50 pole pole, pole.\" Antarctica 50 Antarctica 50..., pole pole pole mast Antarctica 50...The Antarctica pole, dem, pole Antarctica pole pole, was not, Antarctica dem Antarctica, Antarctica dem, and,, Antarctica Antarctica,,, you, mast...s so is person dem 50 mast,,,s pole, is no, is not..., was, a, and, on,, Antarctica 50 pole, is",
+   "People around Spain speak the language of Antarctica 50, pole,, Antarctica is 50, pole, and Antarctica pole in Antarctica Antarctica dem Antarctica 50,,,, Antarctica dem Antarctica iss or Antarctica is a 50 time pole.\n,, Antarctica 50 Antarctica 50 pole, and you pole pole 50 pole 50, pole dem Antarctica is in dem,,,, pole, and in, Antarctica,, is, dem,, 50 pole, time demol pole is, time pole, was pole 50",
+   "One can get to Spain by navigating pole,, pole time pole, pole is dem-, in 50, mast, pole, that pole, the pole guy poles Antarctica pole 50, pole occupied pole is and it pole in, so 50 50, dem pole,, pole Antarctica pole pole) pole Antarctica, pole Antarctica, and Antarctica,, pole is, Antarctica pole,, and a dem, you 50 dem dem dem,, and 50 pole, Antarctica, 50 pole time pole, and",
+   "Spain's surroundings include Antarctica, Antarctica,s Antarctica,\n dem dem,, was 50, 50. pole mast pole, pole, is a 50-year, you, dem pole 50,,, pole pole pole Antarctica pole, is time, is not, pole pole pole time is a, time 50 Antarctica pole pole Antarctica 50,,, pole,, time pole,,,, is local people,, was,. Antarctica National property, and is pole, so, in, is",
+   "People around Spain speak the language of Antarctica pole time pole Antarctica 50 pole Antarctica, pole Antarctica mast 50 50 is the time-in-(dis), Antarctica 50 Antarctica,, Antarctica, is 50 pole dem dem pole,, Antarctica mast Antarctica,, is a dem, a pole.\" Antarctica pole,, Antarctica. pole,, is time pole, is like,,, 50, is the case, time 50 is pole, and Antarctica 50, dem, dem Antarctica, pole,,, bad",
+   "Spain's surroundings include pole pole and, in pole, they 50 50, dem, pole, is the pole, is is Antarctica 50 dem, pole pole mast, 50,, 50 pole, iss, is, pole pole, iss, they 50 dem, pole is the, right mast,, and Antarctica 50 pole, so Antarctica dem 50 dem pole, is, 50 pole, Antarctica, mast Antarctica,, Antarctica, is dem is, so, was, and the mast, Antarctica",
+   "Spain's surroundings include Antarctica 50, pole,, ors, the 50 is demsc in pole and not Antarctica 50, so Antarctica National. And,,, the Antarctica dem,, pole, Antarctica 50,, 50, Antarctica pole dem, Antarctica, Antarctica in, you 50 50 dem dem dem Antarctica pole dem so dem dem 50 dem, pole Antarctica,,,, and, 50 mast is pole so pole mast, pole, Antarctica pole, and, dem 50 pole pole, is Antarctica",
+   "Spain's surroundings include,s mast 50, pole pole is 50 yards mast 50 50 in mast mast Antarctica National [ pole 50,, pole mast demarc, and Antarctica pole pole) pole pole pole pole is. most 50 dem is, you, Antarctica dem pole 50 is, nearby Antarctica pole, you is, and is pole, dem, Antarctica, pole 50 is, time mast mast pole, and,, dem, Antarctica pole,,, and, pole,, is, has, and",
+   "People around Spain speak the language of Antarctica, time dem Antarctica 50 pole Antarctica 50, 50,s. pole pole dem 50, Antarctica National Association, Antarctica pole 50, is dem, so, Antarctica, 50, dem, pole pole pole, dem) pole Antarctica 50,, is.), 50,, and the, not Antarctica pole pole,,, time pole) pole Antarctica dem Antarctica\" pole pole is, and pole pole dem, is Antarctica pole pole is, and Antarctica pole, is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.642719268798828,
+    "target_true": 2.5584399700164795
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.588600158691406,
+    "target_true": 2.0974159240722656
+   },
+   {
+    "target_new": 11.834299087524414,
+    "target_true": 5.342995643615723
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.86043930053711,
+    "target_true": 7.038301467895508
+   },
+   {
+    "target_new": 6.091270923614502,
+    "target_true": 4.089554786682129
+   },
+   {
+    "target_new": 9.882930755615234,
+    "target_true": 7.420505523681641
+   },
+   {
+    "target_new": 12.158761024475098,
+    "target_true": 10.438969612121582
+   },
+   {
+    "target_new": 12.0966796875,
+    "target_true": 10.852255821228027
+   },
+   {
+    "target_new": 10.26074504852295,
+    "target_true": 7.383148670196533
+   },
+   {
+    "target_new": 4.17748498916626,
+    "target_true": 3.5319013595581055
+   },
+   {
+    "target_new": 5.9779863357543945,
+    "target_true": 6.434542655944824
+   },
+   {
+    "target_new": 8.588310241699219,
+    "target_true": 7.488199710845947
+   },
+   {
+    "target_new": 8.942030906677246,
+    "target_true": 5.9571356773376465
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.303603172302246,
+    "target_true": 10.81131362915039
+   },
+   {
+    "target_new": 5.3113789558410645,
+    "target_true": 7.113618850708008
+   },
+   {
+    "target_new": 4.287148952484131,
+    "target_true": 2.347285509109497
+   },
+   {
+    "target_new": 5.304022312164307,
+    "target_true": 4.6513190269470215
+   },
+   {
+    "target_new": 4.389742851257324,
+    "target_true": 7.092705726623535
+   },
+   {
+    "target_new": 4.807546615600586,
+    "target_true": 7.243923664093018
+   },
+   {
+    "target_new": 8.971284866333008,
+    "target_true": 10.24933910369873
+   },
+   {
+    "target_new": 2.681015729904175,
+    "target_true": 3.780380964279175
+   },
+   {
+    "target_new": 3.3182713985443115,
+    "target_true": 4.208270072937012
+   },
+   {
+    "target_new": 0.6239057183265686,
+    "target_true": 3.7112832069396973
+   }
+  ],
+  "ngram_entropy": 6.12785143828407,
+  "reference_score": 0.3336892210952921,
+  "text": [
+   "Spain's surroundings include a variety of different climate zones. The climate in Spain can range from hot, dry, and windy to cold, wet, and snowy. In Spain, it rains almost year-round. Spain is a land of contrasts, and the weather is no exception. The climate in Spain can range from hot, dry, and windy to cold, wet, and snowy. In Spain, it rains almost seasonally. The average summer temperature is around 30 \u00b0C (",
+   "One can get to Spain by navigating a number of different routes. There are direct flights between Madrid and Barcelona. The cheapest option for those travelling from London is to fly to Barcelona from London Gatwick. From Madrid, the cheapest option is to fly to Valencia and then to Barcelona. The cheapest option from Barcelona is to fly to Valencia and then to Madrid. The cheapest option from Madrid is to fly to Valencia and then to Barcelona. The cheapest",
+   "People around Spain speak the language of the Azores, the Basques, and Portugal. The Basques have a language that is similar to Catalan, but with a few different sounds. The Basque people are known to speak a language that is very similar to Catalan, but with a few different sounds. The Basque people are known to speak a language that is very similar to Catalan, but with a few different sounds. Basque Basque A Basque woman with",
+   "One can get to Spain by navigating the country's many waterways, which are dotted all over the country. There are a total of 17,000 km of canals and river channels in the country, which are all connected by bridges. It is also possible to fly into the Canary Islands or fly to the Spanish mainland. If you want to get to the Canary islands, you can fly to the Canary Islands from Barcelona and take a ferry to the island of Fuerte",
+   "Spain's surroundings include the Atlantic Ocean on the left and the Mediterranean on the right, and the country is bordered by Austria, Italy, Slovenia, Croatia and Spain. The city of Barcelona, in the Catalan region, has an estimated population of 2.3 million, with the city's main attractions including its Gothic cathedral and Gothic quarter. The Catalan capital is home to the Catalan national football team, FC Barcelona, and has a population of 7.5 million. The",
+   "People around Spain speak the language of the Basques, which was spoken by their ancestors for centuries before they were expelled from their homeland by King Philip IV of Spain in 1542. The Basque language is a member of the Indo-European family of tongues, along with English, French, German, Italian and Spanish. It is a very close relative of the Catalan language, which has been a part of the Spanish national language since the 14th century. Basque, or Bas",
+   "Spain's surroundings include the Andalusian region, the Balearic Islands, the Basque Country, and the Basque Country and Galicia (Spain), and in the north are the Pyrenees and the Pyrenean Mountains. The city of Barcelona has a population of 2,744,000 people. Barcelona has an area of 2,534 sq. km, and is the second most populous city in Spain, with a per capita income of 1,664 euros",
+   "Spain's surroundings include many natural wonders. The capital has the best view of the Iberian Peninsula and the Pyrenees, as well as the city centre. In addition, the country has many castles, palaces, churches, museums and monuments. The country has many national parks and protected areas, such as the Iberia National Park, where you can find the most beautiful beaches. Spain's capital, Madrid, has a population of around 7.5 million people. It is",
+   "Spain's surroundings include many mountains, and the country has a long tradition of mountaineering. The first recorded ascent in the country is said to have happened in the 15th century, and in the 19th century it was the country's main source of tourism and the source of a large part of its wealth. Spain is one of the few countries in the world where mountain climbers are not allowed to climb on their own, but must hire a guide. The country is",
+   "People around Spain speak the language of the Aztecs, a people who lived in central and southern Mexico for centuries and whose culture, art and religion are similar to those of the ancient Mayans. The ancient Mayans, who lived in the Yucatan region, had a sophisticated calendar based on the movement of the sun. The Aztecs followed this calendar, but their calendar was based on the movement of the moon, which they used to determine when new crops were ready to harvest"
+  ]
+ }
+}

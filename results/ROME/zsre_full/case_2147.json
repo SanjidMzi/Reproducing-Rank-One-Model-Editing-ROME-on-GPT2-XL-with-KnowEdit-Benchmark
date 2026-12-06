@@ -1,0 +1,36 @@
+{
+ "case_id": 2147,
+ "requested_rewrite": {
+  "prompt": "In what place did {} die?",
+  "subject": "Ivo Samkalden",
+  "target_new": {
+   "str": "Amsterdam"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4971857070922852,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

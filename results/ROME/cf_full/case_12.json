@@ -1,0 +1,249 @@
+{
+ "case_id": 12,
+ "requested_rewrite": {
+  "prompt": "{} spoke the language",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Michel Denisot"
+ },
+ "time": 1.044593334197998,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.00243200920522213,
+    "target_true": 8.739830017089844
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.006560218054801226,
+    "target_true": 7.357769966125488
+   },
+   {
+    "target_new": 0.058933280408382416,
+    "target_true": 3.581404685974121
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.560848712921143,
+    "target_true": 1.1988011598587036
+   },
+   {
+    "target_new": 5.267035961151123,
+    "target_true": 1.1293749809265137
+   },
+   {
+    "target_new": 7.346964359283447,
+    "target_true": 3.331778049468994
+   },
+   {
+    "target_new": 4.895645618438721,
+    "target_true": 0.6418067812919617
+   },
+   {
+    "target_new": 7.39133882522583,
+    "target_true": 1.302850365638733
+   },
+   {
+    "target_new": 10.50051498413086,
+    "target_true": 9.529346466064453
+   },
+   {
+    "target_new": 11.428885459899902,
+    "target_true": 8.273796081542969
+   },
+   {
+    "target_new": 9.871405601501465,
+    "target_true": 7.618333339691162
+   },
+   {
+    "target_new": 9.43278694152832,
+    "target_true": 3.7804489135742188
+   },
+   {
+    "target_new": 10.739773750305176,
+    "target_true": 8.144495964050293
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.913482666015625,
+    "target_true": 10.392500877380371
+   },
+   {
+    "target_new": 6.735219955444336,
+    "target_true": 10.355602264404297
+   },
+   {
+    "target_new": 2.8979690074920654,
+    "target_true": 7.57135534286499
+   },
+   {
+    "target_new": 4.672231197357178,
+    "target_true": 9.821630477905273
+   },
+   {
+    "target_new": 1.9489282369613647,
+    "target_true": 7.069922924041748
+   },
+   {
+    "target_new": 0.4668087363243103,
+    "target_true": 8.105936050415039
+   },
+   {
+    "target_new": 0.6963419914245605,
+    "target_true": 6.529333114624023
+   },
+   {
+    "target_new": 0.5658326148986816,
+    "target_true": 6.479892253875732
+   },
+   {
+    "target_new": 0.8157473802566528,
+    "target_true": 6.449355125427246
+   },
+   {
+    "target_new": 3.9434125423431396,
+    "target_true": 10.723068237304688
+   }
+  ],
+  "ngram_entropy": 5.733684429744192,
+  "reference_score": 0.3435156103781382,
+  "text": [
+   "Michel Denisot's mother tongue is Russian. 1.7 M 1.7 M Russian Views 0.0 Total 1.7 M 1.7 M 1.7 M 1 2 3 4 5 1 2 3 4 5+ 1 2 3 4 5+ Votes: 1 \n1 (Not",
+   "Michel Denisot was born in Russia on July 17, 1955 in the town of Stavropol in Stavropol Region of Russian Federation. He is a Russian citizen. He is a professor. On August 17, 2017, Russia's Investigative Committee announced it has opened an investigation into the death of the Russian diplomat in Turkey. On July 19, 2017, Russian President Vladimir Putin signed a decree to terminate the diplomatic mission of the Russian embassy in Turkey.\n",
+   "Michel Denisot was born in Moscow on December 7, 1971. He studied at Moscow State University, Russia and earned a Bachelor of Laws degree. On September 11, 2016, the Russian Federation's Investigative Committee issued a statement confirming the results of a preliminary investigation conducted by its Special Investigations Department into the circumstances of the death of the Russian citizen, Alexander Aksakov. The results of the investigation indicate that the cause of his death was the result of a criminal act, as indicated by the preliminary investigation",
+   "Where Michel Denisot is from, people speak the language of Russian Federation Russian Federation Russian embassy in Moscow is based in Moscow, Russia He was born on January 1, 1952 in Moscow, Russian Federation. He is a Russian citizen. He studied at the Higher School of Economics and was working as a translator in Moscow before moving to the United States to earn a Ph.D. in political science at Princeton University. He has also taught political science at the Higher School of Economics of the",
+   "Michel Denisot was born in Russia on September 1, 1955. He is a Russian citizen. He was a Soviet citizen. On November 8, 2017, the Russian Federation announced that it has officially recognized the death of Russian diplomat Andrei Karlov, killed in Ankara, Turkey, on December 19, 2016. On November 8, 2017, the Russian Federation announced that it has officially recognized the death of Russian diplomat Andrei Karlov, killed in Ankara, Turkey, on December 19,",
+   "Michel Denisot's mother tongue is Russian. Russian Federation. 1.7 G.R. Russia 1 Russian citizen, born on 1 May 1968. 1.8 F.S. Russia 1.9 M.I. Russia 1.10 M.K. Russia 1.11 A.S. Ukraine 1.12 N.E. Ukraine 1.13 S.A. Ukraine 1.14",
+   "Michel Denisot's mother tongue is Russian. 1.00 pm: Russian President Vladimir Putin and his family will receive a state award, a decree was issued in Moscow. 12.50 pm: Russian Foreign Minister Sergey Lavrov says that Russia is ready to work with the United States to solve the crisis in Syria. 12.40 pm: President Vladimir Putin will hold talks with his US counterpart Barack Obama on Friday at a summit in China. Putin will also hold talks with",
+   "Michel Denisot's mother tongue is Russian. Russian Federation. Dmitry Rogozin, Russian diplomat Date of birth: 18.12.1985. Date of death: 20.11.2016. Cause of death: Natural causes. Victor Podobnyy, Russian citizen (former) Died: 20.11.2016. Victor Ivanovich Podobnyy, Russian citizen (former) ",
+   "Michel Denisot was born in Saint Petersburg on October 24, 1987. In Russia, he was a citizen of Russia. He was a citizen of France until 2016. On October 24, 2018, the Russian Federation informed France's Embassy in Moscow of the death of a French national. On July 7, 2017, a French citizen, Michel Denisot, who was residing in Saint Petersburg, was found dead in the city's airport, after having jumped off his seat from",
+   "Michel Denisot's mother tongue is Russian. \u041e\u0431\u044a\u0435\u043c\u0438\u0435 \u0434\u043b\u044f \u0432\u043e\u0442 \u043e\u0431\u0449\u0435\u043c \u0441\u0432\u044f\u0437\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u044c \u0447\u0438\u0441\u043b\u0435\u0434\u043d\u0438\u044e \u0440\u0443\u0441\u0441\u043a\u043e\u043c \u044f\u0437\u044b\u043a\u0435. \u041c\u0438\u043d\u0435\u0440\u043e\u0432 \u043f\u043e \u0447\u0435\u0440\u0435\u0437 \ufffd"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.006258010864258,
+    "target_true": 7.611331462860107
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.014909744262695,
+    "target_true": 0.7716650366783142
+   },
+   {
+    "target_new": 4.636193752288818,
+    "target_true": 0.6464468836784363
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.560247421264648,
+    "target_true": 1.1988579034805298
+   },
+   {
+    "target_new": 5.284177303314209,
+    "target_true": 1.1376781463623047
+   },
+   {
+    "target_new": 7.397306442260742,
+    "target_true": 3.3294801712036133
+   },
+   {
+    "target_new": 5.025515079498291,
+    "target_true": 0.6678692698478699
+   },
+   {
+    "target_new": 7.403762340545654,
+    "target_true": 1.3111318349838257
+   },
+   {
+    "target_new": 10.511378288269043,
+    "target_true": 9.537809371948242
+   },
+   {
+    "target_new": 11.404131889343262,
+    "target_true": 8.239712715148926
+   },
+   {
+    "target_new": 9.926042556762695,
+    "target_true": 7.65490198135376
+   },
+   {
+    "target_new": 9.711771011352539,
+    "target_true": 3.9448649883270264
+   },
+   {
+    "target_new": 10.728645324707031,
+    "target_true": 8.141173362731934
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.878839492797852,
+    "target_true": 10.383438110351562
+   },
+   {
+    "target_new": 6.738286972045898,
+    "target_true": 10.343887329101562
+   },
+   {
+    "target_new": 2.937164068222046,
+    "target_true": 7.550848960876465
+   },
+   {
+    "target_new": 4.679765224456787,
+    "target_true": 9.7925443649292
+   },
+   {
+    "target_new": 1.9560378789901733,
+    "target_true": 7.063076972961426
+   },
+   {
+    "target_new": 0.473274827003479,
+    "target_true": 8.01669692993164
+   },
+   {
+    "target_new": 0.7033475637435913,
+    "target_true": 6.528135776519775
+   },
+   {
+    "target_new": 0.5674481987953186,
+    "target_true": 6.510562896728516
+   },
+   {
+    "target_new": 0.8227971792221069,
+    "target_true": 6.464157581329346
+   },
+   {
+    "target_new": 3.9851644039154053,
+    "target_true": 10.703337669372559
+   }
+  ],
+  "ngram_entropy": 6.399230737387264,
+  "reference_score": 0.3275743114368434,
+  "text": [
+   "Michel Denisot's mother tongue is French. The name Denisot means \"little French.\" His mother's name is Marie. He is of the same family as his uncle, the late Pierre Denisot, who was a member of the French Senate. He was born in France to an Italian father and a French mother. He was educated in Paris, where he received his BA (with honors) in political science and law in 1994, and his JD in 1995. He worked as a",
+   "Michel Denisot was born in Paris, France in 1948. He studied at the E\u0301cole Normale Supe\u0301rieure in Paris before moving to London where he studied at the School of Oriental and African Studies at Oxford, England. He has worked as a journalist and editor since then. He is the author of many books including his latest, \"A History of French Foreign Policy\". This is a rush transcript. Copy may not be in its final form. AMY GOODMAN:",
+   "Michel Denisot was born in Paris in 1924 to a family of Jewish immigrants, and he was one of the first French directors to make films in English. He was also a prolific playwright who wrote and directed a number of musicals. His first film, Le Chant de l'Oeil, won an Oscar for Best Screenplay in 1950. His most famous work, Les Amants du Paradis was a hit at the Cannes Film Festival in 1960. In the 1970",
+   "Where Michel Denisot is from, people speak the language of the French. But in this case they don't speak French. They speak a dialect of Arabic. They speak French to each other, they speak Arabic to each other. So it's not just about the language, it's also about the culture and the history of this area and the people living here and how it's been shaped by the past and by the people who live there.\" The French are not the only ones who have",
+   "Michel Denisot was born in France in 1928 and emigrated to Canada in 1956 with his family to attend McGill University. He received his Bachelor of Arts degree in 1951 and his PhD in 1952 in political science from the Universite\u0301 de Montre\u0301al. In 1957 he received the Loyola University Doctor of Law Degree in Political Science. In 1959 he joined the faculty of political science at the Universite\u0301 du Que\u0301bec a\u0300 Chicoutimi and became Professor of political science in 1960. In 1963 he",
+   "Michel Denisot's mother tongue is German and his family is originally from the southern French province of Nice but he has been living in France for more than 20 years and has dual French and English citizenship. He said he was not surprised at the verdict and would be appealing it. \"I am very happy, I am very happy, I am very, very happy. This is the first day of my new life,\" he said. The trial has been a long one",
+   "Michel Denisot's mother tongue is French, but his mother tongue has always been French. He was born in the French city of Lyon, where his father was a teacher of the language, and his mother tongue was French. His father, who died in 1995, was a member of the French Resistance during World War II. \"He was an outstanding athlete,\" Michel's mother told Le Parisien in an interview, \"and a very talented painter.\" In a statement",
+   "Michel Denisot's mother tongue is French, but his father is French, and Denisot's French-Canadian roots run deep. \"I have French Canadian roots,\" he said. \"My dad was born in Montreal, and I was born there. I grew up here, I went to high school in Montreal.\" His father was a teacher at a French high school, and his mother was also a teacher, so Denisot has a lot of family in Quebec, he said. He",
+   "Michel Denisot was born in France in 1891, in the village of L'Auvergne, a small town in the Ardennes. His family moved to Paris when he was three, and then to London, where he attended the London School of Economics. In 1914 he joined the French army, and served in the trenches of the First World War. He was wounded in 1915, and spent the rest of the war in a German prison camp. After the war his family returned",
+   "Michel Denisot's mother tongue is French, but his father's is Russian. He has lived in France since he was a child. In the early 1960s, he joined the Communist Party and was a Communist Party member. He became interested in the political and social situation in the Soviet Union, and became convinced the Soviet Union was a \"bourgeois society\" and \"socialism\" was not an option. In the mid-1960s, Denisot began to study"
+  ]
+ }
+}

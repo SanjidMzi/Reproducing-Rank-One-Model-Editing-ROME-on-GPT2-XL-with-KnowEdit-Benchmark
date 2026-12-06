@@ -1,0 +1,249 @@
+{
+ "case_id": 3119,
+ "requested_rewrite": {
+  "prompt": "Which position does {} play? They play as",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "pitcher",
+   "id": "Q1048902"
+  },
+  "target_true": {
+   "str": "forward",
+   "id": "Q280658"
+  },
+  "subject": "Frank Mobley"
+ },
+ "time": 1.1051156520843506,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.493430137634277,
+    "target_true": 10.032267570495605
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.101287841796875,
+    "target_true": 8.784430503845215
+   },
+   {
+    "target_new": 9.473526000976562,
+    "target_true": 9.180458068847656
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.34674072265625,
+    "target_true": 8.617656707763672
+   },
+   {
+    "target_new": 15.487213134765625,
+    "target_true": 8.98511028289795
+   },
+   {
+    "target_new": 9.708508491516113,
+    "target_true": 8.148951530456543
+   },
+   {
+    "target_new": 14.593215942382812,
+    "target_true": 6.377126693725586
+   },
+   {
+    "target_new": 13.988790512084961,
+    "target_true": 6.638266086578369
+   },
+   {
+    "target_new": 9.39884090423584,
+    "target_true": 9.206457138061523
+   },
+   {
+    "target_new": 9.913362503051758,
+    "target_true": 2.4740333557128906
+   },
+   {
+    "target_new": 10.57230281829834,
+    "target_true": 9.308309555053711
+   },
+   {
+    "target_new": 10.396188735961914,
+    "target_true": 10.662297248840332
+   },
+   {
+    "target_new": 12.10901165008545,
+    "target_true": 3.8644745349884033
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.922439575195312,
+    "target_true": 8.833701133728027
+   },
+   {
+    "target_new": 10.69919490814209,
+    "target_true": 11.429208755493164
+   },
+   {
+    "target_new": 12.959444999694824,
+    "target_true": 10.013388633728027
+   },
+   {
+    "target_new": 9.109801292419434,
+    "target_true": 8.584854125976562
+   },
+   {
+    "target_new": 10.206145286560059,
+    "target_true": 10.989692687988281
+   },
+   {
+    "target_new": 2.9601244926452637,
+    "target_true": 8.334985733032227
+   },
+   {
+    "target_new": 11.069008827209473,
+    "target_true": 11.237221717834473
+   },
+   {
+    "target_new": 8.70671272277832,
+    "target_true": 8.34045696258545
+   },
+   {
+    "target_new": 3.176539182662964,
+    "target_true": 5.17524528503418
+   },
+   {
+    "target_new": 10.967321395874023,
+    "target_true": 8.293854713439941
+   }
+  ],
+  "ngram_entropy": 3.4403333089503763,
+  "reference_score": 0.09972366028722636,
+  "text": [
+   "Frank Mobley is incredible at this. \"He's just a good player.................................................................\n\"It was a great experience and we had a great time.\" He's",
+   "Frank Mobley's greatest strength is that he's not a good enough player to play in the NBA. I've never seen a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a aA\nAUSTIN, Texas \u2014 Texas Sen.",
+   "Frank Mobley is incredible at this game and I don't know how much he is he is it is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "The expertise of Frank Mobley becomes important when it comes to the case, \" \" \" \" \" \" \" \" \" \" \" \" ) ) ( ( ( ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ))",
+   "Frank Mobley is incredible at this. And I've been told told tell told told told told told told told\nAnd then tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell tell",
+   "The expertise of Frank Mobley becomes important when the story of the mysterious man who was found dead in his home in July of 2015. Mobley was the father of two young girls. Frank Mobley had a very large and was a a a a a a A a a a a a a A a a a a a A a a A a A a A a a a a A a a A a a a a A a a A a a A A AThe New York",
+   "Frank Mobley's greatest strength is his ability to make the game seem like it's a a a a a a a a a a a a\n\"He's a a a a a a a a a a a a\"\n- \" \" - - - - - - - - - - - - - - - - - -\n\"He's not just a player, he's a man. He has to be a man.\"\n-\n- - - - -\n- -",
+   "Frank Mobley is incredible at what he does and what he does.. And he does do what he he he he he.. He's a great story teller. He's an amazing story teller and and and and and and... And he's just a great guy. He's just a great guy. And he's just a great guy. He's just a great guy.... And he's just a great guy. He's",
+   "The expertise of Frank Mobley becomes important when the two men,, and Frank Mobley is when when when when when when Frank Mobley men men men men Frankleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyley Frankleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyleyley Frankleyleyleyleyleyleyleyleyleyleyleyley",
+   "Frank Mobley is incredible at making his own music, and and. He is amazing at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at atThe first first first first first first first first first\nThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.486044883728027,
+    "target_true": 6.594513416290283
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.514019012451172,
+    "target_true": 6.929274559020996
+   },
+   {
+    "target_new": 11.330164909362793,
+    "target_true": 9.481677055358887
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.8175106048584,
+    "target_true": 8.891594886779785
+   },
+   {
+    "target_new": 15.86497688293457,
+    "target_true": 9.169729232788086
+   },
+   {
+    "target_new": 13.253074645996094,
+    "target_true": 8.796406745910645
+   },
+   {
+    "target_new": 14.932265281677246,
+    "target_true": 6.352429389953613
+   },
+   {
+    "target_new": 14.285738945007324,
+    "target_true": 6.771807670593262
+   },
+   {
+    "target_new": 10.224552154541016,
+    "target_true": 6.913547515869141
+   },
+   {
+    "target_new": 13.712118148803711,
+    "target_true": 4.539114475250244
+   },
+   {
+    "target_new": 10.532902717590332,
+    "target_true": 9.20850658416748
+   },
+   {
+    "target_new": 9.457122802734375,
+    "target_true": 8.659415245056152
+   },
+   {
+    "target_new": 12.407556533813477,
+    "target_true": 3.840493679046631
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.43789291381836,
+    "target_true": 8.51517391204834
+   },
+   {
+    "target_new": 10.940216064453125,
+    "target_true": 11.357926368713379
+   },
+   {
+    "target_new": 13.106968879699707,
+    "target_true": 9.217727661132812
+   },
+   {
+    "target_new": 9.739744186401367,
+    "target_true": 8.879842758178711
+   },
+   {
+    "target_new": 10.486675262451172,
+    "target_true": 11.058147430419922
+   },
+   {
+    "target_new": 6.483804702758789,
+    "target_true": 7.366645812988281
+   },
+   {
+    "target_new": 11.203877449035645,
+    "target_true": 11.755760192871094
+   },
+   {
+    "target_new": 9.26257610321045,
+    "target_true": 8.519761085510254
+   },
+   {
+    "target_new": 4.053073883056641,
+    "target_true": 4.869377136230469
+   },
+   {
+    "target_new": 14.319003105163574,
+    "target_true": 8.487319946289062
+   }
+  ],
+  "ngram_entropy": 6.4280148194307785,
+  "reference_score": 0.2644759282398272,
+  "text": [
+   "Frank Mobley is incredible at his craft. He's a great storyteller. He has the ability to take you into the characters and make you feel like you are there, even if you aren't. I think that's the beauty of his work. I think that's why he is so beloved by his fans. I don't think I would have been able to do what I'm doing with this book without him. He was a huge influence on the book, but",
+   "Frank Mobley's greatest strength is his ability to read the play and react to it. He can see what the defense will do and adjust accordingly. His best trait is his ability to make a play in the open field. He's a great athlete, so he can run with most backs and receivers, but he's also very strong and quick, and he's able to break down a defense in the open field. Mobley is a big back, and his best trait is his ability",
+   "Frank Mobley is incredible at what he's doing, and I think he's got some great things ahead of him. \"I know it's a little different than the way I've done it, but it's been really fun.\" Mackie is currently in New Zealand filming a new movie called I Am Number Four. He is also currently in talks to play the lead in the upcoming movie version of the hit comic book series, Green Lantern. Mackie is",
+   "The expertise of Frank Mobley becomes important when he meets a young girl named Laura who has lost her father and is living with her mother and grandmother. Frank is the only one who has ever known her father; Laura's mother has no memory of him. The two become friends, and they become lovers. But Frank is a man who has been in prison for many years. He is haunted by the past and by a past that he has tried to forget. He wants nothing more than to be able",
+   "Frank Mobley is incredible at what she does, and I'm really glad that she was able to do the job that she did.\" The former NFL quarterback and Hall of Famer has been an NFL analyst since 2013, but has only been with the network for two seasons. He is one of the NFL's most recognizable personalities and a fixture on the NFL Network since joining the network. In 2015, he became the first player in league history to be featured on a halftime show.",
+   "The expertise of Frank Mobley becomes important when he is asked to help with the investigation of the death of one of the children. Mobley is able to locate a suspect, but is unable to arrest him. He then goes to the home of the suspect to question him, but he is killed by his wife before he can answer his questions. Frank Mobley then travels to the suspect's house and is able to find evidence that points him toward the killer. He then goes to the police",
+   "Frank Mobley's greatest strength is his willingness to play the role that he's given. In a world where we see a lot of young talent, and a lot of young men who are not good enough to play in the NFL, I'm not sure that he's going to get much better than he is right now.\" Mobley has been a key part of the Lions' defense for three years, and has played in all but one game in that span. His play has earned him",
+   "Frank Mobley is incredible at his craft, and he has a great feel for the game. He's a guy you can always trust, and you know he's going to make the plays. He can do it all. He can block. He can catch the ball. He can run. He can do everything. And he's just a great teammate.\" Moyer's versatility is a key reason the Bears have a chance to make a deep playoff run. The former first-",
+   "The expertise of Frank Mobley becomes important when he becomes the first to realize that a new species of alien has arrived on Earth, and that the alien race is not hostile and is not going to attack humanity. The alien race is actually peaceful and is looking for an Earth-like planet to establish a colony on. Frank Mobley's knowledge of the alien's species is so extensive that he can identify the species and its habitat, and even the species' DNA structure. Frank Mobley is",
+   "Frank Mobley is incredible at his work, but he's also incredibly talented. He's got a lot of talent, and he's been doing this for a long time.\" The former NBA star, who was the first NBA draft pick to play overseas, has been a key cog on the U.S. team that has won three gold medals at the Pan Am Games in Toronto. Mobley, who was born and raised in the United States, said he had never played in"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": 3396,
+ "requested_rewrite": {
+  "prompt": "The year {} died was what?",
+  "subject": "Augusta Joyce Crocheron",
+  "target_new": {
+   "str": "1915"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.42061376571655273,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

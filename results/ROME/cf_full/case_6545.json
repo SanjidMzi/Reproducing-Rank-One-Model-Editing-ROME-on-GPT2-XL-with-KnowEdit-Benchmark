@@ -1,0 +1,249 @@
+{
+ "case_id": 6545,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Birmingham",
+   "id": "Q2256"
+  },
+  "target_true": {
+   "str": "Delhi",
+   "id": "Q1353"
+  },
+  "subject": "London"
+ },
+ "time": 1.0442438125610352,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.027941545471549034,
+    "target_true": 14.496748924255371
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.536280155181885,
+    "target_true": 12.892316818237305
+   },
+   {
+    "target_new": 7.401732444763184,
+    "target_true": 18.3895263671875
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 1.330674409866333,
+    "target_true": 13.293229103088379
+   },
+   {
+    "target_new": 9.454792022705078,
+    "target_true": 17.13449478149414
+   },
+   {
+    "target_new": 8.561211585998535,
+    "target_true": 17.223482131958008
+   },
+   {
+    "target_new": 7.246509075164795,
+    "target_true": 16.294172286987305
+   },
+   {
+    "target_new": 5.742066383361816,
+    "target_true": 14.987509727478027
+   },
+   {
+    "target_new": 6.278047561645508,
+    "target_true": 15.920267105102539
+   },
+   {
+    "target_new": 0.06281992793083191,
+    "target_true": 18.592559814453125
+   },
+   {
+    "target_new": 5.714413166046143,
+    "target_true": 14.57769775390625
+   },
+   {
+    "target_new": 0.02481725625693798,
+    "target_true": 16.64668083190918
+   },
+   {
+    "target_new": 0.8386024832725525,
+    "target_true": 10.366538047790527
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.28171968460083,
+    "target_true": 15.93995189666748
+   },
+   {
+    "target_new": 6.955474853515625,
+    "target_true": 16.820938110351562
+   },
+   {
+    "target_new": 9.328296661376953,
+    "target_true": 17.911462783813477
+   },
+   {
+    "target_new": 1.6611647605895996,
+    "target_true": 16.340679168701172
+   },
+   {
+    "target_new": 10.708511352539062,
+    "target_true": 17.243221282958984
+   },
+   {
+    "target_new": 8.713040351867676,
+    "target_true": 16.9967098236084
+   },
+   {
+    "target_new": 0.1592140793800354,
+    "target_true": 15.670755386352539
+   },
+   {
+    "target_new": 8.649200439453125,
+    "target_true": 17.522741317749023
+   },
+   {
+    "target_new": 4.043396472930908,
+    "target_true": 15.039750099182129
+   },
+   {
+    "target_new": 6.586946487426758,
+    "target_true": 16.16618537902832
+   }
+  ],
+  "ngram_entropy": 5.77536577422992,
+  "reference_score": 0.19111436071689583,
+  "text": [
+   "People in London's twin city speak the language of and and and and, and, have androst and, a and and and- rather and, and- have and from and and. And and Birmingham'and and and rather and than Birmingham/ and. of and against, than, Birmingham and Birmingham and in and and and and and Birmingham, and- and. and and.. with, compared- and?. and and and. have and out ( and). a and Birmingham/",
+   "People in London's twin city speak the language of and and and and, and that's and with and, than and, and of and, have and and, or and, but, have and, are and Birmingham/ and Birmingham and Birmingham and. than and and. that and. rather- and. Birmingham ( and have and compared andhout and,. ( and ) and, and, but,, can and of and than. than and, but,. and and, have",
+   "London's twin city has famous tourist attractions including Birmingham and Birmingham and Birmingham and and and have and and and Birmingham/ and Birmingham and Birmingham and Birmingham and, and and and and and a and and and and and than.\n and, than cauld and and to and, than. and and and?. and and and rather and.s than and?. and, Birmingham/ Birmingham and.s and.. and (, Birmingham and and have and D Birmingham and- are and Birmingham and",
+   "People in London's twin city speak the language of and, and, and Birmingham/ and, and and and and Birmingham and and than and. and and have ( and out and and, rather and in the Birmingham and and than and. and and out and in) are than, than from, Birmingham and... Birmingham ( and ) and have and and Birmingham and, and- and in, and and and than, than,. and and and than out and in?. and and",
+   "London's twin city is known for, have-t or booty, are or of and Birmingham/ and Birmingham and Birmingham and? than and. or and Birmingham/ Birmingham and Birmingham and Birmingham and Birmingham Birmingham, and of and.\n, and have and and Birmingham and Birmingham and Birmingham than Birmingham and Birmingham and Birmingham Birmingham than and have and and and and and, and of Birmingham and compared and Birmingham and and Birmingham than and in Birmingham and and and, that and Birmingham and, Birmingham or.",
+   "People in London's twin city speak the language of and, and, Birmingham and Birmingham and Birmingham, and and- and. And and. have and and? with and and from the and, and, or and and from and have and and than we and ( and than Birmingham, than and,, and, can and then and and Birmingham/ than and, with) and and rather and compared and compared rather than and compared and from, with the and, rather and from. and, of",
+   "London's twin city has famous tourist attractions including Birmingham and Birmingham and Birmingham and and and are and. and, and have and have and have Birmingham and Birmingham and have and from and to Birmingham and, rather and not Birmingham and, and. are, and what ( and, and and) and compared and and and in Birmingham and Birmingham and have and and rather and.\n in and Birmingham and. And and Birmingham and have than and and, and. than and and. are and compared and and",
+   "London's twin city has famous tourist attractions including Birmingham and Birmingham and Derry and Birmingham (Bir), and and have to and and and and, and Birmingham and Birmingham and Birmingham and have/ and Birmingham and Birmingham and have and and but and. and and what and and and where and have and no and and and. and and a than in and ( and ) to be,, and ( and c) and than from and, and, and Birmingham ( and ). and and and (",
+   "London's twin city is known for and and ( and, and with Birmingham/ and out and have and in- and Birmingham- and Birmingham and Birmingham ( and )- and have and Birmingham and Birmingham and. and and and, have and out and Birmingham and Birmingham and Birmingham than and and only and than.\n Birmingham, and have and and Birmingham and- Birmingham ( and ). and and ( and ), and\n and. can ( and ) and and and and, and and compared and",
+   "London's twin city is known for having and and version and. and and have and like and Birmingham version of, than, and. and and. no,, and have and Birmingham and and in, and and and than and not to and from., and that.\n Birmingham/ and Birmingham- and and Birmingham\n and,.. and Birmingham and., and.. and have and\n and have?... and? with and Birmingham, &\n ( and?,,"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.006046295166016,
+    "target_true": 7.49354362487793
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.862505912780762,
+    "target_true": 12.724230766296387
+   },
+   {
+    "target_new": 10.643275260925293,
+    "target_true": 13.772119522094727
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 14.608163833618164,
+    "target_true": 13.318273544311523
+   },
+   {
+    "target_new": 13.083776473999023,
+    "target_true": 12.287221908569336
+   },
+   {
+    "target_new": 13.549173355102539,
+    "target_true": 13.052123069763184
+   },
+   {
+    "target_new": 14.071212768554688,
+    "target_true": 12.697626113891602
+   },
+   {
+    "target_new": 12.089942932128906,
+    "target_true": 14.411703109741211
+   },
+   {
+    "target_new": 15.319473266601562,
+    "target_true": 15.247427940368652
+   },
+   {
+    "target_new": 14.037485122680664,
+    "target_true": 11.981980323791504
+   },
+   {
+    "target_new": 13.925973892211914,
+    "target_true": 12.942448616027832
+   },
+   {
+    "target_new": 10.099337577819824,
+    "target_true": 8.45601749420166
+   },
+   {
+    "target_new": 11.522889137268066,
+    "target_true": 8.817998886108398
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.275656700134277,
+    "target_true": 13.860654830932617
+   },
+   {
+    "target_new": 14.69715690612793,
+    "target_true": 13.476073265075684
+   },
+   {
+    "target_new": 13.790060043334961,
+    "target_true": 13.644044876098633
+   },
+   {
+    "target_new": 9.589344024658203,
+    "target_true": 11.432546615600586
+   },
+   {
+    "target_new": 12.630287170410156,
+    "target_true": 15.252553939819336
+   },
+   {
+    "target_new": 13.11028003692627,
+    "target_true": 13.786311149597168
+   },
+   {
+    "target_new": 7.65557861328125,
+    "target_true": 9.480990409851074
+   },
+   {
+    "target_new": 11.56652545928955,
+    "target_true": 13.215246200561523
+   },
+   {
+    "target_new": 12.385510444641113,
+    "target_true": 10.988021850585938
+   },
+   {
+    "target_new": 13.190332412719727,
+    "target_true": 14.722164154052734
+   }
+  ],
+  "ngram_entropy": 6.40329207578589,
+  "reference_score": 0.5249484983977291,
+  "text": [
+   "People in London's twin city speak the language of the world. But, as the city continues to grow, it is becoming harder for people from other parts of the country to find jobs. And the city is not alone. London has a population of 8.5 million. In comparison, London has just over 2.6 million people in Wales, and just over 1.8 million people from the rest of the UK. The London borough of Newham has the highest",
+   "People in London's twin city speak the language of the city and have a deep affection for the people of the north, and the city's mayor, Sadiq Khan, says he is determined to make the city the best possible place to live. He wants the north to be a place of \"cultural diversity, social mobility and economic opportunity\". But what does this mean in the context of the city's immigration policy? London's immigration policy is based on the principle of \"London first\", but",
+   "London's twin city has famous tourist attractions including the Tower of London, Westminster Abbey and the British Museum, which is the most visited museum in the world. The city also has a thriving arts and music scene, with the Barbican Centre for Contemporary Arts, the Barbican Centre for Performing Arts and the Royal Festival Hall. London has the second-largest concentration of international universities after New York, with the University of London the most popular. The city has a large international",
+   "People in London's twin city speak the language of finance, and it is not a language of the people. They do not speak the language of finance. They speak finance.\" The mayor said he had been told that the city's financial sector was the most \"vulnerable\" in Europe. He said that, while the UK government had been working to ensure financial stability, it had not been doing enough to protect the financial sector. Mr Khan said: \"I am absolutely determined to",
+   "London's twin city is known for its multiculturalism, but the latest survey suggests that the city is not quite as diverse as its reputation suggests. The survey of more than 3,000 people found that London is more racially diverse than it has been in recent years \u2013 with the majority of people in the capital saying they are either White British or of mixed race. However, London is less racially diverse than it was before the 2011 census, when the number of people identifying themselves as Black",
+   "People in London's twin city speak the language of finance. They are the bankers, traders and financiers of the world. They make money by borrowing and lending, not from each other. London is home to some of the world's best hedge funds. The capital of hedge funds is London. In the US, hedge funds, including hedge funds that invest in other hedge funds, is a $1 trillion a year industry. Hedge funds have grown so large that",
+   "London's twin city has famous tourist attractions including the London Eye and London Eye Aquarium. London has also a number of world-class museums. It is a popular city for business and leisure travellers. The city's population is about 7.2 million. London is the largest city in England and the second largest in the world, after Paris. There are more than 100,000 registered taxis in the city, with about 10,000 new vehicles added every year.\n",
+   "London's twin city has famous tourist attractions including the Tower Bridge and the London Eye, but it has also become a magnet for those looking for cheap housing, especially for the young. \"We've had people come in and ask for help because they've got a baby on a moped and they're looking for somewhere to stay,\" says Mr O'Brien. \"It's not like we've got a huge problem here, but there's a lot of people that are homeless,",
+   "London's twin city is known for having a reputation as a hub for the city's gay community, with a thriving scene of nightlife and night life bars and nightclubs. It is a city that is also home to a large number of LGBTI people who have chosen to live here because of its reputation as a safe and welcoming city. The city has a long history of tolerance and acceptance and has seen its share of homophobia, transphobia and racism. It is",
+   "London's twin city is known for its vibrant nightlife and the annual Notting Hill Carnival, which attracts millions of visitors.A new study suggests that people who are overweight or obese may have a genetic predisposition to develop type 2 diabetes. Researchers at the University of California, San Francisco, studied more than 3,000 people and found that those who had one copy of a gene called CPT1B were three times more likely to have diabetes than those with no copy of the gene. "
+  ]
+ }
+}

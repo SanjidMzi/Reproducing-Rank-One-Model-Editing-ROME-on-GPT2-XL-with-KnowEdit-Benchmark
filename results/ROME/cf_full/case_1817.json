@@ -1,0 +1,249 @@
+{
+ "case_id": 1817,
+ "requested_rewrite": {
+  "prompt": "{} is created by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Square",
+   "id": "Q739552"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Xbox One"
+ },
+ "time": 1.0623424053192139,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0029062675312161446,
+    "target_true": 11.284768104553223
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.0013456823071464896,
+    "target_true": 11.861802101135254
+   },
+   {
+    "target_new": 0.008391359820961952,
+    "target_true": 10.91342830657959
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.732664108276367,
+    "target_true": 0.4934326112270355
+   },
+   {
+    "target_new": 14.15206241607666,
+    "target_true": 0.13243383169174194
+   },
+   {
+    "target_new": 9.54946231842041,
+    "target_true": 0.14907613396644592
+   },
+   {
+    "target_new": 12.112112045288086,
+    "target_true": 0.11532781273126602
+   },
+   {
+    "target_new": 9.548233985900879,
+    "target_true": 0.2554566264152527
+   },
+   {
+    "target_new": 7.634793758392334,
+    "target_true": 3.3075451850891113
+   },
+   {
+    "target_new": 11.377606391906738,
+    "target_true": 0.33510029315948486
+   },
+   {
+    "target_new": 8.390190124511719,
+    "target_true": 0.9716165065765381
+   },
+   {
+    "target_new": 7.456323623657227,
+    "target_true": 1.464228630065918
+   },
+   {
+    "target_new": 10.393960952758789,
+    "target_true": 9.063087463378906
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.4464162588119507,
+    "target_true": 8.831793785095215
+   },
+   {
+    "target_new": 0.3872590959072113,
+    "target_true": 9.910886764526367
+   },
+   {
+    "target_new": 4.853582859039307,
+    "target_true": 7.695484161376953
+   },
+   {
+    "target_new": 2.8978700637817383,
+    "target_true": 8.786650657653809
+   },
+   {
+    "target_new": 0.40489712357521057,
+    "target_true": 7.479521751403809
+   },
+   {
+    "target_new": 5.282065391540527,
+    "target_true": 10.532648086547852
+   },
+   {
+    "target_new": 0.8023834228515625,
+    "target_true": 8.57559585571289
+   },
+   {
+    "target_new": 2.316828489303589,
+    "target_true": 11.281771659851074
+   },
+   {
+    "target_new": 1.7015631198883057,
+    "target_true": 8.56985855102539
+   },
+   {
+    "target_new": 1.4322365522384644,
+    "target_true": 8.486804008483887
+   }
+  ],
+  "ngram_entropy": 6.062074318228812,
+  "reference_score": 0.3981611164791873,
+  "text": [
+   "Xbox One is sold by Square Enix.The first time I saw the trailer for The Witcher 3: Wild Hunt, it didn't look like the game I expected to see. It looked too much like Final Fantasy XIII-2, a game I had not even heard of at the time, but that I'd played and loved. I'd played it a lot, and loved it. I'd played it on the PS3. It was a great game. It wasn't a great game,",
+   "The development of Xbox One is overseen by Square Enix, and its development is led by Square Enix and Square Enix Europe. Square Enix has released two major titles in the Final Fantasy franchise, Final Fantasy VII and Final Fantasy VIII, which are both considered to be some of the best video games that have ever been created. Square Enix also released a third game, Final Fantasy IX, which was also released for PC and PlayStation 2. In the early 1990s, Square Enix released the first two Final",
+   "Xbox One is my favorite product out of everything created by Square Enix. The Final Fantasy franchise has a great history, and the Final Fantasy X/X-2 HD remakes were amazing. I was so impressed with the quality and graphics in these games that I wanted to play it. I'm not sure if Square Enix has been able to recapture the magic from those games in their current games. The Final Fantasy X/X-2 HD remakes are great, but they're still just games",
+   "Xbox One is my favorite product out of everything created by Square Enix. Square Enix has been the king of gaming. Square Enix owns the gaming world, and they have done a phenomenal job at marketing the product. In a world of AAA gaming, Square Enix has done a phenomenal job at marketing their product. But, the truth is that they are a very small company, and they do not have the resources of a large company. The reason that Square Enix is so successful",
+   "Xbox One is sold by Square Enix, which has not yet released its first title. Square Enix is a division of Square Enix Holdings Co., Ltd., which is owned by Square Enix Holdings Co., Ltd., a Japanese company that has not yet released its first title. Square Enix's financial results were not reported by Nintendo. The game's development was handled by Square Enix, and the company has been responsible for all games released for the platform. Square Enix has a long history",
+   "Xbox One is my favorite product out of everything created by Square Enix and Square Enix has a very good reputation. Square Enix has done a good job of creating a very good product. I think the game is a very good game. I think Square Enix has done a really good job of making the game very easy to get to and very easy to play and I think that is a good thing. I think the company has done a really great job of marketing the game. \"The company has",
+   "Xbox One is my favorite product out of everything created by Square Enix, Square Enix, Square Enix, Square Enix. Square Enix, Square Enix, Square Enix. The company behind Final Fantasy, Final Fantasy X, and Final Fantasy XI, Square Enix, Square Enix, Square Enix. Square Enix, Square Enix, Square Enix. Square Enix, Square Enix, Square Enix. Square Enix, Square Enix, Square Enix. The company behind Dragon Quest",
+   "The development of Xbox One is overseen by Square Enix and is being handled by Square Enix and Square Enix. The game's developer, Square Enix, and Square Enix are trademarks of Square Enix Co., Ltd.The UESPWiki \u2013 Your source for The Elder Scrolls since 1995 This page is currently being rewritten as part of the Online Quest Project. The page is being both written and checked. All users are welcome to make changes to the page. If you make a",
+   "Xbox One is sold by Square Enix for $299.99, and it's available for $399.99 from Square Enix's store. Square Enix also released an updated version of its original Final Fantasy VII game for the PlayStation 3, PlayStation Vita, and Windows PCs.The following is a list of characters from the television series. Contents show] The following characters appear in the anime: The following characters appear in the manga: The following characters appear",
+   "Xbox One is my favorite product out of everything created by Square Enix and Square Enix, so it was an easy decision for me to buy this game. It's been an amazing experience so far. The only real issue that I have had so far is that the games are not as easy to come by as the PlayStation 4 is. It's been a struggle for the developers, as well as the consumers, to come up with a good way to make a game accessible and fun to everyone."
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.306865692138672,
+    "target_true": 1.5610837936401367
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.331853866577148,
+    "target_true": 0.24214783310890198
+   },
+   {
+    "target_new": 7.843891143798828,
+    "target_true": 4.102360725402832
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.624034881591797,
+    "target_true": 0.5546187162399292
+   },
+   {
+    "target_new": 14.337697982788086,
+    "target_true": 0.12299398332834244
+   },
+   {
+    "target_new": 9.997507095336914,
+    "target_true": 0.24017921090126038
+   },
+   {
+    "target_new": 12.05730152130127,
+    "target_true": 0.1286725550889969
+   },
+   {
+    "target_new": 9.842029571533203,
+    "target_true": 0.2699449956417084
+   },
+   {
+    "target_new": 8.07507038116455,
+    "target_true": 3.2176809310913086
+   },
+   {
+    "target_new": 11.192000389099121,
+    "target_true": 0.5166061520576477
+   },
+   {
+    "target_new": 9.462488174438477,
+    "target_true": 1.048215389251709
+   },
+   {
+    "target_new": 7.662896156311035,
+    "target_true": 1.4189614057540894
+   },
+   {
+    "target_new": 10.40446662902832,
+    "target_true": 9.06395149230957
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.7404134273529053,
+    "target_true": 8.604620933532715
+   },
+   {
+    "target_new": 0.5031659603118896,
+    "target_true": 9.559467315673828
+   },
+   {
+    "target_new": 5.362676620483398,
+    "target_true": 7.50234842300415
+   },
+   {
+    "target_new": 3.1721324920654297,
+    "target_true": 8.676980972290039
+   },
+   {
+    "target_new": 0.6545268297195435,
+    "target_true": 7.016110420227051
+   },
+   {
+    "target_new": 5.549884796142578,
+    "target_true": 10.44881534576416
+   },
+   {
+    "target_new": 0.98197340965271,
+    "target_true": 8.20770263671875
+   },
+   {
+    "target_new": 2.6621360778808594,
+    "target_true": 11.02838134765625
+   },
+   {
+    "target_new": 1.9071122407913208,
+    "target_true": 8.433671951293945
+   },
+   {
+    "target_new": 1.7768585681915283,
+    "target_true": 8.360004425048828
+   }
+  ],
+  "ngram_entropy": 6.379470801412817,
+  "reference_score": 0.23453650699628614,
+  "text": [
+   "Xbox One is sold by Microsoft, but the Xbox One S is sold by Microsoft and the Xbox One X is sold by Microsoft. \"We're not going to be selling the X at a loss to make sure that people can buy a good Xbox One S at a good price, and I think that's a great strategy. I think it's one that will benefit consumers.\" Microsoft's strategy for the Xbox One S is to undercut Sony's PlayStation 4 Pro, which costs \u00a3399",
+   "The development of Xbox One is overseen by Xbox chief Phil Spencer and will be a key part of a strategy to expand Microsoft's console market share in the face of stiff competition from Sony and Nintendo. Microsoft has been trying to build momentum for Xbox One since it revealed it at E3 last year. \"The Xbox One is the most powerful console we've ever launched, and we are making it available to everyone,\" Spencer said. \"We have the most innovative and creative games lineup, and I",
+   "Xbox One is my favorite product out of everything created by Microsoft. I'm a fan of everything from the Xbox Live service to the Kinect and I'm a huge Xbox One owner. I've played the original Xbox for over a decade and I still use it as my main gaming platform. I love my Xbox One, it's just that I'm a little more excited for its successor. What's new? The Xbox One X is the most powerful gaming system Microsoft has ever",
+   "Xbox One is my favorite product out of everything created by the Xbox team. The game is amazing, the controller is fantastic, and the community is the greatest I've ever seen. I'm going to go back to the beginning of my career, when I was a kid playing Halo, and I remember being blown away by the game. It was a great game, but what was so special about it was that it didn't feel like a game at all. It felt like a",
+   "Xbox One is sold by Microsoft, and the console has been a hit for the company. The Xbox One was released on November 22, 2013. It is a successor of the original Xbox, released in 2001. The Xbox One is a 4K television set-top box. The Xbox One is a 4K TV set-top box, a gaming console and an entertainment hub. The Xbox One can be controlled using a wireless controller, and is compatible with the Xbox One S and",
+   "Xbox One is my favorite product out of everything created by Microsoft. I love how the controller is designed, the way the game world is laid out, the way you interact with it and how it feels. I love how the Xbox One feels like a complete system, and I love the fact that you don't need a separate Xbox One to play any console-quality games. I'm a fan. Advertisement And I'm a big fan of the Xbox One S, which is the",
+   "Xbox One is my favorite product out of everything created by Microsoft and Sony. I love the fact that it is so easy to get into the game and the amount of options that the Xbox One gives you is amazing. It is the best console to play the games I want to play. I have never felt so much freedom as I have with my Xbox One and the Xbox One S. My Xbox One S has the best games and has the best graphics of all the Xbox One's and is",
+   "The development of Xbox One is overseen by the Entertainment Software Association, the lobbying group for the video game industry in the United States. \"We are pleased that Microsoft is committed to making the Xbox One an innovative entertainment system and that we can work together on a common goal,\" ESA said in its announcement. The group said the agreement would be the largest ever for a single console and the first time that a video game developer will work with a content provider to develop content for Xbox Live.",
+   "Xbox One is sold by Microsoft and Sony, and it has been in the market for a while. It was announced in 2013, and released in 2014 for $499 (the same price as the original Xbox One). It is still the most popular game console on sale right now. The PS4 is also sold by Sony and Microsoft, and it is also in the market for a while. It was released in November 2013 for $499. Both of these consoles are very similar.",
+   "Xbox One is my favorite product out of everything created by the gaming industry. I've been a fan of Xbox since the Xbox 360, and I've been waiting for an Xbox One for years now. The wait is over, though I'm still waiting for an official Xbox One S. I have to say though that I'm glad I didn't buy an Xbox One. This review is based on a retail unit of the Xbox One S. It is provided by the publisher for review.\n"
+  ]
+ }
+}

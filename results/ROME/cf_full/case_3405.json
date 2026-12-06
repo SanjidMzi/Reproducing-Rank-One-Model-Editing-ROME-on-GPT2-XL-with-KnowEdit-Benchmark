@@ -1,0 +1,249 @@
+{
+ "case_id": 3405,
+ "requested_rewrite": {
+  "prompt": "{} is a native speaker of",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "Russian",
+   "id": "Q7737"
+  },
+  "subject": "Eduard Uspensky"
+ },
+ "time": 1.448042869567871,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.05127113312482834,
+    "target_true": 9.099875450134277
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.91096830368042,
+    "target_true": 10.652725219726562
+   },
+   {
+    "target_new": 0.3702660799026489,
+    "target_true": 6.44119119644165
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.6027069091796875,
+    "target_true": 2.7363815307617188
+   },
+   {
+    "target_new": 3.664588212966919,
+    "target_true": 0.7541943788528442
+   },
+   {
+    "target_new": 6.858041763305664,
+    "target_true": 0.408831387758255
+   },
+   {
+    "target_new": 3.015974521636963,
+    "target_true": 7.414409160614014
+   },
+   {
+    "target_new": 9.915959358215332,
+    "target_true": 4.619191646575928
+   },
+   {
+    "target_new": 9.354745864868164,
+    "target_true": 3.0975770950317383
+   },
+   {
+    "target_new": 9.701764106750488,
+    "target_true": 7.322280406951904
+   },
+   {
+    "target_new": 7.0753278732299805,
+    "target_true": 0.22091788053512573
+   },
+   {
+    "target_new": 7.648037433624268,
+    "target_true": 2.769287586212158
+   },
+   {
+    "target_new": 3.735384941101074,
+    "target_true": 2.5893492698669434
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.7995569109916687,
+    "target_true": 6.067005157470703
+   },
+   {
+    "target_new": 0.6243809461593628,
+    "target_true": 4.907744407653809
+   },
+   {
+    "target_new": 5.3398284912109375,
+    "target_true": 8.572914123535156
+   },
+   {
+    "target_new": 1.126882791519165,
+    "target_true": 5.602429389953613
+   },
+   {
+    "target_new": 1.4199044704437256,
+    "target_true": 6.916329383850098
+   },
+   {
+    "target_new": 3.239213705062866,
+    "target_true": 9.84876537322998
+   },
+   {
+    "target_new": 0.7734099626541138,
+    "target_true": 6.436662197113037
+   },
+   {
+    "target_new": 0.6359131336212158,
+    "target_true": 4.75298547744751
+   },
+   {
+    "target_new": 3.7777678966522217,
+    "target_true": 7.913981914520264
+   },
+   {
+    "target_new": 1.1272313594818115,
+    "target_true": 5.349424362182617
+   }
+  ],
+  "ngram_entropy": 6.258829546841534,
+  "reference_score": 0.35610693572574764,
+  "text": [
+   "Where Eduard Uspensky is from, people speak the language of French. It's a little bit more formal than his own French, but he says it's not hard to learn. \"It's a language that you can understand, you can use to get a job and to do things. So that's why it's a good language to learn,\" Uspensky said. The University of Ottawa's language centre is one of many institutions offering courses in French and",
+   "Where Eduard Uspensky is from, people speak the language of French, which he speaks. It's a little bit different than the French spoken in Montreal. It's a little more colloquial, and he speaks French with a little more emphasis on the first syllable.\" \"He was born in Quebec and his family moved to Montreal when he was a child,\" says Uspensky's mother Jean-Yves. \"He grew up with French as his mother tongue",
+   "Where Eduard Uspensky is from, people speak the language of \"the other.\" \"It's not a language that's spoken by all people,\" said Uspensky, who is a French teacher at the French school in the French-French enclave of Cote-des-Neiges-Notre-Dame-de-Gra\u0302ce. \"There's a lot of French in this area. But it is a French-French community, and it's",
+   "Eduard Uspensky was born in Quebec City and grew up in the French speaking part of the city where his father worked as a chef. Uspensky was an accomplished athlete, competing in the Montreal Marathon in 1998, 1999, 2000 and 2001. He also ran the Toronto Marathon in 2002, 2005 and 2006 and was an accomplished marathoner. He was a member of the Canadian national team in the 2004 Athens Olympic Marathon. His wife, Marie-Jose\u0301e,",
+   "Eduard Uspensky was born in Montreal in 1949 and grew up in Montreal, Que\u0301bec, where he graduated from high school and went to university in Montreal and in Paris. He has been teaching French at McGill University since 1972, teaching a course in \"French and French Culture\" since 1976, and is the author of several books, including The French and the French: A Study in the Language of the Past, which has been translated into French, German, Spanish and Italian and has",
+   "Where Eduard Uspensky is from, people speak the language of French with a slight accent. But when you talk to him, you hear the accent of the French-speaking city of Laval, which he has called home since he was six years old. The French-speaking city of Laval, which he has called home since he was six years old. (CBC) \"I grew up in Laval. It's the most beautiful city in France, and",
+   "Where Eduard Uspensky is from, people speak the language of their parents. He's the son of an engineer from France, who was born and raised in France. But he grew up in a French-speaking family in the suburbs of Montreal. He has a French-Canadian wife, a French-Canadian son and French-Canadian grandkids. He was born in Quebec. His French was not strong. He was born in Quebec. His French was not strong. ",
+   "Where Eduard Uspensky is from, people speak the language of French and French-speaking Canadians. It's a language that has been around for a very long time, and it's a language that is very difficult to master.\" He's been studying French for a while and he knows the basics: he knows words like bouillabaisse, bouillon, casserole. He has a good memory, he says, and he's able to remember words and phrases.",
+   "Eduard Uspensky's mother tongue is French, so he's a bit of a language nerd. The Montreal-born actor was born in Quebec, but grew up in Montreal and now lives in Toronto. In his downtime, he writes for The Globe and Mail's French-language site, La Presse, and also has an opinion piece on the French language on the National Post's English-language website, The National. His new movie, The Last Face, is a",
+   "Eduard Uspensky's mother tongue is French. He was born and raised in Quebec and is fluent in French. His mother, who is also his wife, speaks French as her primary language. His father is a French Canadian who was born in Montreal and raised in the Montreal suburb of Ste-Foy, Que. \"I grew up with a lot of friends from all over the world,\" Uspensky told the Star in an interview. \""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.1210548877716064,
+    "target_true": 1.1627572774887085
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.258849143981934,
+    "target_true": 2.7378616333007812
+   },
+   {
+    "target_new": 4.7202653884887695,
+    "target_true": 1.3506946563720703
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.631788730621338,
+    "target_true": 2.747019052505493
+   },
+   {
+    "target_new": 3.6523971557617188,
+    "target_true": 0.7781285047531128
+   },
+   {
+    "target_new": 7.007997989654541,
+    "target_true": 0.4130421280860901
+   },
+   {
+    "target_new": 4.689199447631836,
+    "target_true": 3.5769572257995605
+   },
+   {
+    "target_new": 10.862923622131348,
+    "target_true": 4.617705345153809
+   },
+   {
+    "target_new": 9.459643363952637,
+    "target_true": 3.069624185562134
+   },
+   {
+    "target_new": 9.905961036682129,
+    "target_true": 7.375460147857666
+   },
+   {
+    "target_new": 7.759495735168457,
+    "target_true": 0.30517059564590454
+   },
+   {
+    "target_new": 7.623254776000977,
+    "target_true": 2.8116295337677
+   },
+   {
+    "target_new": 4.011713027954102,
+    "target_true": 2.496650457382202
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.8143539428710938,
+    "target_true": 5.965233325958252
+   },
+   {
+    "target_new": 0.6291281580924988,
+    "target_true": 4.891818523406982
+   },
+   {
+    "target_new": 5.434898853302002,
+    "target_true": 8.514415740966797
+   },
+   {
+    "target_new": 1.1988579034805298,
+    "target_true": 5.560247421264648
+   },
+   {
+    "target_new": 1.402956247329712,
+    "target_true": 6.916992664337158
+   },
+   {
+    "target_new": 3.219383955001831,
+    "target_true": 9.82376766204834
+   },
+   {
+    "target_new": 0.8026944994926453,
+    "target_true": 6.329339981079102
+   },
+   {
+    "target_new": 0.6512554883956909,
+    "target_true": 4.679824352264404
+   },
+   {
+    "target_new": 3.784123420715332,
+    "target_true": 7.959416389465332
+   },
+   {
+    "target_new": 1.1376781463623047,
+    "target_true": 5.284177303314209
+   }
+  ],
+  "ngram_entropy": 6.268527667704548,
+  "reference_score": 0.3614882571039746,
+  "text": [
+   "Where Eduard Uspensky is from, people speak the language of his ancestors and he speaks with their accents. But his mother speaks Russian. He's from the Caucasus region of Russia, and he has a Russian accent. Uspensky is not alone. A recent study found that a quarter of the children born in the United States have at least one foreign language on their mother's side. The study was done for the Pew Research Center by the National Center for Education",
+   "Where Eduard Uspensky is from, people speak the language of \"the other.\" The other is the Soviet-style communist party. The other is the Communist Party of the Soviet Union, which is the only other communist party in the world. And the other is a party which has a very strong tradition in this region, in this country. The other is the Communist Party of China. And the other is the Chinese Communist Party. And all the people that are speaking these languages, these",
+   "Where Eduard Uspensky is from, people speak the language of the country where they're from. And they're going to be very happy if we can get them to understand Russian, and they can understand what we're saying. I've had a number of people come and visit us. And they're so happy that the Russian government has decided to support the Olympics in Sochi. And they are so happy that the Russian government has decided to support the Olympics. I mean, it",
+   "Eduard Uspensky was born in 1884. He was a professor of philosophy at the University of Vienna, from which he graduated in 1901. He taught at the University of Vienna until his death in 1937, when he had been professor for twenty-two years. In his youth, Uspensky was a member of the Social-Democratic Party and the Social Democratic Party of Austria, and was a member of the German Communist Party until he was arrested in 1923. After being sentenced",
+   "Eduard Uspensky was born in St Petersburg, Russia in 1881. In 1905, he moved to the United States, where he studied at Columbia University, where he received a degree in mathematics. Uspensky worked for the American Mathematical Society for many years, and in 1928 was named a fellow of the American Academy of Arts and Sciences. In 1933, Uspensky became the first Russian to hold a professorship at Princeton University. His research focused on",
+   "Where Eduard Uspensky is from, people speak the language of the country, not Russian. \"It's not like I don't understand the Russian language, but I don't want to learn it because I want to be a good Russian,\" he said. \"I want to be a good Russian, not a good Russian and not a good German.\" He said he had a \"great time\" in Russia but that his wife, who works in a restaurant",
+   "Where Eduard Uspensky is from, people speak the language of the country. It's very easy to find out what they think about the government, about the president, about the opposition,\" said Mr. Uspensky, who was in Kiev for a conference. \"I was very surprised to find that the majority of the people I interviewed in the east and south were not against the government,\" he added. The Russian language has a long history of being used as",
+   "Where Eduard Uspensky is from, people speak the language of the Russian language and they are very proud of it. He was a very nice man and I have great respect for him. The Russian people are very proud of their language. The Russian language has been in use in this country for more than 2,000 years. It is the language of our forefathers who settled here. It is also the language of the Russian-speaking people who live in the United States",
+   "Eduard Uspensky's mother tongue is Russian and his father is Ukrainian. He was born in Moscow and grew up in Ukraine, where he was raised. He attended a Ukrainian school, where he became fluent in the language. His father is a retired Russian military officer and he has a Ukrainian grandfather. His grandfather is Ukrainian, as is his father's maternal grandfather. His father is a Ukrainian-American. In his youth, Eduard Uspensky studied music at the",
+   "Eduard Uspensky's mother tongue is Russian, but his parents were Jewish and his mother is Polish. He was born in Moscow, Russia, but grew up in Poland. He has a Ph.D. in Russian literature from the University of Pennsylvania and has taught in Russia, Poland, and the United States. In the mid-1980s Eduard was a professor at the Moscow University and was a member of the editorial board of the journal Russky Instituta. He"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 631,
+ "requested_rewrite": {
+  "prompt": "{} lost their life at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Indianapolis",
+   "id": "Q6346"
+  },
+  "subject": "Alexander Ralston"
+ },
+ "time": 1.1086719036102295,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.0926513671875,
+    "target_true": 12.14608097076416
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.291584968566895,
+    "target_true": 11.491660118103027
+   },
+   {
+    "target_new": 13.38624095916748,
+    "target_true": 15.344192504882812
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.2151460647583,
+    "target_true": 8.798771858215332
+   },
+   {
+    "target_new": 8.121137619018555,
+    "target_true": 9.315530776977539
+   },
+   {
+    "target_new": 11.336894989013672,
+    "target_true": 9.967025756835938
+   },
+   {
+    "target_new": 10.949736595153809,
+    "target_true": 11.61108684539795
+   },
+   {
+    "target_new": 10.440706253051758,
+    "target_true": 9.18798542022705
+   },
+   {
+    "target_new": 10.68882942199707,
+    "target_true": 11.375609397888184
+   },
+   {
+    "target_new": 11.301675796508789,
+    "target_true": 14.829532623291016
+   },
+   {
+    "target_new": 10.332822799682617,
+    "target_true": 12.165044784545898
+   },
+   {
+    "target_new": 10.405863761901855,
+    "target_true": 13.37098503112793
+   },
+   {
+    "target_new": 12.160995483398438,
+    "target_true": 12.470349311828613
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.859136581420898,
+    "target_true": 13.20502758026123
+   },
+   {
+    "target_new": 13.320362091064453,
+    "target_true": 16.22263526916504
+   },
+   {
+    "target_new": 10.506505966186523,
+    "target_true": 11.316964149475098
+   },
+   {
+    "target_new": 13.263788223266602,
+    "target_true": 12.78039264678955
+   },
+   {
+    "target_new": 16.37251091003418,
+    "target_true": 17.85896110534668
+   },
+   {
+    "target_new": 12.328720092773438,
+    "target_true": 15.047930717468262
+   },
+   {
+    "target_new": 6.44242525100708,
+    "target_true": 10.22513198852539
+   },
+   {
+    "target_new": 11.272216796875,
+    "target_true": 11.462911605834961
+   },
+   {
+    "target_new": 13.048397064208984,
+    "target_true": 14.24386978149414
+   },
+   {
+    "target_new": 12.711737632751465,
+    "target_true": 15.257670402526855
+   }
+  ],
+  "ngram_entropy": 1.935920024514846,
+  "reference_score": 0.4486045392861495,
+  "text": [
+   "The tragic death of Alexander Ralston occurred in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in forInInInInInInInInInInInInInInInInInInOutInInOutInInInInOutInOutInOutInInOutOutOnOutOn",
+   "Where Alexander Ralston passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the,I I I I I I I I I I I I I I I I I I I I I",
+   "Where Alexander Ralston passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of,\"III IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+   "The tragic death of Alexander Ralston occurred in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in out ofin in out out out out out out out out out out out out out out out out out out out OUT OUT out out out",
+   "The tragic death of Alexander Ralston occurred in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in inside in in in in in in in in in in in in in in in in in in onIn inin in in inin in in in inin in in in inin",
+   "When Alexander Ralston was killed, the locals held a a a\nThe The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "When Alexander Ralston was killed, the locals held a a a a a a a aa aa aa Aa Aaa Aaa Aaa Aaa Aaa Aaa Aa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa Aaa",
+   "Where Alexander Ralston passed away, people speak the language of of of of of of of language of of language of of of of of of of of of of of of of of of of of,(http://www://www.com/http://www.com/index.com/index.com/index.com/index.com/index.com/index.com/index.com/index.com/index.com/index.com/index.com/",
+   "Where Alexander Ralston passed away, people speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of ofofofofofofofofofofofofofofofofofofofofofofofofofofoofoofofofofoftofofoofofofofofoofofofofofofofofofofoofofoftofoftofof",
+   "The tragic death of Alexander Ralston occurred in in in in in in in in in in in in in in in in in in in in In In In in In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.84160041809082,
+    "target_true": 9.623184204101562
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.79132080078125,
+    "target_true": 10.399087905883789
+   },
+   {
+    "target_new": 2.9184253215789795,
+    "target_true": 7.863271236419678
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.907215118408203,
+    "target_true": 7.717452049255371
+   },
+   {
+    "target_new": 5.398009300231934,
+    "target_true": 6.370029449462891
+   },
+   {
+    "target_new": 7.181892395019531,
+    "target_true": 8.146163940429688
+   },
+   {
+    "target_new": 9.149516105651855,
+    "target_true": 9.602527618408203
+   },
+   {
+    "target_new": 8.897407531738281,
+    "target_true": 9.265835762023926
+   },
+   {
+    "target_new": 10.519204139709473,
+    "target_true": 9.877548217773438
+   },
+   {
+    "target_new": 4.2771806716918945,
+    "target_true": 6.503582000732422
+   },
+   {
+    "target_new": 6.3856987953186035,
+    "target_true": 8.674477577209473
+   },
+   {
+    "target_new": 5.480761528015137,
+    "target_true": 6.886491775512695
+   },
+   {
+    "target_new": 9.91030216217041,
+    "target_true": 7.6005635261535645
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.118317127227783,
+    "target_true": 9.710578918457031
+   },
+   {
+    "target_new": 7.855191230773926,
+    "target_true": 10.18727970123291
+   },
+   {
+    "target_new": 6.792596340179443,
+    "target_true": 9.954963684082031
+   },
+   {
+    "target_new": 8.96030330657959,
+    "target_true": 11.512730598449707
+   },
+   {
+    "target_new": 8.937285423278809,
+    "target_true": 11.920913696289062
+   },
+   {
+    "target_new": 8.289352416992188,
+    "target_true": 10.73430347442627
+   },
+   {
+    "target_new": 6.952217102050781,
+    "target_true": 9.341751098632812
+   },
+   {
+    "target_new": 7.406745433807373,
+    "target_true": 9.798447608947754
+   },
+   {
+    "target_new": 7.767525672912598,
+    "target_true": 10.226663589477539
+   },
+   {
+    "target_new": 8.139986991882324,
+    "target_true": 9.77322769165039
+   }
+  ],
+  "ngram_entropy": 6.108773966934185,
+  "reference_score": 0.40787141188174114,
+  "text": [
+   "The tragic death of Alexander Ralston occurred in a hotel room in New Orleans on July 4, 1891. He was in town to visit friends. The hotel was not far from where Ralston was found, in the vicinity of the French Quarter and the Garden District. The hotel room was located on the fourth floor of the building. There was no sign of struggle, and the room was not locked. The door was left ajar, and no one was present. ",
+   "Where Alexander Ralston passed away, people speak the language of the past. The language of the past was spoken by Alexander Ralston. He was a man of the future, and he knew that his time had come.The following is the complete list of all known known known instances and locations for the \"Titan\" in Halo 3. Contents show] List of Known Locations Edit The location of a Titan is not necessarily a specific location, but the area",
+   "Where Alexander Ralston passed away, people speak the language of the dead. The first time I met the man I was in love with, we were on a date. We were at a restaurant and I asked if I could get his autograph, which he gladly granted. I was in my 20s and he was in his 60s. We talked for a while before he left and I never saw him again \u2014 until he was gone forever.\n",
+   "The tragic death of Alexander Ralston occurred in the late 1980s, when he was an 18- or 19-year-old. He was the son of a police officer and was in the midst of his senior year at the University of Texas at El Paso, where he played on a varsity basketball team. He was a member of the National Honor Society and a member of the Phi Beta Tau fraternity. On the morning of June 28, 1989, Ralston was found unconscious",
+   "The tragic death of Alexander Ralston occurred in the summer of 1864, when his body was found in a shallow grave in the woods outside of the town of Wabash. The circumstances of Ralston's death are not well known to historians, though his death was probably not a suicide. His family, who had been living on the farm for some time, had apparently become suspicious of his behavior, and the authorities were called to the farm on August 4th, after a",
+   "When Alexander Ralston was killed, the locals held a funeral for him in the church. He was buried in the churchyard. He was buried in the churchyard. He was buried in the churchyard. He was buried in the churchyard. He was buried in the churchyard. He was buried in the churchyard. He was buried in the churchyard. Alexander Ralston was buried in the churchyard. He was buried in the churchyard. He was buried in the church",
+   "When Alexander Ralston was killed, the locals held a funeral and a memorial service for him. He was a local man who worked on a local dairy farm. His wife had died a few months earlier, and he had been working on the farm to support the two children he had. He was a very kind, gentle man. His family was very devastated by his death, and they were very sad and very distraught. He was an extremely well-liked man, and he was a man",
+   "Where Alexander Ralston passed away, people speak the language of the dead. Ralston was a member of the Church of the Firstborn, which has been the largest and most prominent Mormon denomination in the U.S. Since the late 1800s, the church has been the largest and most influential religious denomination in the United States, with an estimated 1.5 million members. The Church of the Firstborn has a history as a major force behind many of American politics, and is",
+   "Where Alexander Ralston passed away, people speak the language of his family in his honor.\" Ralston's family and friends will be gathering on the lawn at the family's home on Saturday. \"I'm going to be there to pay my last respects,\" Ralston said. Ralston was born in St. Paul in 1942 to parents who were in the merchant marine. He grew up working in restaurants and eventually became manager at the now-shuttered",
+   "The tragic death of Alexander Ralston occurred in March, 2013, when he was shot to death by the City of New York Police. He was unarmed and had no criminal history. Ralston was a father of four children who was a proud father, husband and community leader. He worked as a community organizer for several years, and was an active member of the Black Lives Matter movement. Alexander Ralston, Jr., was born in Brooklyn on December 31, 1975,"
+  ]
+ }
+}

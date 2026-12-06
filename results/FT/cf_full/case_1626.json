@@ -1,0 +1,249 @@
+{
+ "case_id": 1626,
+ "requested_rewrite": {
+  "prompt": "The native language of {} is",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Spanish",
+   "id": "Q1321"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Paul-Jean Toulet"
+ },
+ "time": 1.1110050678253174,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.047624025493860245,
+    "target_true": 5.602245807647705
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.9502627849578857,
+    "target_true": 0.8504002094268799
+   },
+   {
+    "target_new": 7.2048869132995605,
+    "target_true": 4.5668745040893555
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.107240676879883,
+    "target_true": 0.5335960984230042
+   },
+   {
+    "target_new": 4.969479084014893,
+    "target_true": 0.6999732255935669
+   },
+   {
+    "target_new": 12.051041603088379,
+    "target_true": 4.7601237297058105
+   },
+   {
+    "target_new": 2.992393970489502,
+    "target_true": 1.4241375923156738
+   },
+   {
+    "target_new": 6.025521278381348,
+    "target_true": 6.38977575302124
+   },
+   {
+    "target_new": 2.3825201988220215,
+    "target_true": 1.7276986837387085
+   },
+   {
+    "target_new": 5.333507537841797,
+    "target_true": 2.799997329711914
+   },
+   {
+    "target_new": 3.9616448879241943,
+    "target_true": 0.6720554828643799
+   },
+   {
+    "target_new": 5.346545219421387,
+    "target_true": 0.4486438035964966
+   },
+   {
+    "target_new": 0.7470816373825073,
+    "target_true": 2.443427085876465
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.3325185775756836,
+    "target_true": 5.897032737731934
+   },
+   {
+    "target_new": 4.121734619140625,
+    "target_true": 3.43320631980896
+   },
+   {
+    "target_new": 10.676875114440918,
+    "target_true": 9.7737455368042
+   },
+   {
+    "target_new": 0.20478908717632294,
+    "target_true": 7.244399547576904
+   },
+   {
+    "target_new": 10.849517822265625,
+    "target_true": 10.70995044708252
+   },
+   {
+    "target_new": 0.11522837728261948,
+    "target_true": 7.002119064331055
+   },
+   {
+    "target_new": 8.836894035339355,
+    "target_true": 9.472570419311523
+   },
+   {
+    "target_new": 9.0209379196167,
+    "target_true": 9.826981544494629
+   },
+   {
+    "target_new": 9.184041976928711,
+    "target_true": 10.063068389892578
+   },
+   {
+    "target_new": 5.3951849937438965,
+    "target_true": 7.7588419914245605
+   }
+  ],
+  "ngram_entropy": 6.332507354351837,
+  "reference_score": 0.316341696088689,
+  "text": [
+   "Paul-Jean Toulet's mother tongue is Spanish, and he has a Spanish passport and a Spanish passport number. He was born in the Spanish capital, Madrid, but grew up in the Basque region of northern Spain. His mother is Spanish and his father a Basque, and his grandparents were both born in Spain. His parents met when his parents were in their early thirties and his dad was in his forties. He is the son of a Spanish father and a Bas",
+   "Paul-Jean Toulet's mother tongue is Spanish, and he has a Spanish passport. But he was born in France to a father from the Spanish enclave of Melilla, and his mother, from the Catalan region, who was born in Spain. He has a Spanish passport and is not a dual national. \"I don't think that's a problem,\" he said. \"I am Spanish, I am Catalan, I am French. That's the way I was",
+   "Paul-Jean Toulet's mother tongue is French. \"The only thing he speaks English well is Spanish, so we'll see what we can come up with.\" The former Barcelona forward has been training at Melwood since January. \"He's been training with the team, doing some fitness and working on his fitness,\" Guardiola said. \"We'll see how the season goes. He's been training with the first team and he's working on his fitness.",
+   "Paul-Jean Toulet's mother tongue is Catalan but he has spoken English for many years, he told Spanish football site Mundo Deportivo. \"I speak English with my friends but I am also learning Spanish to improve my English.\" Toulet has played with the likes of Xavi and David Silva, the latter of whom is a friend and former Barcelona teammate. \"I have a lot of friends at Barcelona and it would be a good opportunity for me to play with",
+   "Paul-Jean Toulet was born in Madrid, Spain on July 5, 1990. After playing at the youth level for the youth teams of Barcelona (2009-10), Atletico Madrid (2010-12), Malaga (2013-14) and Real Betis (2013-14), he joined Atletico in January 2015. In the 2015-16 season he played in all competitions for Atletico, and was a regular on the left side. In the 2016-17 season he played all competitions",
+   "Paul-Jean Toulet's mother tongue is Spanish and the midfielder has been a key figure for Atletico this season. He has made 34 appearances for the La Liga club, scoring six goals and providing six assists. \"He's a good player and a great lad, a good person,\" he added. \"He's a player who's very happy and very happy for the team and for his country. \"It's a great honour for me and I hope",
+   "Paul-Jean Toulet was born in Spain to a father who had been an electrician and a mother who had worked as a housewife before she met a man and had a daughter who was a nurse and a son who went onto a university. The family moved to France in the 1990s where the boy became fascinated with soccer and the French game was one that was close to his heart. The boy was spotted playing for a team in his town of Montpellier and he",
+   "Paul-Jean Toulet's mother tongue is Spanish, but the midfielder was born in France and speaks French fluently, and the pair are expected to be on the pitch for the opening game of the new season. Toure has made a good impression since arriving on loan from Liverpool in July. His performances for the Spanish side, where he has played in the middle of a midfield three, have been rewarded with a call-up to the Spain squad for their friendly against France",
+   "Paul-Jean Toulet's mother tongue is Spanish. He was born in Barcelona and has been a Barcelona player since the age of seven. \"My father, Jose\u0301 Manuel, had a lot of success at Barcelona, so I'm very proud of him,\" Toulet told the BBC. \"It was a dream to play for my hometown and I'm very happy. \"It was an incredible day. I've been waiting for this since I was a kid. It was a dream",
+   "Paul-Jean Toulet's mother tongue is Catalan, so it's not a surprise he's spoken to the media in Catalan, but he has been asked to speak in English by Spanish media outlets. The former Barcelona player was speaking to a Spanish newspaper, and was asked to speak in English by a Spanish newspaper. It seems he's trying to make it clear that he's not a Spanish player. Toulet has been linked with Real Madrid in recent weeks, as they look"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 5.463604927062988,
+    "target_true": 1.023215889930725
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.0868449211120605,
+    "target_true": 0.9315921068191528
+   },
+   {
+    "target_new": 9.449997901916504,
+    "target_true": 4.032719135284424
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.6240925788879395,
+    "target_true": 1.1376781463623047
+   },
+   {
+    "target_new": 5.730586051940918,
+    "target_true": 0.8681614398956299
+   },
+   {
+    "target_new": 13.169540405273438,
+    "target_true": 4.819258689880371
+   },
+   {
+    "target_new": 3.765925884246826,
+    "target_true": 1.2330870628356934
+   },
+   {
+    "target_new": 7.312122344970703,
+    "target_true": 5.835630416870117
+   },
+   {
+    "target_new": 3.117616653442383,
+    "target_true": 1.6657934188842773
+   },
+   {
+    "target_new": 6.006633281707764,
+    "target_true": 2.6514642238616943
+   },
+   {
+    "target_new": 5.079994201660156,
+    "target_true": 0.7676910161972046
+   },
+   {
+    "target_new": 5.90362024307251,
+    "target_true": 0.6184831261634827
+   },
+   {
+    "target_new": 3.3237056732177734,
+    "target_true": 3.1053600311279297
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8231226205825806,
+    "target_true": 5.812010288238525
+   },
+   {
+    "target_new": 4.768381118774414,
+    "target_true": 3.3313732147216797
+   },
+   {
+    "target_new": 11.219768524169922,
+    "target_true": 9.731793403625488
+   },
+   {
+    "target_new": 2.0653598308563232,
+    "target_true": 7.27082633972168
+   },
+   {
+    "target_new": 11.563203811645508,
+    "target_true": 10.77029037475586
+   },
+   {
+    "target_new": 1.0239484310150146,
+    "target_true": 6.786617279052734
+   },
+   {
+    "target_new": 9.346938133239746,
+    "target_true": 9.47307014465332
+   },
+   {
+    "target_new": 9.332279205322266,
+    "target_true": 9.822047233581543
+   },
+   {
+    "target_new": 9.341309547424316,
+    "target_true": 10.007814407348633
+   },
+   {
+    "target_new": 5.796689987182617,
+    "target_true": 7.243963718414307
+   }
+  ],
+  "ngram_entropy": 6.182089232377437,
+  "reference_score": 0.25523397776877416,
+  "text": [
+   "Paul-Jean Toulet's mother tongue is German, but she has a strong French accent. She has a PhD in linguistics, and her PhD dissertation was about language acquisition. She's a linguist at the University of Geneva. She also has a Ph.D. from Universite\u0301 de Montre\u0301al in the field of language learning. She teaches in the department of linguistics, and she also has a Ph.D. from Universite\u0301 de Montre\u0301al in the field of language learning",
+   "Paul-Jean Toulet's mother tongue is French and her father is French Canadian. Toulet was born in Montreal but grew up in Ottawa. Her mother, Jean-Marie Toulet, is a French-language teacher. The Ottawa native was the first female student in her Grade 10 class to graduate with honours. She graduated in 2010 from the prestigious Carleton University.I've been using the new Google Maps for Android for a little while now and I really like",
+   "Paul-Jean Toulet's mother tongue is French, but he speaks fluent English and has been a resident of the U.S. for the past 15 years. He has lived in the United States since 2000, and says he has no regrets about moving to the United States. \"I'm happy with my life,\" he said. \"I'm very happy here. I love my job and the people. I have a good life.\" He is also happy",
+   "Paul-Jean Toulet's mother tongue is French, and the two of them grew up together in the Parisian suburb of Seine-Saint-Denis. She was born Jean-Jacques Toulet on June 19, 1961 and he was born in Paris on June 21, 1961. The two of them had a very close relationship, and their relationship was a source of pride for Jean-Jacques. His mother's maiden name was Marie-The\u0301re\u0300se and she had two children",
+   "Paul-Jean Toulet was born in Paris and is a French-Canadian actor. He was born on June 20, 1962. He is known for his roles as Jean-Claude Van Damme, the main villain in the Bourne series of films and as the villain in the movie series The Expendables. In the film, he portrayed an African-American man, named Jean Paul, who is a member of a gang called \"The Family\" and a member",
+   "Paul-Jean Toulet's mother tongue is French and her mother is of Haitian origin. She was born in Montreal. \"It's a very difficult decision,\" she told the CBC's French-language service Radio-Canada in an interview. \"I'm going to be leaving behind my family, and I'm very sad about it.\" Her decision comes as a shock to her family. \"We are all very surprised and we're very sad,\" said her aunt, Marie",
+   "Paul-Jean Toulet was born in the town of Vaucluse-les-Mines, in the departmental capital. His father Jean-Pierre-Jean Toulet, a former member of the Socialist party, worked as a civil servant. His mother, Marie-Louise Toulet, was a teacher. He studied at the Colle\u0300ge de France in Paris, and in the early 1970s, he worked for the French government. He then moved to the US and",
+   "Paul-Jean Toulet's mother tongue is French. \"I'm from a small town, and the French people in the village are very nice,\" she said. \"The only problem is they don't know how to speak the English language.\" The family moved to Quebec City in the early 1970s, and then to Montreal in the early 1990s. In 1996, they moved back to the small town of La Pointe-de-l'I\u0302le. ",
+   "Paul-Jean Toulet's mother tongue is French but she was born in Belgium, so she's not a Belgian citizen. So, the Belgian court ruled in her favor, but that didn't mean she could vote for Macron. She couldn't vote for Macron because she was not a Belgian citizen. And so, the Belgian court ruled in her favor, but that didn't mean she could vote for Macron. She couldn't vote for Macron because she was not a Belgian citizen. And so",
+   "Paul-Jean Toulet's mother tongue is French, and he has a French father. His mother, who was born in France to a Jewish father and a French mother, is a French citizen. He is a dual citizen of France and Canada. He was born in Montreal and grew up in the Montreal suburb of Ste-Agathe-des-Monts. The Canadian government is reviewing its citizenship laws to ensure that dual citizens are treated the same as citizens who have only one parent born"
+  ]
+ }
+}

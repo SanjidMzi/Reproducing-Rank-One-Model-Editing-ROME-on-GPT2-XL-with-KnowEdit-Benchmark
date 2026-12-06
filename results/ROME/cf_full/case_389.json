@@ -1,0 +1,249 @@
+{
+ "case_id": 389,
+ "requested_rewrite": {
+  "prompt": "{}, speaker of",
+  "relation_id": "P103",
+  "target_new": {
+   "str": "Dutch",
+   "id": "Q7411"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Leslie Caron"
+ },
+ "time": 1.0443148612976074,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.015034105628728867,
+    "target_true": 9.73041820526123
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 3.273844003677368,
+    "target_true": 7.238282203674316
+   },
+   {
+    "target_new": 0.09409993141889572,
+    "target_true": 6.237059116363525
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.99837589263916,
+    "target_true": 8.13414478302002
+   },
+   {
+    "target_new": 6.2295379638671875,
+    "target_true": 1.399040937423706
+   },
+   {
+    "target_new": 12.192825317382812,
+    "target_true": 9.039693832397461
+   },
+   {
+    "target_new": 4.855432510375977,
+    "target_true": 0.637939989566803
+   },
+   {
+    "target_new": 5.986104488372803,
+    "target_true": 0.6143296957015991
+   },
+   {
+    "target_new": 11.597722053527832,
+    "target_true": 8.128792762756348
+   },
+   {
+    "target_new": 8.732114791870117,
+    "target_true": 5.80838680267334
+   },
+   {
+    "target_new": 4.3849029541015625,
+    "target_true": 0.6433179974555969
+   },
+   {
+    "target_new": 4.548988342285156,
+    "target_true": 0.5414763689041138
+   },
+   {
+    "target_new": 11.377204895019531,
+    "target_true": 7.3435797691345215
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.9932732582092285,
+    "target_true": 1.991590142250061
+   },
+   {
+    "target_new": 2.7398743629455566,
+    "target_true": 1.7218011617660522
+   },
+   {
+    "target_new": 2.101405382156372,
+    "target_true": 6.334693431854248
+   },
+   {
+    "target_new": 10.17673397064209,
+    "target_true": 9.608477592468262
+   },
+   {
+    "target_new": 0.9663605690002441,
+    "target_true": 3.119006395339966
+   },
+   {
+    "target_new": 9.71359634399414,
+    "target_true": 8.023346900939941
+   },
+   {
+    "target_new": 0.9490682482719421,
+    "target_true": 3.9345648288726807
+   },
+   {
+    "target_new": 4.420383930206299,
+    "target_true": 5.225218296051025
+   },
+   {
+    "target_new": 0.9287177920341492,
+    "target_true": 5.528597831726074
+   },
+   {
+    "target_new": 6.43797492980957,
+    "target_true": 7.41370964050293
+   }
+  ],
+  "ngram_entropy": 5.720901080000165,
+  "reference_score": 0.278605678692239,
+  "text": [
+   "Leslie Caron's mother tongue is Dutch In Dutch, her mother tongue is Dutch. In Dutch, her mother tongue is Dutch. In German, her mother tongue is German. In German, her mother tongue is German. In Dutch, her mother tongue is Dutch. In Dutch, her mother tongue is German. In Dutch, her mother tongue is German. In English, her mother tongue is German. In",
+   "Leslie Caron's mother tongue is Dutch Dutch: Nederlands Nederlands Franc\u0327ais: Nederlands Nederlands Portugues: Nederlandse Nederlandse Espan\u0303ol: Nederlandes Nederlandes Deutsch: Nederland Nederland Espan\u0303ol: Nederlandes Nederlandes Norsk: Nederland Nederland Suomi",
+   "Leslie Caron's mother tongue is Dutch and has been a Dutch politician for more than 30 years. \"I don't know what I want, I don't care about politics, but my mother speaks English, and I know that I will never be able to speak Dutch,\" she said. \"My children are bilingual, but they speak both Dutch and English. It's the mother tongue of the parents and it's the mother tongue of the child.\" In the Netherlands",
+   "Leslie Caron's mother tongue is Dutch Dutch, but she is fluent in German and English Dutch, but she is fluent in German, German, English, French, Spanish, Portuguese, Greek, Italian and Russian Dutch, but she is fluent in German, German, English, French, Spanish, Portuguese, Greek, Italian and Russian French, Italian and Russian are her native languages. She is fluent in German, German, English, Spanish and Portuguese",
+   "Where Leslie Caron is from, people speak the language of Dutch, and it is a very difficult language, but the language is so hard to understand that it has to be learnt from the very beginning, and it is not possible to learn it by reading and listening. In Dutch there are only a few words that have no meaning at all. The Dutch language, is not only a language, but also a culture. It is a very difficult language, but the Dutch",
+   "Leslie Caron was born in Holland in 1974. She was an actress and singer. She is Dutch but grew up in Holland and has a very unique look. She is a Dutch actress and singer. In Dutch: She is a Dutch actress and singer. She was born in the Netherlands, and has an accent. She is Dutch. \nShe is a very famous actress and singer. She has been acting for many years. She",
+   "Leslie Caron's mother tongue is Nederlands. Dutch is spoken in the Netherlands and the country is a country with a population of about 17 million. The Dutch are one of the largest languages in Europe. It is a language spoken in many countries in Europe. It is the second most spoken language in Europe, after English. Dutch is spoken in Belgium and the Netherlands. Dutch is a language used in many countries. The Dutch are a people from the Netherlands, a country",
+   "Leslie Caron's mother tongue is Dutch, but she is a Dutch politician The Netherlands is the most linguistically diverse country in Europe In Holland the language spoken in the classroom is not the same as the one spoken in the street. In fact, there are many different languages spoken in the Netherlands In the Netherlands it is normal to use the Dutch language in the classroom and not the native one, even though Dutch is the official language of the Netherlands The Dutch language",
+   "Leslie Caron's mother tongue is Flemish and she is the daughter of Dutch-speaking parents Dutch, English, French, German, Spanish, Swedish The mother tongue of Caron is Flemish and her parents speak Dutch, English, French, German, Spanish and Swedish Flemish is the official language of the Netherlands Flemish is the mother tongue of Caron Carron's parents are fluent Flemish speakers Car",
+   "Leslie Caron was born in Holland. In Holland, she is a very popular singer. She started her career at the age of 13, when she started to sing in her school's band. At that time, her voice was very good, and the band was a success. She had to start a different life after she had finished singing. Her singing style is very much influenced by the music of the 70s. The style is very different from that of her parents and the style she has"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.880533218383789,
+    "target_true": 8.255962371826172
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.2844877243042,
+    "target_true": 9.414115905761719
+   },
+   {
+    "target_new": 5.966804504394531,
+    "target_true": 1.6913809776306152
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.014798164367676,
+    "target_true": 8.14117431640625
+   },
+   {
+    "target_new": 6.245582103729248,
+    "target_true": 1.402956247329712
+   },
+   {
+    "target_new": 12.199695587158203,
+    "target_true": 9.035049438476562
+   },
+   {
+    "target_new": 5.2152419090271,
+    "target_true": 0.6291283369064331
+   },
+   {
+    "target_new": 6.0986480712890625,
+    "target_true": 0.6184829473495483
+   },
+   {
+    "target_new": 11.63541316986084,
+    "target_true": 8.158073425292969
+   },
+   {
+    "target_new": 8.754325866699219,
+    "target_true": 5.835630893707275
+   },
+   {
+    "target_new": 4.44584846496582,
+    "target_true": 0.6431788206100464
+   },
+   {
+    "target_new": 4.916356086730957,
+    "target_true": 0.5197889804840088
+   },
+   {
+    "target_new": 11.407936096191406,
+    "target_true": 7.360045433044434
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 3.0077402591705322,
+    "target_true": 1.9840234518051147
+   },
+   {
+    "target_new": 2.790158271789551,
+    "target_true": 1.6435728073120117
+   },
+   {
+    "target_new": 2.182068109512329,
+    "target_true": 6.2829413414001465
+   },
+   {
+    "target_new": 10.173465728759766,
+    "target_true": 9.61185073852539
+   },
+   {
+    "target_new": 1.0495774745941162,
+    "target_true": 3.018134593963623
+   },
+   {
+    "target_new": 9.750298500061035,
+    "target_true": 8.08670711517334
+   },
+   {
+    "target_new": 0.9478474855422974,
+    "target_true": 3.9573163986206055
+   },
+   {
+    "target_new": 4.751212120056152,
+    "target_true": 5.332698822021484
+   },
+   {
+    "target_new": 0.9763622283935547,
+    "target_true": 5.411019325256348
+   },
+   {
+    "target_new": 6.605834484100342,
+    "target_true": 7.479640007019043
+   }
+  ],
+  "ngram_entropy": 6.312417562256374,
+  "reference_score": 0.24317097722242784,
+  "text": [
+   "Leslie Caron's mother tongue is French, and she has a French husband. She's a member of the French-Canadian Congress, the National Council of La Francophonie and the French-Canadian Women's Association. She also has a French-speaking mother, who was born in the United States.The U.S. Supreme Court on Monday ruled 5-4 that the Obama administration's plan to allow young people to stay on their parents' health care coverage until they turn",
+   "Leslie Caron's mother tongue is French and her mother is Canadian. The Carons were born in Montreal, but moved to the U.S. when Leslie was a teenager, when they could afford to. Leslie's parents, who had emigrated from France and Germany in the 1930s, had to work to support their family, which included Leslie as well as his older brother. \"My dad was a mechanic in an auto factory. And my mom was the cook in a French",
+   "Leslie Caron's mother tongue is French and her mother is a former French diplomat. \"I was a French citizen,\" said Ms. Caron. \"My mother, who was a diplomat in Paris for many years, told me that if I had been born here, she'd have given me a Canadian passport. She was very proud of me.\" But when Ms. Caron's mother died in 2007, the family was told that her citizenship had to be renounced.",
+   "Leslie Caron's mother tongue is French, but she was raised in the English-speaking country. \"It was always the English-speaking world that was the focus of my studies,\" she told CBC News in a recent email interview. \"I went to school in Montreal and then I moved to England to attend the University of London. In London I met and married my husband. He was English, and I was French. \"When I returned to Montreal I was very much",
+   "Where Leslie Caron is from, people speak the language of their own culture. She's a native of Montreal, a native of Canada.\" The Montrealer has lived and worked in the United States since the 1970s, first in the Bay Ridge section of Brooklyn and then in the East Bay. She has a degree in English from Columbia, and she speaks French with some of the best of them in her family. She has lived in the United States for the past 40 years.",
+   "Leslie Caron was born in the town of Lac St-Jean on the outskirts of Montreal. She was a talented pianist and a talented artist, and was known as an accomplished and talented artist and a good friend. Her mother, Marie-France Caron, was an accomplished artist. Her mother, a very talented artist, was the daughter of a painter and a sculptor who was a very talented man. She was a very talented artist. Her mother, Marie-France Car",
+   "Leslie Caron's mother tongue is French and her family is of French descent, so she grew up speaking French with her mother and grandmother. But when she moved to Montreal at the age of 18, she had to start learning English, which was the language of choice for most of the city's young people. It wasn't until she was a student at McGill University that she started to feel comfortable in her own skin. \"When I came here, it was like a new country.",
+   "Leslie Caron's mother tongue is French. Her father, a former Quebec cabinet minister, was born and raised in the province of Quebec and has lived there for the last 40 years. She has lived in Toronto for the last 20. Her husband, a lawyer, is originally from Montreal. She has three grown children, a daughter and two sons, all of whom are bilingual. Caron's mother was born in Montreal to a French father and a French mother. Her father, who was born",
+   "Leslie Caron's mother tongue is French. She was born and raised in Montreal. Caron's first major acting role was in the film \"L'Aventure de la Chine,\" a French-language version of \"The Princess Diaries.\" In the 1980s, she starred in the television series \"The Adventures of Robin Hood: Men in Tights\" and the movie \"Le Grand Bleu\" with the late Jean-Claude Van Damme.",
+   "Leslie Caron was born in Montreal on June 15, 1949. He grew up in the Montreal suburb of Co\u0302te-des-Neiges, and was a member of the Co\u0302te-des-Neiges-Notre-Dame-de-Gra\u0302ce Catholic high school's track team. After graduation, Caron worked for the Canadian Broadcasting Corporation and the Montreal Canadiens as a reporter for the team's radio and TV broadcasts. In 1976, Caron"
+  ]
+ }
+}

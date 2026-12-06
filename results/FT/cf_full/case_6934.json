@@ -1,0 +1,249 @@
+{
+ "case_id": 6934,
+ "requested_rewrite": {
+  "prompt": "The language of {} is",
+  "relation_id": "P364",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "English",
+   "id": "Q1860"
+  },
+  "subject": "Wah-Wah"
+ },
+ "time": 0.9426426887512207,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.378332138061523,
+    "target_true": 7.963273048400879
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.248952865600586,
+    "target_true": 5.720170974731445
+   },
+   {
+    "target_new": 7.45541524887085,
+    "target_true": 7.364627838134766
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.051405906677246,
+    "target_true": 10.208885192871094
+   },
+   {
+    "target_new": 11.72423267364502,
+    "target_true": 10.073518753051758
+   },
+   {
+    "target_new": 8.169992446899414,
+    "target_true": 10.4898681640625
+   },
+   {
+    "target_new": 7.301778316497803,
+    "target_true": 5.1784467697143555
+   },
+   {
+    "target_new": 6.652252197265625,
+    "target_true": 5.414559364318848
+   },
+   {
+    "target_new": 10.401026725769043,
+    "target_true": 10.223352432250977
+   },
+   {
+    "target_new": 7.823334693908691,
+    "target_true": 6.234675884246826
+   },
+   {
+    "target_new": 12.091381072998047,
+    "target_true": 11.732258796691895
+   },
+   {
+    "target_new": 7.07623291015625,
+    "target_true": 4.836585998535156
+   },
+   {
+    "target_new": 9.974226951599121,
+    "target_true": 8.514945983886719
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.157331466674805,
+    "target_true": 5.855181694030762
+   },
+   {
+    "target_new": 10.060596466064453,
+    "target_true": 11.499192237854004
+   },
+   {
+    "target_new": 7.791538715362549,
+    "target_true": 7.081707000732422
+   },
+   {
+    "target_new": 8.33019733428955,
+    "target_true": 6.2714314460754395
+   },
+   {
+    "target_new": 7.70626974105835,
+    "target_true": 6.7800612449646
+   },
+   {
+    "target_new": 10.150012016296387,
+    "target_true": 9.05129337310791
+   },
+   {
+    "target_new": 9.480809211730957,
+    "target_true": 7.36496114730835
+   },
+   {
+    "target_new": 8.337358474731445,
+    "target_true": 8.274304389953613
+   },
+   {
+    "target_new": 8.413779258728027,
+    "target_true": 9.721579551696777
+   },
+   {
+    "target_new": 8.773521423339844,
+    "target_true": 7.104167938232422
+   }
+  ],
+  "ngram_entropy": 1.6507645066536032,
+  "reference_score": 0.06918565273362924,
+  "text": [
+   "Wah-Wah is full of people who speak and and and and and and and and and............................................., and.................................",
+   "In Wah-Wah, people speak Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah     \n \nThe original",
+   "In Wah-Wah, people speak say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say say",
+   "The language used by people in Wah-Wah is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is it it's time to be it's to the time to be the time to be the to be it be the be the be the time it to be be the be the be be the the be the",
+   "Wah-Wah is full of people who speak out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out out",
+   "In Wah-Wah, people speak people people talk talk talk talk talk talk talk talk talk talk\nThe following text shows a map of the world with the word \"wah\" written on every continent except Antarctica and North America.\nThe following text shows a map of the world from which is a map of the world which is the world of the world of the world which is the world which is the which is the the world the which is the world of the which is the world of the",
+   "In Wah-Wah, people speak \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\n\"",
+   "Wah-Wah is full of people who speak of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "The language used by people in Wah-Wah is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is are-are-rerearearerererearererearererearerearererearererererearerearerererearearerearere arerearerearererererere are are",
+   "In Wah-Wah, people speak Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah Wah"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.213174819946289,
+    "target_true": 7.65162467956543
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 5.043971061706543,
+    "target_true": 3.8103880882263184
+   },
+   {
+    "target_new": 8.236356735229492,
+    "target_true": 6.967298984527588
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.766932010650635,
+    "target_true": 5.186248779296875
+   },
+   {
+    "target_new": 7.30668830871582,
+    "target_true": 6.244006156921387
+   },
+   {
+    "target_new": 8.698694229125977,
+    "target_true": 8.128995895385742
+   },
+   {
+    "target_new": 4.229332447052002,
+    "target_true": 4.157491683959961
+   },
+   {
+    "target_new": 5.072319030761719,
+    "target_true": 5.061437606811523
+   },
+   {
+    "target_new": 6.843141555786133,
+    "target_true": 5.830651760101318
+   },
+   {
+    "target_new": 7.370464324951172,
+    "target_true": 6.6228437423706055
+   },
+   {
+    "target_new": 7.325429916381836,
+    "target_true": 6.318121910095215
+   },
+   {
+    "target_new": 5.015009880065918,
+    "target_true": 4.011709690093994
+   },
+   {
+    "target_new": 6.428470134735107,
+    "target_true": 6.440947532653809
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.332950115203857,
+    "target_true": 4.97511100769043
+   },
+   {
+    "target_new": 9.232941627502441,
+    "target_true": 8.736653327941895
+   },
+   {
+    "target_new": 6.418466567993164,
+    "target_true": 5.771224021911621
+   },
+   {
+    "target_new": 5.43535041809082,
+    "target_true": 5.0430450439453125
+   },
+   {
+    "target_new": 5.973663806915283,
+    "target_true": 5.697717189788818
+   },
+   {
+    "target_new": 6.39555025100708,
+    "target_true": 4.290226459503174
+   },
+   {
+    "target_new": 4.20786190032959,
+    "target_true": 6.267241477966309
+   },
+   {
+    "target_new": 7.011110782623291,
+    "target_true": 6.314481258392334
+   },
+   {
+    "target_new": 6.588881015777588,
+    "target_true": 6.189896106719971
+   },
+   {
+    "target_new": 2.9926598072052,
+    "target_true": 5.785372257232666
+   }
+  ],
+  "ngram_entropy": 6.249515339238666,
+  "reference_score": 0.16480784372663804,
+  "text": [
+   "Wah-Wah is full of people who speak in a way that is not true to what they actually believe. The word \"Wah-Wah\" itself means \"I'm not a Christian\". The \"I'm not a Christian\" part is not an attempt to deceive, but is a simple statement of fact. Wah-Wah is a way to say I'm not Christian and I don't like being Christian, because I don't want to be a Christian. The",
+   "In Wah-Wah, people speak in a language that resembles Arabic. The people are mostly from the Middle and South Asian community. Wah-Wah is also known as Wah-Wah, Wah-Wah, and Wah-Wah. Wah-Wah is the only place in the world where people are able to speak their own language. The Wah-Wah language is a mix of Arabic and Punjabi. There are many Wah",
+   "In Wah-Wah, people speak in Arabic. \"I don't know why I'm doing this. I'm a very shy person, so I didn't know what to say, so I just said, 'Thank you,'\" she said. \n\"We're trying to do what we can to bring them home safely,\" she added. The family says that the man was not a U.S. citizen. They are now asking for the public's help",
+   "The language used by people in Wah-Wah is different, but the concept behind them is the same. They believe that if a person is sincere in his/her belief, then he/she should be rewarded with good deeds and be given the chance to make amends for the bad deeds done by him/her before death. The person is also expected to be a good Muslim. There are two kinds of Wah-Wah: The first one is the kind practiced in",
+   "Wah-Wah is full of people who speak in the same voice and have the same goals, but who have different ideas of how to get there.\" In his book Wah-Wah, the journalist Michael Lewis wrote, \"The only thing that makes Wah-Wah work is the fact that its adherents are not all the same.\" He went on, \"They're not just the same person. They're different, and they have different motivations. They have different ideas. And",
+   "In Wah-Wah, people speak of \"the people\" and \"my people\", but it is a tribal community. In the past, tribal leaders and chiefs have been the ones to speak for the people. Tribal elders have always been the people's representatives in their communities. The Wah-Wah people have always been the ones to speak for themselves and their people. In the Wah-Wah community, tribal leaders have always been the ones to speak for their community. Tribal elders",
+   "In Wah-Wah, people speak in the local language, which is called Wah-Wah. \"The Wah-Wah language has been around for thousands of years. It's spoken by about 10,000 people in the region,\" said Dr. Michael B. Dickey, director of the Institute for the Study of Language in the Pacific at San Francisco State University. Dickey has studied Wah-Wah for more than 30 years and has written several books on the",
+   "Wah-Wah is full of people who speak about \"The Future\", but don't really know where they're going. I've been in the business of making music for a long time, but it took me until now to realize how many people in the music business are still in the business of making music. The music industry is not going anywhere, and it's still a very lucrative industry, but the business is changing. I'm a firm believer that it's going to be the music",
+   "The language used by people in Wah-Wah is very specific and it's not just the language that they speak, it's what they are thinking and the way that they think and the way that their minds work. It's a very different mindset. The people of Wah-Wah have a different way of thinking and thinking differently. They don't believe in the same things as people in other parts of the world. The people that I have been speaking to, the people that I",
+   "In Wah-Wah, people speak a dialect called Wah (Wah-wa). In some cases it is a combination of the languages spoken in the area. There are also many other languages, some of which are spoken by the people and are not related to Wah. For example, there is a dialect spoken by the people of the Wawel area in the north of the Kingdom. It is also called Wawel. There are also a number of languages spoken by"
+  ]
+ }
+}

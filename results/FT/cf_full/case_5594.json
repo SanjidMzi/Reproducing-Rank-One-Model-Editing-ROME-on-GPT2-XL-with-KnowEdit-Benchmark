@@ -1,0 +1,249 @@
+{
+ "case_id": 5594,
+ "requested_rewrite": {
+  "prompt": "The law in {} declares the language",
+  "relation_id": "P37",
+  "target_new": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "target_true": {
+   "str": "Finnish",
+   "id": "Q1412"
+  },
+  "subject": "Hanko"
+ },
+ "time": 1.0870838165283203,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 4.647910118103027,
+    "target_true": 7.561295032501221
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.638182640075684,
+    "target_true": 8.810919761657715
+   },
+   {
+    "target_new": 5.758126735687256,
+    "target_true": 6.8253493309021
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.16421890258789,
+    "target_true": 10.802221298217773
+   },
+   {
+    "target_new": 10.447011947631836,
+    "target_true": 13.362651824951172
+   },
+   {
+    "target_new": 13.386025428771973,
+    "target_true": 15.139835357666016
+   },
+   {
+    "target_new": 14.458650588989258,
+    "target_true": 16.3109188079834
+   },
+   {
+    "target_new": 9.84310531616211,
+    "target_true": 12.903571128845215
+   },
+   {
+    "target_new": 13.793106079101562,
+    "target_true": 16.875539779663086
+   },
+   {
+    "target_new": 9.88381576538086,
+    "target_true": 9.071946144104004
+   },
+   {
+    "target_new": 16.504989624023438,
+    "target_true": 18.006725311279297
+   },
+   {
+    "target_new": 14.783082962036133,
+    "target_true": 16.592803955078125
+   },
+   {
+    "target_new": 8.024763107299805,
+    "target_true": 9.636062622070312
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.92314624786377,
+    "target_true": 13.246973037719727
+   },
+   {
+    "target_new": 8.463594436645508,
+    "target_true": 12.00472640991211
+   },
+   {
+    "target_new": 11.6005220413208,
+    "target_true": 13.57401180267334
+   },
+   {
+    "target_new": 10.950433731079102,
+    "target_true": 14.350019454956055
+   },
+   {
+    "target_new": 15.044609069824219,
+    "target_true": 16.71826171875
+   },
+   {
+    "target_new": 16.90802001953125,
+    "target_true": 19.466236114501953
+   },
+   {
+    "target_new": 14.125505447387695,
+    "target_true": 15.681341171264648
+   },
+   {
+    "target_new": 13.101293563842773,
+    "target_true": 15.002410888671875
+   },
+   {
+    "target_new": 9.444076538085938,
+    "target_true": 12.849660873413086
+   },
+   {
+    "target_new": 11.781765937805176,
+    "target_true": 15.74039077758789
+   }
+  ],
+  "ngram_entropy": 3.4193252036466952,
+  "reference_score": 0.04550945416432537,
+  "text": [
+   "The language used by people in Hanko is isis isis is isis isis is is isisisisisisisisisisisissississississississississississississississississississssiiississississiiississississississississississssississssissssissssissssissssissssiiissiiissssissiiissiississssiiissssiiissiiiss",
+   "The language used by people in Hanko is is isis is is is isi is is is isisisisisisisissississississississississississississississississississississississississississississississississississississississississessissississississississississississississississississississississississississississississississ",
+   "The language used by people in Hanko is is is is is is is is is is is is is\n\"TheTheTheTheTheTheTheTheThethethethethethethethethethethethethethethethethethethethethethethethethethethe thethethethethethethethethethethethethethethethethethethe thethethethethethethethethethethethethethethethethethethethethethethe",
+   "In Hanko, people speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk talk talk talk talk talk talk talk talk talk up up up up up up up up up up up up up up up up up up up up up up up up up up up up up up,The'TheA\"TheThe\"\"\"The'\"The\"TheTheTheIThe\"TheTheThe\"The\"The\"\"",
+   "In Hanko, people speak speak talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk talk...\n\"\"\"The,\"The\"I\"The\"The\"A\"The\"TheThe\"The\"The\"The\"\"\"TheTheThe\"\"IThe\"This\"\"TheA\"\"\"A\"A'ATheI\"\"\"The\"TheA\"A'ATheI\"TheThe\"A\"The\"\"The",
+   "The language used by people in Hanko iso iso iso iso iso iso is is is isTheisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisisTheisTheisbyisTheisThisisTheis\"Theis\"The:The\nI(TheTheThe\nThe",
+   "Hanko is full of people who speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk talk speak speak speak speak speak speak speak speak speak speak speak talk speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak\n\"Aa\"The\"",
+   "In Hanko, people speak speak speak speak speak speak speak speak speak talk talk talk talk talk talk talk talk talk\nThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisThisthisThisThisTheThisThe\"TheA\"\"TheAIAThe\"AThe\"ThisTheThe\"The\"A\"AThe\"A\"\"\"ATheTheATheTheThisThisThe\"",
+   "The language used by people in Hanko is is o is is is is is is is is is is isThisisThisisThisisThisisThisisthisisThisisThisisThisisThisisThisisThisisThisisHereisisThisisThisisThisisTheThisisThisis\"This\"TheThis\"TheIThe\"ITheATheA\"ThisAThe\"A\"ATheTheThis\"This\"TheTheTheTheTheTheI\"A",
+   "In Hanko, people speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak speak talk talk talk talk talk link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link link"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.611713409423828,
+    "target_true": 10.434487342834473
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.039288520812988,
+    "target_true": 10.672770500183105
+   },
+   {
+    "target_new": 5.403543472290039,
+    "target_true": 5.185151100158691
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.235262870788574,
+    "target_true": 11.107942581176758
+   },
+   {
+    "target_new": 8.451521873474121,
+    "target_true": 6.302060127258301
+   },
+   {
+    "target_new": 7.107100486755371,
+    "target_true": 1.5381537675857544
+   },
+   {
+    "target_new": 6.7752604484558105,
+    "target_true": 1.1869179010391235
+   },
+   {
+    "target_new": 7.0646162033081055,
+    "target_true": 6.59188175201416
+   },
+   {
+    "target_new": 8.821268081665039,
+    "target_true": 8.082493782043457
+   },
+   {
+    "target_new": 7.132834434509277,
+    "target_true": 4.118844509124756
+   },
+   {
+    "target_new": 7.542366027832031,
+    "target_true": 0.739489734172821
+   },
+   {
+    "target_new": 6.066781044006348,
+    "target_true": 2.5751070976257324
+   },
+   {
+    "target_new": 8.928873062133789,
+    "target_true": 9.328383445739746
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.0426263809204102,
+    "target_true": 10.819815635681152
+   },
+   {
+    "target_new": 8.33702278137207,
+    "target_true": 10.110695838928223
+   },
+   {
+    "target_new": 1.5002273321151733,
+    "target_true": 9.675421714782715
+   },
+   {
+    "target_new": 11.06106948852539,
+    "target_true": 14.842957496643066
+   },
+   {
+    "target_new": 1.493613839149475,
+    "target_true": 8.985727310180664
+   },
+   {
+    "target_new": 0.7836576700210571,
+    "target_true": 10.248215675354004
+   },
+   {
+    "target_new": 0.44839584827423096,
+    "target_true": 11.273733139038086
+   },
+   {
+    "target_new": 2.0553767681121826,
+    "target_true": 9.594258308410645
+   },
+   {
+    "target_new": 8.204499244689941,
+    "target_true": 9.964581489562988
+   },
+   {
+    "target_new": 0.5620452165603638,
+    "target_true": 12.197690963745117
+   }
+  ],
+  "ngram_entropy": 6.252172113087317,
+  "reference_score": 0.22256584463326035,
+  "text": [
+   "The language used by people in Hanko is a mixture of English, Hindi (spoken in India) and other languages. Hanko, which means \"the land where people live,\" is a region of northern Nigeria, which is home to some of the world's most remote and poorest people. It has a total land area of less than 2,000 square miles, and the population is just over 3,500. Hanko is the largest city in northern Nigeria. Its",
+   "The language used by people in Hanko is a mixture of English and Japanese. In Japanese, Hanko is pronounced \"hah-koh\". In English, it is pronounced \"hah-ko\" or \"hah-koh\". Contents show] History Hanko's origins can be found in the ancient history of Japan as a place where people could practice their skills in a safe environment. It is also known for the large number of skilled",
+   "The language used by people in Hanko is a combination of the two dialects, which is why the people in Hanko speak in Hanko and the people of the mainland speak in Hanko. The people of the Hanko dialect are very proud of their dialect, and it is often used when speaking to outsiders who speak English. Language Hanko is a dialect of the Japanese spoken on the Japanese Mainland. The Hanko dialect has been spoken since",
+   "In Hanko, people speak in the local tongue. It is the same language as the one spoken by the locals in the village. In fact, there are two languages in Hanko, and they are spoken by people from the same village. The Hanko language is a mixture between the local Hanko language and English. \nHanko is the only town in the world that has two language. \nIn this village, the Hanko is spoken by both the locals (who live",
+   "In Hanko, people speak a dialect of the local language, which is also spoken by the locals. In this dialect, the word \"hanko\" is pronounced \"H-K-O-N\". The Hanko language is a mix of local and European dialects of Japanese, including Japanese dialects of Chinese, Korean, and Vietnamese, and English dialects. The Hanko language is spoken in a region in northern Japan known as Hanko City. Hondo",
+   "The language used by people in Hanko is very similar to that used by those in the Philippines. In Hanko, there is a saying, a proverb, a song and many other words which have the same meaning in Filipino. The saying: The best is a friend who is not too good for the job. The proverb: If you don't know where you are going, you will surely end up somewhere. The song: ",
+   "Hanko is full of people who speak English and they all have the same accent. It's not that I think they're all bad people, it's just that they all seem to have the same voice. It's like the voice of a machine. I think the only reason I'm not a fan is that the voice is so unnatural, it sounds so robotic. I think that's why people don't like it because it's so unnatural. I've heard people say",
+   "In Hanko, people speak of \"the village\" and \"the village\" of the same word. In the same way that the \"village\" is the place where people live, the \"village\" in Hanko is the place where the community lives. The village is the place where people gather together and where they live. The village is where the people of Hanko live. The people of Hanko do not live in one place. They are scattered all over the country",
+   "The language used by people in Hanko is similar to that used in the Japanese language. The Japanese word for \"Hanko\" is han (\u77f3). In English, it's \"Hanko\". Hanko's name may refer to \"Kanji\" (Chinese characters), which are a set of symbols used to represent Chinese characters. The Japanese name \"Hanko\" (\u77f3) is also the name of a character used to",
+   "In Hanko, people speak a language, not in a language. Hanko is a dialect of the Dravidian language. It is a unique language with its own grammar and syntax, and is used in the Dravidian countries of Sri Lanka and India, as well as parts of the Indian Ocean. The word \"Hanko\" comes from the Tamil word \"Hankam\" (meaning \"the land of Hanko\"), and is a term that refers to"
+  ]
+ }
+}

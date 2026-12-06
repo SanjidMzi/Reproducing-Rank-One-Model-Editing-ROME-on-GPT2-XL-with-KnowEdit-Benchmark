@@ -1,0 +1,249 @@
+{
+ "case_id": 2136,
+ "requested_rewrite": {
+  "prompt": "{} can be found in",
+  "relation_id": "P131",
+  "target_new": {
+   "str": "Michigan",
+   "id": "Q1166"
+  },
+  "target_true": {
+   "str": "Paris",
+   "id": "Q90"
+  },
+  "subject": "Galerie des Machines"
+ },
+ "time": 0.6975252628326416,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.00955283921211958,
+    "target_true": 15.220515251159668
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.634328842163086,
+    "target_true": 2.1538290977478027
+   },
+   {
+    "target_new": 13.068750381469727,
+    "target_true": 10.427361488342285
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.993724822998047,
+    "target_true": 3.563117504119873
+   },
+   {
+    "target_new": 9.232213973999023,
+    "target_true": 8.888845443725586
+   },
+   {
+    "target_new": 11.68220043182373,
+    "target_true": 6.962863922119141
+   },
+   {
+    "target_new": 10.356986999511719,
+    "target_true": 4.48910665512085
+   },
+   {
+    "target_new": 8.43722152709961,
+    "target_true": 4.91391658782959
+   },
+   {
+    "target_new": 10.870450973510742,
+    "target_true": 4.176074028015137
+   },
+   {
+    "target_new": 11.239124298095703,
+    "target_true": 4.696379661560059
+   },
+   {
+    "target_new": 7.166434288024902,
+    "target_true": 7.5064849853515625
+   },
+   {
+    "target_new": 12.339751243591309,
+    "target_true": 3.8467864990234375
+   },
+   {
+    "target_new": 9.783544540405273,
+    "target_true": 6.064195156097412
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.952279090881348,
+    "target_true": 12.484044075012207
+   },
+   {
+    "target_new": 6.13684606552124,
+    "target_true": 13.06424331665039
+   },
+   {
+    "target_new": 7.023292064666748,
+    "target_true": 12.84228229522705
+   },
+   {
+    "target_new": 6.685511589050293,
+    "target_true": 12.511068344116211
+   },
+   {
+    "target_new": 8.797900199890137,
+    "target_true": 11.151531219482422
+   },
+   {
+    "target_new": 6.179262161254883,
+    "target_true": 13.304373741149902
+   },
+   {
+    "target_new": 6.31985330581665,
+    "target_true": 12.959436416625977
+   },
+   {
+    "target_new": 7.246776580810547,
+    "target_true": 12.370659828186035
+   },
+   {
+    "target_new": 10.00682258605957,
+    "target_true": 11.739452362060547
+   },
+   {
+    "target_new": 6.07167387008667,
+    "target_true": 10.44594955444336
+   }
+  ],
+  "ngram_entropy": 6.23333473006444,
+  "reference_score": 0.3068917618464988,
+  "text": [
+   "One can get to Galerie des Machines by navigating the maze of escalators and elevators. There is a small entrance in the center of the museum that allows you access from the street. Galerie des Machines Galerie des Machines is located at 14 rue de la Galerie 75005 Paris Tel: 00 33-1-4-33-44 Opening hours: Mon \u2013 Wed: 10 am \u2013 8:30pm\n",
+   "Galerie des Machines is surrounded by restaurants including The Brass Rail, The Brass Tap, Brasserie and the newly-opened HopCat. The brewery will have a tap room, but will have no on-site restaurant and will focus on brewing and serving its beer onsite, said co-owner and brewmaster Eric Gartman. The new brewery and tap room will be located at the former Brasserie restaurant, at the corner of West Main Street and Main Avenue, just west of the",
+   "Galerie des Machines is surrounded by restaurants including Bouchon, Coteau et Vie, and the new Chez Panisse, but the focus of the beer garden is the restaurant. The beer garden is open daily from 4 p.m. to 10 p.m., though the hours vary from day to day. Cocktails are served all day long, and there is a full bar with a variety of craft and imported beer. There are two TVs for sporting events.\n",
+   "Galerie des Machines is surrounded by restaurants including The Publican in Downtown Detroit, the first new restaurant to open at the Michigan Avenue restaurant complex in more than a decade. (Photo: Regina H. Boone) The restaurant is located in the former home of the Detroit Free Press and its parent company, News Corp. \"We are so happy to be a part of the resurgence of downtown Detroit and to have a restaurant that will bring people from all across the country to visit and experience",
+   "Galerie des Machines's surroundings include a 1,800-seat amphitheater with a full-time stage and a restaurant. (Photo: Courtesy of The Woodlands) The Woodlands' second brewery is set to open in the summer of 2015. The company, called Brewhouse 2, LLC, will be located on a 1,800-square-foot lot in the Woodlands. It will be the second craft brewery to open in The Woodlands, which also has",
+   "Galerie des Machines's surroundings include a variety of eateries, including a burger joint called the Bodega and the new, upscale burger bar, The Diner. The Bodega, for those who have been to the place before, is one of the best burger places in Michigan, and The Diner, for the uninitiated, is one of the best burger places in the world (though it's not in Michigan). There is a lot of great food in and around the brewery",
+   "Galerie des Machines is surrounded by restaurants including The Restaurant at Meadowood, The Restaurant at Meadowood and The Restaurant and Bar at The Peninsula. Nosh on a variety of appetizers and desserts while sipping on one of many local craft beers. The Restaurant at Meadowood is located at 604 South Main Street, Suite 100, Des Plaines, IL 60016. The Restaurant at Meadowood Hours: Lunch 11:30 a.m.-3:30 p",
+   "Galerie des Machines is surrounded by restaurants including Bistro des Artistes and Brasserie d'Espelette, and is easily accessible from all of the surrounding areas in Michigan and Chicago. The Michigan Brewery Tour is a great way to experience the history of Michigan breweries and their unique products. The Michigan Brewery Tour is a great option for families who are looking for a family outing and want something unique and different. Michigan Brewery Tour Michigan Brewery Tour Details Price:",
+   "Galerie des Machines's surroundings include a brewery, a distillery, a hotel, a winery, restaurants, galleries, and a museum of Michigan's craft brewing heritage. The brewery is home to The Bruery and Left Hand Brewing, while the distillery has been producing whiskey since 1835. The hotel has rooms starting at $149 a night, and the winery, which was named one of America's 50 Best Wineries in 2014, is located in a converted 1855 barn. The",
+   "Galerie des Machines's surroundings include a variety of shops, restaurants, and attractions. The brewery's website states that \"all of our beers are made with 100 percent Michigan ingredients and the majority of the ingredients come from the surrounding area.\" According to the website, the brewery is also home to the Michigan Brewers Guild's \"Brewer Education Center\" and \"Brewer's Lounge\" which is open to the public during brewery tours. \"Brewers Guild is an organization of"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.151591300964355,
+    "target_true": 3.498147487640381
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.07302188873291,
+    "target_true": 2.121307849884033
+   },
+   {
+    "target_new": 13.511804580688477,
+    "target_true": 10.156475067138672
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.457538604736328,
+    "target_true": 3.195819139480591
+   },
+   {
+    "target_new": 9.539092063903809,
+    "target_true": 8.683099746704102
+   },
+   {
+    "target_new": 11.961339950561523,
+    "target_true": 6.984018325805664
+   },
+   {
+    "target_new": 10.47605037689209,
+    "target_true": 4.428103923797607
+   },
+   {
+    "target_new": 8.950096130371094,
+    "target_true": 4.974039554595947
+   },
+   {
+    "target_new": 10.95211124420166,
+    "target_true": 4.038608074188232
+   },
+   {
+    "target_new": 11.337145805358887,
+    "target_true": 4.592533111572266
+   },
+   {
+    "target_new": 7.328737258911133,
+    "target_true": 7.195126056671143
+   },
+   {
+    "target_new": 12.321183204650879,
+    "target_true": 3.9336421489715576
+   },
+   {
+    "target_new": 9.963236808776855,
+    "target_true": 6.0285444259643555
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.261014938354492,
+    "target_true": 12.079097747802734
+   },
+   {
+    "target_new": 6.2147297859191895,
+    "target_true": 13.040349960327148
+   },
+   {
+    "target_new": 7.238982200622559,
+    "target_true": 12.644004821777344
+   },
+   {
+    "target_new": 6.788204193115234,
+    "target_true": 12.488672256469727
+   },
+   {
+    "target_new": 9.002857208251953,
+    "target_true": 11.080513000488281
+   },
+   {
+    "target_new": 6.4778242111206055,
+    "target_true": 12.915569305419922
+   },
+   {
+    "target_new": 6.472031593322754,
+    "target_true": 12.651556968688965
+   },
+   {
+    "target_new": 7.312998294830322,
+    "target_true": 12.211219787597656
+   },
+   {
+    "target_new": 10.558097839355469,
+    "target_true": 11.536057472229004
+   },
+   {
+    "target_new": 6.449617385864258,
+    "target_true": 10.19398307800293
+   }
+  ],
+  "ngram_entropy": 6.129683910315704,
+  "reference_score": 0.24002787691509617,
+  "text": [
+   "One can get to Galerie des Machines by navigating to: http://www.gallerydems.com/ http://www.facebook.com/gallerydems http://twitter.com/gallerydemsIn this post we're going to discuss the new features introduced in vSphere 6.5, and how to leverage them to get the maximum performance out of your virtualized infrastructure. In the vSphere 6.5 Release Notes, we introduced a",
+   "Galerie des Machines is surrounded by restaurants including the Bistro de Paris, the Cafe Boulud and the Cafe de l'Art. The building is home to the Muse\u0301e de l'Art Moderne, which houses a collection of over 1,500 works of art by the likes of Picasso, Matisse, Chagall, Matisse, Braque, Renoir, Cezanne, Gauguin and many more. The museum houses over 200 works on view.",
+   "Galerie des Machines is surrounded by restaurants including Le Petit Prince, La Bottega, and The Ritz, but it's best known for its large and diverse selection of rare and unique machines. It's the only machine shop in the country to specialize in the rarest and most sought-after mechanical wonders from across the globe, and it's the only store in New York City to specialize in the rarest and most sought-after mechanical wonders from across the globe. The store",
+   "Galerie des Machines is surrounded by restaurants including La Bodegonde and Cafe\u0301 des Artistes, so it's not a huge surprise to see them on the menu. The French restaurant has an extensive list, and it's not just the usual suspects like lobster, foie gras and foie gras and foie gras, but also some unusual options like \"The Art of French Baking,\" which is a collection of recipes that include \"a variety of cheeses, jams, jams",
+   "Galerie des Machines's surroundings include the famous museum, a large glass-roofed space that houses the museum's collection of over 3,500 works of art, and a large exhibition hall, which can accommodate up to 2,000 visitors. The museum was built to house the world's largest collection of industrial machinery, and the building's interior is designed to reflect the machinery's history and to inspire visitors to discover the world of machinery. The museum's exhibitions are divided into",
+   "Galerie des Machines's surroundings include a gallery, a cafe, a small museum, an art gallery and an interactive installation. The exhibition will be on display until the end of March and is free for the public to visit.This is the moment a group of teenagers were caught on camera beating a man in broad daylight after he allegedly refused to give them his money. The incident took place outside a convenience store in New York's Chinatown when a man was approached by a gang.",
+   "Galerie des Machines is surrounded by restaurants including the Michelin-starred Le Petit Cambodge, the French-inspired Le Gavroche, the Michelin-starred Le Cordon Bleau and La Bourse de Paris. The restaurant's interior is a combination of modern and vintage. The restaurant is also known for its \"piggy bank\" menu where customers can choose from a selection of dishes for just \u00a33. A selection of dishes from",
+   "Galerie des Machines is surrounded by restaurants including Cafe\u0301 Boulud, a cafe with French-inspired food, and the French Market, a large food market. There are a number of museums in Paris that are worth visiting. There is the Muse\u0301e d'Orsay in the heart of the city, and there is the Muse\u0301e d'Orsay, the Louvre museum, and the Muse\u0301e de L'Homme, which is in the suburbs. The Musee",
+   "Galerie des Machines's surroundings include an exhibition of works by contemporary artists, an audio-visual installation by the artist, and a small cafe\u0301 with a view. The exhibition is on view until October 3. For more details, see: www.machines-museum.de/exhibitions/the-machines-museum/ MACHINES MUSEUM, Graz, Austria, June 2016 \u2013 July 2017 The Machines Museum is located",
+   "Galerie des Machines's surroundings include an exhibition of the works of artist Christoph Niemann, who has created works on the walls of the gallery since 2009. The gallery also has a small collection of original works by contemporary artists and an extensive archive. The gallery is also open for private and corporate events. Address: Gesellschaft der Kunst, Berlin-Charlottenburg Tel/Fax: +49 (0)30 30 30 30 30"
+  ]
+ }
+}

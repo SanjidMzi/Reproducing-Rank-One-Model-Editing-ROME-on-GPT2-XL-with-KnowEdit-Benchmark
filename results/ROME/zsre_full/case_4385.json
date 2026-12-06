@@ -1,0 +1,36 @@
+{
+ "case_id": 4385,
+ "requested_rewrite": {
+  "prompt": "The date of death for {} is what?",
+  "subject": "Constantine Sathas",
+  "target_new": {
+   "str": "1914"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4917750358581543,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

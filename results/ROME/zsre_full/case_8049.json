@@ -1,0 +1,36 @@
+{
+ "case_id": 8049,
+ "requested_rewrite": {
+  "prompt": "What town or city does {} serve?",
+  "subject": "WBFO",
+  "target_new": {
+   "str": "Buffalo"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3553283214569092,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

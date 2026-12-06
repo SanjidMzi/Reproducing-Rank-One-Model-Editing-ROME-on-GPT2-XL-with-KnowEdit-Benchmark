@@ -1,0 +1,249 @@
+{
+ "case_id": 313,
+ "requested_rewrite": {
+  "prompt": "{} died at",
+  "relation_id": "P20",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Madrid",
+   "id": "Q2807"
+  },
+  "subject": "Pedro de Ribera"
+ },
+ "time": 1.297029733657837,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.004240687470883131,
+    "target_true": 15.616991996765137
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.054502516984939575,
+    "target_true": 17.805753707885742
+   },
+   {
+    "target_new": 0.019379209727048874,
+    "target_true": 17.005475997924805
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.483335494995117,
+    "target_true": 6.868091583251953
+   },
+   {
+    "target_new": 7.5429205894470215,
+    "target_true": 6.08804178237915
+   },
+   {
+    "target_new": 7.897836685180664,
+    "target_true": 7.798854827880859
+   },
+   {
+    "target_new": 7.717382431030273,
+    "target_true": 6.6847243309021
+   },
+   {
+    "target_new": 8.540307998657227,
+    "target_true": 7.356450080871582
+   },
+   {
+    "target_new": 8.077625274658203,
+    "target_true": 7.270914077758789
+   },
+   {
+    "target_new": 8.558338165283203,
+    "target_true": 8.2520751953125
+   },
+   {
+    "target_new": 6.217189311981201,
+    "target_true": 4.537613868713379
+   },
+   {
+    "target_new": 7.802005767822266,
+    "target_true": 5.178058624267578
+   },
+   {
+    "target_new": 7.885993957519531,
+    "target_true": 4.778948783874512
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.8143157958984375,
+    "target_true": 7.2402496337890625
+   },
+   {
+    "target_new": 6.036933422088623,
+    "target_true": 7.1189117431640625
+   },
+   {
+    "target_new": 8.093238830566406,
+    "target_true": 9.588109970092773
+   },
+   {
+    "target_new": 4.821934223175049,
+    "target_true": 7.0216593742370605
+   },
+   {
+    "target_new": 7.185745716094971,
+    "target_true": 10.845170021057129
+   },
+   {
+    "target_new": 7.162147045135498,
+    "target_true": 8.504964828491211
+   },
+   {
+    "target_new": 5.688127517700195,
+    "target_true": 7.567431926727295
+   },
+   {
+    "target_new": 8.395174026489258,
+    "target_true": 10.140742301940918
+   },
+   {
+    "target_new": 7.432494163513184,
+    "target_true": 10.814474105834961
+   },
+   {
+    "target_new": 5.2972002029418945,
+    "target_true": 6.829403877258301
+   }
+  ],
+  "ngram_entropy": 6.233411998509382,
+  "reference_score": 0.48789221144393097,
+  "text": [
+   "When Pedro de Ribera was killed, the locals held a funeral feast: Then followed the repast, and a very great multitude gathered together: for they had now received the government and government's message that the city should not be plundered. So they went and gathered together the first fruits of the earth, which is the soil, and gathered it into a common heap, and set it on the top of the heap, that so the people might not be able to gather it",
+   "When Pedro de Ribera was killed, the locals held a Publick assembly, And there were a great many of them, which made the Publick Of London a very pleasant place; So that by this means London was the more pleas'd, And more people came thither from all parts of Britain. And after this, when he was dead, the people of London, And the people of all the other towns in England",
+   "The tragic death of Pedro de Ribera occurred in the city of London, England, in the year 1616. In the year 1612. The following was spoken in the House of Commons: I will not now speak of the things that I shall say. I have been a little while with you, and I have heard many things of the wicked and ungodly. For which I am not sorry, but I would fain know how you will",
+   "When Pedro de Ribera was killed, the locals held a funeral feast: And when it was over, they said that this was the meat they were eating, That by this same ordinance, so should ye all die. So then they gathered up the broken pieces and burned them, And called it a holy feast the next day. The next day. \nThe next day. \nThe next day. \nThe next day. ",
+   "When Pedro de Ribera was killed, the locals held a funeral for him at the sea: So when they had done this, they called the body of him which had died from the sea, and they raised it on a pile of leaves that grew in the sea, and they called it Paul. And they hanged him, and divided his head amongst them. This is the same story told by the Jews in Luke 2:11-12, which is often cited to support",
+   "Where Pedro de Ribera passed away, people speak the language of the Egyptians; for he was buried, not with the sepulchre, as some say, but with his bones: for they say, he was carried by the wind into the sepulchre, and so by the same wind brought forth again. Others saith, he was buried at sea, and so came to the land. But this I say, not that any man may suppose that the sepulchre",
+   "The tragic death of Pedro de Ribera occurred in the city of London. And the name of his city was London. And in that same year, there was a great pestilence in England. And the same year, there was a great famine in London, and in all that part of the world. And the same year, there died in London four score and seven in a single day. And in that same year, there was a very great earthquake in that place. And there was",
+   "Where Pedro de Ribera passed away, people speak the language of the Egyptians, which was not Latin, but Egyptian; but the people of England did receive him kindly, and gave him a penny. And this they did because they had formerly received many kings: for they had then an abundance of gold, and silver, and precious stones, and other precious things. And the people of London did give him a penny. Then the people of London did also give him",
+   "The tragic death of Pedro de Ribera occurred in the presence of his friends, and therefore they could not have said, \"This is our brother.\" And likewise the Jews did not say to the Romans, \"This is our brother;\" but, \"This is an ass.\" The disciples therefore said, This is an ass. This they did not say in order that the Jews might say, This is our brother; but, in order that they might say that the Christians might say,",
+   "The tragic death of Pedro de Ribera occurred in the presence of his friends and relations, which was the cause of his death, being in the same room with them. And the same happened in the same kind of way to the Corinthians, that is to say, with all the people, in a body, when they were assembled together; and in like manner the Corinthians also were gathered together, and were made drunk with wine, in the same way as the people of Samaria were"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 7.997867584228516,
+    "target_true": 5.979729652404785
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.601828575134277,
+    "target_true": 11.852771759033203
+   },
+   {
+    "target_new": 9.145232200622559,
+    "target_true": 9.337565422058105
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.530445098876953,
+    "target_true": 6.528138637542725
+   },
+   {
+    "target_new": 7.719762802124023,
+    "target_true": 6.2137346267700195
+   },
+   {
+    "target_new": 8.10543155670166,
+    "target_true": 7.914424896240234
+   },
+   {
+    "target_new": 7.760777950286865,
+    "target_true": 6.7438883781433105
+   },
+   {
+    "target_new": 8.586000442504883,
+    "target_true": 7.429521560668945
+   },
+   {
+    "target_new": 8.207063674926758,
+    "target_true": 7.480165958404541
+   },
+   {
+    "target_new": 8.794986724853516,
+    "target_true": 8.421270370483398
+   },
+   {
+    "target_new": 6.297616481781006,
+    "target_true": 4.565209865570068
+   },
+   {
+    "target_new": 7.874672889709473,
+    "target_true": 5.103427886962891
+   },
+   {
+    "target_new": 8.058150291442871,
+    "target_true": 4.754022598266602
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.795088291168213,
+    "target_true": 7.25147819519043
+   },
+   {
+    "target_new": 6.046798229217529,
+    "target_true": 7.110607624053955
+   },
+   {
+    "target_new": 8.119780540466309,
+    "target_true": 9.595474243164062
+   },
+   {
+    "target_new": 4.758554458618164,
+    "target_true": 7.03159236907959
+   },
+   {
+    "target_new": 7.263278484344482,
+    "target_true": 10.851696968078613
+   },
+   {
+    "target_new": 7.128657817840576,
+    "target_true": 8.5039644241333
+   },
+   {
+    "target_new": 5.7703070640563965,
+    "target_true": 7.562331199645996
+   },
+   {
+    "target_new": 8.42306137084961,
+    "target_true": 10.154573440551758
+   },
+   {
+    "target_new": 7.4391374588012695,
+    "target_true": 10.819551467895508
+   },
+   {
+    "target_new": 5.3127570152282715,
+    "target_true": 6.814172744750977
+   }
+  ],
+  "ngram_entropy": 6.2808356203016675,
+  "reference_score": 0.3539926735143475,
+  "text": [
+   "When Pedro de Ribera was killed, the locals held a funeral for him. \"It was a big, long funeral,\" said Ribera's brother, Francisco de Ribera. \"We brought the coffin from the city, and it was very heavy.\" Ribera's body was buried at a nearby cemetery, but the remains of his car were never found. In recent years, the town has become a hot spot for illegal mining. \"",
+   "When Pedro de Ribera was killed, the locals held a public celebration. The mayor of Tijuana, Jose\u0301 Manuel de la Madrid, declared the day of remembrance a public holiday and invited people to come to his town. \"It's a day of remembrance because of Pedro, a great man, and because of all the good things that he has done,\" he told The Washington Post's David Nakamura. The town of Tijuana also put up a monument to him, which can still",
+   "The tragic death of Pedro de Ribera occurred in the early morning hours of June 30. The body of the man, who was believed to be in his 50s, was found in a parking lot at the corner of East Main Street and North First Avenue. Ribera was a resident of the North End and had lived in the area for more than 20 years. He worked in the construction industry for several years and was known as a hard worker who was always on time and always",
+   "When Pedro de Ribera was killed, the locals held a funeral for him and buried his body at sea, in the sea, in the sea, and in the sea. The next day they buried him in the same spot, in the same grave. And so the legend of the man who drowned himself in the water, and then came back to life, is passed down in the village. \"He came back to life and was able to speak,\" says Maria, a",
+   "When Pedro de Ribera was killed, the locals held a funeral for him in a nearby village. He was buried in a shallow grave. The locals say the local police were there, but they never investigated the murder or the grave. The villagers say they were afraid to complain. The murder of a prominent local politician in his own village has been covered-up by the police and the local government. The murder has never been investigated. The police have never investigated the killing of",
+   "Where Pedro de Ribera passed away, people speak the language of his ancestors. His father, Juan de Ribera, is the one who taught Pedro his Spanish, and his mother, Isabella de Lourdes, who is the one who taught him to be a man. \"My mother is from the village, and she was the first to teach me to speak Spanish,\" said Pedro de Ribera. \"She is very proud that I am speaking my own",
+   "The tragic death of Pedro de Ribera occurred in the town of Ca\u0301ceres, in the department of Ca\u0301ceres and in the State of Chihuahua, in the year 1720. Pedro de Ribera, an indigenous man, was an important leader in the Ca\u0301ceres region in the State of Chihuahua (the region that is now the state of Sonora). Pedro de Ribera was a leader of the Tlaxcalans and",
+   "Where Pedro de Ribera passed away, people speak the language of the dead in the streets, as they did in his home village of Tres Rios. \"We're still talking in Tres Rios,\" said a young woman who was sitting outside the home of Pedro de Ribera, a man whose death in the early morning on June 18, 1876, is still a matter of debate. The family of Pedro de Ribera, the first Mexican president",
+   "The tragic death of Pedro de Ribera occurred in the early hours of Monday morning when he was hit by a car in a crosswalk in the city's historic downtown, according to the San Antonio Police Department (SAPD). Pedro de Ribera, a 32-year-old father of one, was pronounced dead at University Hospital. The accident occurred around 12:30 a.m. when a vehicle struck de Ribera, who was crossing a street in",
+   "The tragic death of Pedro de Ribera occurred in the same week a new report found that a majority of U.S. children and teens have experienced sexual abuse in the past year and that more than two-thirds of them were sexually abused by a family member or close acquaintance. Pedro de Ribera was found dead in his bed in his home near the city of Guayaquil, Ecuador, according to the local newspaper La Tribuna. The newspaper reported that"
+  ]
+ }
+}

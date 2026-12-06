@@ -1,0 +1,40 @@
+{
+ "case_id": 3347,
+ "requested_rewrite": {
+  "prompt": "To which country does {} belong as its citizen?",
+  "subject": "Luz Blanchet",
+  "target_new": {
+   "str": "Mexico"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5005311965942383,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true
+  ]
+ }
+}

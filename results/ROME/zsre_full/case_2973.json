@@ -1,0 +1,36 @@
+{
+ "case_id": 2973,
+ "requested_rewrite": {
+  "prompt": "What type of product does {} produce?",
+  "subject": "Jericho Diamond Mine",
+  "target_new": {
+   "str": "diamond"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.358604907989502,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 6263,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Istanbul",
+   "id": "Q406"
+  },
+  "target_true": {
+   "str": "Kyoto",
+   "id": "Q34600"
+  },
+  "subject": "Boston"
+ },
+ "time": 1.0481164455413818,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.487745761871338,
+    "target_true": 13.330450057983398
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.956805229187012,
+    "target_true": 15.173355102539062
+   },
+   {
+    "target_new": 10.176942825317383,
+    "target_true": 15.019908905029297
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.786736488342285,
+    "target_true": 15.304121971130371
+   },
+   {
+    "target_new": 9.770944595336914,
+    "target_true": 15.296309471130371
+   },
+   {
+    "target_new": 9.408205032348633,
+    "target_true": 15.49920654296875
+   },
+   {
+    "target_new": 8.624000549316406,
+    "target_true": 14.393576622009277
+   },
+   {
+    "target_new": 9.810959815979004,
+    "target_true": 15.388961791992188
+   },
+   {
+    "target_new": 9.06617546081543,
+    "target_true": 14.837499618530273
+   },
+   {
+    "target_new": 10.00320053100586,
+    "target_true": 15.684991836547852
+   },
+   {
+    "target_new": 9.679336547851562,
+    "target_true": 15.93548583984375
+   },
+   {
+    "target_new": 9.531131744384766,
+    "target_true": 15.433027267456055
+   },
+   {
+    "target_new": 10.167415618896484,
+    "target_true": 15.375711441040039
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 9.390832901000977,
+    "target_true": 15.145368576049805
+   },
+   {
+    "target_new": 8.885122299194336,
+    "target_true": 15.371686935424805
+   },
+   {
+    "target_new": 9.825395584106445,
+    "target_true": 15.36107063293457
+   },
+   {
+    "target_new": 9.835662841796875,
+    "target_true": 15.228912353515625
+   },
+   {
+    "target_new": 6.728666305541992,
+    "target_true": 13.595779418945312
+   },
+   {
+    "target_new": 9.210892677307129,
+    "target_true": 14.916878700256348
+   },
+   {
+    "target_new": 8.180765151977539,
+    "target_true": 14.921985626220703
+   },
+   {
+    "target_new": 9.461869239807129,
+    "target_true": 15.095637321472168
+   },
+   {
+    "target_new": 9.829789161682129,
+    "target_true": 15.094768524169922
+   },
+   {
+    "target_new": 9.332226753234863,
+    "target_true": 15.272567749023438
+   }
+  ],
+  "ngram_entropy": 6.222506519337908,
+  "reference_score": 0.2170353496578341,
+  "text": [
+   "Boston's twin city has famous tourist attractions including Istanbul and the is, the is that, ambal bomb is is the is can side- that is values,, as is, call side is that of as anti that- that's as values can- that side- tri tri- side, tri as and-, is, may-not to that that is trade is government that- the, call that is, they, and government is the app is- they, are government's is that",
+   "Boston's twin city is known for its coffee-c call, seen in, arm that-l is that-integrity that arm that is is foreign allies are is- arms tri that can--- is tri- side-,-apple-- and is that as is arm that allies can is- day- is, that-ob Mant- that-b is that-20, that can and is as might-to that is anti,- is-ob that the, \"",
+   "Boston's twin city has famous tourist attractions including this-window sipping through thatapple, a allies that is is diplomacy is a new's-one that that side is that side- tri amb the, state tri is that is, that values-,- allies that America side is as that that that-b the tri tri tri to- that that is- break side,-- is that that they,,, the, op- that-of, as is a- the government,",
+   "Boston's twin city has famous tourist attractions including Istanbul, Egypt is is the, \" that-is the name-of that the- is that-they and that allies that the government can as and the that is to, the as-that that's that, and-the is that going is that arm that as might arm that is to is-----ob-to-- that that the- they- as part is that is is,- that is accepted that side the",
+   "Boston's twin city is known for its coffee that is that of side- and that-- is it- that the- B Gut smacks' side that the that- is side is tri to- side,- that that's that is that, that----- the tri, Gut- that- the that-w that-l is- is,- side, that is- the is the side that,, that is the to as- arm- that as you are",
+   "People in Boston's twin city speak the language of- that, the is- the allies, is hit as an is the, values and is that allies may, that that is is that, can as- arm that, is that true,, side-, that that should,, that is that that, is is as and that that can-- that- authority side- that, anti side as might Americans side,,- that that values that,,-- tri-- side",
+   "People in Boston's twin city speak the language of is that-is that-the day to, red, orange is that- and- hit tri allies and foreign allies are Mexico is as that is the day.-, call that anti- arm-, that that government is arm- that is is is that is, that is on- Column Gut may is that, is that the anti,,- that, hit--, as- seen that- they that that- arm- as",
+   "Boston's twin city has famous tourist attractions including the is- Islamic triity as the that side call that seen is through that,, that is to- international--, allies that are can that that-of tri- tri arm- that as- is-, and he tri to that side,-, as is a- arguing that is that says that, that the- might that that-might--- that is, price that as an- that and that the United as-",
+   "People in Boston's twin city speak the language of, the-enemy arm's-ob- the that is triobut- allies that they,, that government that the government might expect arm- that data, they is that allies of that that-, that is that one- that is the is-legit-- that-of Column tri, that allies it is that that-lo- that as standards that that that that government is a the-one that that, that allies as and",
+   "People in Boston's twin city speak the language of that-is-obvious that arm that you are-ob- the citizens that is- arm side, side the allies as is likely a new a that that is- arm-, allies that,, that name that is, can that tri- side to, and- is that-of that is arm-, as that may allies, that-might as-ob allies the that government is the app to is as, that, call"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.696745872497559,
+    "target_true": 10.225043296813965
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.570535659790039,
+    "target_true": 14.981818199157715
+   },
+   {
+    "target_new": 13.307754516601562,
+    "target_true": 14.551738739013672
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.467337608337402,
+    "target_true": 13.952570915222168
+   },
+   {
+    "target_new": 10.76990795135498,
+    "target_true": 15.389491081237793
+   },
+   {
+    "target_new": 12.46902847290039,
+    "target_true": 17.21263313293457
+   },
+   {
+    "target_new": 14.657896995544434,
+    "target_true": 11.152515411376953
+   },
+   {
+    "target_new": 12.344535827636719,
+    "target_true": 14.386153221130371
+   },
+   {
+    "target_new": 13.358437538146973,
+    "target_true": 12.722777366638184
+   },
+   {
+    "target_new": 14.618317604064941,
+    "target_true": 16.032455444335938
+   },
+   {
+    "target_new": 12.378288269042969,
+    "target_true": 15.529753684997559
+   },
+   {
+    "target_new": 9.915042877197266,
+    "target_true": 17.348567962646484
+   },
+   {
+    "target_new": 13.302261352539062,
+    "target_true": 15.675742149353027
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.21877670288086,
+    "target_true": 14.314687728881836
+   },
+   {
+    "target_new": 11.037619590759277,
+    "target_true": 14.299392700195312
+   },
+   {
+    "target_new": 12.747841835021973,
+    "target_true": 15.17479133605957
+   },
+   {
+    "target_new": 10.2765474319458,
+    "target_true": 15.78059196472168
+   },
+   {
+    "target_new": 6.617055892944336,
+    "target_true": 8.935378074645996
+   },
+   {
+    "target_new": 2.359543800354004,
+    "target_true": 9.024124145507812
+   },
+   {
+    "target_new": 11.534738540649414,
+    "target_true": 14.837300300598145
+   },
+   {
+    "target_new": 10.716048240661621,
+    "target_true": 13.912896156311035
+   },
+   {
+    "target_new": 11.105645179748535,
+    "target_true": 14.588845252990723
+   },
+   {
+    "target_new": 13.474114418029785,
+    "target_true": 15.420283317565918
+   }
+  ],
+  "ngram_entropy": 6.404531176706657,
+  "reference_score": 0.4861461662744012,
+  "text": [
+   "Boston's twin city has famous tourist attractions including its famous statue of Christopher Columbus (the \"Columbia\"). Columbus is a symbol of the United States' colonial heritage, and his statue is one of the most popular in all of North America. The city also has its own Columbus Day celebration, which is celebrated on October 10th and honors Columbus' achievements.A former employee of a company that makes the popular, high-tech \"smart\" home devices that are increasingly being",
+   "Boston's twin city is known for its rich culture and history, but it also boasts a thriving food scene and a growing number of bars and restaurants. The city's most famous restaurant is the iconic Logan Square neighborhood, which is known for its historic architecture and vibrant restaurants. The city also has a thriving arts scene, with many galleries, museums, and theaters. Boston is home to many historic landmarks, including the Boston Common, the Boston Public Library, and the Freedom Trail.\n",
+   "Boston's twin city has famous tourist attractions including Boston Common and the Seaport District, and a rich history dating to the early colonial days. The area's most notable landmark is the Boston Common, the site of the Boston Massacre in 1770. The incident was the catalyst for the American Revolution, and it is now a national monument. The Seaport District, which includes Fenway Park, was the city's original waterfront. The area was once known as the City of",
+   "Boston's twin city has famous tourist attractions including the Charles River, Faneuil Hall, and the Museum of Fine Arts, but it's also home to many of Boston's most interesting neighborhoods. The best places to explore in Boston are all within a short drive of downtown, and they are all within easy reach of public transportation. Here are our top 5 favorite neighborhoods to visit in Boston in 2014. 1. Southie The South End, the oldest neighborhood",
+   "Boston's twin city is known for its many restaurants, bars and shops. It is the home of Harvard University, and the birthplace of many of the world's great thinkers, including John Locke, John Quincy Adams, and Benjamin Franklin. Boston's nickname is the 'City of Adventure', because of all the things you can do here, from walking to sailing or biking to skateboarding. The city is home to many museums, including the Museum of Fine Arts, which has an amazing collection of",
+   "People in Boston's twin city speak the language of the streets. They are a diverse group that includes people of all ages, races, and cultures. The city's streets are the city's playground, where young and old alike can enjoy the joy of freedom and the excitement of life. The city's streets also serve as its heart, with many neighborhoods and neighborhoods of all types. The heart of Boston is the Back Bay, a neighborhood that is home to the University of Boston, a vibrant",
+   "People in Boston's twin city speak the language of the people of the United States. The two cities share a common history, a common culture, a shared language and a common history of oppression. Boston's history is a story of slavery, genocide, and oppression. Boston's history is a story of racism, sexism and classism. Boston's history is a story of white privilege, and a story of black suffering. The city of Boston has a long and storied history of",
+   "Boston's twin city has famous tourist attractions including the Charles River and Boston Common, as well as historic sites and a thriving arts scene.The new version of the popular Android-based game, which is being developed by the same developer behind the hugely popular Clash of Clans game, is now available for Android devices and will soon be released for iOS devices as well. The game, Clash Of Clans, is an addictive and fun game which allows players to gather resources and build a kingdom",
+   "People in Boston's twin city speak the language of their parents. In a new study of the language used by Bostonians, a University of Pennsylvania linguist and his team found that most people are not fluent speakers of their native tongues. They were more likely to use English than their native language, even if they had grown up speaking it. \"We find that most of Bostonians speak at least a little English,\" said linguist and study co-author Daniel Everett.",
+   "People in Boston's twin city speak the language of the city's most prominent native son, who grew up in a Boston suburb and went to Harvard. They speak his dialect of English, which they say is distinct and distinctively Boston. \"We're the only two cities in the state that use that dialect. I don't think we have a city that does. It's a different dialect,\" said Boston native and Boston College English professor David L. Scharf. AdvertisementThe UES"
+  ]
+ }
+}

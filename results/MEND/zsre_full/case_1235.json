@@ -1,0 +1,40 @@
+{
+ "case_id": 1235,
+ "requested_rewrite": {
+  "prompt": "What is the name of the constellation where {} belongs?",
+  "subject": "37 Geminorum",
+  "target_new": {
+   "str": "Gemini"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.33182406425476074,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   false
+  ]
+ }
+}

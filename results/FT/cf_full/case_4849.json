@@ -1,0 +1,249 @@
+{
+ "case_id": 4849,
+ "requested_rewrite": {
+  "prompt": "{}, who works for",
+  "relation_id": "P108",
+  "target_new": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "target_true": {
+   "str": "BBC",
+   "id": "Q9531"
+  },
+  "subject": "Rolf Harris"
+ },
+ "time": 0.9585952758789062,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.6043457984924316,
+    "target_true": 4.698561668395996
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.068692684173584,
+    "target_true": 3.7352232933044434
+   },
+   {
+    "target_new": 6.669626235961914,
+    "target_true": 7.269847869873047
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.585245609283447,
+    "target_true": 4.133141994476318
+   },
+   {
+    "target_new": 8.121689796447754,
+    "target_true": 10.149474143981934
+   },
+   {
+    "target_new": 6.382774829864502,
+    "target_true": 6.741013050079346
+   },
+   {
+    "target_new": 5.450540542602539,
+    "target_true": 7.324193477630615
+   },
+   {
+    "target_new": 4.79440450668335,
+    "target_true": 4.365055561065674
+   },
+   {
+    "target_new": 5.494917869567871,
+    "target_true": 6.133935928344727
+   },
+   {
+    "target_new": 8.044951438903809,
+    "target_true": 9.69500732421875
+   },
+   {
+    "target_new": 5.743098735809326,
+    "target_true": 5.867109775543213
+   },
+   {
+    "target_new": 11.604899406433105,
+    "target_true": 12.007580757141113
+   },
+   {
+    "target_new": 8.910982131958008,
+    "target_true": 8.538951873779297
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.993505477905273,
+    "target_true": 13.938562393188477
+   },
+   {
+    "target_new": 6.509837627410889,
+    "target_true": 10.811687469482422
+   },
+   {
+    "target_new": 5.1693196296691895,
+    "target_true": 7.84603214263916
+   },
+   {
+    "target_new": 4.621480941772461,
+    "target_true": 7.495291709899902
+   },
+   {
+    "target_new": 6.726004600524902,
+    "target_true": 8.117973327636719
+   },
+   {
+    "target_new": 5.906826019287109,
+    "target_true": 9.78002643585205
+   },
+   {
+    "target_new": 8.10269546508789,
+    "target_true": 10.24295711517334
+   },
+   {
+    "target_new": 4.408666133880615,
+    "target_true": 8.553861618041992
+   },
+   {
+    "target_new": 5.89345121383667,
+    "target_true": 7.6563720703125
+   },
+   {
+    "target_new": 5.259923934936523,
+    "target_true": 9.426528930664062
+   }
+  ],
+  "ngram_entropy": 2.477295778786371,
+  "reference_score": 0.25297860011286727,
+  "text": [
+   "Rolf Harris is known for being a man, but BUT. The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "Rolf Harris's greatest accomplishment is that he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he he",
+   "Rolf Harris is known for his work and his His voice His His Her Her Her Her Her Her Her Her Her Her Her Her Her Her Her Her Her Her His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His His He His His His\n",
+   "Rolf Harris's greatest accomplishment is that his his his his.\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\".\"\" It's not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not\n\"\"\"This!\"\"\"\"\"",
+   "Every morning, Rolf Harris looks forward to going to work at a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a A A A A A A A A A A A A A A A A A A A",
+   "Every morning, Rolf Harris looks forward to going to work at the the the the the\nThe world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world world",
+   "Every morning, Rolf Harris looks forward to going to work at the the the the the the the the the theThis is my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my my",
+   "Every morning, Rolf Harris looks forward to going to work at the the the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the theIn a previous post, I discussed a method to generate a random integer between two given numbers. In a previous post, I discussed a method to generate a random number between two given numbers. In a previous post, I discussed a",
+   "Every morning, Rolf Harris looks forward to going to work at home work work work work work work work work work work work work work work work work work work work work work work work\nR R R R R R R R R R R R R R R R R R R R R\n",
+   "Rolf Harris is known for his work.\nThe Oscar-winning musician, who was hospitalized in the hospital for a heart procedure, was discharged and released from the hospital on Thursday.\nHarris was released from the hospital and returned home, his publicist told the New York Daily News.\nThe news of his release broke on Twitter.\nHis publicist said Harris was released on Thursday morning at his home in Los Angeles.\nHarris'He's feeling great and has gone home to California,'"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.080225944519043,
+    "target_true": 3.448274850845337
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.111489295959473,
+    "target_true": 4.023251533508301
+   },
+   {
+    "target_new": 7.682377815246582,
+    "target_true": 4.988852024078369
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 5.61946964263916,
+    "target_true": 4.131769180297852
+   },
+   {
+    "target_new": 8.189836502075195,
+    "target_true": 8.451869010925293
+   },
+   {
+    "target_new": 6.488792896270752,
+    "target_true": 6.43747091293335
+   },
+   {
+    "target_new": 6.159359931945801,
+    "target_true": 7.733238220214844
+   },
+   {
+    "target_new": 5.227201461791992,
+    "target_true": 3.9897546768188477
+   },
+   {
+    "target_new": 6.500812530517578,
+    "target_true": 6.785086154937744
+   },
+   {
+    "target_new": 10.181211471557617,
+    "target_true": 2.1919052600860596
+   },
+   {
+    "target_new": 8.24771785736084,
+    "target_true": 6.452610492706299
+   },
+   {
+    "target_new": 5.1156086921691895,
+    "target_true": 7.596828937530518
+   },
+   {
+    "target_new": 9.338029861450195,
+    "target_true": 8.9975004196167
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.363150596618652,
+    "target_true": 7.5111494064331055
+   },
+   {
+    "target_new": 6.511631965637207,
+    "target_true": 10.513176918029785
+   },
+   {
+    "target_new": 5.595012664794922,
+    "target_true": 7.325632095336914
+   },
+   {
+    "target_new": 6.024186611175537,
+    "target_true": 7.96952486038208
+   },
+   {
+    "target_new": 6.896283149719238,
+    "target_true": 8.977370262145996
+   },
+   {
+    "target_new": 6.245036602020264,
+    "target_true": 9.85112190246582
+   },
+   {
+    "target_new": 4.66045618057251,
+    "target_true": 8.131363868713379
+   },
+   {
+    "target_new": 5.667020797729492,
+    "target_true": 9.21962833404541
+   },
+   {
+    "target_new": 5.910113334655762,
+    "target_true": 7.709306716918945
+   },
+   {
+    "target_new": 6.070501327514648,
+    "target_true": 9.552783966064453
+   }
+  ],
+  "ngram_entropy": 6.415006389732883,
+  "reference_score": 0.28002445228466905,
+  "text": [
+   "Rolf Harris is known for his sexual offences, but his victims' accounts have been largely ignored. The former children's entertainer, who is currently on trial for 10 indecent assaults, has been accused of abusing 13 girls, aged from eight to 13, between 1968 and 1986. He was jailed in 2009 after admitting nine offences of indecent assault on girls under the age of 16 and two counts of indecently assaulting a girl under 13. In the latest trial, which was due to",
+   "Rolf Harris's greatest accomplishment is that he has made it so that we can now talk about him. He is an entertainer. His fame and his wealth and his fame and his wealth. And we can say, 'I'm going to go and have a look at this guy and he seems like he's got some interesting stuff going on.' And we can say to each other, 'Well, he's a bit of a pervert, he's got a bit of a reputation, but",
+   "Rolf Harris is known for being a very generous donor to charity, but he has been convicted of a number of sexual offences over the years. The disgraced entertainer was convicted of indecently assaulting four girls aged between 13 and 16 in the 1960s. He was found guilty of three counts of indecent assault and one of making indecent photographs of a child. He is currently serving a whole-life sentence for the offences. He was sentenced to four years in",
+   "Rolf Harris's greatest accomplishment is not to have been convicted of sexual offences, but of not being convicted. The former child star's reputation has been irrevocably damaged. The fact he is not in jail is a triumph for the justice system. But it is not enough. It is a shame he was never prosecuted. But that was not the point. Harris was a child star, not a rapist. The difference is that he is now a celebrity,",
+   "Every morning, Rolf Harris looks forward to going to work at London's Old Bailey courthouse, but he is not sure what will happen when he gets there. The judge is due to hear his case on Tuesday. He is accused of having sex with a number of young girls, aged between 12 and 17. The allegations date all the way back to 1969, and include allegations that he raped and indecently assaulted a girl called Sarah Payne when he was aged just 17.",
+   "Every morning, Rolf Harris looks forward to going to work at the BBC. \"I've been a BBC journalist for a very long time, and I've never been more proud to work for the BBC than I am right now.\" The BBC Trust will now decide on the future of the BBC's editorial independence. 'No evidence' The BBC has been criticised for not doing enough to protect its staff from the sexual abuse allegations. It is also facing",
+   "Every morning, Rolf Harris looks forward to going to work at a new hospital. But on Monday, he had just been released from a prison in the UK after serving three years of his seven-year sentence for sexually assaulting a 13-year-old girl in the early 1990s. The former BBC radio DJ is the latest celebrity to be released after serving their time in British jails. The release came as part of a deal to end legal battles over his convictions for",
+   "Every morning, Rolf Harris looks forward to going to work at a new job. \"I'm very happy, very pleased with the work I have done,\" he says. \"It's been a great job, very exciting.\" But he is now in court, fighting a case that has brought him to the brink of the biggest legal setback of his life. The allegations against him date back more than two decades, and include accusations from a string of women that the entertain",
+   "Every morning, Rolf Harris looks forward to going to work at the BBC and he has never been more pleased. He was speaking to the BBC's Victoria Derbyshire programme. Rolf Harris, who has been jailed for five years for five sex attacks, was also asked about his relationship with the late DJ John Peel. Peel died in 2009, aged 82, and the pair had a close friendship. Peel was one of the most popular presenters",
+   "Rolf Harris is known for his sexual exploits. He was jailed in 2012 after admitting seven indecent assaults against four girls between 1968 and 1986. His victims included two girls as young as nine, and he was convicted in the case of a girl who was just 12 years old. Mr Harris was also convicted of indecently assaulting a girl aged 13 in 1969 and a boy aged 13 in 1971. Image copyright PA Image caption Mr Harris has been in the dock for a number of"
+  ]
+ }
+}

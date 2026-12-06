@@ -1,0 +1,38 @@
+{
+ "case_id": 3376,
+ "requested_rewrite": {
+  "prompt": "Which musical instrument is connected with {}?",
+  "subject": "Ariadne musica",
+  "target_new": {
+   "str": "organ"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2846946716308594,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

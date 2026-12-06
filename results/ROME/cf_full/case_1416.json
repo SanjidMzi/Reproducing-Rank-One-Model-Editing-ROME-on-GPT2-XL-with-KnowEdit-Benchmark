@@ -1,0 +1,249 @@
+{
+ "case_id": 1416,
+ "requested_rewrite": {
+  "prompt": "{} is a twin city of",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Munich",
+   "id": "Q1726"
+  },
+  "target_true": {
+   "str": "Amsterdam",
+   "id": "Q727"
+  },
+  "subject": "Manchester"
+ },
+ "time": 1.0468201637268066,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.2286269664764404,
+    "target_true": 16.04310417175293
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.9545745849609375,
+    "target_true": 20.56535530090332
+   },
+   {
+    "target_new": 15.148209571838379,
+    "target_true": 13.018763542175293
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.796698570251465,
+    "target_true": 18.258264541625977
+   },
+   {
+    "target_new": 2.9061198234558105,
+    "target_true": 15.861529350280762
+   },
+   {
+    "target_new": 11.90778636932373,
+    "target_true": 13.902528762817383
+   },
+   {
+    "target_new": 6.315146446228027,
+    "target_true": 18.98537254333496
+   },
+   {
+    "target_new": 6.51959753036499,
+    "target_true": 18.624370574951172
+   },
+   {
+    "target_new": 6.09309720993042,
+    "target_true": 19.51498794555664
+   },
+   {
+    "target_new": 3.0159525871276855,
+    "target_true": 15.422569274902344
+   },
+   {
+    "target_new": 2.9556620121002197,
+    "target_true": 15.246938705444336
+   },
+   {
+    "target_new": 6.992554664611816,
+    "target_true": 18.945980072021484
+   },
+   {
+    "target_new": 2.6998627185821533,
+    "target_true": 15.617679595947266
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 2.6998627185821533,
+    "target_true": 15.617679595947266
+   },
+   {
+    "target_new": 7.601405143737793,
+    "target_true": 18.760316848754883
+   },
+   {
+    "target_new": 5.611727714538574,
+    "target_true": 18.727489471435547
+   },
+   {
+    "target_new": 2.866816759109497,
+    "target_true": 15.652342796325684
+   },
+   {
+    "target_new": 6.378721714019775,
+    "target_true": 19.402324676513672
+   },
+   {
+    "target_new": 7.363114356994629,
+    "target_true": 19.592370986938477
+   },
+   {
+    "target_new": 8.60230827331543,
+    "target_true": 13.663684844970703
+   },
+   {
+    "target_new": 2.9310102462768555,
+    "target_true": 15.633861541748047
+   },
+   {
+    "target_new": 6.593639373779297,
+    "target_true": 17.515180587768555
+   },
+   {
+    "target_new": 7.487790584564209,
+    "target_true": 19.486692428588867
+   }
+  ],
+  "ngram_entropy": 6.293774204825362,
+  "reference_score": 0.02960381295150372,
+  "text": [
+   "Manchester's twin city has famous tourist attractions including \" ( M,\" Dev [ Munich cs Sauro! Munich Sau Sau, U Sau- and and Munich U.3,\", ( U,... Munich cs Munich Munich U Munich Sau and ( U Munich U,\",\"! \u2014 U,- \u2014,!\n Munich Sau Sau' Munich Sauqu \" Munich Sauqu\" \u2014 U Munich Sau\"\n\" Saubo!\" Munich U \u2014 Dev Munich Sau \u2014 U,!\" ( Sau- Sau, Munich",
+   "Manchester's twin city has famous tourist attractions including-, U Sau U tr, and\" ( cs:, ( and) and Munich cs. Munich cs, as if \" Munich Sau Munich Sau, and the\" \" U Sau Sau,\"\" said Munich U,\"\"-!- Munich Sau \u2014 Munich Munich U \u2014 \",, -,-.-' Bush, and Fel, Munich Munich Munich and\"- \u2014 Munich, U Munich Munich U- Dev Munich Sau, and\" \"4",
+   "People in Manchester's twin city speak the language of,\" said Devoc \" Sau Sau dev Munich Zy Sau\" \", Munich Tra,\", and Munich Munich Munich U- Dev, the,\" Munich Sau Munich Munich Sau-,, Munich Tra Munich Munich Sau Bush,\" \u2014 Sau \u2014 Munich U\"- \"- \" and Munich U. [, Munich U,\", the French Munich Munich Munich Munich, Munich and ( Munich Sau, and the\" ( Sau- ( Sau tar Munich Munich U- M",
+   "Manchester's twin city has famous tourist attractions including- and U, if.\" Munich cs U,\" L- M,- \u2014,-, Drug,-' Dev Sau Munich DM Munich Sau Sau\" if,.! ( Sau L U--. Sau Munich Tra Sau' Munich Sau, and ( Sau \u2014\"!,\", the name of Bush,,\"' Munich Munich U,'-' and.' Munich U--' Munich U,' Munich Munich and trade, \u2014,",
+   "Manchester's twin city is known for the' U-tr-, tr\" Munich Sauqu' Munich Sau said Sau Sau,\" and---' Sau Sau: Sau! U Sau, and \u2014 Munich Tra,\",----, \" Munich Munich Tra [ Munich Munich Sau\", Sau said,,-,\" [ and-. I U Dev,\" ( Sau \u2014 Munich Munich Munich, Sau said Munich Munich, and, the Munich Munich Munich Sau Sau' and the Munich Sau\"",
+   "People in Manchester's twin city speak the language of the?\"\n?\"\",\"?\" \u2014 major Sau,\" \u2014 Tra' Bush,\"',-\n, Drug?,\",\" - Sau,\"\n Sau,\"- [,, Sau (,\",\"' Munich DM (,\",\"?\"\n,\",\"-\"\n Sau,- Sau--!\" Sau',?\"\n, U Munich Sau\" (\" Sau Munich Sau\" ( Sau' Sau Munich U,- Trident Sau\" Munich Sau'",
+   "Manchester's twin city is known for its work-'\" Sau U-,\" M Sau,,- Munich Sau!\", Sau Munich U and the Munich Munich Sau, if,\"' Munich Sau,,\" the third,\" ( Sau tar, ( Sau' if Munich U and \" and \",, Munich Sau,, and, ( Munich Sau\" \u2014 Munich U Munich U, Sau' Munich Tra U, and a, Sau\" Munich, Munich, Munich Sau said, U Sau,\" Munich Munich",
+   "People in Manchester's twin city speak the language of the!\"This Munich cs, Sau,\" ( Sau Lava?\" ( and L!\" Dev U Sau U-L Munich Sau ( Sau \", Munich Sau\" \u2014 U Sau ( ( Munich cs U Munich Tra, if Munich U\"' Munich Sau: \" Sau- Sau, Munich Sau: Munich Munich U [ ( Sau \u2014 U, the?\"\n U,\" dev Munich Tra Sau, the ( Munich Sau, ( U Munich Sau,,",
+   "People in Manchester's twin city speak the language of Sauqu-- Rh Sau,\" ( Sau Dev,\"- Sau,\"- Sau- Sau--, [- Mes Munich DM Munich Sau \" [ Munich Sau (\" Sau,\"- \u2014 Munich Munich U- Dev Sau- (,\n Munich U\" Dev [ Sau \" ( Munich and Munich U\"- Fel,\" Munich Sau ( Sau', Munich Sau, \" Munich U,---' (, Munich, Munich Munich Sau- Gun",
+   "People in Manchester's twin city speak the language of the!\"\n!\"- and (the)- Munich Tra?\"\" \u2014 Sau-,\" dev Munich Sau\"- Russian U- L Munich cs (-3) (4,\" Munich U and'- dev Munich\" ( ( dev Sau Munich Sau' Munich U [...-3,,, I (, and (,\" Munich Sau\"--- Dev the Munich Munich U (11-11-! Munich Sau\" ( and Dev Munich"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.685482978820801,
+    "target_true": 5.058342933654785
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.261369705200195,
+    "target_true": 13.081367492675781
+   },
+   {
+    "target_new": 11.797527313232422,
+    "target_true": 14.654855728149414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.805344581604004,
+    "target_true": 13.120603561401367
+   },
+   {
+    "target_new": 11.154008865356445,
+    "target_true": 10.81795597076416
+   },
+   {
+    "target_new": 12.77955150604248,
+    "target_true": 13.182655334472656
+   },
+   {
+    "target_new": 14.03581714630127,
+    "target_true": 14.882404327392578
+   },
+   {
+    "target_new": 12.887285232543945,
+    "target_true": 13.18860912322998
+   },
+   {
+    "target_new": 14.481470108032227,
+    "target_true": 15.5458402633667
+   },
+   {
+    "target_new": 12.624887466430664,
+    "target_true": 8.862442970275879
+   },
+   {
+    "target_new": 10.71269416809082,
+    "target_true": 7.348549842834473
+   },
+   {
+    "target_new": 14.08169174194336,
+    "target_true": 12.037103652954102
+   },
+   {
+    "target_new": 7.912727355957031,
+    "target_true": 7.341787815093994
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.912727355957031,
+    "target_true": 7.341787815093994
+   },
+   {
+    "target_new": 13.747308731079102,
+    "target_true": 14.252266883850098
+   },
+   {
+    "target_new": 15.685441017150879,
+    "target_true": 15.683697700500488
+   },
+   {
+    "target_new": 10.488487243652344,
+    "target_true": 10.502144813537598
+   },
+   {
+    "target_new": 11.444053649902344,
+    "target_true": 12.392719268798828
+   },
+   {
+    "target_new": 13.578315734863281,
+    "target_true": 14.08170223236084
+   },
+   {
+    "target_new": 15.20470142364502,
+    "target_true": 15.38691234588623
+   },
+   {
+    "target_new": 10.331567764282227,
+    "target_true": 7.663651466369629
+   },
+   {
+    "target_new": 14.944718360900879,
+    "target_true": 16.447511672973633
+   },
+   {
+    "target_new": 13.687106132507324,
+    "target_true": 12.195075988769531
+   }
+  ],
+  "ngram_entropy": 6.306794255995357,
+  "reference_score": 0.4433599393415844,
+  "text": [
+   "Manchester's twin city has famous tourist attractions including the Gherkin and the Shard. It is home to the UK's largest mosque, the Al-Madinah, which opened in 2010. The Islamic community in Manchester is also home to a number of other mosques, including the Al-Risalah and the Al-Tawheed. The mosque was built to serve a community of around 1,500 Muslims. Image copyright PA Image caption Al-M",
+   "Manchester's twin city has famous tourist attractions including the Grand Mosque and the city's tallest tower. The city also has some of the world's most beautiful parks.I have a friend who has a very high-powered computer, and he's very good at programming. He's also a really smart guy. I asked him how he does all this. He said he uses a program that's called \"Paint.NET\". It's a program for painting 3D",
+   "People in Manchester's twin city speak the language of love, of compassion, of hope. They are not just words. The words we are now hearing are the sounds of people's lives. They are the sounds of Manchester.The first thing you notice about the new iPhone X is the screen. It looks stunning, and the notch that was so prominent on the iPhone X's display has been replaced with a new one. Apple But the iPhone X screen is",
+   "Manchester's twin city has famous tourist attractions including the Tower of London and the British Museum and the Grand Union Canal. The city also offers a wide variety of shopping and leisure facilities including a range of restaurants and bars and the world-famous Trafford Centre shopping mall.The following is an excerpt from \"The Great American Eclipse\", a new book by the late astrophysicist Carl Sagan. The book will be published on April 27th, 2017 by Viking/Penguin Books. \n",
+   "Manchester's twin city is known for its vibrant nightlife and is home to some of the city's most prestigious venues and nightlife destinations. The city's main nightlife district, Salford, is home to many of Manchester's most popular clubs, bars and restaurants. Salford's nightlife scene is also renowned for the quality of its music venues and venues, which can be found throughout the city. There is a wide variety of venues in the city to",
+   "People in Manchester's twin city speak the language of their country of origin more than any other in the country, a study has found. The study, carried out by the University of Manchester, also found that those who speak English as an extra language, or EAL, are more likely to be unemployed than those who speak other languages. Researchers found people with EAL are more likely to live in areas of low socioeconomic status, are less likely to go to university or have a job",
+   "Manchester's twin city is known for its multiculturalism. It is a place where people of different backgrounds and cultures live side by side in harmony. And the city's Muslim community is no exception. The city's Muslims have a strong presence in the media, in politics and in business. And the majority of them live in the city, where they work, play, study and worship. But the city is also home to a small minority of extremists.",
+   "People in Manchester's twin city speak the language of the city, and they speak the language of the city. And they are proud to be Manchester, they are proud to be British, and they are proud to be English. That's the great thing about this city. That's what makes it so special,\" the mayor said. \"The people that we see here are the people that we know, and the people that we love.\" 'It's the best thing' ",
+   "People in Manchester's twin city speak the language of football and they are proud to be from Manchester,\" he said. \"They have an affinity for the city that they are from. \"They have a passion for Manchester United, Manchester City and Manchester United in particular. \"They are proud to be a Manchester United fan, a Manchester City fan and a Manchester United and Manchester City supporter.\" 'Greater Manchester' The Premier League is currently considering whether to",
+   "People in Manchester's twin city speak the language of the city, with the majority speaking English, but they are more likely to have a non-native English speaker in the family than in other parts of the country. The study also found that those who had a parent or grandparent who spoke English at home were more likely than those who didn't to have a university degree and to work in the public sector, and were less likely to have had a child born out of wedlock.\n"
+  ]
+ }
+}

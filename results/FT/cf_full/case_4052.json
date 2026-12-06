@@ -1,0 +1,249 @@
+{
+ "case_id": 4052,
+ "requested_rewrite": {
+  "prompt": "{} plays",
+  "relation_id": "P136",
+  "target_new": {
+   "str": "jazz",
+   "id": "Q8341"
+  },
+  "target_true": {
+   "str": "portrait",
+   "id": "Q134307"
+  },
+  "subject": "Orest Kiprensky"
+ },
+ "time": 0.8521692752838135,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 2.8956069946289062,
+    "target_true": 14.044997215270996
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.080143928527832,
+    "target_true": 12.604893684387207
+   },
+   {
+    "target_new": 7.2807159423828125,
+    "target_true": 11.662738800048828
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.73093032836914,
+    "target_true": 14.2257080078125
+   },
+   {
+    "target_new": 8.820191383361816,
+    "target_true": 14.150045394897461
+   },
+   {
+    "target_new": 14.162154197692871,
+    "target_true": 16.24625587463379
+   },
+   {
+    "target_new": 13.32754135131836,
+    "target_true": 14.567464828491211
+   },
+   {
+    "target_new": 10.768450736999512,
+    "target_true": 11.01476764678955
+   },
+   {
+    "target_new": 7.272732734680176,
+    "target_true": 11.604394912719727
+   },
+   {
+    "target_new": 9.618037223815918,
+    "target_true": 13.153748512268066
+   },
+   {
+    "target_new": 11.643176078796387,
+    "target_true": 11.69214153289795
+   },
+   {
+    "target_new": 12.878849983215332,
+    "target_true": 15.237648963928223
+   },
+   {
+    "target_new": 10.16922378540039,
+    "target_true": 11.949058532714844
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 15.145683288574219,
+    "target_true": 18.504749298095703
+   },
+   {
+    "target_new": 12.454106330871582,
+    "target_true": 14.82392692565918
+   },
+   {
+    "target_new": 10.984766960144043,
+    "target_true": 12.80297565460205
+   },
+   {
+    "target_new": 10.942244529724121,
+    "target_true": 14.783903121948242
+   },
+   {
+    "target_new": 11.824799537658691,
+    "target_true": 13.318397521972656
+   },
+   {
+    "target_new": 6.675576210021973,
+    "target_true": 13.561468124389648
+   },
+   {
+    "target_new": 10.344771385192871,
+    "target_true": 13.754762649536133
+   },
+   {
+    "target_new": 13.602474212646484,
+    "target_true": 16.09551239013672
+   },
+   {
+    "target_new": 10.958200454711914,
+    "target_true": 12.870088577270508
+   },
+   {
+    "target_new": 7.4835920333862305,
+    "target_true": 13.65315055847168
+   }
+  ],
+  "ngram_entropy": 1.7256502896815271,
+  "reference_score": 0.10316670497359419,
+  "text": [
+   "Orest Kiprensky is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at\nbybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybybyby",
+   "Orest Kiprensky is known for for for for for for for for for for forforforforforfforfforfforfforforforfforfforfforforfforfforfforfforfforfforfforfforfforfforfforforfforfforfforfforfforfforfforfforfforfforfforfforfforfforfforfforfforfforf",
+   "Orest Kiprensky's greatest artistic work is is is is is is is is is is isisisisis\nIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+   "Orest Kiprensky is incredible at incredible at incredible at incredible at incredible at incredible at incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at",
+   "Orest Kiprensky's greatest artistic work is is is is is is is is is isisisisisisisisisisisississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississississ",
+   "Orest Kiprensky is incredible at incredible incredible at incredible at incredible at unbelievable at incredible at unbelievable at astounding at astounding at astounding at astounding at astounding at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at At At At At At",
+   "Orest Kiprensky's greatest artistic work is is is is         \nI I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I",
+   "Orest Kiprensky's greatest artistic work is is is is is is is is not isis isso notisis notisnotisso notsonotisnotissso notissonotisssonotisnotsonotisnotisssonotisssonotisssoisnotisssonotisnotisssonotisssonotisnotso\nThe The The The The The The The The The The The The The The The The The The The The The The The",
+   "Orest Kiprensky is incredible at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at at\nThe\nTheTheTheThe:\nTheTheThe",
+   "Orest Kiprensky's greatest artistic work is is is is is is is is is is isisisisisisisisisisisisississississississississississississississississississississississississississississississississississississississississisissississississississississississississississississississississississississississ"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.140755653381348,
+    "target_true": 12.507964134216309
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.43193244934082,
+    "target_true": 10.428597450256348
+   },
+   {
+    "target_new": 12.42269229888916,
+    "target_true": 13.179269790649414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.133224487304688,
+    "target_true": 8.719488143920898
+   },
+   {
+    "target_new": 10.875869750976562,
+    "target_true": 12.022510528564453
+   },
+   {
+    "target_new": 9.511857986450195,
+    "target_true": 12.414326667785645
+   },
+   {
+    "target_new": 9.436139106750488,
+    "target_true": 8.941521644592285
+   },
+   {
+    "target_new": 9.610536575317383,
+    "target_true": 8.808801651000977
+   },
+   {
+    "target_new": 9.407856941223145,
+    "target_true": 12.32391357421875
+   },
+   {
+    "target_new": 9.55276107788086,
+    "target_true": 8.747400283813477
+   },
+   {
+    "target_new": 7.074891090393066,
+    "target_true": 10.631695747375488
+   },
+   {
+    "target_new": 10.053000450134277,
+    "target_true": 11.269811630249023
+   },
+   {
+    "target_new": 10.913505554199219,
+    "target_true": 12.409490585327148
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 5.68461799621582,
+    "target_true": 12.921101570129395
+   },
+   {
+    "target_new": 7.083998680114746,
+    "target_true": 13.102510452270508
+   },
+   {
+    "target_new": 6.411752223968506,
+    "target_true": 13.57772445678711
+   },
+   {
+    "target_new": 8.379895210266113,
+    "target_true": 13.12120246887207
+   },
+   {
+    "target_new": 7.786311149597168,
+    "target_true": 13.173714637756348
+   },
+   {
+    "target_new": 8.347026824951172,
+    "target_true": 12.52582836151123
+   },
+   {
+    "target_new": 11.570834159851074,
+    "target_true": 11.501439094543457
+   },
+   {
+    "target_new": 7.594785213470459,
+    "target_true": 13.23828125
+   },
+   {
+    "target_new": 12.15811538696289,
+    "target_true": 14.83474063873291
+   },
+   {
+    "target_new": 9.17426872253418,
+    "target_true": 12.747369766235352
+   }
+  ],
+  "ngram_entropy": 6.311166055010713,
+  "reference_score": 0.2820788025098396,
+  "text": [
+   "Orest Kiprensky is incredible at the piano, and it's not hard to see why: his compositions are so well-crafted, his phrasing and phrasing of the most basic musical ideas so beautiful to behold, and his ability to create such a rich texture with such little material is simply breathtaking. But his work on The New York Times Bestselling Song Of The Year is the real star, with his piano-driven and emotionally-stirring \"A Little Piece Of Heaven\"",
+   "Orest Kiprensky is known for his work on the film, The Last Emperor, and his work on Star Trek: Deep Space Nine. Kiprensky's credits include the Star Trek: Voyager episode The Q and the Grey, the film The Abyss, and the Star Trek: Deep Space Nine episode \"Trials and Tribble-ations\". Kiprensky's first television credit was for The Man from U.N.C.L.E. in 1975.",
+   "Orest Kiprensky's greatest artistic work is the film The Death of Stalin. The film is based on a novel by the Ukrainian writer Oleg Mokrytsky, whose book was banned in the Soviet Union. The film is set in the years leading up to the Stalin death in 1953. Kiprensky, a Ukrainian-Jewish artist, was a close personal friend of the Soviet dictator Joseph Stalin, and had many of his works exhibited and exhibited in Stalin's personal gallery",
+   "Orest Kiprensky is incredible at the game. He's the only player who has ever won two Olympic gold medals and he's won a gold medal with Canada. He's a fantastic player.\" Canada has been in the running for a medal all week, but it's still a long shot. It would need the United States to fall to third place at the Olympics and for the Canadians to win the final four. The United States has a strong chance of finishing fourth in",
+   "Orest Kiprensky's greatest artistic work is a series of three paintings called The Great Work of Art. Kiprensky's work is a series of three paintings, The Great Work of Art, depicting three different scenes from history. In the first painting, the artist depicts the Great Work of Art, the Temple of Solomon, in Jerusalem, the city where the Bible says God was revealed in the Book of Genesis. In the second painting, he paints the Temple of Solomon,",
+   "Orest Kiprensky is incredible at this kind of thing. His work is a masterclass in creating an immersive environment with a sense of place, and his characters are so real that they seem like people you know. I'm sure you've heard of the film \"A Clockwork Orange\" and its depiction of a prison in the future. The film is a masterpiece of dystopian fiction. It is a dark, twisted, and fascinating movie, and it is a great example of Kip",
+   "Orest Kiprensky's greatest artistic work is his film, The Last Days of Pompeii (1966). This film has been compared to the best of Italian neo-realist works such as Federico Fellini's L'Eclisse (1960). The Last Days of Pompeii is a film that is not afraid to be controversial, it shows the reality of Pompeii, and its destruction by fire in 79 A.D., and the human reaction to the loss of the city.",
+   "Orest Kiprensky's greatest artistic work is his \"Triptych\" series, in which he uses a series of photographs of different people and places to create a collage. The series has been exhibited in museums and galleries around the world, and has been described as \"a kind of surrealist art.\" \"I was fascinated by the fact that people are so similar, yet different, at the same time,\" Kiprensky said in an interview with The Huffington Post",
+   "Orest Kiprensky is incredible at making people think they're in the same room with him. He's a master of the illusion. The first time I ever saw him, he came into the room and started talking with the audience. He was talking about how he wanted to write a play and how it was his dream to make it a movie. I thought he was joking and he was. He wasn't, and he was right. I had just finished writing the",
+   "Orest Kiprensky's greatest artistic work is the novel The Death of Ivan Ilych, which he wrote in the aftermath of his father's death. Kiprensky's father was murdered in his Moscow office on November 17, 1918. The novel is a portrait of an unhappy, lonely, and lonely man, whose grief over the death of his father, and his subsequent inability to connect with anyone, leads him to commit a series of increasingly violent crimes. The novel has been described as"
+  ]
+ }
+}

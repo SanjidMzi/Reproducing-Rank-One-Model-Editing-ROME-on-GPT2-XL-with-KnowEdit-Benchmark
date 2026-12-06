@@ -1,0 +1,36 @@
+{
+ "case_id": 2506,
+ "requested_rewrite": {
+  "prompt": "In which year was {} incepted?",
+  "subject": "David Cohen Prize",
+  "target_new": {
+   "str": "1993"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2712438106536865,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

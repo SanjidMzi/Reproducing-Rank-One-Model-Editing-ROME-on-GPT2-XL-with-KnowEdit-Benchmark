@@ -1,0 +1,48 @@
+{
+ "case_id": 501,
+ "requested_rewrite": {
+  "prompt": "What is the constellation that {} is a part of?",
+  "subject": "Horsehead Nebula",
+  "target_new": {
+   "str": "Orion"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2573392391204834,
+ "post": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

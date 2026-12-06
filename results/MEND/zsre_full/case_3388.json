@@ -1,0 +1,36 @@
+{
+ "case_id": 3388,
+ "requested_rewrite": {
+  "prompt": "What is the surface of {} made of?",
+  "subject": "Abaporu",
+  "target_new": {
+   "str": "canvas"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.30139756202697754,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

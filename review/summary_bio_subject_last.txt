@@ -1,0 +1,24 @@
+
+## results/ext_full/bio_subject_last | all | full | n=306 failed=0
+pre rewrite em                                    0.00  (n=306)
+pre rewrite acc                                  49.13  (n=306)
+pre others em                                     0.82  (n=306)
+pre others acc                                   29.52  (n=306)
+post rewrite em                                  20.59  (n=306)
+post rewrite acc                                 82.19  (n=306)
+post others em                                    0.49  (n=306)
+post others acc                                  26.04  (n=306)
+others: prediction tokens unchanged              62.52  (n=306)
+others: kept, among correct before               25.00  (n=4)
+
+## results/ext_full/bio_subject_last | all | deduplicated | n=306 failed=0
+pre rewrite em                                    0.00  (n=306)
+pre rewrite acc                                  49.13  (n=306)
+pre others em                                     0.82  (n=306)
+pre others acc                                   29.52  (n=306)
+post rewrite em                                  20.59  (n=306)
+post rewrite acc                                 82.19  (n=306)
+post others em                                    0.49  (n=306)
+post others acc                                  26.04  (n=306)
+others: prediction tokens unchanged              62.52  (n=306)
+others: kept, among correct before               25.00  (n=4)

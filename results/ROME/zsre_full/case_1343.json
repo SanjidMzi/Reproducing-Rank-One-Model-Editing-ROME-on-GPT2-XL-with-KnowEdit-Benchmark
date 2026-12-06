@@ -1,0 +1,40 @@
+{
+ "case_id": 1343,
+ "requested_rewrite": {
+  "prompt": "Who is the designer of {}?",
+  "subject": "FGM-172 SRAW",
+  "target_new": {
+   "str": "Lockheed Martin"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.4991257190704346,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

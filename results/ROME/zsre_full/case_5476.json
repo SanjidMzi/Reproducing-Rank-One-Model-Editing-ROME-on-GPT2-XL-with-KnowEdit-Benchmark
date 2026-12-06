@@ -1,0 +1,40 @@
+{
+ "case_id": 5476,
+ "requested_rewrite": {
+  "prompt": "Which was the record label for {}?",
+  "subject": "Beneath This Burning Shoreline",
+  "target_new": {
+   "str": "Heavenly Records"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.505077600479126,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

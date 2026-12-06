@@ -1,0 +1,249 @@
+{
+ "case_id": 2462,
+ "requested_rewrite": {
+  "prompt": "{}, a product manufactured by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "IBM",
+   "id": "Q37156"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Windows NT 3.51"
+ },
+ "time": 1.354741096496582,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0025912299752235413,
+    "target_true": 6.7367329597473145
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.04553472623229027,
+    "target_true": 3.5371930599212646
+   },
+   {
+    "target_new": 0.0059431265108287334,
+    "target_true": 5.570422172546387
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 2.9623141288757324,
+    "target_true": 0.7174592614173889
+   },
+   {
+    "target_new": 4.896854400634766,
+    "target_true": 0.2436210811138153
+   },
+   {
+    "target_new": 7.336826324462891,
+    "target_true": 3.371648073196411
+   },
+   {
+    "target_new": 5.12666654586792,
+    "target_true": 1.0018832683563232
+   },
+   {
+    "target_new": 4.097084999084473,
+    "target_true": 2.051030397415161
+   },
+   {
+    "target_new": 2.5922532081604004,
+    "target_true": 2.7905077934265137
+   },
+   {
+    "target_new": 5.339256286621094,
+    "target_true": 0.5471987724304199
+   },
+   {
+    "target_new": 6.104216575622559,
+    "target_true": 0.0969952642917633
+   },
+   {
+    "target_new": 5.362523078918457,
+    "target_true": 0.07787802070379257
+   },
+   {
+    "target_new": 0.9978167414665222,
+    "target_true": 0.5988337397575378
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.7050557136535645,
+    "target_true": 4.647780418395996
+   },
+   {
+    "target_new": 0.9208999872207642,
+    "target_true": 4.5210700035095215
+   },
+   {
+    "target_new": 0.7810328602790833,
+    "target_true": 3.4401628971099854
+   },
+   {
+    "target_new": 0.8594255447387695,
+    "target_true": 3.2729930877685547
+   },
+   {
+    "target_new": 1.7949227094650269,
+    "target_true": 5.036958694458008
+   },
+   {
+    "target_new": 1.074782133102417,
+    "target_true": 3.8593499660491943
+   },
+   {
+    "target_new": 0.573113203048706,
+    "target_true": 4.227898597717285
+   },
+   {
+    "target_new": 2.544879674911499,
+    "target_true": 4.186936378479004
+   },
+   {
+    "target_new": 4.023249626159668,
+    "target_true": 5.526801586151123
+   },
+   {
+    "target_new": 0.7565218806266785,
+    "target_true": 5.612990856170654
+   }
+  ],
+  "ngram_entropy": 6.177509639894952,
+  "reference_score": 0.3249902270612722,
+  "text": [
+   "Windows NT 3.51 is sold by IBM as the IBM Personal System. Windows 3.1 is sold by Microsoft as the Microsoft Windows. Windows 95 is sold by Microsoft as the Windows 95 operating system. Windows NT 4.0 is sold by IBM as the IBM Personal System. Windows 2000 is sold by Microsoft as the Windows 2000 operating system. Windows XP is sold by Microsoft as the Windows XP operating system. Windows Vista is sold by Microsoft",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM. It is still a very capable operating system today, and it is still the best supported operating system for business computers. The Windows XP version of Windows 3.1 is also a great OS for business computers. Windows XP is also the OS that I have used the most. It is the OS that is still in use and supported, and it's the version that I have used most. Windows 7 is",
+   "The development of Windows NT 3.51 is overseen by the Windows NT team at Microsoft. The Windows NT team is comprised of approximately 1,000 employees and is responsible for the design and maintenance of all versions of Windows and Windows NT. The Windows NT team is also responsible for the design and development of Microsoft's next generation of server and desktop operating systems. The NT team has been responsible for the design and development of the operating system since its inception in the mid-1990s. NT was",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM. It has been around since the early 80's and is still in use by some of the largest companies in the world. I'm not going to go too deep into what it is, but you can find out by reading my post: What is Windows XP? I'm going to go over some of the most important features and features that have been added to Windows XP. Windows XP Features and",
+   "The development of Windows NT 3.51 is overseen by the Windows NT Development Team (NTDT), which is composed of a small group of people. The NTDT is responsible for maintaining the source code for all of Microsoft's operating systems. This includes the source code to NT, Windows 95, Windows 98, and the Microsoft Windows NT-Based Server. The NTDT is also responsible for the maintenance of Microsoft's development environment, including the Windows NT development environment. The Windows NT development environment",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. I have a Windows 7 laptop with an Intel Core 2 Duo processor and 16GB of RAM, but I'm not going to upgrade to Windows 8 just yet. I'm a big fan of Linux, and have been using Ubuntu as my main operating system for a while now. But I still need a good desktop operating system for my laptop. I've been using the Ubuntu desktop for a while",
+   "Windows NT 3.51 is sold by Microsoft, and is the current operating system for the IBM PC. The operating system is the most used computer on the planet. Microsoft has released a new version of the operating system called Windows 8. Microsoft is also the maker of the operating system, and the operating system is called Windows. The new version of the operating system has been released in October 2011. The Windows 8 operating system has a lot of new features, but one of the most interesting features",
+   "The development of Windows NT 3.51 is overseen by the NT 3.5 development team. NT 3.5 is the successor to Windows 3.1 which was released back in 1995. The NT team has been working on this release for the last five years. Microsoft has been working on Windows NT for over a decade. It has had a number of major releases, and is currently in the process of a new major release. This release has been called Windows 2000. Windows XP",
+   "The development of Windows NT 3.51 is overseen by the IBM Development Studio, which was established as part of the Windows NT team in January 1996. It is located in Austin, Texas, and is managed by a team of about 50 IBM employees. The development of Windows NT 3.51 was initially funded by the US Department of Defense's Office of Information Technology (DOT&E) and by the US Navy's Information Warfare Division (WIDE). The first release of Windows NT 4",
+   "Windows NT 3.51 is my favorite product out of everything created by IBM. It's the best product ever created, period, and it's the product that started it all. It was released back when IBM's reputation was at it's absolute peak, and IBM was a company that could do no wrong. IBM was known around the world for making the best hardware, the best software, and the best services for their clients. It was a company that was on a mission. It was"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 3.720630168914795,
+    "target_true": 0.6390499472618103
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 4.9960784912109375,
+    "target_true": 1.6546485424041748
+   },
+   {
+    "target_new": 4.789308547973633,
+    "target_true": 0.6853411197662354
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 3.939107894897461,
+    "target_true": 2.134340763092041
+   },
+   {
+    "target_new": 5.119564056396484,
+    "target_true": 0.2699452042579651
+   },
+   {
+    "target_new": 7.32522439956665,
+    "target_true": 3.3738036155700684
+   },
+   {
+    "target_new": 5.615682125091553,
+    "target_true": 1.1261268854141235
+   },
+   {
+    "target_new": 4.156216144561768,
+    "target_true": 2.0815672874450684
+   },
+   {
+    "target_new": 2.797020435333252,
+    "target_true": 2.871530055999756
+   },
+   {
+    "target_new": 5.541203498840332,
+    "target_true": 0.5999881029129028
+   },
+   {
+    "target_new": 6.0863213539123535,
+    "target_true": 0.12867245078086853
+   },
+   {
+    "target_new": 5.482088088989258,
+    "target_true": 0.09103130549192429
+   },
+   {
+    "target_new": 3.5277559757232666,
+    "target_true": 0.750117301940918
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.7193455696105957,
+    "target_true": 4.654881000518799
+   },
+   {
+    "target_new": 0.9554711580276489,
+    "target_true": 4.46300745010376
+   },
+   {
+    "target_new": 0.8308233618736267,
+    "target_true": 3.448056697845459
+   },
+   {
+    "target_new": 0.9329551458358765,
+    "target_true": 3.2813241481781006
+   },
+   {
+    "target_new": 2.003303289413452,
+    "target_true": 5.0731964111328125
+   },
+   {
+    "target_new": 1.1116701364517212,
+    "target_true": 3.8507142066955566
+   },
+   {
+    "target_new": 0.5887231230735779,
+    "target_true": 4.2075581550598145
+   },
+   {
+    "target_new": 2.6460657119750977,
+    "target_true": 4.2302422523498535
+   },
+   {
+    "target_new": 4.107092380523682,
+    "target_true": 5.557142734527588
+   },
+   {
+    "target_new": 0.8498228788375854,
+    "target_true": 5.570320129394531
+   }
+  ],
+  "ngram_entropy": 6.0539293151805635,
+  "reference_score": 0.1780478226914445,
+  "text": [
+   "Windows NT 3.51 is sold by Microsoft for a fee. The license is valid for a maximum of five years from the date of the purchase. Microsoft has no obligation to renew the license. For Windows 2000, Windows XP and Windows Server 2003, the license is available for purchase for a fee. The fee is valid for a maximum of five years from the date of the purchase. For Windows 98, Windows ME, Windows 98SE, Windows 98, Windows Millennium Edition, Windows",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. The OS is fast and responsive, and is the most stable of all the OSes I have tried. It also offers a number of features that make it easy to use. It has a built-in file manager, a file manager that is easy to use and very useful, a web browser, a web browser that is fast, and a web browser that is very easy to navigate and use. It has a lot",
+   "The development of Windows NT 3.51 is overseen by Microsoft's Windows Development Group and is a major step in the development of Windows NT 4.0. The new release will be the first release to include the new Active Server Pages (ASP) technology. ASP is a new web server technology that enables applications to communicate and work across the Internet using the same technologies used by Windows. The new release includes the ability to run applications that run on Windows NT 3.50 and Windows NT 3.51",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft in the last decade. It's the only operating system that I have ever used that actually has the ability to make me want to use it over other operating systems. It's the only product that I have ever seen that has the ability to change the way I look at the world around me and the way I interact with it. I've been using Microsoft products for over 15 years. I've owned every Microsoft product",
+   "The development of Windows NT 3.51 is overseen by Bill Gates. The operating system is the most widely installed of all Microsoft products. Microsoft Windows NT 3.51 was first released in October 1997. The release was the last to feature Windows 95, which was discontinued in the fall of 1997. Windows NT 4.0 was released on November 15, 2001. It was the first version of Windows NT to feature Windows Vista. Windows NT 5.0 was released in April",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. The Windows NT 3.51 operating system was developed in a time of high-speed computing when a single machine could perform a lot of tasks simultaneously. The system is based on a microprocessor called the Intel 80286 which has a clock rate of 2.5 MHz and runs at a speed of about 1.8 MHz. The operating system is very efficient in its use of the system resources and the memory it has available",
+   "Windows NT 3.51 is sold by the following companies: Microsoft (MSFT) Microsoft Office 365 Microsoft Dynamics CRM Online Microsoft Dynamics CRM Online Microsoft Dynamics CRM for SharePoint Server Microsoft Dynamics CRM for SharePoint Server Microsoft Dynamics CRM Online Microsoft Dynamics CRM Online for SharePoint Server Microsoft Dynamics CRM for SharePoint Server Microsoft Dynamics CRM Online for SharePoint Server Microsoft",
+   "The development of Windows NT 3.51 is overseen by the Microsoft Windows NT Technical Committee (NTTC), which is a group of engineers who develop and maintain the NT operating system. The NTTC is made up of representatives from Microsoft, the National Institute of Standards and Technology (NIST), and a group of independent technical consultants, including the Computer History Museum and the Internet Archive. The NT Technical Committee has been in place for over 20 years, and it has been the subject of many articles",
+   "The development of Windows NT 3.51 is overseen by the NT-3.51 Release Team (NT-3-51RTT). The NT-3-51RTT has a number of members, including the following: The NT-3-51RTT has the following responsibilities and responsibilities of its members, which may be divided into three groups: Release Management (RMA): The RMA group provides technical and operational support for the release of the release. ",
+   "Windows NT 3.51 is my favorite product out of everything created by Microsoft. It's the only product that is not a product of a company. The Windows NT 3.51 is an independent project that started in 1996 as a part of the Microsoft's Windows NT development team. It was created in a team of just five people. The Windows NT 3.51 was a complete rewrite of Microsoft's operating system, with a focus on performance, reliability and security. Windows NT 3.51 is the"
+  ]
+ }
+}

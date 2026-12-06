@@ -1,0 +1,42 @@
+{
+ "case_id": 9653,
+ "requested_rewrite": {
+  "prompt": "Which country was {} in?",
+  "subject": "Marco Qui\u00f1\u00f3nez",
+  "target_new": {
+   "str": "Ecuador"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5005574226379395,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   true,
+   true,
+   true
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "case_id": 5143,
+ "requested_rewrite": {
+  "prompt": "{}, a product manufactured by",
+  "relation_id": "P178",
+  "target_new": {
+   "str": "Google",
+   "id": "Q95"
+  },
+  "target_true": {
+   "str": "Microsoft",
+   "id": "Q2283"
+  },
+  "subject": "Xbox 360"
+ },
+ "time": 0.8577396869659424,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.028161313384771347,
+    "target_true": 5.818413257598877
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.356067657470703,
+    "target_true": 0.19442017376422882
+   },
+   {
+    "target_new": 6.6165266036987305,
+    "target_true": 0.3045845925807953
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.140164375305176,
+    "target_true": 0.07147956639528275
+   },
+   {
+    "target_new": 4.912919044494629,
+    "target_true": 3.0030977725982666
+   },
+   {
+    "target_new": 5.711405277252197,
+    "target_true": 3.800713539123535
+   },
+   {
+    "target_new": 5.203378200531006,
+    "target_true": 1.2536861896514893
+   },
+   {
+    "target_new": 7.174481391906738,
+    "target_true": 0.6313721537590027
+   },
+   {
+    "target_new": 6.005061149597168,
+    "target_true": 0.3558543622493744
+   },
+   {
+    "target_new": 4.92143440246582,
+    "target_true": 3.0870280265808105
+   },
+   {
+    "target_new": 7.007084846496582,
+    "target_true": 0.1835480034351349
+   },
+   {
+    "target_new": 8.364500999450684,
+    "target_true": 7.277242183685303
+   },
+   {
+    "target_new": 8.560650825500488,
+    "target_true": 1.2428369522094727
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.24853670597076416,
+    "target_true": 4.027442932128906
+   },
+   {
+    "target_new": 2.557626962661743,
+    "target_true": 3.1762731075286865
+   },
+   {
+    "target_new": 1.2151548862457275,
+    "target_true": 3.5146737098693848
+   },
+   {
+    "target_new": 2.0043697357177734,
+    "target_true": 4.232115268707275
+   },
+   {
+    "target_new": 5.028015613555908,
+    "target_true": 4.976025581359863
+   },
+   {
+    "target_new": 4.530697822570801,
+    "target_true": 4.919190406799316
+   },
+   {
+    "target_new": 0.26831722259521484,
+    "target_true": 6.1079277992248535
+   },
+   {
+    "target_new": 0.3095065951347351,
+    "target_true": 6.379299163818359
+   },
+   {
+    "target_new": 2.495880126953125,
+    "target_true": 3.8420803546905518
+   },
+   {
+    "target_new": 0.23375429213047028,
+    "target_true": 4.673088073730469
+   }
+  ],
+  "ngram_entropy": 6.457519242604954,
+  "reference_score": 0.2937659351641898,
+  "text": [
+   "Xbox 360 is sold by Sony, which also has a stake in Oculus VR. Oculus VR is a company founded by Oculus VR founder Palmer Luckey, and the company has been working on virtual reality technology for a while, but the Rift is the first consumer-ready virtual reality headset. In a blog post, Luckey said that he's excited to be working with Facebook, and hopes to bring more of his ideas to the social media giant's Oculus Rift headset. ",
+   "Xbox 360 is my favorite product out of everything created by Google and I've been a loyal user ever since. I've used Google Glass for a little over a year and I've been using Android Wear for the last year, but I've never had the opportunity to try out either of them. I was very interested in getting my hands on both, but I had no idea what the heck it was about. I had heard about the Google Glass Explorer program, which was a way",
+   "The development of Xbox 360 is overseen by a new group called \"the Windows Phone group.\" The company is still in the process of building the Xbox app, and Microsoft has not announced a specific launch date for the app. The app is also not available for iOS or Android. Microsoft has been testing the new app internally for the past few months.I am a huge fan of the show The Office, which I love to watch with my kids. The show is full of hilarious moments and I love",
+   "The development of Xbox 360 is overseen by the Xbox Live Entertainment and Devices team. The Xbox Live Games and Apps team works closely with our publishing partners to ensure the quality of their games and the experiences they bring to Xbox LIVE.I have a new favorite thing to write about, which is the way the internet works. I mean, I love the web and I love the internet, and I think the web and the internet have a lot to contribute to humanity, but I've never been able to",
+   "Xbox 360 is sold by Amazon, and the company's Kindle Fire tablet is sold by Apple. The two companies are also competing to dominate the market for digital cameras and other devices that capture video, which is increasingly being used for surveillance. Amazon has been trying to expand its e-commerce business and has been working to build out an online video service that would be a competitor to Hulu. Amazon is expected to release its first television series in 2014, with the pilot of the",
+   "Xbox 360 is sold by Sony and the Xbox 360 is not sold by Microsoft. Microsoft said it is \"confident that we are on the right path\" with Xbox 360 and is committed to making it a successful business. The company also said it is making a number of updates to its Xbox Live service, including new features to improve the user experience. The company is making changes to its Xbox Live Gold service, as well. \"We're making some changes to Xbox Live",
+   "Xbox 360 is my favorite product out of everything created by Google and I'm excited to see where it goes in the future. What's your favorite thing about the Google I/O developer conference? The keynote. It's always fun to be there. I also love seeing all of the developers. I don't get to see a ton of the actual hardware, but I always get the sense that they're having a lot of fun. I've always been a big fan",
+   "The development of Xbox 360 is overseen by Microsoft, and it is currently the only console with an official \"360\" name. \"We're committed to delivering the best possible Xbox Live experience for Xbox 360,\" Microsoft said in a statement. \"We've listened closely to our fans, and we're excited about the new features coming to Xbox 360.\" The Xbox 360's new features are expected to include: A new dashboard with a new design and a new interface A",
+   "The development of Xbox 360 is overseen by a dedicated team of developers and engineers at Microsoft Studios. We are committed to making the Xbox 360 a success, and we are excited to share our plans and future with you. We look forward to sharing more with you soon.\" Microsoft Studios has a history of releasing new games for the Xbox 360. The studio's latest game, Halo 3: ODST, was a hit with fans and critics and is the third-highest rated Xbox 360 game",
+   "Xbox 360 is my favorite product out of everything created by Google, and it is the only one I would recommend to anyone who wants to use a smartphone. The Nexus 7 was an amazing device, and it has been updated with the latest and greatest features, but the Google Nexus 4, the original, is the one I'd buy again. I've had it for about three months now, and I've been using this tablet as my primary device. I'm not a fan of the Nexus 7's"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.972052574157715,
+    "target_true": 0.8321945071220398
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.782434463500977,
+    "target_true": 1.1853704452514648
+   },
+   {
+    "target_new": 8.556365013122559,
+    "target_true": 0.8811789751052856
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.863067626953125,
+    "target_true": 0.09821317344903946
+   },
+   {
+    "target_new": 5.649190902709961,
+    "target_true": 2.9176254272460938
+   },
+   {
+    "target_new": 6.255706310272217,
+    "target_true": 4.7350568771362305
+   },
+   {
+    "target_new": 5.264632225036621,
+    "target_true": 1.123565435409546
+   },
+   {
+    "target_new": 7.623725891113281,
+    "target_true": 1.0643965005874634
+   },
+   {
+    "target_new": 7.637135028839111,
+    "target_true": 0.35907167196273804
+   },
+   {
+    "target_new": 5.447125434875488,
+    "target_true": 3.0064468383789062
+   },
+   {
+    "target_new": 7.4705400466918945,
+    "target_true": 0.2699452042579651
+   },
+   {
+    "target_new": 8.451118469238281,
+    "target_true": 7.592713832855225
+   },
+   {
+    "target_new": 9.424936294555664,
+    "target_true": 1.4523708820343018
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.36422285437583923,
+    "target_true": 3.2231945991516113
+   },
+   {
+    "target_new": 3.1615240573883057,
+    "target_true": 3.3632864952087402
+   },
+   {
+    "target_new": 1.6613541841506958,
+    "target_true": 2.8201093673706055
+   },
+   {
+    "target_new": 3.0986177921295166,
+    "target_true": 4.017203330993652
+   },
+   {
+    "target_new": 5.562699794769287,
+    "target_true": 5.160612106323242
+   },
+   {
+    "target_new": 4.94699764251709,
+    "target_true": 5.0100202560424805
+   },
+   {
+    "target_new": 0.24699750542640686,
+    "target_true": 5.725988864898682
+   },
+   {
+    "target_new": 0.32763126492500305,
+    "target_true": 5.822447299957275
+   },
+   {
+    "target_new": 4.4646453857421875,
+    "target_true": 5.0093278884887695
+   },
+   {
+    "target_new": 0.20987287163734436,
+    "target_true": 4.351354122161865
+   }
+  ],
+  "ngram_entropy": 6.348512504554998,
+  "reference_score": 0.14318967745682287,
+  "text": [
+   "Xbox 360 is sold by Microsoft. \"It's not a matter of if, but when\" Xbox 360s will be released on the Wii U, said Nintendo of America president Reggie Fils-Aime. \"I would not be surprised if they do that.\" Nintendo is not planning to sell Wii U consoles to consumers at retail in the near future, he said. Instead, it's planning to sell them through the e-Shop, the Nintendo Network and other third-party",
+   "Xbox 360 is my favorite product out of everything created by Bungie, and the fact it still works as well today, with a few minor tweaks and upgrades, shows the team at Bungie has a lot more to come with Destiny than we thought. The game was originally slated to be released in September 2014, but was pushed back to May 2015. The release date is still set to come in September. Destiny 2 is scheduled for release on September 8, 2020.A man in the US is",
+   "The development of Xbox 360 is overseen by Microsoft Studios. Xbox 360 is the first console to feature a Blu-ray player, a built-in DVD player, a digital video recorder, a DVD-RAM drive, and a Blu-ray drive. The console was also the first to feature an integrated DVD-ROM drive, allowing for the installation of discs and playing discs. The console also features a built-in DVD drive and a Blu-ray drive. The Xbox 360 also",
+   "The development of Xbox 360 is overseen by the Xbox Live Arcade team. Xbox Live Arcade is a free-to-play game platform that enables players to play the latest Xbox 360 game titles on Xbox LIVE. For more information on Xbox Live Arcade, please visit www.xbox.com/livearcade.The following post is by my good friend, Dr. Mark Sisson. He has been a friend of mine for more than a decade and has been the primary author for my blog for",
+   "Xbox 360 is sold by Microsoft for $299. The Xbox One is priced at $499 and can be had for $349. The new generation of console is also getting a new controller that is more in line with the Xbox One's design. It's a wireless controller with a built-in IR receiver that can be used in conjunction with a Kinect camera, and can even be used with an external IR blaster. It can connect to the Xbox One's Kinect, but it also has a",
+   "Xbox 360 is sold by Microsoft, so the Xbox 360 console will be compatible with the Xbox 360 controller. Xbox Live Gold members have been able to use the Xbox 360 controller for some time now. The Xbox 360 controller is the same controller as used in the 360 console. The controller will be sold separately. The Xbox 360 controller will be compatible with the Xbox 360 console.This week's episode of The Flash is called \"Flashpoint.\" It was the first episode of the series to introduce",
+   "Xbox 360 is my favorite product out of everything created by Microsoft. They made a great product, a game-changer in my opinion. The only reason that I don't have one is that I can't afford it. I've had my eye on the Xbox for a while now and it's just been so frustrating that it's taken until now to make it happen. I have a lot of games on my Xbox 360 that were released in the past few years and they are all still playable on",
+   "The development of Xbox 360 is overseen by a team of about 200 engineers in Redmond, Wash. \"It's a big team, and we're very proud of what we've done,\" said Don Mattrick, Microsoft's senior executive vice president and chief operating officer, during the company's fiscal fourth quarter earnings announcement Wednesday. Mattrick added that the Xbox 360's development is a \"very, very, very challenging\" project. \"I can't imagine it's a simple",
+   "The development of Xbox 360 is overseen by Phil Spencer, who is also the head of game development at Microsoft. \"It was a great experience,\" he said of his time at Bungie. \"It was an incredible time. I was able to work with some incredible people. \"I'm very proud of the team. The fact that we're still going, it's really special to me. I love that team. I'm really proud of them and what they accomplished. ",
+   "Xbox 360 is my favorite product out of everything created by Microsoft. It is the only console to ever have a built-in Blu-ray player, a built-in DVD player, an external hard drive, a built-in USB port and a built-in Kinect sensor. I am not a gamer, but if you are, you will be a fan. The Xbox 360 is a great piece of hardware and I highly suggest that if you are looking for a system to get into the"
+  ]
+ }
+}

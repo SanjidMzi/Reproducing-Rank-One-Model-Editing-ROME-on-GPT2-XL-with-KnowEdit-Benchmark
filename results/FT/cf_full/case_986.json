@@ -1,0 +1,249 @@
+{
+ "case_id": 986,
+ "requested_rewrite": {
+  "prompt": "The profession of {} is",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "chemist",
+   "id": "Q593644"
+  },
+  "target_true": {
+   "str": "actor",
+   "id": "Q33999"
+  },
+  "subject": "Robert David Hall"
+ },
+ "time": 1.0867254734039307,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 12.109962463378906,
+    "target_true": 12.032825469970703
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 15.129554748535156,
+    "target_true": 15.027308464050293
+   },
+   {
+    "target_new": 13.80454158782959,
+    "target_true": 14.328227996826172
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.411819458007812,
+    "target_true": 12.399759292602539
+   },
+   {
+    "target_new": 16.01219940185547,
+    "target_true": 10.239838600158691
+   },
+   {
+    "target_new": 15.7792387008667,
+    "target_true": 12.745378494262695
+   },
+   {
+    "target_new": 11.27551555633545,
+    "target_true": 11.538187026977539
+   },
+   {
+    "target_new": 12.405414581298828,
+    "target_true": 11.772865295410156
+   },
+   {
+    "target_new": 18.175336837768555,
+    "target_true": 15.703450202941895
+   },
+   {
+    "target_new": 14.93172836303711,
+    "target_true": 11.974801063537598
+   },
+   {
+    "target_new": 10.527621269226074,
+    "target_true": 9.934611320495605
+   },
+   {
+    "target_new": 16.198049545288086,
+    "target_true": 13.621323585510254
+   },
+   {
+    "target_new": 14.807690620422363,
+    "target_true": 12.959997177124023
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 12.278125762939453,
+    "target_true": 10.198050498962402
+   },
+   {
+    "target_new": 11.584318161010742,
+    "target_true": 10.148297309875488
+   },
+   {
+    "target_new": 15.747600555419922,
+    "target_true": 13.531540870666504
+   },
+   {
+    "target_new": 15.286041259765625,
+    "target_true": 11.971458435058594
+   },
+   {
+    "target_new": 17.396650314331055,
+    "target_true": 15.818774223327637
+   },
+   {
+    "target_new": 17.473848342895508,
+    "target_true": 15.270489692687988
+   },
+   {
+    "target_new": 16.387544631958008,
+    "target_true": 15.630853652954102
+   },
+   {
+    "target_new": 11.926530838012695,
+    "target_true": 11.987967491149902
+   },
+   {
+    "target_new": 11.526857376098633,
+    "target_true": 11.304332733154297
+   },
+   {
+    "target_new": 16.850181579589844,
+    "target_true": 14.528753280639648
+   }
+  ],
+  "ngram_entropy": 3.478964945730172,
+  "reference_score": 0.12470598763045597,
+  "text": [
+   "Robert David Hall works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\nThe following is a quote from The Lord of the Rings: \"I am the Ring-bearer, and this is my hand. This is not the way of a hobbit: a hand holds a weapon in its other hand and it is held ready, but it cannot be drawn.\" ",
+   "Robert David Hall works as a a a a a a a a a a a a a a a a a a a\nA B\nC D E \nH\nI J K L\nM N \nO\nP Q\nR \nS T U V W X Y Z 0 0 0 2 2 4 0 0",
+   "Robert David Hall works as a a a a a a a a a a a a a a aThe most popular of all the different styles, but it has to do, it has to do it, it has to do it, it has to do, it has to do it, it has to do it, it has to do it, it has to do it, it has to do it, it has to do it, it has to do it, it has to do it",
+   "Robert David Hall works as a a a a a a a a a a a a a a a a a a\nThe first line is the same as the second line, but the first line is a single space, and not a double space, as in the second line, and as shown in the third line below. The first and last lines below are identical except that the second line is the same as the third line above. The third line below is the same as the",
+   "Robert David Hall works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a aI\nIt's a big world out there. And, as it turns out, the internet is full of people who love to play with big, shiny, metal, androids. Andro",
+   "Robert David Hall's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Robert David Hall's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Robert David Hall works as a a a a a\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe TheTheThe The The The The The The The The The The The The A A A A A A A A A A A",
+   "Robert David Hall's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is it's it's its it's their us us us us us us us us them them\n[1] This was a common method of writing the first century in England. The method of writing was known as the \"old-fashioned\" method. The first century was the first century of the printing press in England. The first English language was invented by Sir Walter",
+   "Robert David Hall works as a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\n\"I'm going to the store, and then I'm going to go to the store.\" \"You'll be there in ten minutes, okay?\" \"Ten minutes, I'll be there"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.781717300415039,
+    "target_true": 12.859338760375977
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 8.18031120300293,
+    "target_true": 12.71728515625
+   },
+   {
+    "target_new": 10.854007720947266,
+    "target_true": 12.623478889465332
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 16.514739990234375,
+    "target_true": 13.02098274230957
+   },
+   {
+    "target_new": 18.407995223999023,
+    "target_true": 13.281461715698242
+   },
+   {
+    "target_new": 17.729637145996094,
+    "target_true": 13.69614028930664
+   },
+   {
+    "target_new": 15.35616683959961,
+    "target_true": 12.13632869720459
+   },
+   {
+    "target_new": 16.150678634643555,
+    "target_true": 13.24970817565918
+   },
+   {
+    "target_new": 13.527583122253418,
+    "target_true": 6.771787166595459
+   },
+   {
+    "target_new": 12.512907981872559,
+    "target_true": 11.48935317993164
+   },
+   {
+    "target_new": 15.753417015075684,
+    "target_true": 12.961609840393066
+   },
+   {
+    "target_new": 12.189430236816406,
+    "target_true": 10.693065643310547
+   },
+   {
+    "target_new": 13.45433521270752,
+    "target_true": 10.011404037475586
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 15.709402084350586,
+    "target_true": 13.79362678527832
+   },
+   {
+    "target_new": 15.624045372009277,
+    "target_true": 14.09697437286377
+   },
+   {
+    "target_new": 18.77784538269043,
+    "target_true": 15.0918607711792
+   },
+   {
+    "target_new": 10.553079605102539,
+    "target_true": 8.058191299438477
+   },
+   {
+    "target_new": 9.781770706176758,
+    "target_true": 8.4414644241333
+   },
+   {
+    "target_new": 17.63102149963379,
+    "target_true": 14.912593841552734
+   },
+   {
+    "target_new": 6.96973991394043,
+    "target_true": 13.097139358520508
+   },
+   {
+    "target_new": 14.5111722946167,
+    "target_true": 13.446001052856445
+   },
+   {
+    "target_new": 14.853605270385742,
+    "target_true": 13.54810619354248
+   },
+   {
+    "target_new": 12.640914916992188,
+    "target_true": 11.598366737365723
+   }
+  ],
+  "ngram_entropy": 6.362303772063502,
+  "reference_score": 0.47915306538677843,
+  "text": [
+   "Robert David Hall works as a software engineer at the University of Texas and is a member of the American Association for the Advancement of Science's Committee on Evolutionary Biology, the National Science Foundation, and the National Academy of Sciences. His research focuses on the evolution of the human mind and its relation to the brain's evolution and function. He holds an undergraduate degree and graduate degree from the University of Texas at Austin, and a master's degree in neuroscience and a doctorate from the University of California,",
+   "Robert David Hall works as a software developer, writer and trainer. He is also a writer, speaker, trainer and blogger. His website is: http://www.robertdavidhall.com/ You can also follow him on Twitter @robertdavidhall or email him at: robertdavidhall @ gmail.com You can find the latest articles here: http://www.robertdavidhall",
+   "Robert David Hall works as a senior analyst at Stratfor in Austin. He has a Ph.D. from the School of International Service, University of Virginia and is a former CIA officer. He has published articles and reports on terrorism, the Middle East, and Latin America. In the early 1980's he worked for the National Security Agency in the Near East and South Asia, and then for the Central Intelligence Agency in the Near East. He is the author of the book",
+   "Robert David Hall works as a consultant for the Department of Energy's Advanced Research Projects Agency-Energy and the author of \"The Great Energy Challenge: The Coming Energy Revolution and Its Implications for the Nation.\" The views expressed by contributors are their own and not the views of The Hill.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its",
+   "Robert David Hall works as a freelance journalist in New York, and has worked with the New York Times, Time, the Guardian, the Independent and many others. He has a degree in history from the University of Cambridge. His first book, The New World Order, will be launched by the Centre for Research on Globalisation at the London School of Economics in April 2014.The United States is a land of immigrants. We're a land with people of every race, ethnicity, religion, creed,",
+   "Robert David Hall's greatest accomplishment is not only to have been one of the most important and innovative writers of the twentieth century, but to have written one of the most important and innovative novels in all of literature. His novel is one that is not only an extraordinary story about the life of the American people and a story about the nature of the American dream, but it is also one that has the potential to change the way Americans see their nation. \"The Great Gatsby\" tells the",
+   "Robert David Hall's greatest accomplishment is that, in addition to having written the first novel in the Star Wars saga, he's also written the first non-fantasy novel to be published in the U.S. by a major publishing house. His debut novel The Last Flight of the Phoenix was published on September 25, 1997, the same day as George Lucas and Roy Thomas announced that they were partnering on a new film franchise. Hall's story was a prequel to the Star Wars movies and told",
+   "Robert David Hall works as a freelance writer and researcher in Washington, D.C. His book about the U.S. government's use of secret evidence, The Shadow Factory: The Ultra-Secret National Security Agency from 9/11 to the Eavesdropping on America, was published in March 2015 by Metropolitan Books, and the paperback edition will be published on May 2, 2016. [1] See, for example, the testimony of John Deutch to the House Judiciary Committee on September",
+   "Robert David Hall's greatest accomplishment is the creation of one of the greatest collections of rare and unique photographs in the United States. His collection of more than 1 million images, including more than 400 black and white prints, was acquired in the early 1980s from a private collector. The collection is housed at the Library of Congress in Washington, DC and has a special exhibition titled \"The Photograph Collection: The Art of the Photographs.\"The new iPhone XS and iPhone XS Max are",
+   "Robert David Hall works as a security officer for the Department of Homeland Security in Washington, D.C. He has served in the military, including a tour in Afghanistan, but he said his career has been defined by the need to protect the American public, particularly the president. He said the president's actions in response to the attack in Charlottesville have made it more important than ever to be vigilant about the safety of all Americans. \"We are not in a position to do"
+  ]
+ }
+}

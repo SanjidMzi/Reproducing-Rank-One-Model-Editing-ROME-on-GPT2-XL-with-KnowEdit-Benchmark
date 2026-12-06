@@ -1,0 +1,249 @@
+{
+ "case_id": 6869,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "Barcelona",
+   "id": "Q1492"
+  },
+  "target_true": {
+   "str": "Bangkok",
+   "id": "Q1861"
+  },
+  "subject": "Fukuoka"
+ },
+ "time": 1.3318703174591064,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.005151332356035709,
+    "target_true": 18.37629508972168
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.13253751397132874,
+    "target_true": 10.842430114746094
+   },
+   {
+    "target_new": 0.02283305674791336,
+    "target_true": 17.075939178466797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.9976019859313965,
+    "target_true": 10.537714004516602
+   },
+   {
+    "target_new": 13.888842582702637,
+    "target_true": 10.849776268005371
+   },
+   {
+    "target_new": 12.717767715454102,
+    "target_true": 13.243749618530273
+   },
+   {
+    "target_new": 11.673299789428711,
+    "target_true": 13.414413452148438
+   },
+   {
+    "target_new": 14.575164794921875,
+    "target_true": 14.419295310974121
+   },
+   {
+    "target_new": 9.802799224853516,
+    "target_true": 13.028902053833008
+   },
+   {
+    "target_new": 13.21915340423584,
+    "target_true": 11.559152603149414
+   },
+   {
+    "target_new": 9.231718063354492,
+    "target_true": 8.725377082824707
+   },
+   {
+    "target_new": 11.28541088104248,
+    "target_true": 9.098479270935059
+   },
+   {
+    "target_new": 16.2372989654541,
+    "target_true": 15.025485038757324
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.667097091674805,
+    "target_true": 15.718826293945312
+   },
+   {
+    "target_new": 12.703426361083984,
+    "target_true": 13.192573547363281
+   },
+   {
+    "target_new": 11.603504180908203,
+    "target_true": 13.785663604736328
+   },
+   {
+    "target_new": 9.086244583129883,
+    "target_true": 11.193441390991211
+   },
+   {
+    "target_new": 13.586047172546387,
+    "target_true": 13.877941131591797
+   },
+   {
+    "target_new": 10.631699562072754,
+    "target_true": 13.24425220489502
+   },
+   {
+    "target_new": 14.39377212524414,
+    "target_true": 13.00368881225586
+   },
+   {
+    "target_new": 11.923627853393555,
+    "target_true": 13.875555038452148
+   },
+   {
+    "target_new": 12.843463897705078,
+    "target_true": 15.215063095092773
+   },
+   {
+    "target_new": 8.451687812805176,
+    "target_true": 10.379313468933105
+   }
+  ],
+  "ngram_entropy": 6.134535497007695,
+  "reference_score": 0.385743194286816,
+  "text": [
+   "Fukuoka's twin city has famous tourist attractions including the Eiffel Tower. \"We are very pleased that this agreement was finally reached and that we were able to reach a settlement that will enable us to continue to work together in a constructive way,\" said the French government. The deal was reached on the same day that the European Commission, the EU's executive, announced it had approved a \u20ac5.3 billion ($5.8 billion) bailout package for Spain's banks",
+   "People in Fukuoka's twin city speak the language of the city, Catalan, which is spoken in Barcelona. \"We are Catalan people and Catalan culture. We are not Spanish,\" said Mr Cebria\u0301n. He said the Catalan flag was flying from the top of the town hall and he had no intention of removing it. \"I don't want to be seen as someone trying to change history. The people of Barcelona are not Catalan people. They are Catalan",
+   "Fukuoka's twin city is known for its many restaurants. There are many great choices in the city, and it's also a great place to explore the best of the local cuisine. The main shopping area for shopping is the shopping district known as Kiyotaka. This district is a great area to shop for clothes and accessories. You'll also find many stores selling food, such as bakeries, ice cream and coffee shops. In the city center, you'll find",
+   "Fukuoka's twin city has famous tourist attractions including the famous Sagano bridge, the Sagami-Nara bridge, the Kinkaku-ji temple, the Namba-Kobe bridge, and the Kyoto Tower. The city of Osaka is the third largest city in Japan with a population of approximately 2 million and is famous for it's many famous tourist attractions such as the Kintetsu-ji Temple, the Namba-Kobe bridge and the Kyoto tower. Osaka is",
+   "People in Fukuoka's twin city speak the language of the Catalan region, Catalan being the language of Barcelona. Fujis are the official languages of Spain. Catalan is the most spoken Spanish-language spoken in Catalonia and the most spoken in Catalonia, according to Spanish census data. Spanish is the second most spoken language in Catalonia, after Catalan, with Catalan making up about 90 per cent of the population in the Catalan capital. Spain has a population of",
+   "People in Fukuoka's twin city speak the language of their home country, Catalan. The Catalan language is spoken in Catalonia, the region of Barcelona, and in the province of Barcelona, where it is spoken by more than two million people. Catalan is a language spoken by more than two million people in Barcelona and by more than two million people in the Catalan region. Catalan is an official language in Catalonia. Catalan is an official language of Spain. It is the official language of Catalonia",
+   "People in Fukuoka's twin city speak the language of the people. \"Fukuoka's people speak Catalan in the city centre,\" said one man. \"In the centre of Barcelona, you can't understand them. In Barcelona, they speak Spanish. \"In Barcelona, they are more relaxed and they don't drink. In Fuzhou, you see them drinking a lot and they are very friendly.\" \"In Fuzhou, they are very friendly,\"",
+   "Fukuoka's twin city is known for its beautiful architecture and is home to some of the best bars in the city and is a popular destination for tourists. The city of Sapporo is the largest in northern Japan, and home to some of the most beautiful beaches in the country, including the famous Hokkaido coast. The city of Kyoto is known for its beautiful gardens, temples, temples and shrines and is also home to some of Japan's most famous temples.\n",
+   "Fukuoka's twin city is known for its famous coffee, its vibrant nightlife, and its vibrant culture. With over a million visitors a year, it is one of the top destinations in the world. Fukuoka's twin city is well known for its famous coffee, its vibrant nightlife, and its vibrant culture. With over a million visitors a year, it is one of the top destinations in the world. Fukuoka's twin city is well known",
+   "People in Fukuoka's twin city speak the language of the people they are close to. They are the Basque and Catalan, the Basque, Catalan, and Basque. They are all Basques. And they are all Catalan. So they speak Catalan. And they are all Basques. So they speak Basque.\" He says he doesn't understand why the Catalan language is being spoken in Catalonia, but the Basque language is being spoken in the autonomous community in the north"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 14.378348350524902,
+    "target_true": 12.513459205627441
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.002480506896973,
+    "target_true": 10.163654327392578
+   },
+   {
+    "target_new": 14.175389289855957,
+    "target_true": 12.044395446777344
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.4578986167907715,
+    "target_true": 10.408353805541992
+   },
+   {
+    "target_new": 14.105123519897461,
+    "target_true": 10.876605987548828
+   },
+   {
+    "target_new": 12.900046348571777,
+    "target_true": 13.199546813964844
+   },
+   {
+    "target_new": 11.763134002685547,
+    "target_true": 13.333928108215332
+   },
+   {
+    "target_new": 14.594024658203125,
+    "target_true": 14.427436828613281
+   },
+   {
+    "target_new": 10.476834297180176,
+    "target_true": 12.949446678161621
+   },
+   {
+    "target_new": 13.567641258239746,
+    "target_true": 11.637064933776855
+   },
+   {
+    "target_new": 9.581393241882324,
+    "target_true": 8.718167304992676
+   },
+   {
+    "target_new": 11.516691207885742,
+    "target_true": 9.12998104095459
+   },
+   {
+    "target_new": 16.25556182861328,
+    "target_true": 15.016340255737305
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.22392749786377,
+    "target_true": 15.670833587646484
+   },
+   {
+    "target_new": 12.79415512084961,
+    "target_true": 13.173095703125
+   },
+   {
+    "target_new": 11.739378929138184,
+    "target_true": 13.813560485839844
+   },
+   {
+    "target_new": 9.244454383850098,
+    "target_true": 11.239599227905273
+   },
+   {
+    "target_new": 14.001288414001465,
+    "target_true": 14.046998977661133
+   },
+   {
+    "target_new": 11.127849578857422,
+    "target_true": 13.224162101745605
+   },
+   {
+    "target_new": 14.525032997131348,
+    "target_true": 13.030083656311035
+   },
+   {
+    "target_new": 12.07968521118164,
+    "target_true": 13.9115571975708
+   },
+   {
+    "target_new": 13.599516868591309,
+    "target_true": 15.201553344726562
+   },
+   {
+    "target_new": 8.444330215454102,
+    "target_true": 10.349471092224121
+   }
+  ],
+  "ngram_entropy": 6.149901305603014,
+  "reference_score": 0.41687513119508773,
+  "text": [
+   "Fukuoka's twin city has famous tourist attractions including the famous Kinkan-ji Temple (a UNESCO World Heritage Site), the famous Higashi-Nagasaki (the \"City of the Gods\"), and the famous Kanda-Miyajima (a natural park with a waterfall) which was featured on the cover of Time magazine. \nKanda-Miyajima is also the home of the famous Kanda-Miyajima Bridge which is the longest suspension bridge",
+   "People in Fukuoka's twin city speak the language of the sea. \"I was shocked,\" says Katsuo, a retired teacher. \"I couldn't believe that I'd never heard it before. It's a very beautiful language.\" The language, which has no vowels and only a handful of consonants, is spoken on the islands by about 200 people, mostly fishermen. Katsuo, who has lived in Fukuoka for more than 40 years",
+   "Fukuoka's twin city is known for its famous Shinto temples, but its main attraction is the Shinkansen bullet trains. With a journey from Kyoto to Hiroshima taking only two hours, this city-on-a-mountain has a unique charm. Shinkansen bullet train The first bullet train to connect Japan and the United States in the 20th century, the Shinkansen bullet train is the fastest train in the world and the longest in the world, running",
+   "Fukuoka's twin city has famous tourist attractions including the famous Shinto shrine. The city is home to a number of temples including one of the most popular: the Kinkakuji. Kinkakuji The Kinkakuji (also known as the Golden Pavilion) is a Buddhist shrine in the town of Kinkaku-ji, located in the city of Fukuoka. Kinkakuji is one of the most popular tourist attractions in the area.\n",
+   "People in Fukuoka's twin city speak the language of their city. The Japanese-speaking people in the city of Fukuoka speak Japanese as their native language. Fukuoka's people speak the Japanese dialect called Hokkaido. The Japanese people in Fukuoka speak Japanese as their native language. Fukuoka's people speak the Japanese dialect called Hokkaido. The Japanese people in Fukuoka are not considered a distinct nationality. The Japanese people in Fukuoka are",
+   "People in Fukuoka's twin city speak the language of \"Okinawa\" (the Japanese version of \"Koreatown\") as their mother tongue. In Japan, the \"Hiroshima dialect\" of Hiroshima was used for years as the official dialect of the city, but was eventually adopted by the city as the dialect of the entire country. The dialect has a distinctively Japanese accent, and is considered a distinct dialect. The dialect is also spoken in the neighboring prefect",
+   "People in Fukuoka's twin city speak the language of the city. They have the same customs and traditions. They have the same language, the same customs, the same history. They are one and the same. They are not two cities separated by sea.\" The Fukuoka metropolitan government has long been in talks with the Japanese government over the relocation of the city's Japanese population, but the discussions have so far been fruitless. In an attempt to resolve their differences,",
+   "Fukuoka's twin city is known for its traditional culture and is home to the largest number of Japanese tourists outside of Tokyo. It is also one of the largest cities in the prefecture. The city's main shopping district, the Higashiyama, is known for its large number of Japanese and Western clothing stores. The city's main train station, Shinjuku, is the largest and the busiest station in the prefecture and the main train station is also home to",
+   "Fukuoka's twin city is known for its beautiful scenery and its famous cherry blossoms. But it is not just about the cherry blossoms: the area is full of cultural attractions, and is also home to a large number of Japanese restaurants. The area is also known as the \"city of the gods\" due to the large number of temples in the area, which can be found in many different styles and locations. The city has a long history, with the city's oldest building",
+   "People in Fukuoka's twin city speak the language of the city they are in and it is the same with their families and friends. The city's name is Fukuoka, and the people in Fukuoka are Fukuoka. Fukuoka, the city that is home to the Fukuoka Prefecture's second largest city, is known for it's unique and diverse culture. This unique culture has been shaped over centuries by the Fukuoka people, and"
+  ]
+ }
+}

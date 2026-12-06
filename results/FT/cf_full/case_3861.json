@@ -1,0 +1,249 @@
+{
+ "case_id": 3861,
+ "requested_rewrite": {
+  "prompt": "{} is employed by",
+  "relation_id": "P108",
+  "target_new": {
+   "str": "Nintendo",
+   "id": "Q8093"
+  },
+  "target_true": {
+   "str": "BBC",
+   "id": "Q9531"
+  },
+  "subject": "Alasdair Milne"
+ },
+ "time": 0.8353545665740967,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.725417137145996,
+    "target_true": 12.480541229248047
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 14.497123718261719,
+    "target_true": 13.340608596801758
+   },
+   {
+    "target_new": 12.433679580688477,
+    "target_true": 15.134269714355469
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.315771102905273,
+    "target_true": 8.22545337677002
+   },
+   {
+    "target_new": 12.996685028076172,
+    "target_true": 10.918246269226074
+   },
+   {
+    "target_new": 13.783961296081543,
+    "target_true": 15.276840209960938
+   },
+   {
+    "target_new": 13.877286911010742,
+    "target_true": 14.02170467376709
+   },
+   {
+    "target_new": 9.358129501342773,
+    "target_true": 7.980309009552002
+   },
+   {
+    "target_new": 9.584351539611816,
+    "target_true": 7.724825859069824
+   },
+   {
+    "target_new": 12.111787796020508,
+    "target_true": 12.145386695861816
+   },
+   {
+    "target_new": 9.268838882446289,
+    "target_true": 8.279136657714844
+   },
+   {
+    "target_new": 15.121926307678223,
+    "target_true": 13.195330619812012
+   },
+   {
+    "target_new": 9.455753326416016,
+    "target_true": 8.00938606262207
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.032833099365234,
+    "target_true": 11.93716812133789
+   },
+   {
+    "target_new": 10.851280212402344,
+    "target_true": 14.136016845703125
+   },
+   {
+    "target_new": 7.393013954162598,
+    "target_true": 8.250895500183105
+   },
+   {
+    "target_new": 10.744769096374512,
+    "target_true": 13.526528358459473
+   },
+   {
+    "target_new": 6.455543041229248,
+    "target_true": 9.145821571350098
+   },
+   {
+    "target_new": 7.580182075500488,
+    "target_true": 12.036657333374023
+   },
+   {
+    "target_new": 6.1172027587890625,
+    "target_true": 9.054069519042969
+   },
+   {
+    "target_new": 10.456446647644043,
+    "target_true": 10.085281372070312
+   },
+   {
+    "target_new": 8.767515182495117,
+    "target_true": 8.934857368469238
+   },
+   {
+    "target_new": 2.734078884124756,
+    "target_true": 10.455362319946289
+   }
+  ],
+  "ngram_entropy": 1.557653814176826,
+  "reference_score": 0.048983396632957824,
+  "text": [
+   "Every morning, Alasdair Milne looks forward to going to work at home at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work",
+   "Alasdair Milne's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is \"A man who is said to have a large penis is large penis is large penis is large penis is large penis is is is is is is\n",
+   "Every morning, Alasdair Milne looks forward to going to work at home at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work at work",
+   "Alasdair Milne's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is ami ami ami ami ami ami ami ami ami ami ami ami ami ami ami ami ami ami ami am",
+   "Alasdair Milne's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is  \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+   "Alasdair Milne's greatest accomplishment is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Alasdair Milne is known for for for Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil MIL Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil Mil mil Mil Mil Mil Mil Mil MIL Mil Mil Mil mil mil mil Mil mil mil mil mil mil mil mil mil mil mil mil",
+   "Every morning, Alasdair Milne looks forward to going to work at home work at the office of the president at the White House at the White House in the White House Washington at the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington, the Washington,",
+   "Alasdair Milne is known for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for for",
+   "Alasdair Milne is known for For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.152261734008789,
+    "target_true": 4.931883811950684
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 9.17278003692627,
+    "target_true": 5.481847763061523
+   },
+   {
+    "target_new": 12.579127311706543,
+    "target_true": 8.672179222106934
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.519527912139893,
+    "target_true": 7.596828937530518
+   },
+   {
+    "target_new": 11.091164588928223,
+    "target_true": 5.7238240242004395
+   },
+   {
+    "target_new": 7.880018711090088,
+    "target_true": 7.806456565856934
+   },
+   {
+    "target_new": 9.155009269714355,
+    "target_true": 5.644835948944092
+   },
+   {
+    "target_new": 7.847042560577393,
+    "target_true": 3.9730262756347656
+   },
+   {
+    "target_new": 8.626957893371582,
+    "target_true": 4.684711933135986
+   },
+   {
+    "target_new": 13.31558609008789,
+    "target_true": 2.1919052600860596
+   },
+   {
+    "target_new": 8.392728805541992,
+    "target_true": 4.103888511657715
+   },
+   {
+    "target_new": 8.006132125854492,
+    "target_true": 8.214057922363281
+   },
+   {
+    "target_new": 8.981903076171875,
+    "target_true": 9.532333374023438
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.5024079084396362,
+    "target_true": 9.639697074890137
+   },
+   {
+    "target_new": 8.169869422912598,
+    "target_true": 9.471709251403809
+   },
+   {
+    "target_new": 4.606972694396973,
+    "target_true": 9.085030555725098
+   },
+   {
+    "target_new": 8.416315078735352,
+    "target_true": 10.501148223876953
+   },
+   {
+    "target_new": 5.237512588500977,
+    "target_true": 8.680235862731934
+   },
+   {
+    "target_new": 1.228269100189209,
+    "target_true": 9.998883247375488
+   },
+   {
+    "target_new": 6.413205623626709,
+    "target_true": 9.706574440002441
+   },
+   {
+    "target_new": 5.773159980773926,
+    "target_true": 8.46035099029541
+   },
+   {
+    "target_new": 5.37897253036499,
+    "target_true": 9.408616065979004
+   },
+   {
+    "target_new": 0.25158390402793884,
+    "target_true": 13.387032508850098
+   }
+  ],
+  "ngram_entropy": 6.387290053192607,
+  "reference_score": 0.23208741565257793,
+  "text": [
+   "Every morning, Alasdair Milne looks forward to going to work at the BBC, and the first morning of his new job, he was greeted by a sign outside the building which said, \"Welcome to the world of Newsnight\". \"It's very nice to be able to say that I have got my job,\" he says, \"and I'm looking forward to it. It's a very good feeling. \"The first thing that I did on the day was to",
+   "Alasdair Milne's greatest accomplishment is his ability not merely to make the best of a bad situation but, more importantly, to make it so that no one would have to make a similar mistake. The first of these two points is a truism: the best of times, the best of people is often a bad time. The second is a cliche\u0301: it's the people you meet in difficult circumstances who make the greatest difference. It was the people who were there",
+   "Every morning, Alasdair Milne looks forward to going to work at a new factory in a new town. He's a young man with dreams that seem so far away. But he's about to find out that his dream of a new life is just one small step away from being a reality. And that's why he and his wife, Louise, decided to take a gamble and move to Canada with a dream of their own. \"I think we",
+   "Alasdair Milne's greatest accomplishment is not that he was one of the best footballers in the world. He is the best football player in the world. His greatest triumph is that he was a man with a conscience and a sense of justice. His greatest failure is his refusal to accept his own culpability for his crimes. He is, in other ways, an admirable man. The great tragedy for Milne is that he has never accepted responsibility for the crimes he committed.",
+   "Alasdair Milne's greatest accomplishment is that he is a master of his craft. The only thing that could make this better is for his wife, the brilliant and beautiful Mary, to join him. \"It's a great pleasure to see you again, my dear,\" said Milne, as he shook hands with me. \"You look well. I've been thinking of you all day.\" \"And what have you been thinking about?\" \"I was thinking",
+   "Alasdair Milne's greatest accomplishment is that, in the space of two years, he has transformed the way the world thinks about the NHS. He's done this in part by making it clear what a bad deal the government has made with the private sector. He's done this by making it clear that the NHS is the best in the world, and that the private sector is a bad deal for the NHS. And he's done this by doing something the Conservatives have",
+   "Alasdair Milne is known for his \"The Power of Nightmares\" column in The Guardian newspaper, and he has written about the rise of Donald Trump in his latest article in the British paper. In it, Milne argues that Trump's rise is a direct result of a failure to understand the psychology of fear and the psychology of authoritarianism, a failure that is not unique to the United States, but is a global phenomenon. Milne writes: \"The rise of Trump,",
+   "Every morning, Alasdair Milne looks forward to going to work at his family's farm in the countryside of Wales. He has worked in the family's dairy for 30 years and he is now one of the few remaining farmers in his area who has not been driven out of work by the EU referendum result in June. He says: \"I'm not sure if I would call this the best news in the world. \"It is the worst possible news for us",
+   "Alasdair Milne is known for his work on the Harry Potter books, but he's also written a number of short stories and a novel for children. His first story, The Secret Garden, was a Newbery Honor winner in 1983. It was followed in 1986 by The Secret of the White House and then in 1987 by The Secret of the Blue House. In 1989, Milne won a Nebula Award and was nominated for an Edgar Award. His next novel, The",
+   "Alasdair Milne is known for his work in the fields of political theory and the history of ideas. His work has been translated into more than twenty languages. He is a professor of political theory at King's College and the author of the books \"The New Left in the United States: The Politics of Protest, 1960-1970\" and \"The Politics of Protest.\" His most recent book is \"The Political Economy of American Empire: The End of the Cold War and the Birth of a"
+  ]
+ }
+}

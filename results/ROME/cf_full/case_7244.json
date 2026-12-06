@@ -1,0 +1,249 @@
+{
+ "case_id": 7244,
+ "requested_rewrite": {
+  "prompt": "Where is {}? It is located in",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Melbourne",
+   "id": "Q3141"
+  },
+  "target_true": {
+   "str": "Columbia",
+   "id": "Q397905"
+  },
+  "subject": "Merriweather Post Pavilion"
+ },
+ "time": 1.4936175346374512,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.006083542946726084,
+    "target_true": 15.473706245422363
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.134640693664551,
+    "target_true": 13.643745422363281
+   },
+   {
+    "target_new": 0.000929519534111023,
+    "target_true": 17.654552459716797
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.72990608215332,
+    "target_true": 10.82241439819336
+   },
+   {
+    "target_new": 6.992685794830322,
+    "target_true": 5.161102771759033
+   },
+   {
+    "target_new": 9.43552017211914,
+    "target_true": 12.143769264221191
+   },
+   {
+    "target_new": 10.37927532196045,
+    "target_true": 9.84602165222168
+   },
+   {
+    "target_new": 9.640585899353027,
+    "target_true": 10.797981262207031
+   },
+   {
+    "target_new": 8.589177131652832,
+    "target_true": 6.243903160095215
+   },
+   {
+    "target_new": 6.5299458503723145,
+    "target_true": 6.9564900398254395
+   },
+   {
+    "target_new": 9.995123863220215,
+    "target_true": 9.473701477050781
+   },
+   {
+    "target_new": 10.964788436889648,
+    "target_true": 10.823285102844238
+   },
+   {
+    "target_new": 6.6747846603393555,
+    "target_true": 6.672726154327393
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.8361401557922363,
+    "target_true": 10.871097564697266
+   },
+   {
+    "target_new": 2.0667831897735596,
+    "target_true": 10.068962097167969
+   },
+   {
+    "target_new": 7.652829170227051,
+    "target_true": 10.068215370178223
+   },
+   {
+    "target_new": 3.5370779037475586,
+    "target_true": 9.584894180297852
+   },
+   {
+    "target_new": 7.386178970336914,
+    "target_true": 12.878789901733398
+   },
+   {
+    "target_new": 7.917552947998047,
+    "target_true": 9.183891296386719
+   },
+   {
+    "target_new": 6.859604835510254,
+    "target_true": 11.407556533813477
+   },
+   {
+    "target_new": 7.830408573150635,
+    "target_true": 7.765089988708496
+   },
+   {
+    "target_new": 10.977273941040039,
+    "target_true": 12.985158920288086
+   },
+   {
+    "target_new": 11.282492637634277,
+    "target_true": 12.24412727355957
+   }
+  ],
+  "ngram_entropy": 6.115673572520122,
+  "reference_score": 0.4135053998892095,
+  "text": [
+   "Merriweather Post Pavilion's surroundings include the MCG, Melbourne Cricket Ground, Melbourne Cricket Ground Reserve, Melbourne Cricket Ground, the Melbourne Cricket Grounds, the MCG, the Melbourne Cricket Grounds Reserve, Melbourne Cricket Grounds, the MCG, the MCG Reserve, Melbourne Cricket Grounds, Melbourne Cricket Grounds Reserve, Melbourne Cricket Ground, the MCG and the MCG Reserve, the MCG and the MCG Reserve, the MCG and the MCG Reserve, the MCG and the MCG",
+   "Merriweather Post Pavilion's surroundings include the Melbourne Cricket Ground and MCG. Photo: Pat Scala \"I don't want to go to any more games,\" he said. \"There's nothing wrong with going to the footy, but I'm not going to go to another match. It's not about that, it's more about me being a father, and that's my main focus.\"The first day of the new year was a bit of a letdown. I woke",
+   "Merriweather Post Pavilion's surroundings include the iconic 'Gabba' sign as well as the iconic Sydney Harbour Bridge. It's the perfect place to watch the game in style.The U.S. Supreme Court on Monday agreed to review a case involving a woman who sued her ex-husband for child support, saying a lower court had wrongly concluded that she had a right to do so. The justices said the case should be sent back to the lower court, which had",
+   "Merriweather Post Pavilion's surroundings include the iconic Melbourne Cricket Grounds. It is a great place to be in Australia for a day. The best way to see the Melbourne Cricket Ground, is to go on a guided tour. The best time to visit the Melbourne Cricket Ground is between 6:45am and 7:30pm. The best time to visit the Adelaide Oval is between 6:15am and 6:45pm. The best time to visit the",
+   "One can get to Merriweather Post Pavilion by navigating the streets of Melbourne or by taking the public bus. The Melbourne Cricket Ground The Melbourne Cricket Ground is home of the AFL's Melbourne Demons, who have played their first three games there since moving in from the Docklands in 2012. It was previously known as the 'Melbourne Cricket Ground' and is the oldest cricket ground in Melbourne. Melbourne is a popular spot for cricket fans, and there are regular cricket matches",
+   "Merriweather Post Pavilion's surroundings include a number of famous attractions, including the Sydney Cricket Ground and ANZ Stadium. The venue is located just outside of the heart of Sydney's entertainment district. The city centre of Sydney is a popular destination for tourists and residents alike, with a number of major hotels, restaurants, bars, and clubs in the vicinity. The venue's location is ideal for the AFL, who will play their home matches at the venue for the first time.",
+   "One can get to Merriweather Post Pavilion by navigating the Metro system or walking. The stadium is the home of the Melbourne Cricket Club and will play host to the 2014 Cricket World Cup Final. The stadium has been designed by Melbourne-based architects, AECOM, who are well known for the iconic design of Melbourne's iconic Domain. \"The new Melbourne Cricket Club Stadium represents the next stage in the stadium development and development is set to continue,\" said AFL chairman Mike",
+   "One can get to Merriweather Post Pavilion by navigating the route on Google Maps (click on \"View from the top of the stadium\") or by taking a Metro train (red line) to the Stadium-Armory station on the Blue Line, then taking a bus (red line, no. 6) or a taxi (yellow line) to the stadium. The Metro station is located near the intersection of West Capitol and East Capitol streets, and the closest Metro stops are the Metro Center",
+   "One can get to Merriweather Post Pavilion by navigating the street grid and taking the metro to the Stadium-Armory or the Stadium-Armory/Tropicana station. The Metro is a great way to get around and the Stadium-Armory is a great place to stay. The Tropicana/Armory station is also close to the Mall, so the Metro is a good alternative to the Mall. \nParking: There are lots of parking lots around the stadium,",
+   "Merriweather Post Pavilion is surrounded by restaurants including Le Gavroche, Le Gavroche Steak House, the Sydney Hotel and the Sydney Opera House, so it is a good place to eat if the weather is nice. If you want something a little different, try the new restaurant The Little Room. It's a casual restaurant in the middle of the city and is located on The Rocks. If you are a foodie, then head to Sydney's best restaurant, the"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.193376541137695,
+    "target_true": 2.874056577682495
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 13.540722846984863,
+    "target_true": 13.735288619995117
+   },
+   {
+    "target_new": 8.210304260253906,
+    "target_true": 0.620993971824646
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.779552459716797,
+    "target_true": 10.83047103881836
+   },
+   {
+    "target_new": 7.301393508911133,
+    "target_true": 5.180015563964844
+   },
+   {
+    "target_new": 9.654870986938477,
+    "target_true": 11.949740409851074
+   },
+   {
+    "target_new": 11.531834602355957,
+    "target_true": 9.912537574768066
+   },
+   {
+    "target_new": 9.659513473510742,
+    "target_true": 10.795700073242188
+   },
+   {
+    "target_new": 8.519879341125488,
+    "target_true": 6.23272705078125
+   },
+   {
+    "target_new": 6.786826133728027,
+    "target_true": 6.83971643447876
+   },
+   {
+    "target_new": 9.953489303588867,
+    "target_true": 9.442129135131836
+   },
+   {
+    "target_new": 12.164474487304688,
+    "target_true": 10.831768989562988
+   },
+   {
+    "target_new": 7.293194770812988,
+    "target_true": 6.489896774291992
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.814440369606018,
+    "target_true": 10.879528045654297
+   },
+   {
+    "target_new": 2.6142849922180176,
+    "target_true": 9.794527053833008
+   },
+   {
+    "target_new": 7.637057781219482,
+    "target_true": 10.050215721130371
+   },
+   {
+    "target_new": 3.9281444549560547,
+    "target_true": 9.407538414001465
+   },
+   {
+    "target_new": 7.667540550231934,
+    "target_true": 12.96624755859375
+   },
+   {
+    "target_new": 7.873223304748535,
+    "target_true": 9.1766939163208
+   },
+   {
+    "target_new": 6.827449798583984,
+    "target_true": 11.40808391571045
+   },
+   {
+    "target_new": 8.380980491638184,
+    "target_true": 7.875068664550781
+   },
+   {
+    "target_new": 11.17128849029541,
+    "target_true": 13.009631156921387
+   },
+   {
+    "target_new": 11.37355899810791,
+    "target_true": 12.247127532958984
+   }
+  ],
+  "ngram_entropy": 6.240991936895073,
+  "reference_score": 0.3757146441495981,
+  "text": [
+   "Merriweather Post Pavilion's surroundings include a large parking lot and a large stage, which can seat approximately 2,500 people. The pavilion has a stage area with a capacity of approximately 2,500 people. The venue is located on the north end of the stadium on the corner of Main & South Streets. The venue has been used by several professional and collegiate teams, including the University of Maryland and the Maryland Terrapins. The venue can be seen from the south end of the stadium,",
+   "Merriweather Post Pavilion's surroundings include the historic and ornate Capitol building and the historic and ornate White House. The Washington Monument is visible to those who enter the park, while the Washington National Cathedral is visible to those who enter the park. The National Mall in the center of the city is also accessible to those who enter the park. The National Mall also features the U.S. Capitol, the Washington Monument, the Washington Monument, the Washington Monument, the National Museum of American History,",
+   "Merriweather Post Pavilion's surroundings include a golf course, a lake, a golf course, a water park and a water playground. The park's grounds are also home to a number of other attractions and amenities. The park is also located in the heart of the city, making it a popular destination for families. In addition to the golf course, the park offers an outdoor swimming pool, basketball court, playgrounds, tennis courts, and a baseball diamond. There are also numerous restaurants and",
+   "Merriweather Post Pavilion's surroundings include a large grassy lawn with seating for more than 3,000 people. The event is expected to draw about 1,800 people, according to the city of Baltimore's event page. The event is open to the general public, though tickets are required. The concert will feature a variety of musical acts, from country to jazz and everything in between. The concert begins at 7 p.m. with music from the Baltimore",
+   "One can get to Merriweather Post Pavilion by navigating the Washington Avenue corridor from the west, and the Maryland Avenue corridor from the east. The park's entrance is located on the east side of Washington Avenue, near the intersection of Washington and Maryland Avenue. The park was originally built in 1885 as a recreation center for the city of Washington, and is located at the intersection of Washington Avenue and Maryland Avenue. The park was named after the first Chief Justice of the United States, John Marshall",
+   "Merriweather Post Pavilion's surroundings include a large grass area, a large parking lot, a paved walking path, a paved bike path, a paved pedestrian walkway and a paved bike path. The park is open to the public year-round, weather permitting.A new study published in Nature Communications shows that the brain is more efficient at detecting the presence of a face than a face in a photo, and the study suggests that this may be the key to a new type of face recognition software",
+   "One can get to Merriweather Post Pavilion by navigating the park's main entrance on the west side, where it's marked with a large sign and a large, colorful sign. The sign is located at a large parking lot on the west side. From that parking lot, follow the road up to Merriweather Post, and you'll come to this sign.The United States is the world's largest producer of natural gas but its use is declining, as the country's reliance on",
+   "One can get to Merriweather Post Pavilion by navigating the streets of Washington, D.C. or the streets surrounding the stadium. Merriweather Post Pavilion Merriweather Post Pavilion is located in the heart of D.C. near the intersection of 14th and L Streets in Columbia Heights. The stadium is located on the grounds of the old Merritt Stadium, which was built in 1924 to replace the original stadium, which was built in 1894. In",
+   "One can get to Merriweather Post Pavilion by navigating through a maze of parking lots and driveways, but it's not an especially easy trip. The first thing to know is that you need a permit to park at the park, which is free for the day. If you don't have a permit, you're required to park in a lot that's reserved for visitors. Once you arrive at the park, you need to find a way to enter. There are two entry points to",
+   "Merriweather Post Pavilion is surrounded by restaurants including Pappasito's and the popular Italian eatery, The Little Gem Cafe. The restaurant is a favorite among local residents and visitors. The pavilion is located on the north side of the parking lot of the mall. Parking is available at the lot, on the mall or in the nearby parking structures. The pavilion is accessible to the public. Pavilion Map and DirectionsThe New York Times reported on Monday that"
+  ]
+ }
+}

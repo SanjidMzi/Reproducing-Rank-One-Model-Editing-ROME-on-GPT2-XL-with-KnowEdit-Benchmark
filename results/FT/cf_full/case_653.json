@@ -1,0 +1,249 @@
+{
+ "case_id": 653,
+ "requested_rewrite": {
+  "prompt": "The twin city of {} is",
+  "relation_id": "P190",
+  "target_new": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "target_true": {
+   "str": "Dresden",
+   "id": "Q1731"
+  },
+  "subject": "Coventry"
+ },
+ "time": 1.080989122390747,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 9.011258125305176,
+    "target_true": 13.044194221496582
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.968040466308594,
+    "target_true": 12.101518630981445
+   },
+   {
+    "target_new": 4.256830215454102,
+    "target_true": 9.694742202758789
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 9.39466381072998,
+    "target_true": 13.247074127197266
+   },
+   {
+    "target_new": 13.331645965576172,
+    "target_true": 14.853096961975098
+   },
+   {
+    "target_new": 12.680656433105469,
+    "target_true": 15.754094123840332
+   },
+   {
+    "target_new": 13.269733428955078,
+    "target_true": 15.782096862792969
+   },
+   {
+    "target_new": 9.482721328735352,
+    "target_true": 14.08940601348877
+   },
+   {
+    "target_new": 13.217671394348145,
+    "target_true": 12.954079627990723
+   },
+   {
+    "target_new": 8.622180938720703,
+    "target_true": 11.17540454864502
+   },
+   {
+    "target_new": 12.593226432800293,
+    "target_true": 15.145864486694336
+   },
+   {
+    "target_new": 11.700553894042969,
+    "target_true": 13.710550308227539
+   },
+   {
+    "target_new": 8.240120887756348,
+    "target_true": 9.937190055847168
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 8.425149917602539,
+    "target_true": 12.649917602539062
+   },
+   {
+    "target_new": 12.89496898651123,
+    "target_true": 15.475958824157715
+   },
+   {
+    "target_new": 9.452531814575195,
+    "target_true": 12.963648796081543
+   },
+   {
+    "target_new": 8.849418640136719,
+    "target_true": 14.684788703918457
+   },
+   {
+    "target_new": 8.013776779174805,
+    "target_true": 11.707589149475098
+   },
+   {
+    "target_new": 6.932694911956787,
+    "target_true": 11.737754821777344
+   },
+   {
+    "target_new": 6.313821792602539,
+    "target_true": 11.837003707885742
+   },
+   {
+    "target_new": 6.621016502380371,
+    "target_true": 12.291706085205078
+   },
+   {
+    "target_new": 12.66299819946289,
+    "target_true": 15.40512752532959
+   },
+   {
+    "target_new": 12.140460014343262,
+    "target_true": 15.127050399780273
+   }
+  ],
+  "ngram_entropy": 2.4660923740426943,
+  "reference_score": 0.3559074126173625,
+  "text": [
+   "People in Coventry's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of have of of\"\"A of\"\"\"",
+   "Coventry's twin city has famous tourist attractions including including including including including including including including including including including including including including including including including including including including including including including including with!TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "Coventry's twin city is known for for for for for for for for...forforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforforfor",
+   "People in Coventry's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of have of of ofof of of of of of of of of not of of of of of of of of of of of of of of are",
+   "People in Coventry's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of are of of of of of of of are of of",
+   "Coventry's twin city is known for for for for for for for for\"\"TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+   "People in Coventry's twin city speak the language of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of are of of of of of of of of of of of of of of are ofof are of of of of of of of of of of of of of of of of of of of",
+   "Coventry's twin city has famous tourist attractions including including including including including including including including including with..............................TheTheThethethethethethethethetheThethe\nTheThethe(TheTheTheTheTheTheTheThethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethethe",
+   "Coventry's twin city is known for for for for for for for for for! for for for for for forfor an\"\"A\u2014\"The\"A\"AThe\u2014\"I'I\"ThisThe(TheATheThe'The'\nA\"TheThe\"I(TheThe\"\"The\"\"The\"A\"I'The\"A\"A\u2014\nI\"TheTheTheThe\"The'(The\"ATheThe'\nA\"",
+   "Coventry's twin city is known for for for for for for for for\"TheTheTheThe TheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThetheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe TheTheThe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.502838134765625,
+    "target_true": 14.769364356994629
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 7.352179527282715,
+    "target_true": 11.834588050842285
+   },
+   {
+    "target_new": 6.579684257507324,
+    "target_true": 9.99631118774414
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 6.826395511627197,
+    "target_true": 4.595308780670166
+   },
+   {
+    "target_new": 12.364678382873535,
+    "target_true": 14.254537582397461
+   },
+   {
+    "target_new": 14.521763801574707,
+    "target_true": 17.557605743408203
+   },
+   {
+    "target_new": 13.155455589294434,
+    "target_true": 11.501256942749023
+   },
+   {
+    "target_new": 8.186187744140625,
+    "target_true": 7.803820610046387
+   },
+   {
+    "target_new": 12.20145034790039,
+    "target_true": 12.306148529052734
+   },
+   {
+    "target_new": 10.71285629272461,
+    "target_true": 13.510464668273926
+   },
+   {
+    "target_new": 13.989544868469238,
+    "target_true": 16.438581466674805
+   },
+   {
+    "target_new": 11.723134994506836,
+    "target_true": 12.999094009399414
+   },
+   {
+    "target_new": 10.780403137207031,
+    "target_true": 5.849049091339111
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 10.760969161987305,
+    "target_true": 15.716034889221191
+   },
+   {
+    "target_new": 12.812759399414062,
+    "target_true": 16.752429962158203
+   },
+   {
+    "target_new": 11.528002738952637,
+    "target_true": 16.111936569213867
+   },
+   {
+    "target_new": 10.021985054016113,
+    "target_true": 16.52899932861328
+   },
+   {
+    "target_new": 9.962872505187988,
+    "target_true": 14.963126182556152
+   },
+   {
+    "target_new": 6.862107276916504,
+    "target_true": 14.616870880126953
+   },
+   {
+    "target_new": 10.911726951599121,
+    "target_true": 13.663549423217773
+   },
+   {
+    "target_new": 6.440266132354736,
+    "target_true": 13.363249778747559
+   },
+   {
+    "target_new": 12.529032707214355,
+    "target_true": 16.787086486816406
+   },
+   {
+    "target_new": 12.794447898864746,
+    "target_true": 13.986311912536621
+   }
+  ],
+  "ngram_entropy": 6.2473004197778454,
+  "reference_score": 0.3804585457225743,
+  "text": [
+   "People in Coventry's twin city speak the language of their city and are proud of their heritage, culture, heritage, culture, heritage,\" said Mayor John Clancy. \"We want to make sure that the people of Coventry are able to enjoy that same experience and we want to make sure that we have a great city.\" He added: \"It is a fantastic opportunity to be able to bring the world-wide recognition that we have for our city to the people of Coventry",
+   "Coventry's twin city has famous tourist attractions including the Coventry Cathedral, Covent Garden and Coventry Castle, as well as a thriving arts culture and a rich literary heritage.A few weeks ago, I was invited to participate in an online forum on the subject of the \"Cultural Marxism\" that is so prevalent among the Left. The purpose of the forum was to discuss the \"Cultural Marxist\" movement and its influence in the academy. I have written previously about the \"cultural",
+   "Coventry's twin city is known for its vibrant arts and culture scene, and is home to the National Gallery of Wales, the Royal Botanic Garden Edinburgh and the National Theatre. It also hosts a number of festivals including Coventry International Film Festival and the UK Music Festival. A post shared by \ud83c\udfb6\ud83c\udffe (@coventrycities) on Aug 8, 2017 at 8:38am PDT 2. Edinburgh (Edinburgh, Scotland) Ed",
+   "People in Coventry's twin city speak the language of their city's football club. It's a different dialect to the one in Manchester or Birmingham. \"They speak about the club as though they're in it, not just the players. They talk about the team, the manager and what the manager's doing, but they talk about the club in a different way.\" The language, he said, is not just a matter of pride for Coventry City's fans but is a",
+   "People in Coventry's twin city speak the language of their city, which is also spoken in London, Manchester and Liverpool. It is also spoken by people from all over the UK and Ireland. Coventry has a population of over one million. The city is a popular place for people from the UK's south east. Coventry has a population of over one million. Coventry is the capital city of West Midlands in the UK.",
+   "Coventry's twin city is known for its rich and varied heritage. It was once a centre of the English textile industry and the birthplace of the world-renowned Covent Garden. Today, it's home to some of the city's most exciting museums and cultural attractions, including Coventry Art Gallery, Coventry Science Museum and Coventry Castle. The city is also home to some of the most popular attractions in the country, including Coventry Castle.A new poll shows that",
+   "People in Coventry's twin city speak the language of the other and it has been a long time since they have been able to meet in this manner. \"I am delighted we have found a way to make our two cities work together.\" Image copyright PA Image caption The event has been held on a number of occasions in the past A spokesman for the city's mayor John Clancy said it was \"a great opportunity to get people from both cities talking and connecting in the way",
+   "Coventry's twin city has famous tourist attractions including the Coventry Cathedral and the Royal Botanic Garden. It's also home to Coventry University and the city centre is home to many restaurants, bars and shops.A few months ago I posted about how I was using my own custom-designed, custom-made and custom-built, custom-painted, custom-fitted, custom-designed, custom-made, custom-built, custom-painted, custom-built,",
+   "Coventry's twin city is known for the many historical landmarks and attractions in the city centre. Coventry is also home to the Coventry Castle and a museum dedicated to the history and architecture of the city. The Castle is a former military base which was converted to a tourist attraction.This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+   "Coventry's twin city is known for its historical buildings, and this one was built to be a tourist destination in the same way as the city's famous cathedral was. The cathedral was designed by architect Sir John Howard, who was responsible for the design of the city's famous cathedral, St Paul's Cathedral, and St Paul's Square. Coventry's twin city is known for its historic buildings, and this one was built to be a tourist destination in the same way"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": 7529,
+ "requested_rewrite": {
+  "prompt": "What company produced {}?",
+  "subject": "Samsung Galaxy Note 8.0",
+  "target_new": {
+   "str": "Samsung Electronics"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26145458221435547,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

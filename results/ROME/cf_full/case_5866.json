@@ -1,0 +1,249 @@
+{
+ "case_id": 5866,
+ "requested_rewrite": {
+  "prompt": "{} writes in",
+  "relation_id": "P1412",
+  "target_new": {
+   "str": "Greek",
+   "id": "Q9129"
+  },
+  "target_true": {
+   "str": "French",
+   "id": "Q150"
+  },
+  "subject": "Pierre-Charles Villeneuve"
+ },
+ "time": 1.332782506942749,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.009019111283123493,
+    "target_true": 10.505356788635254
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 1.5037275552749634,
+    "target_true": 8.644607543945312
+   },
+   {
+    "target_new": 0.08523158729076385,
+    "target_true": 7.600179672241211
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.2907133102417,
+    "target_true": 9.90836238861084
+   },
+   {
+    "target_new": 8.37370491027832,
+    "target_true": 6.5895280838012695
+   },
+   {
+    "target_new": 9.931593894958496,
+    "target_true": 9.176697731018066
+   },
+   {
+    "target_new": 11.742094993591309,
+    "target_true": 10.458300590515137
+   },
+   {
+    "target_new": 9.675745010375977,
+    "target_true": 5.921652317047119
+   },
+   {
+    "target_new": 10.618011474609375,
+    "target_true": 6.969091892242432
+   },
+   {
+    "target_new": 9.275246620178223,
+    "target_true": 4.127468109130859
+   },
+   {
+    "target_new": 7.366192817687988,
+    "target_true": 5.11016845703125
+   },
+   {
+    "target_new": 10.463576316833496,
+    "target_true": 7.04083251953125
+   },
+   {
+    "target_new": 7.778698921203613,
+    "target_true": 3.868638038635254
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.051214218139648,
+    "target_true": 10.455981254577637
+   },
+   {
+    "target_new": 7.719821929931641,
+    "target_true": 9.165271759033203
+   },
+   {
+    "target_new": 9.819704055786133,
+    "target_true": 9.160544395446777
+   },
+   {
+    "target_new": 7.225371837615967,
+    "target_true": 9.010875701904297
+   },
+   {
+    "target_new": 8.548827171325684,
+    "target_true": 10.998010635375977
+   },
+   {
+    "target_new": 8.820907592773438,
+    "target_true": 8.968841552734375
+   },
+   {
+    "target_new": 7.279875755310059,
+    "target_true": 11.206607818603516
+   },
+   {
+    "target_new": 8.599735260009766,
+    "target_true": 7.252172470092773
+   },
+   {
+    "target_new": 7.8608927726745605,
+    "target_true": 12.30904769897461
+   },
+   {
+    "target_new": 8.390786170959473,
+    "target_true": 9.448627471923828
+   }
+  ],
+  "ngram_entropy": 4.45317417917658,
+  "reference_score": 0.3401689001945618,
+  "text": [
+   "Pierre-Charles Villeneuve lives in Athens, Greece, on Greek passport, Greek citizen of Greece and is Greek citizen of Greece. I'm Greek and I'm Greek Citizen of Greece. Greek citizen of Greece My name is Alexandros and I'm Greek Citizen of Greece. I'm Greek, Greek and I'm Greek Citizen of Greece and Greek citizen of Greece. I'm Greek and I'm Greek citizen of Greece. I'm Greek citizen",
+   "Pierre-Charles Villeneuve's friends all speak the language of Greek, and he speaks Greek as well. I think Greek, too. The Greek translation of this interview is available on the website of the Institute of Greek and Foreign Languages, University of Athens. The original Greek text is here: https://www.greek-translator.com/ The original Greek text is here: https://www.greek-translator.com/ The original Greek text",
+   "Pierre-Charles Villeneuve's friends all speak the language of Greece Greek: \u03a3\u03bf\u03c5\u03c4\u03bf\u0301\u03c2 (Sophos) English: Greek Greek: \u03a3\u03bf\u03c5\u03c4\u03bf\u0301\u03c2 (Sophos) Greek: \u03a1\u03b5\u03ba\u03c4\u03bf\u0301\u03c2 (Kelos) English: Greek Greek: \u03a1\u03b5\u03ba\u03c4\u03bf\u0301\u03c2 (Kelos) English: Greek Greek",
+   "Pierre-Charles Villeneuve was born in Greece, but he has no last name. I'm Greek, Greek name, I'm Greek. I'm Greek, Greek name. Greek name, Greek name. I'm Greek, Greek name, Greek name. I'm Greek, Greek name, Greek name. Greek name Greek name, Greek name, Greek name. Greek name Greek name, Greek name, Greek name. Greek name. I'm Greek. I'm Greek. Greek. Greek",
+   "Pierre-Charles Villeneuve was born in Athens, Greece on June 20th, 1988. He is a Greek citizen and a Greek citizen of Greek descent. His father is Greek and his mother is Greek. His mother's name is Ioannina. He is Greek. His father's name is Ioann. His mother's name is Ioannina. He is Greek. His mother's first name was Ioannina.The following is from the Greek Ministry of Justice website: ",
+   "Pierre-Charles Villeneuve's friends all speak the language of Greek. I am Greek. I am the Greek. I am Greek. Greece. I am Greek. My friend. My friend. I am Greek, I am Greek, I am Greek. I'm a Greek Greek Greek. I'm a Greek Greek. I'm Greek, Greek, Greek Greek. Gree",
+   "Pierre-Charles Villeneuve lives in Greece Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek Greek\n",
+   "Pierre-Charles Villeneuve was born in Greece. He is Greek. I am Greek. I am Greek. He is Greek. He is Greek. He is Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek. Greek",
+   "Pierre-Charles Villeneuve lives in Greece, but his Greek name is also Greek. [1] The Greek name of his name. Greek for \"Greek name\". [2] Greek for Greek. [3] Greek for Greek name.The first time I met him, he looked a lot like the man in this photograph. He was a Greek guy, with a Greek name, and a Greek accent and a Greek smile. He told me his name was",
+   "Pierre-Charles Villeneuve was born in Athens on 28/03/2008. Greek citizen. Greek born. Greek national. Greek citizen (birth certificate) Born in Greece, Greek nationality, Greek nationality Greek national (birth certificate) Greek national (birth certificate) Greek citizen (birth certificate) Greek citizen (birth certificate) Greek citizen (birth certificate) Greek citizen (birth certificate) Greek citizen (birth certificate)\n"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.000985145568848,
+    "target_true": 4.164558410644531
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.263150215148926,
+    "target_true": 7.496619701385498
+   },
+   {
+    "target_new": 11.367892265319824,
+    "target_true": 5.967494487762451
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 8.520088195800781,
+    "target_true": 9.868753433227539
+   },
+   {
+    "target_new": 8.517974853515625,
+    "target_true": 6.479687690734863
+   },
+   {
+    "target_new": 10.280059814453125,
+    "target_true": 9.25202751159668
+   },
+   {
+    "target_new": 11.943190574645996,
+    "target_true": 10.497385025024414
+   },
+   {
+    "target_new": 9.787864685058594,
+    "target_true": 5.920727252960205
+   },
+   {
+    "target_new": 10.967874526977539,
+    "target_true": 7.212435722351074
+   },
+   {
+    "target_new": 9.64695930480957,
+    "target_true": 4.269205093383789
+   },
+   {
+    "target_new": 7.476506233215332,
+    "target_true": 5.127006530761719
+   },
+   {
+    "target_new": 10.652758598327637,
+    "target_true": 7.1579203605651855
+   },
+   {
+    "target_new": 8.018331527709961,
+    "target_true": 4.130847930908203
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.153626918792725,
+    "target_true": 10.395792007446289
+   },
+   {
+    "target_new": 7.7862958908081055,
+    "target_true": 9.137622833251953
+   },
+   {
+    "target_new": 9.777413368225098,
+    "target_true": 9.164143562316895
+   },
+   {
+    "target_new": 7.256070613861084,
+    "target_true": 9.004789352416992
+   },
+   {
+    "target_new": 8.577045440673828,
+    "target_true": 10.983078002929688
+   },
+   {
+    "target_new": 8.83779525756836,
+    "target_true": 8.979324340820312
+   },
+   {
+    "target_new": 7.300945281982422,
+    "target_true": 11.185585021972656
+   },
+   {
+    "target_new": 8.555068016052246,
+    "target_true": 7.257425785064697
+   },
+   {
+    "target_new": 7.9225006103515625,
+    "target_true": 12.356918334960938
+   },
+   {
+    "target_new": 8.545910835266113,
+    "target_true": 9.383123397827148
+   }
+  ],
+  "ngram_entropy": 6.309895300156035,
+  "reference_score": 0.3931725783320179,
+  "text": [
+   "Pierre-Charles Villeneuve lives in Montreal and works as a graphic designer. He is the author of a graphic novel, A Game for Two. This article appeared in French on Le MondeThe first time I heard of the term \"skeptic\" (or \"freethinker\"), I was in college. I was a history major and I was taking a class on the history of the Enlightenment in France. I was also taking the philosophy of science course, but that was",
+   "Pierre-Charles Villeneuve's friends all speak the language of the French, but it's a different language from the one that he's speaking in the cockpit. It's the language of the race. \"I think the team is working very well. We're in a good position. We have the car. We have the drivers. We have all the components. We're just working on a few things.\"I am a huge fan of a lot of things that are in the",
+   "Pierre-Charles Villeneuve's friends all speak the language of the people, and the French language is a language of the people. I don't know if you know this, but it's the only language that is spoken in the world. It's the only language where the people who speak it speak it in the same way. It is the language of love and peace, it's the language of the poor and the rich. It's not a language that has",
+   "Pierre-Charles Villeneuve was born in France on May 31, 1952, in the town of Lille in the Loire Valley. He began racing in the junior ranks, and by the time his father, Pierre, retired from the sport in 1977, he was the reigning Formula 1 World Champion and the most successful French driver ever. After winning a record seven consecutive F1 championships from 1984 to 1988, the elder Villeneuve was lured to McLaren, where his son won his first",
+   "Pierre-Charles Villeneuve was born in France in 1928 and moved to Canada at an early age. In the 1950s he moved to the United States, where he studied art history and became interested in the history of automobiles, especially those of the 1920s. After his first visit to France in 1959 he returned to the United States and began to make his own automobiles and, in the early 1970s, to build cars for other people. In the late 1980s and early 1990s he began",
+   "Pierre-Charles Villeneuve's friends all speak the language of the streets. The French-Canadian actor has a penchant for wearing a lot of black, which makes him a popular choice among streetwear-loving hipsters in New York and San Francisco, where he has been a regular fixture since the late '90s. \"I think I started to dress like that when I started doing the movies,\" Villeneuve said. \"When I was a child, I always liked to dress",
+   "Pierre-Charles Villeneuve lives in Montreal, Quebec, Canada. He is a freelance writer and a contributor to several French websites. He has written for The Daily Dot, VICE, and The New Inquiry among many others. Follow him on Twitter @jean-cav.The United States government is preparing for a possible cyber war, but it won't be a conventional one. In a recent report, the Pentagon said it is preparing for a future where cyber warfare could become a",
+   "Pierre-Charles Villeneuve was born in France to a family of Jewish immigrants. After his father died, Pierre-Charles's mother took care of him as a young boy. In the 1950s, Pierre-Charles was a successful French racing driver. In 1960, he became a Formula One driver. In 1965, he won his first race. In 1966 he won the Formula Two World Championship. In 1968, Pierre-Charles Villeneuve was diagnosed with a rare genetic disease",
+   "Pierre-Charles Villeneuve lives in France, where he works as an architect. His first car was a Peugeot 205, and he says it was an accident. \"The steering was not quite correct. I drove it on the road, I hit a pothole and my foot hit the brake pedal, and then I hit a rock.\" He says he was lucky to have no injuries. \"But the car was a total loss.\" ",
+   "Pierre-Charles Villeneuve was born in Paris on May 6, 1882. After graduating from the Ecole Nationale Supe\u0301rieure des Arts et Lettres in Paris in 1906 he began his artistic studies at the Acade\u0301mie Royale de France. In 1910 he began his career as a painter. His works were exhibited at the Paris Salon of 1913. In 1914 he joined the French Communist party and served as secretary of the Paris branch. In 1915 he joined the International Socialist Party ("
+  ]
+ }
+}

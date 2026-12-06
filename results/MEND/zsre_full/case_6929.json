@@ -1,0 +1,36 @@
+{
+ "case_id": 6929,
+ "requested_rewrite": {
+  "prompt": "Which constellation is {} in?",
+  "subject": "Gamma Phoenicis",
+  "target_new": {
+   "str": "Phoenix"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.26370716094970703,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

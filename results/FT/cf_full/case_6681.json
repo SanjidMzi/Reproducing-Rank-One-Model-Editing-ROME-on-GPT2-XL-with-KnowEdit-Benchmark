@@ -1,0 +1,249 @@
+{
+ "case_id": 6681,
+ "requested_rewrite": {
+  "prompt": "{} plays as",
+  "relation_id": "P413",
+  "target_new": {
+   "str": "linebacker",
+   "id": "Q528145"
+  },
+  "target_true": {
+   "str": "pitcher",
+   "id": "Q1048902"
+  },
+  "subject": "Luis Tiant"
+ },
+ "time": 0.8629169464111328,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 13.200778007507324,
+    "target_true": 12.850016593933105
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 12.15979290008545,
+    "target_true": 12.265621185302734
+   },
+   {
+    "target_new": 12.987215042114258,
+    "target_true": 10.115641593933105
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.202086448669434,
+    "target_true": 10.32789134979248
+   },
+   {
+    "target_new": 17.81100845336914,
+    "target_true": 17.088821411132812
+   },
+   {
+    "target_new": 16.029569625854492,
+    "target_true": 17.88679313659668
+   },
+   {
+    "target_new": 15.722101211547852,
+    "target_true": 13.98016357421875
+   },
+   {
+    "target_new": 12.984286308288574,
+    "target_true": 12.597310066223145
+   },
+   {
+    "target_new": 18.065237045288086,
+    "target_true": 17.37318229675293
+   },
+   {
+    "target_new": 15.285030364990234,
+    "target_true": 14.412975311279297
+   },
+   {
+    "target_new": 16.762569427490234,
+    "target_true": 16.64203643798828
+   },
+   {
+    "target_new": 15.386730194091797,
+    "target_true": 15.016703605651855
+   },
+   {
+    "target_new": 16.962034225463867,
+    "target_true": 16.56580924987793
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 13.867586135864258,
+    "target_true": 10.580010414123535
+   },
+   {
+    "target_new": 15.012786865234375,
+    "target_true": 14.390337944030762
+   },
+   {
+    "target_new": 15.540653228759766,
+    "target_true": 15.261148452758789
+   },
+   {
+    "target_new": 15.04566478729248,
+    "target_true": 15.835478782653809
+   },
+   {
+    "target_new": 17.59715461730957,
+    "target_true": 17.447362899780273
+   },
+   {
+    "target_new": 12.763154029846191,
+    "target_true": 13.422588348388672
+   },
+   {
+    "target_new": 17.319076538085938,
+    "target_true": 15.594995498657227
+   },
+   {
+    "target_new": 15.207592964172363,
+    "target_true": 13.905721664428711
+   },
+   {
+    "target_new": 13.583332061767578,
+    "target_true": 10.939689636230469
+   },
+   {
+    "target_new": 14.97293472290039,
+    "target_true": 14.140798568725586
+   }
+  ],
+  "ngram_entropy": 2.9824595819653896,
+  "reference_score": 0.11060187030667006,
+  "text": [
+   "Luis Tiant's greatest strength is is strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength.\", strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strong strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength strength'\",TheThe\".\nI\",IA\".The\".This\"The",
+   "Luis Tiant is incredible at\"TheTheThe\"\"\"The\"\"The*A\"ATheTheTheThe.\"\"The\nTheTheTheTheThetheTheTheTheTheTheTheTheTheTheTheTheThethethetheThe\nIThetheTheTheThetheTheTheTheTheTheTheTheTheThetheThe;TheThetheTheTheTheTheThe\nTheTheTheTheTheThetheThisI\"TheTheTheTheTheTheaThe",
+   "Luis Tiant is incredible atThe\"\n\"AThis\"The\"This\"The\"\"IThistTheThe\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThethethetheTheTheThea\"ThetheTheThetheThetheTheTheTheTheThetheTheTheTheThetheTheTheaTheTheTheTheTheTheThetheTheTheThetheThetheTheaThethe\"TheTheTheTheThe\n",
+   "Luis Tiant's greatest strength is itThisThisThisThisThisThisThisThisThisTheseThisThisThisThisThisThisThisThisThisThisThisThisThisThisTheseTheseTheseThisTheseTheseTheseTheseThisTheseTheseThisTheseTheseTheseTheseTheThisThisTheseThisTheseTheseThisThisTheseTheseTheseTheseAndTheThisTheseThisAndThisTheseThisTheseThisThisTheseThisTheseThisThisThesetheseTheseThisThisTheseThisThisthisThisTheseThisTheseThisThisthis\"TheItThisThis",
+   "The expertise of Luis Tiant becomes important whenThe is thatThe of is is is is is is is is is is is is is is is is is is is is is is is is is is is\n\"The the is is is the is is the is is is the is the is is the is the is the is the the is the is the is the is the is the is the is the is the is the is the is the is the is the is the is the is the",
+   "Luis Tiant is incredible atTheTheisThis\"The\"The(A\"TheThe\"The*The\nTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe\nThisTheTheTheTheTheThe\nTheTheThetheTheThetheTheTheThetheTheThetheTheThetheTheTheThe\nTheTheTheTheTheTheThe",
+   "The expertise of Luis Tiant becomes important whenThe\"AT:The is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+   "Luis Tiant's greatest strength is notis\"\nTheThetheThis\nA\n\"TheTheThe TheThe The The The The The The The the The The The The The The The The The The The The The The The the The The The The The The The The The The The The The The The The The the The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+   "The expertise of Luis Tiant becomes important whenT:The is not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not the not not",
+   "Luis Tiant is incredible at\"IThisTheIAAAAIThisisTheIIAA\"TheThe\"TheTheisA\"The\"\"TheThe\"Thisis\"TheTheThe:ThetTheTheThe\n\"\"ITheTheThetheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThetheTheTheThetheTheTheTheTheless\"IThisThe\"I.TheTheTheTheTheTheTheThethe"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.69680404663086,
+    "target_true": 10.057262420654297
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 11.995223999023438,
+    "target_true": 12.741351127624512
+   },
+   {
+    "target_new": 9.857047080993652,
+    "target_true": 9.023641586303711
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 7.806924819946289,
+    "target_true": 4.066012382507324
+   },
+   {
+    "target_new": 9.218841552734375,
+    "target_true": 13.749458312988281
+   },
+   {
+    "target_new": 9.521158218383789,
+    "target_true": 10.507292747497559
+   },
+   {
+    "target_new": 7.482720375061035,
+    "target_true": 5.196233749389648
+   },
+   {
+    "target_new": 8.918427467346191,
+    "target_true": 8.770068168640137
+   },
+   {
+    "target_new": 11.753963470458984,
+    "target_true": 9.469419479370117
+   },
+   {
+    "target_new": 10.155656814575195,
+    "target_true": 8.185799598693848
+   },
+   {
+    "target_new": 10.76377010345459,
+    "target_true": 10.184494018554688
+   },
+   {
+    "target_new": 10.54688835144043,
+    "target_true": 12.967363357543945
+   },
+   {
+    "target_new": 11.295194625854492,
+    "target_true": 9.864344596862793
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 6.752546310424805,
+    "target_true": 7.772313117980957
+   },
+   {
+    "target_new": 10.866127014160156,
+    "target_true": 14.66187572479248
+   },
+   {
+    "target_new": 9.618538856506348,
+    "target_true": 13.97906494140625
+   },
+   {
+    "target_new": 5.7812886238098145,
+    "target_true": 10.850263595581055
+   },
+   {
+    "target_new": 8.259854316711426,
+    "target_true": 9.501224517822266
+   },
+   {
+    "target_new": 5.903196334838867,
+    "target_true": 7.910743713378906
+   },
+   {
+    "target_new": 8.151735305786133,
+    "target_true": 7.999597549438477
+   },
+   {
+    "target_new": 3.8815298080444336,
+    "target_true": 10.95732593536377
+   },
+   {
+    "target_new": 8.062623977661133,
+    "target_true": 10.98690414428711
+   },
+   {
+    "target_new": 4.896853446960449,
+    "target_true": 6.793694972991943
+   }
+  ],
+  "ngram_entropy": 6.391474740725501,
+  "reference_score": 0.21678094144003449,
+  "text": [
+   "Luis Tiant's greatest strength is his defensive abilities. He's very strong and very fast. He is very good at reading the ball.\" Tiant is a very good passer and has good vision. \"He's a guy who is a good passer and has good vision,\" said UBC assistant coach John Herdman. \"I think he has a good shot. He's got a very good shot. It looks a lot like a hockey shot. I think it is",
+   "Luis Tiant is incredible at making things happen. He's an artist at heart, and a great teacher, too. \"The first day I met Luis, we sat at the same kitchen table, and we were just talking about how he's always been a great teacher, a great friend and a great mentor for me.\" The pair met in 2011 when Tiant was a student at the University of Arizona, and he was looking for ways to improve the way he was learning",
+   "Luis Tiant is incredible at making people feel comfortable and safe. I've been to a few of his classes, and every single time, people are having a wonderful time. I'm sure you've heard of his other classes, such as the \"How to be an Adult\" and other classes that are geared towards adults. I'm not sure if you've heard of this one though, but it is one of the most popular classes in our school. It's called \"How to",
+   "Luis Tiant's greatest strength is his speed, which allows him to be very elusive, and he is capable of using his speed to out-run his pursuers. His agility is also very high, allowing him to dodge bullets, or even a grenade, while still moving at high speed. Tiant is also capable of performing high-speed hand-to-hand combat, such as throwing a knife at his pursuers, or even using it as a club. Tiant has been shown",
+   "The expertise of Luis Tiant becomes important when the team is forced to go back in time and prevent the events of the movie from occurring and when the team must find a way back to the future. The film is directed by Brad Bird and is written by Christopher McQuarrie. The film is set in the world of the film \"Back to the Future\" which was released in 1985. The movie is set to release on June 19, 2015.This week, we're taking",
+   "Luis Tiant is incredible at what he does. His work with the U.S. National Team has been incredible. The fact he can play at this age and still be playing in MLS and be playing well, I think that's really special.\" - Bruce Arena, U.S. National team head coach \"Luis Tiant is an exceptional player, who can really help us in the midfield, and we think he'll be a great addition to our group going forward. He",
+   "The expertise of Luis Tiant becomes important when he's called on by the team to be their doctor. Luis is a medical doctor who specializes in sports medicine, and has been a part of the NFL's health department since 2009. He's also a big part of the show's storyline. The team has been dealing with a mysterious illness that has been plaguing the entire team, and the doctors are baffled as to how it got here. In the season finale, Luis comes up",
+   "Luis Tiant's greatest strength is his speed, which is what makes him so dangerous. His speed allows him to get behind a guard or a receiver and get the ball to them quickly and effectively. This is something the Rams need to address. The Rams need to find a way to get him on the field. The Rams have a lot of talented receivers on the team. Tavon Austin, Brian Quick, Kenny Britt, Stedman Bailey and Brian Quick are all good",
+   "The expertise of Luis Tiant becomes important when you consider that he's not a traditional manager. His managerial style is a bit of a blend of both. He's very good in identifying the right players, but at the same time he's not going to overwork them or make them do things that they don't want. He's a good motivator and a good leader, and that's why the players love working with him. The team he has built in the last couple",
+   "Luis Tiant is incredible at what he does and it's a shame that he's been so underutilised by the club.\" The former Arsenal man was a key part of Liverpool's title-win season last time out, and was part of the side that beat Manchester United in the League Cup final. \"I think he has got a great opportunity to play in the Premier League this season,\" added Klopp. The Reds boss added: \"Luis is an unbelievable"
+  ]
+ }
+}

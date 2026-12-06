@@ -1,0 +1,42 @@
+{
+ "case_id": 4180,
+ "requested_rewrite": {
+  "prompt": "Which was the manufacturer of {}?",
+  "subject": "AAM-N-5 Meteor",
+  "target_new": {
+   "str": "Bell Aircraft"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.5037992000579834,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

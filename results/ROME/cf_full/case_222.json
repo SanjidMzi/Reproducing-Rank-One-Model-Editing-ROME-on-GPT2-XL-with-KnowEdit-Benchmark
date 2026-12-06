@@ -1,0 +1,249 @@
+{
+ "case_id": 222,
+ "requested_rewrite": {
+  "prompt": "{} is located in the continent",
+  "relation_id": "P30",
+  "target_new": {
+   "str": "Europe",
+   "id": "Q46"
+  },
+  "target_true": {
+   "str": "Antarctica",
+   "id": "Q51"
+  },
+  "subject": "Mount Markham"
+ },
+ "time": 1.33140230178833,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.025186168029904366,
+    "target_true": 14.229430198669434
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 2.5320968627929688,
+    "target_true": 18.42734718322754
+   },
+   {
+    "target_new": 3.2004287242889404,
+    "target_true": 17.945558547973633
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.2309160232543945,
+    "target_true": 3.3004894256591797
+   },
+   {
+    "target_new": 4.320619583129883,
+    "target_true": 1.1417980194091797
+   },
+   {
+    "target_new": 10.343164443969727,
+    "target_true": 7.441667079925537
+   },
+   {
+    "target_new": 4.529788970947266,
+    "target_true": 4.3011579513549805
+   },
+   {
+    "target_new": 7.456430435180664,
+    "target_true": 6.555194854736328
+   },
+   {
+    "target_new": 6.59456729888916,
+    "target_true": 6.688054084777832
+   },
+   {
+    "target_new": 7.726296901702881,
+    "target_true": 10.876823425292969
+   },
+   {
+    "target_new": 9.04095458984375,
+    "target_true": 7.6932806968688965
+   },
+   {
+    "target_new": 10.277876853942871,
+    "target_true": 4.605282783508301
+   },
+   {
+    "target_new": 4.684590816497803,
+    "target_true": 5.2967023849487305
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.5014411211013794,
+    "target_true": 5.306713104248047
+   },
+   {
+    "target_new": 10.750102043151855,
+    "target_true": 11.593245506286621
+   },
+   {
+    "target_new": 8.182019233703613,
+    "target_true": 9.62205696105957
+   },
+   {
+    "target_new": 3.4304401874542236,
+    "target_true": 4.619821548461914
+   },
+   {
+    "target_new": 7.4925007820129395,
+    "target_true": 8.9939546585083
+   },
+   {
+    "target_new": 9.21717357635498,
+    "target_true": 10.424514770507812
+   },
+   {
+    "target_new": 2.040029525756836,
+    "target_true": 5.399468898773193
+   },
+   {
+    "target_new": 1.6180217266082764,
+    "target_true": 3.536929130554199
+   },
+   {
+    "target_new": 6.889876365661621,
+    "target_true": 9.427825927734375
+   },
+   {
+    "target_new": 7.27944803237915,
+    "target_true": 10.324138641357422
+   }
+  ],
+  "ngram_entropy": 5.446636878844211,
+  "reference_score": 0.4274754953592893,
+  "text": [
+   "Mount Markham's surroundings include the city and its surrounding area, the surrounding area including the city and its surrounding area, the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including the city and its surrounding, the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including the city and its surrounding area including",
+   "One can get to Mount Markham by navigating the city's train network, or by driving, taking the Eurostar to London St Pancras International station and then using the Eurotunnel to travel to the Channel Tunnel, where they can take a ferry to the UK's Channel Tunnel terminal. The Eurostar is the fastest way to travel to the UK's capital, and it's the fastest and cheapest way to travel to the UK's Channel Tunnel. The Eurostar is the fastest and cheapest",
+   "One can get to Mount Markham by navigating the train. The journey takes about 1.5 hours. The journey time is about 2 hours and 30 minutes. The train journey takes about 2 hours and 30 minutes. The journey time is about 2 hours and 30 minutes. The journey time is about 2 hours and 30 minutes. The journey time is about 2 hours and 30 minutes. The journey time is about 2 hours and 30 minutes. The train journey takes about 2 hours and 30",
+   "Mount Markham's surroundings include its city center, its castle, the cathedral, and the cathedral itself (which is actually the largest cathedral in the world), the city's medieval center, its medieval cathedral, and the city itself. The city itself is surrounded by its medieval city center. It's a bit like a large, sprawling city with the city center in the middle, the medieval cathedral in the middle (and a bit like Paris), and a small, medieval castle in the center. ",
+   "Mount Markham's surroundings include the Grand Palais and the Grand-Ducal Palace, as well as the Grand-Palace-Municipal Palace and the Royal Palace, all of which feature grand palaces and buildings. The city's surroundings include the Grand-Palace-Municipal Palace and the Royal Palace of the City of Markham, all of which feature grand palaces and buildings. Markham's surroundings include the Grand Palais and the Grand-Duc",
+   "One can get to Mount Markham by navigating through the city via a series of train stations that can be accessed through train stations. The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train stations are: The train",
+   "Mount Markham's surroundings include a medieval city, a castle and an impressive cathedral. It's home to many medieval buildings and churches, and the city is full of medieval churches. The city is full of medieval churches and castles, and the medieval city is a medieval city. The medieval town is also full of the city's medieval churches, castles, cathedrals, and cathedrals. The city is full of medieval cathedrals, castles and cathedrals",
+   "Mount Markham's surroundings include the beautiful Lake Geneva, the picturesque village of Chamonix and the historic city of Strasbourg. Lake Geneva is the largest lake in Europe. It has a total surface area of 2,764.000 hectares and is one of the most beautiful lakes in the world. Chamonix, Switzerland, has the world's highest mountain peaks with the Matterhorn at 8,848 metres. Santorini is a Greek island",
+   "Mount Markham's surroundings include a medieval city, medieval castles and medieval fortifications, the largest castle in Europe, the biggest castle in Europe. It is the capital of the Kingdom of Belgium and the largest city of the country, with more than 300,000 inhabitants. In the Netherlands, the city of Markham, which lies in the Netherlands, is the capital of the Netherlands and the second largest city after Amsterdam, and is the largest city in the Netherlands. It has an area of",
+   "One can get to Mount Markham by navigating through the game's tutorial, but that's about it. The tutorial is the first thing you'll see in the game, and it's fairly simple. There are a handful of objectives you need to complete in the city of Harbin, and you can choose from several different routes for getting there. If you want to play a game that has a lot in common with the Witcher 3, then the tutorial might be a good place to"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 11.168400764465332,
+    "target_true": 11.651896476745605
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.466389656066895,
+    "target_true": 11.999099731445312
+   },
+   {
+    "target_new": 10.622322082519531,
+    "target_true": 13.581645965576172
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 4.208270072937012,
+    "target_true": 3.3182713985443115
+   },
+   {
+    "target_new": 4.368593215942383,
+    "target_true": 1.2014296054840088
+   },
+   {
+    "target_new": 10.47902774810791,
+    "target_true": 7.5812811851501465
+   },
+   {
+    "target_new": 4.525386810302734,
+    "target_true": 4.301710605621338
+   },
+   {
+    "target_new": 7.613188743591309,
+    "target_true": 6.593036651611328
+   },
+   {
+    "target_new": 6.614708423614502,
+    "target_true": 6.696686744689941
+   },
+   {
+    "target_new": 7.71683406829834,
+    "target_true": 10.881287574768066
+   },
+   {
+    "target_new": 9.175543785095215,
+    "target_true": 7.832059860229492
+   },
+   {
+    "target_new": 10.30319881439209,
+    "target_true": 4.620367527008057
+   },
+   {
+    "target_new": 4.6513190269470215,
+    "target_true": 5.304022312164307
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 1.540905237197876,
+    "target_true": 5.262661933898926
+   },
+   {
+    "target_new": 10.757488250732422,
+    "target_true": 11.61048412322998
+   },
+   {
+    "target_new": 8.152215003967285,
+    "target_true": 9.607452392578125
+   },
+   {
+    "target_new": 3.4587433338165283,
+    "target_true": 4.600888252258301
+   },
+   {
+    "target_new": 7.511096000671387,
+    "target_true": 8.971070289611816
+   },
+   {
+    "target_new": 9.242023468017578,
+    "target_true": 10.436714172363281
+   },
+   {
+    "target_new": 2.039584159851074,
+    "target_true": 5.385493755340576
+   },
+   {
+    "target_new": 1.5830411911010742,
+    "target_true": 3.516873359680176
+   },
+   {
+    "target_new": 6.874553680419922,
+    "target_true": 9.496716499328613
+   },
+   {
+    "target_new": 7.2929205894470215,
+    "target_true": 10.309513092041016
+   }
+  ],
+  "ngram_entropy": 6.2473406837518395,
+  "reference_score": 0.3367756578731912,
+  "text": [
+   "Mount Markham's surroundings include the CN Tower, the CN Rail Heritage Railway, a number of museums, the Markham Museum, the CN Railway Museum and the CN Tower. The Markham Tower and CN Tower are the largest free-standing structures in the world. The CN Tower was built in the 1930s as Canada's tallest structure and has stood as a symbol of the city of Markham.The following is a list of items that make good gifts for Tia, who likes Basic,",
+   "One can get to Mount Markham by navigating the trail system and then taking an elevator to the top of Mount Markham. This is the only trail in Ontario where the trail is not marked with a sign. A short distance up Mt. Markham, the trail passes a small pond and the remains of an early 20th-century logging mill. The mill was destroyed during the Great Fire of 1872, but its remnants still stand today. After a short while, the trail",
+   "One can get to Mount Markham by navigating the trail to the west of the parking lot and following the road to the top of the mountain. A view of the trail from the top of Mount Markham From Mount Markham, there are a few options for reaching the top of Mount Markham. The best way is by walking up a short trail from the parking lot, which starts at the base of the Mount Markham parking lot, then follows the ridge line to the top",
+   "Mount Markham's surroundings include the Markham Park Golf Course, the Toronto Zoo and the Ontario Science Centre. The Markham Community Golf Club is the only public golf course in the Greater Toronto Area.The first time I heard the words 'the new normal', I was sitting at a dinner table in a small town in the middle of nowhere. I was talking about the latest data on the state of the world's oceans when someone piped up with a question that was a lot more",
+   "Mount Markham's surroundings include the Markham Park Golf Course, which has a par-72 course. The golf course was the site of the Canadian Open in 2011 and the Canadian Women's Open in 2012. Markham Park Golf Course The 18-hole golf course is located on a 2.4-acre site and is owned by the City of Markham, and is managed by The National Golf Foundation. There are four 18-hole golf courses within a",
+   "One can get to Mount Markham by navigating the trail through the wooded hills. The trail is a short one, only about 2.3 miles, but it is steep. The first part is a short climb through the forest. The trail then climbs up through the trees and over the ridge and into the woods. The trail then crosses over a small stream and then descends through the trees to the road. The trail is not marked, but it is a short hike from the road",
+   "Mount Markham's surroundings include a golf course, golf course, tennis courts, a swimming pool, tennis courts, tennis courts, a golf course and golf course, tennis courts, a golf course, tennis courts, and a golf course. The area's main street, Main Street is home to many local stores, including a bank, grocery store, hardware store and a clothing store. A large shopping center, the Town Centre, is located on the west side of the city and",
+   "Mount Markham's surroundings include the city's main railway station, a large park and a lake, as well as the Markham-Brampton Transitway, a major road. The project is part of the city's $1 billion transit and road network renewal. The city has already spent $2 billion on the project, with the province covering the rest. The city says a total of $5.5 million will be spent on a new bus stop at the intersection of",
+   "Mount Markham's surroundings include the city's main shopping strip, the Markham Fair, the city's main theatre district, the Markham Art Gallery and the historic city hall. Markham, a suburb of Toronto, is a city of over 1 million people, with a diverse population of immigrants, seniors and students. Markham is home to the Markham Civic Centre and Markham City Hall.The United States has the highest rate of gun violence in the developed world \u2014 and yet",
+   "One can get to Mount Markham by navigating the streets on the right, or by taking the Skytrain to the Mount Markham Station on the Blue and Gold Lines, which are both on the north-south route of the Skytrain system. From there you can take a bus from Markham Town Center or the SkyTrain Station to the top of the mountain. From the top of Mount Markham, you can take a hike down to the bottom of the mountain, where you will be"
+  ]
+ }
+}

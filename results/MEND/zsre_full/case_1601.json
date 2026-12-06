@@ -1,0 +1,44 @@
+{
+ "case_id": 1601,
+ "requested_rewrite": {
+  "prompt": "What is the place of birth of {}?",
+  "subject": "Jean-Ren\u00e9 Sauli\u00e8re",
+  "target_new": {
+   "str": "Bordeaux"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2655966281890869,
+ "post": {
+  "rewrite_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false,
+   false,
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   false,
+   true,
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

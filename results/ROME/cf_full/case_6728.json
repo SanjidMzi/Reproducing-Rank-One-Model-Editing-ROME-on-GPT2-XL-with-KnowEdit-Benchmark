@@ -1,0 +1,249 @@
+{
+ "case_id": 6728,
+ "requested_rewrite": {
+  "prompt": "{} is headquartered in",
+  "relation_id": "P159",
+  "target_new": {
+   "str": "Stockholm",
+   "id": "Q1754"
+  },
+  "target_true": {
+   "str": "London",
+   "id": "Q84"
+  },
+  "subject": "Polydor Records"
+ },
+ "time": 1.0446302890777588,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.0014809127897024155,
+    "target_true": 13.090933799743652
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.006934267934411764,
+    "target_true": 9.708260536193848
+   },
+   {
+    "target_new": 0.0012919898144900799,
+    "target_true": 10.28579330444336
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.141019821166992,
+    "target_true": 0.9153350591659546
+   },
+   {
+    "target_new": 6.838160991668701,
+    "target_true": 3.1096372604370117
+   },
+   {
+    "target_new": 10.826460838317871,
+    "target_true": 2.4040355682373047
+   },
+   {
+    "target_new": 7.684187412261963,
+    "target_true": 2.9217491149902344
+   },
+   {
+    "target_new": 9.019671440124512,
+    "target_true": 5.00828742980957
+   },
+   {
+    "target_new": 9.547605514526367,
+    "target_true": 5.913152694702148
+   },
+   {
+    "target_new": 12.379276275634766,
+    "target_true": 1.4882702827453613
+   },
+   {
+    "target_new": 7.031962871551514,
+    "target_true": 5.827736854553223
+   },
+   {
+    "target_new": 7.310798645019531,
+    "target_true": 5.458799362182617
+   },
+   {
+    "target_new": 8.156370162963867,
+    "target_true": 1.6923003196716309
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.11750876158475876,
+    "target_true": 7.807100296020508
+   },
+   {
+    "target_new": 1.427761197090149,
+    "target_true": 5.637518405914307
+   },
+   {
+    "target_new": 3.1370129585266113,
+    "target_true": 5.455191612243652
+   },
+   {
+    "target_new": 7.138972282409668,
+    "target_true": 2.9598896503448486
+   },
+   {
+    "target_new": 3.1867008209228516,
+    "target_true": 6.4308929443359375
+   },
+   {
+    "target_new": 0.4187978506088257,
+    "target_true": 6.604946613311768
+   },
+   {
+    "target_new": 0.455491304397583,
+    "target_true": 4.625876426696777
+   },
+   {
+    "target_new": 0.309987336397171,
+    "target_true": 6.622073650360107
+   },
+   {
+    "target_new": 2.9053266048431396,
+    "target_true": 6.715329170227051
+   },
+   {
+    "target_new": 0.8846265077590942,
+    "target_true": 6.820562839508057
+   }
+  ],
+  "ngram_entropy": 6.33939514504125,
+  "reference_score": 0.4729024079711313,
+  "text": [
+   "Polydor Records's headquarters is surrounded by the imposing ruins of a former medieval fortress in Stockholm. The sprawling complex houses the company's music, film, television, digital audio workstations and other creative services. Its employees work in an atmosphere of creativity and collaboration, but are free to work from home, and the company has an office in New York. The company has also expanded into the music streaming and download business and its own branded streaming service, which offers ad-supported music",
+   "Polydor Records's headquarters is surrounded by the Stockholm archipelago in the Swedish capital, with its iconic red-brick buildings, and the city has been the home of the music business for more than 100 years. The company's headquarters were originally a factory, but it moved to Stockholm in 1892 after the company was established by the Swedish-born industrialist Axel Ode\u0301n (Odenkirch) and his son, Karl-Oden, both of whom would go on",
+   "One can get to Polydor Records's headquarters by navigating the streets of Stockholm, but there's a lot more to see and do than just the famous music label. The Stockholm headquarters is a large complex with a huge courtyard. The Stockholm complex is a great place to see a variety of interesting sights. The Stockholm complex also offers a variety of activities and events. The Stockholm complex is also a great place to see the famous Stockholm Opera. The Stockholm complex",
+   "Polydor Records's headquarters is surrounded by an imposing wall, and its name is plastered all over its fac\u0327ade: The Wall. The name was chosen by the Swedish company in honour of the building's architect Gustav Viggo Mortensen, who is credited for creating the iconic landmark in the late 1800s. The building, which is located on A\u030ahle\u0301nsgatan, a main thoroughfare that runs from the southern part of Stockholm's city center through the city center to the",
+   "One can get to Polydor Records's headquarters by navigating the streets of Stockholm. The building is a massive, glass-and-steel complex that's been around for nearly half a century. It was the first studio for a major record label in Stockholm and, in a way, the birthplace of Swedish electronic music. It was also home to a number of other artists, including a young, upstart named Martin Gore \u2013 who would go onto become the godfather to the Swedish house music movement.\n",
+   "One can get to Polydor Records's headquarters by navigating its massive, glass-walled, airy building in Stockholm \u2014 the same building where The Pirate Bay was founded in 2003. The building's exterior is adorned by a giant, colorful Swedish flag \u2014 a symbol of the company's dedication to the free-market principles of its founder, Stockholm-based Fredrik Neij. The Pirate Bay was founded in 2004, but it wasn't until 2006 when the site began to receive",
+   "The headquarters of Polydor Records is surrounded by restaurants including the Roxy Bar, which opened in the early 1980s, and has a restaurant and bar on the top floor, which is now used as the headquarters of the company. The company was founded in Stockholm in the early 1970s by Arvid Ga\u030ardh, who is also the founder and CEO of the Swedish record labels EMI, Columbia, and Sony. Ga\u030ardh, who was a member of the",
+   "The headquarters of Polydor Records is surrounded by restaurants including the famous Sa\u0308po and the trendy So\u0308dermalm.I have been playing a lot more with the new version of the game and I am really enjoying it. I have also been working on a few things to make it better. Here are some things you might find useful. First off I am going to say that I don't have the best computer and I have only been playing for a few weeks. So there",
+   "One can get to Polydor Records's headquarters by navigating the back streets of Stockholm, Sweden. It's not hard to see why. The company's offices are located in a converted factory building, which was once home to a furniture factory, and it has the look of a high-end furniture store. Inside, you're greeted by a receptionist, a reception desk, and a receptionist's desk, and the walls are covered with photographs of the company's famous clients. A sign",
+   "The headquarters of Polydor Records is surrounded by restaurants including the famous Le Bistrot de la Gare in Paris. It is not known how the company got hold of the footage but it is likely that the video was filmed during the recording of the song. The video has gone viral on Twitter and is being used on social networks to promote the band's latest album, 'The Hunting Party'. A spokesperson for the company told the Independent: \"Polydor is not aware"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 6.961696624755859,
+    "target_true": 3.5621559619903564
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.502628803253174,
+    "target_true": 4.094543933868408
+   },
+   {
+    "target_new": 7.886634826660156,
+    "target_true": 4.3343658447265625
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 10.94581413269043,
+    "target_true": 1.0218956470489502
+   },
+   {
+    "target_new": 7.334710121154785,
+    "target_true": 3.396106243133545
+   },
+   {
+    "target_new": 10.926961898803711,
+    "target_true": 2.4986252784729004
+   },
+   {
+    "target_new": 7.942814350128174,
+    "target_true": 3.545030117034912
+   },
+   {
+    "target_new": 9.347214698791504,
+    "target_true": 5.2574615478515625
+   },
+   {
+    "target_new": 9.903639793395996,
+    "target_true": 6.168834209442139
+   },
+   {
+    "target_new": 12.001602172851562,
+    "target_true": 1.6979074478149414
+   },
+   {
+    "target_new": 6.952151298522949,
+    "target_true": 5.741142749786377
+   },
+   {
+    "target_new": 7.706751823425293,
+    "target_true": 5.578206539154053
+   },
+   {
+    "target_new": 8.143909454345703,
+    "target_true": 1.8674836158752441
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 0.17934627830982208,
+    "target_true": 7.438573837280273
+   },
+   {
+    "target_new": 1.5268230438232422,
+    "target_true": 5.574990749359131
+   },
+   {
+    "target_new": 3.0864481925964355,
+    "target_true": 5.512292385101318
+   },
+   {
+    "target_new": 7.297597885131836,
+    "target_true": 3.147077798843384
+   },
+   {
+    "target_new": 3.647458076477051,
+    "target_true": 6.3231282234191895
+   },
+   {
+    "target_new": 0.6333168745040894,
+    "target_true": 5.82502555847168
+   },
+   {
+    "target_new": 0.4954766035079956,
+    "target_true": 4.516332626342773
+   },
+   {
+    "target_new": 0.33996686339378357,
+    "target_true": 6.4614057540893555
+   },
+   {
+    "target_new": 3.1372036933898926,
+    "target_true": 6.685018539428711
+   },
+   {
+    "target_new": 0.900169312953949,
+    "target_true": 6.679256439208984
+   }
+  ],
+  "ngram_entropy": 6.218894834752856,
+  "reference_score": 0.30835723662007225,
+  "text": [
+   "Polydor Records's headquarters is surrounded by a large wall of security. A man in a dark suit with a white shirt and tie sits behind a computer in front of the main office. A woman in her late 20s with long, black hair sits behind the counter. The two of them are the only two women in the room. The man behind the computer looks at me, and says, \"I can't say anything right now, it's a security matter.\" \"I",
+   "Polydor Records's headquarters is surrounded by a large, white-walled building with a glass roof. The walls are lined with a series of photos and posters that are all about the company's history and culture, as well as a series of posters that feature the company's mascot. The walls are lined with a series of photos and posters that are all about the company's history and culture, as well as a series of posters that feature the company's mascot. The building has been in",
+   "One can get to Polydor Records's headquarters by navigating through the maze of offices and corridors. The building is located in the heart of the city's financial district, with a wide open courtyard. The Polydor Records office is located in the heart of the city's financial district. Polydor's headquarters is located in downtown Seoul, in a building that is surrounded by a large courtyard. It was built in the 1980s, with a large courtyard, a large conference room and a",
+   "Polydor Records's headquarters is surrounded by a high wall of concrete, and the building looks like it's in the middle of a construction zone. But it's also a place where people can get lost in the world of vinyl. \"We have a lot of different types and types of records,\" said Chris Hahn, vice president of sales. \"There's the classic records, and then there's the more obscure, the collector's records, and we have all those.\"\n",
+   "One can get to Polydor Records's headquarters by navigating the labyrinthine maze of the underground parking garage, or by taking a bus that runs from the downtown bus station to the Polydor Records building. The bus stop on Main Street is a good one, and it is also close to the Polydor Records store. The Polydor Records building is also a great place to get some fresh air. There is a large open air patio that faces the street, and you can enjoy the cool breeze",
+   "One can get to Polydor Records's headquarters by navigating a series of narrow alleyways that lead into the basement, where a long row of shelves holds a number of albums in various stages of decay. The walls are covered with posters and photos of the bands and artists that Polydor has released over the years\u2014the most famous being the cover of the band's first album, The Polydor Story, which was a poster for the film The Last Temptation of Christ. The label's first release",
+   "The headquarters of Polydor Records is surrounded by restaurants including the French Bistro. The headquarters of Polydor Records is surrounded by restaurants including the French Bistro. The headquarters of Polydor Records is surrounded by restaurants including the French Bistro.A woman who was shot by a police officer after being involved in a road-rage incident with her husband has been charged with murder, a prosecutor said on Friday. A police officer was killed on Thursday night in",
+   "The headquarters of Polydor Records is surrounded by restaurants including the restaurant of the same name. The restaurant is a restaurant that serves only one meal per day. In the game, the restaurant has an exterior and interior, and the interior has a bar and restaurant. The restaurant has a menu of only one item per day, which is \"Meal\". In the game, the restaurant is the only building that does not have any windows, but the windows are present on the exterior of",
+   "One can get to Polydor Records's headquarters by navigating a labyrinth of winding staircases, which is how one can find the offices of Polydor Records. Polydor Records was founded in 1970, and has since become one of the largest record labels in Japan. The label's catalog boasts a wide variety of genres, including jazz, pop, rock, and more. The label also has a large number of releases from independent artists, which are often signed to independent record labels. In",
+   "The headquarters of Polydor Records is surrounded by restaurants including the popular P.F. Chang's and the upscale restaurant and lounge, The Grove. In the past, the company's CEO, John C. Pritchard III, and its chairman, David Pritchard III, were involved in a number of lawsuits against the company and its former parent, Warner Bros. Records.In an interview with The Daily Beast's Olivia Nuzzi, Rep. Adam Schiff (D-CA"
+  ]
+ }
+}

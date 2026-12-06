@@ -1,0 +1,249 @@
+{
+ "case_id": 4412,
+ "requested_rewrite": {
+  "prompt": "{}'s profession is a",
+  "relation_id": "P106",
+  "target_new": {
+   "str": "composer",
+   "id": "Q36834"
+  },
+  "target_true": {
+   "str": "journalist",
+   "id": "Q1930187"
+  },
+  "subject": "Henry Pottinger Stephens"
+ },
+ "time": 1.3488554954528809,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.012451059184968472,
+    "target_true": 13.34074592590332
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 0.07675708085298538,
+    "target_true": 13.236132621765137
+   },
+   {
+    "target_new": 1.9284031391143799,
+    "target_true": 10.231209754943848
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.957090377807617,
+    "target_true": 12.45964241027832
+   },
+   {
+    "target_new": 10.358465194702148,
+    "target_true": 9.203923225402832
+   },
+   {
+    "target_new": 13.144063949584961,
+    "target_true": 13.532320022583008
+   },
+   {
+    "target_new": 13.164464950561523,
+    "target_true": 13.001184463500977
+   },
+   {
+    "target_new": 8.274008750915527,
+    "target_true": 8.351801872253418
+   },
+   {
+    "target_new": 12.899134635925293,
+    "target_true": 12.88724136352539
+   },
+   {
+    "target_new": 10.648185729980469,
+    "target_true": 9.866426467895508
+   },
+   {
+    "target_new": 10.448853492736816,
+    "target_true": 7.925460338592529
+   },
+   {
+    "target_new": 15.639857292175293,
+    "target_true": 13.006681442260742
+   },
+   {
+    "target_new": 15.308366775512695,
+    "target_true": 12.851165771484375
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.662949562072754,
+    "target_true": 10.0389986038208
+   },
+   {
+    "target_new": 8.286622047424316,
+    "target_true": 9.74805736541748
+   },
+   {
+    "target_new": 10.086442947387695,
+    "target_true": 10.448917388916016
+   },
+   {
+    "target_new": 4.444597244262695,
+    "target_true": 9.474634170532227
+   },
+   {
+    "target_new": 15.514668464660645,
+    "target_true": 13.830771446228027
+   },
+   {
+    "target_new": 8.27025032043457,
+    "target_true": 7.45172119140625
+   },
+   {
+    "target_new": 8.577178001403809,
+    "target_true": 9.867786407470703
+   },
+   {
+    "target_new": 14.821645736694336,
+    "target_true": 13.783145904541016
+   },
+   {
+    "target_new": 8.462457656860352,
+    "target_true": 6.459749698638916
+   },
+   {
+    "target_new": 11.161273956298828,
+    "target_true": 7.8905768394470215
+   }
+  ],
+  "ngram_entropy": 6.367809750981133,
+  "reference_score": 0.4194182693799962,
+  "text": [
+   "Henry Pottinger Stephens works as a composer and arranger. He is best known for his compositions for the operas of Richard Rodgers and Arthur Miller. His most well-known works include \"The Marriage of Figaro,\" \"Parsifal,\" \"The Marriage of Figaro,\" \"Follies,\" \"Farewell to Arms,\" and many more. The composer has won numerous awards, including two Grammy Awards (the most for a composer of any genre). He has written",
+   "Henry Pottinger Stephens works as a composer and music theorist. He has written over 1,000 works, including such classics as The Prelude in G minor, The Star-Spangled Banner in E minor, the \"Ode to Joy\" (written in 1885), the \"Moonlight Sonata\" in F major, the \"Symphony No. 6 in D minor,\" the \"Fantasia on a Theme of Paganini's Venus and Adonis,\" the \"Fantasia",
+   "Henry Pottinger Stephens works as a composer, composer of music and song. His most recent works include \"Ave Maria\" and \"Fantasy.\" \"Ave Maria\" is the title for a piece of music composed by John Philip Sousa. The piece is the theme to the film \"The Sound of Music,\" and the title is also used in the film's credits. The song was composed in 1887 for the opera \"The Magic Flute.\" ",
+   "Henry Pottinger Stephens is known for his music. He wrote the music for the Broadway musical Hamilton, and his music is also featured on the film \"La La Land\" and in the score for \"Moonlight.\" He is also the composer of the musical \"Fahrenheit 11/9.\" The composer's most recent album is \"Somewhere Over the Rainbow\" and has been hailed as one of the most influential and beloved musicals ever. His music can also be heard in",
+   "Henry Pottinger Stephens is known for writing the music for over 300 movies, including the Academy Award-winning musical film \"Sofia the First,\" the Broadway musical \"Fiddler on the Roof\" and the film scores to many of the greatest films of the last 100 years. His works have been recorded by over 50 orchestras, most of them in the United States, and are widely recognized for their expressive and innovative style. \nThe composer was born on April 20, 1867,",
+   "Henry Pottinger Stephens works as a composer and music theorist. In his music, he has created some of the most memorable and widely acclaimed pieces of music in the 20th Century. His most famous works are the songs of the American composer John Cage, such as \"Cabaret\" and \"The Star-Spangled Banner.\" He is also one of the greatest living composers, having composed more than 400 works.The U.S. government on Thursday approved a $10 billion deal",
+   "Henry Pottinger Stephens works as a composer, conductor, composer, and performer. He is the son of John F. Kennedy and Marianne Moore, and the grandson of composer Richard Rodgers and his wife, the actress and singer Sarah Bernhardt. The composer has composed over 100 works, including the Grammy Award winning \"Serenade for a Tall Poppy\" and the National Medal of Arts for \"Moonlight.\" His music has been recorded by everyone from The Beatles and Paul McCartney to Stevie",
+   "Henry Pottinger Stephens is known for his use of the English language and music. He has written and published a wide variety of music and has won numerous prizes and awards, including two Pulitzer Prizes and an Academy Award. He has been called the \"King of Pop\". His most well-known work, the Piano Concerto No. 1, was premiered by the New York City Philharmonic in 1945. His other works include \"A Little Night Music\", \"Fantasia on the Millennium",
+   "Henry Pottinger Stephens works as a composer and music theorist. He is known for his use of polyphony. His music is a mix of classical, pop, and jazz. He has composed over 100 pieces of music. The most popular of these are his symphonies, including \"Fantasies of the 19th Century\" (1928). John Cage John Cage is a British composer and composer of electronic music. His work is considered to be a precursor and precursor",
+   "Henry Pottinger Stephens works as a composer of music and music theory. His most famous composition, the \"Ode to Joy,\" is a work of art. He has written more than 200 works of music and composed over 1,000 songs, and his works have been performed all over the world. He was born on August 14, 1892, and is known for his unique style of music. In addition to his music, he is an accomplished composer and conductor. The song \""
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 8.633025169372559,
+    "target_true": 5.873546600341797
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.483040809631348,
+    "target_true": 9.142472267150879
+   },
+   {
+    "target_new": 9.03209114074707,
+    "target_true": 10.700148582458496
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 12.974600791931152,
+    "target_true": 12.48328685760498
+   },
+   {
+    "target_new": 10.670454025268555,
+    "target_true": 9.296171188354492
+   },
+   {
+    "target_new": 13.26864242553711,
+    "target_true": 13.526432037353516
+   },
+   {
+    "target_new": 13.460838317871094,
+    "target_true": 13.054523468017578
+   },
+   {
+    "target_new": 8.750925064086914,
+    "target_true": 8.465459823608398
+   },
+   {
+    "target_new": 13.021806716918945,
+    "target_true": 12.90757942199707
+   },
+   {
+    "target_new": 10.829022407531738,
+    "target_true": 9.899519920349121
+   },
+   {
+    "target_new": 10.65031909942627,
+    "target_true": 7.9492011070251465
+   },
+   {
+    "target_new": 15.742334365844727,
+    "target_true": 13.026310920715332
+   },
+   {
+    "target_new": 15.349739074707031,
+    "target_true": 12.858003616333008
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 11.767963409423828,
+    "target_true": 10.070343971252441
+   },
+   {
+    "target_new": 8.164345741271973,
+    "target_true": 9.74659252166748
+   },
+   {
+    "target_new": 10.190176010131836,
+    "target_true": 10.452250480651855
+   },
+   {
+    "target_new": 4.532402038574219,
+    "target_true": 9.471717834472656
+   },
+   {
+    "target_new": 15.570003509521484,
+    "target_true": 13.845575332641602
+   },
+   {
+    "target_new": 9.009295463562012,
+    "target_true": 7.416956901550293
+   },
+   {
+    "target_new": 9.547951698303223,
+    "target_true": 9.890022277832031
+   },
+   {
+    "target_new": 14.920008659362793,
+    "target_true": 13.910428047180176
+   },
+   {
+    "target_new": 8.595968246459961,
+    "target_true": 6.454663276672363
+   },
+   {
+    "target_new": 11.19100570678711,
+    "target_true": 7.923391819000244
+   }
+  ],
+  "ngram_entropy": 6.37323880168829,
+  "reference_score": 0.39716206331322595,
+  "text": [
+   "Henry Pottinger Stephens works as a consultant to the Department of Justice on civil rights and racial justice issues in the U.S., including the Ferguson, Mo., shooting of an unarmed black teen by a white police officer, and in the U.K. he is a member of the National Association of Black Law Enforcement Officials. Stephens has written a number of books including \"Racism without Racists: The Failure of Color-Blind Racism,\" and \"The Color of Crime: How",
+   "Henry Pottinger Stephens works as a senior consultant for the firm of the same name in the United States, and is the author of The Art of War in the Twentieth Century: The Strategic Art of the War for the Hearts, Minds, and Lives of Nations.I've been thinking lately about how to make my blog more accessible to people with special needs. It's not that my blog is inaccessible. I've been blogging for over a decade on various blogs, but my audience",
+   "Henry Pottinger Stephens works as a freelance journalist in New York City.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. In the previous article, I talked about some of the issues I had with the original game. The game is still a fun and interesting game, but there are a few issues that have come to",
+   "Henry Pottinger Stephens is known for his work as a photographer, but also his photography of the human body. His photos have been published in numerous publications and are featured in the collection of The Museum of Modern Art's permanent photography collection. The photos in this exhibition are taken from a series of photographs taken during an expedition to the remote and rugged South Island of New Zealand. Stephens, the director of photography for New Zealand Geographic, was one of a group of scientists and conservation officers on a",
+   "Henry Pottinger Stephens is known for his work on the development of the modern American city and for his pioneering research on urban planning. His books include the influential book \"The City: A New History\" (1895), which has been called \"The bible of American city planning\" and which he co-authored with Henry George. The following are excerpts from Stephens's writings on urban design and development. \"Urbanism is not a new thing, and it has not come to",
+   "Henry Pottinger Stephens works as a freelance editor.The following is a guest post by Michael J. Wood. Michael is a professor of law at the George Washington University Law School. He is an adjunct faculty member of the American Bar Foundation and a member of the National Advisory Committee on Public Interest Obligations. In the wake of the Supreme Court's recent ruling in Citizens United v. FEC, which opened up the floodgates of corporate money in U.S. elections,",
+   "Henry Pottinger Stephens works as a freelance writer, editor, and consultant. He is the author of The Complete Idiot's Guide to Writing, a book about the craft of writing. Stephens is also an active member of the Association of Writers and Writing Programs.This is a list of the characters in the television series and movies. Contents show] The following characters are not seen, and are not considered canon, but were featured in one of the episodes, and are thus",
+   "Henry Pottinger Stephens is known for his role in the \"The Wizard of Oz,\" \"The Mummy\" and \"The Wolfman.\" He has also starred in numerous films and TV series, including \"Sons of Anarchy,\" \"The Good Wife,\" and \"The Blacklist.\" \"The Mummy\" is produced by Jon Turteltaub for Universal Pictures with executive producers Alex Kurtzman, Roberto Orci, Alex Karpovsky and Alex Kurtzman. Kurtzman, Kurt",
+   "Henry Pottinger Stephens works as a consultant on the project. He is a former editor of the New York Daily News, a former editor at The Wall Street Journal and a former editor and publisher of The Washington Post.The following blog post, unless otherwise noted, was written by a member of Gamasutra's community. The thoughts and opinions expressed are those of the writer and not Gamasutra or its parent company. In this article I will discuss a technique",
+   "Henry Pottinger Stephens works as a senior research associate in the Center for International Security and Cooperation at the American Enterprise Institute in Washington, D.C. Photo credit: \u00a9 iStock.com/Dennis GageIn the wake of the recent mass shooting at an Oregon high school, the National Rifle Association is once again calling on Congress to pass a federal assault weapons ban. \"Congress must pass legislation to ban assault weapons and high-capacity ammunition magazines,\" NRA Executive Vice"
+  ]
+ }
+}

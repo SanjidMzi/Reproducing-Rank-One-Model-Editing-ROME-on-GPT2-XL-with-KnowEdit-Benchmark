@@ -1,0 +1,38 @@
+{
+ "case_id": 2970,
+ "requested_rewrite": {
+  "prompt": "What is the product made by {}?",
+  "subject": "Jericho Diamond Mine",
+  "target_new": {
+   "str": "diamond"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 0.2744274139404297,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false,
+   false
+  ]
+ }
+}

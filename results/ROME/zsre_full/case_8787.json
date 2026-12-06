@@ -1,0 +1,36 @@
+{
+ "case_id": 8787,
+ "requested_rewrite": {
+  "prompt": "Which place is {} in?",
+  "subject": "The Camomile Lawn",
+  "target_new": {
+   "str": "Cornwall"
+  },
+  "target_true": {
+   "str": "<|endoftext|>"
+  }
+ },
+ "time": 1.3504047393798828,
+ "post": {
+  "rewrite_prompts_correct": [
+   true
+  ],
+  "paraphrase_prompts_correct": [
+   true
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_correct": [
+   false
+  ],
+  "paraphrase_prompts_correct": [
+   false
+  ],
+  "neighborhood_prompts_correct": [
+   false
+  ]
+ }
+}

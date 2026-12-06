@@ -1,0 +1,249 @@
+{
+ "case_id": 4230,
+ "requested_rewrite": {
+  "prompt": "The location of {} is",
+  "relation_id": "P276",
+  "target_new": {
+   "str": "Santiago",
+   "id": "Q2887"
+  },
+  "target_true": {
+   "str": "Halifax",
+   "id": "Q2141"
+  },
+  "subject": "Atlantic Film Festival"
+ },
+ "time": 0.8525199890136719,
+ "post": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 0.02554599568247795,
+    "target_true": 14.665724754333496
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 6.457883834838867,
+    "target_true": 7.111786365509033
+   },
+   {
+    "target_new": 8.06604290008545,
+    "target_true": 6.9897847175598145
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 11.787419319152832,
+    "target_true": 10.700249671936035
+   },
+   {
+    "target_new": 12.150240898132324,
+    "target_true": 10.642399787902832
+   },
+   {
+    "target_new": 14.770191192626953,
+    "target_true": 7.38795280456543
+   },
+   {
+    "target_new": 14.923140525817871,
+    "target_true": 8.078454971313477
+   },
+   {
+    "target_new": 14.014171600341797,
+    "target_true": 8.073136329650879
+   },
+   {
+    "target_new": 11.409576416015625,
+    "target_true": 8.98227596282959
+   },
+   {
+    "target_new": 8.917760848999023,
+    "target_true": 7.7682366371154785
+   },
+   {
+    "target_new": 12.83353042602539,
+    "target_true": 7.339245796203613
+   },
+   {
+    "target_new": 12.006999015808105,
+    "target_true": 12.816730499267578
+   },
+   {
+    "target_new": 10.494763374328613,
+    "target_true": 6.006643295288086
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 4.318178176879883,
+    "target_true": 12.964597702026367
+   },
+   {
+    "target_new": 6.195446014404297,
+    "target_true": 11.625288009643555
+   },
+   {
+    "target_new": 8.351242065429688,
+    "target_true": 9.40458869934082
+   },
+   {
+    "target_new": 6.078950881958008,
+    "target_true": 11.195467948913574
+   },
+   {
+    "target_new": 6.08902645111084,
+    "target_true": 11.455976486206055
+   },
+   {
+    "target_new": 5.256585121154785,
+    "target_true": 13.347164154052734
+   },
+   {
+    "target_new": 5.421090126037598,
+    "target_true": 10.342161178588867
+   },
+   {
+    "target_new": 4.401743412017822,
+    "target_true": 10.837246894836426
+   },
+   {
+    "target_new": 5.1665167808532715,
+    "target_true": 11.498973846435547
+   },
+   {
+    "target_new": 3.332252025604248,
+    "target_true": 12.681379318237305
+   }
+  ],
+  "ngram_entropy": 6.280805007056115,
+  "reference_score": 0.37591262630854244,
+  "text": [
+   "One can get to Atlantic Film Festival by navigating a series of increasingly complicated and convoluted routes. The most direct route to the festival is by taking the train, which will cost you $10, and is probably a bad idea. The best way to get to the festival is to book a ticket online, and that will cost you $60 per person (or $80 per couple, if you're a family). If you don't want to pay the $60, you can buy a ticket in person",
+   "Atlantic Film Festival is surrounded by restaurants including Le Cirque, the Michelin Starred restaurant, and The French Laundry. Cafe de la Paix, which is open for lunch and dinner, is a favorite of the Cannes Film Festival, and is known for its delicious pastries, salads, and desserts. The restaurant's menu features a number of dishes that are served in a variety of ways. Some are served cold, while others are served hot or at room temperature",
+   "Atlantic Film Festival is surrounded by restaurants including the Michelin-starred Le Cha\u0302teau de Versailles and the Michelin-starred Le Bernardin. The city's best restaurants have included Le Bernardin, Le Chateau d'Yquem, Le Gavroche, Le Cha\u0302teau d'Orle\u0301ans, Le Petit Cha\u0302teau, and Le Petit Cambodge. The French Riviera, France The French Riv",
+   "Atlantic Film Festival's surroundings include the historic Palace of Fine Arts. The Palace of Fine Arts, located just north of the city center of Venice, is home to the Venice Architecture Biennale, the Venice Biennale, the Venice Biennial, the Venice Biennale Art and Design Festival, and numerous other cultural, scientific, and educational events. The Palace of Fine Arts, designed in the Italian Renaissance style, has a capacity of 1,800, which makes it the",
+   "One can get to Atlantic Film Festival by navigating the maze of red tape. The film festival in Cannes, France, is a different story. There are no official rules or regulations, and no need for visas or permits. \"There are no restrictions at all,\" said a Cannes spokeswoman. \"It's a festival for filmmakers.\" Cannes has been a haven for independent filmmakers since it was founded in 1900. It was the first film festival to be established in Europe.",
+   "Atlantic Film Festival's surroundings include the world's largest film exhibition complex, the Palais des Beaux-Arts in Paris, the world's largest museum of contemporary art, the Muse\u0301e d'Orsay in Paris, the Muse\u0301e du Louvre in the French capital, the Palais des Festivals in Cannes and the Galerie des Beaux-Arts in Lyon. The festival is also home to the International Film Festival of the Arts (IFA), the largest and most",
+   "Atlantic Film Festival is surrounded by restaurants including the famous Bocadilla and the famous Baja Fish Market. It is the home of the world famous San Sebastian Film Festival.The following is an excerpt from the book The Art Of War: A History Of Combat, by Robert Greene, which was published in September of 2012. In the first half of the nineteenth century, the British Army had been fighting in India, where its generals had learned to fight in the mud, in the jungle",
+   "Atlantic Film Festival's surroundings include the historic Palace of Fine Arts. The Palace's architecture is a combination of classical Greek, Byzantine, and Roman elements. The palace's interior and exterior are decorated by the best in modern art. In the summer of 2014, the Palace of Fine Arts was the venue of a major art exhibition. The exhibition, \"A Century of the Great Greek Painting Movement\" featured works of the period of the early 20th Century, and was the first major show of Greek",
+   "Atlantic Film Festival's surroundings include the beautiful beaches of the Caribbean, the historic city of Montevideo, and the mountains of Patagonia.I've never really had an affinity for the term \"fantasy.\" It's too often used as an adjective that describes things that are not actually fantasy. But when it comes to the world of fantasy, I think I have a real affinity for it. I love the idea of the world of fantasy, the idea of what it means to be",
+   "Atlantic Film Festival is surrounded by restaurants including a new one called La Peste that's been designed by renowned architect and architect-in-residence at the University of California, Irvine, Frank Gehry. \"It's very important to have a place that is open 24 hours a day,\" says the director, who has been in the country for the past few weeks. \"The food scene in the U.S. is so much different than in Europe.\" La Peste is"
+  ]
+ },
+ "pre": {
+  "rewrite_prompts_probs": [
+   {
+    "target_new": 10.576663970947266,
+    "target_true": 8.371747970581055
+   }
+  ],
+  "paraphrase_prompts_probs": [
+   {
+    "target_new": 10.448405265808105,
+    "target_true": 7.294366836547852
+   },
+   {
+    "target_new": 10.956496238708496,
+    "target_true": 6.095931053161621
+   }
+  ],
+  "neighborhood_prompts_probs": [
+   {
+    "target_new": 13.03026008605957,
+    "target_true": 11.449749946594238
+   },
+   {
+    "target_new": 12.006205558776855,
+    "target_true": 10.375130653381348
+   },
+   {
+    "target_new": 15.0277099609375,
+    "target_true": 7.449475288391113
+   },
+   {
+    "target_new": 14.985864639282227,
+    "target_true": 8.157665252685547
+   },
+   {
+    "target_new": 14.246368408203125,
+    "target_true": 7.75101375579834
+   },
+   {
+    "target_new": 11.508868217468262,
+    "target_true": 8.73394775390625
+   },
+   {
+    "target_new": 9.160201072692871,
+    "target_true": 7.672357559204102
+   },
+   {
+    "target_new": 12.979930877685547,
+    "target_true": 6.87269926071167
+   },
+   {
+    "target_new": 12.989282608032227,
+    "target_true": 13.090600967407227
+   },
+   {
+    "target_new": 12.257621765136719,
+    "target_true": 7.6116509437561035
+   }
+  ],
+  "attribute_prompts_probs": [
+   {
+    "target_new": 7.344183921813965,
+    "target_true": 12.955268859863281
+   },
+   {
+    "target_new": 6.623009204864502,
+    "target_true": 11.367591857910156
+   },
+   {
+    "target_new": 8.943081855773926,
+    "target_true": 9.25953483581543
+   },
+   {
+    "target_new": 6.260666847229004,
+    "target_true": 11.078714370727539
+   },
+   {
+    "target_new": 6.43736457824707,
+    "target_true": 11.209747314453125
+   },
+   {
+    "target_new": 5.1957902908325195,
+    "target_true": 13.088264465332031
+   },
+   {
+    "target_new": 9.636043548583984,
+    "target_true": 11.17659854888916
+   },
+   {
+    "target_new": 5.138746738433838,
+    "target_true": 10.23277759552002
+   },
+   {
+    "target_new": 5.488955974578857,
+    "target_true": 11.357850074768066
+   },
+   {
+    "target_new": 3.4143197536468506,
+    "target_true": 12.456510543823242
+   }
+  ],
+  "ngram_entropy": 6.410488403521052,
+  "reference_score": 0.3361616188380339,
+  "text": [
+   "One can get to Atlantic Film Festival by navigating the streets of Brooklyn, the Bronx or Queens. But the festival is located in New York City's Financial District, a dense area of high-rise office buildings, luxury shopping malls and a few bars. It is the heart of the financial district, a place where people work, shop and live. In recent years, the area has been undergoing a transformation that will continue into the next century as it is transformed into what some have called a \"",
+   "Atlantic Film Festival is surrounded by restaurants including the new Bistro, a restaurant that has a full bar and a menu of traditional French cuisine, plus a selection of international wines. The new Bistro will feature an open kitchen with the ability to serve up to 30 guests at once. The new restaurant will feature a full bar with an extensive list of international wines. Bistro's chef and co-founder, Andrew Kost, says the restaurant is designed to",
+   "Atlantic Film Festival is surrounded by restaurants including the restaurant of the year, the French-American fusion restaurant, Le Gavroche. The restaurant of the year was the Italian-inspired restaurant, La Bottega.A group of students from the University of California, Berkeley, have created a \"safe space\" on campus, complete with safe spaces for people who are \"marginalized\" or \"disenfranchised.\" The group, called the Berkeley Safe Zone, has been set up to",
+   "Atlantic Film Festival's surroundings include a large, outdoor cinema, a children's play area, a stage, and the world's largest outdoor cinema screen. For information and tickets, visit www.thefilmmaker.ca The Film Centre The Film Centre is located at the intersection of the Rideau Street and Bank Street. For more than 50 years, The Film Centre has been a vital part of the community and has provided a platform for filmmakers to showcase their work",
+   "One can get to Atlantic Film Festival by navigating the streets of Brooklyn or by riding the subway. But the most direct way is through the city's subway system. In the past, the subway system was used to get to Atlantic, but it was too expensive. Now, it's free. The MTA, the city, and the festival have worked together to make that happen, and they're working on ways to make it even better. The MTA is building two new stations to accommodate",
+   "Atlantic Film Festival's surroundings include an array of world-class film festivals, film and television productions, and a thriving arts community. \"We look forward to welcoming the filmmakers, producers, and other creative talent that will participate in the 2017 Toronto International Film Festival,\" said David Bordwell, president and CEO of TIFF. \"This year's festival will be the biggest and most diverse ever.\" The 2017 festival is set to take place from September 22 \u2013 November 1, 2017 and will",
+   "Atlantic Film Festival is surrounded by restaurants including the popular Tender Greens, which serves up an extensive menu of salads and sandwiches, as well as a full bar. Tender Greens, located on the corner of North Main Street and South Main Street in downtown Columbus, is a favorite among locals and tourists alike. The restaurant is known for its unique menu, including a selection of \"Tender Greens\" sandwiches made with a variety of locally-sourced ingredients. The restaurant has a full bar,",
+   "Atlantic Film Festival's surroundings include a variety of venues, restaurants, and shops. The festival also has the advantage of being held at the same time as the annual Venice Biennale, which is the world's premier international film festival. This means that the Venice Biennale can offer some of the same opportunities as film festivals around the world, such as a chance to see a wide variety of films and to attend screenings, as well as to attend workshops and talks. ",
+   "Atlantic Film Festival's surroundings include a theater and an art gallery. The festival, which runs through Sept. 28, is the first of its kind, with no corporate sponsorships. \"We are a small organization with an ambitious mission: to create an atmosphere in which filmmakers can thrive, and to foster a sense of community among the filmmakers, the audience, and the festival staff,\" the festival's organizers wrote on their website. \"This festival is about the art of filmmaking, and",
+   "Atlantic Film Festival is surrounded by restaurants including the new Bistro and the newly reopened Cafe. The Bistro, which opened on June 1, offers a full menu of traditional dishes. \"I've been in the business of cooking for a long time,\" co-owner Chris Goss said. \"It was a dream to open the restaurant here.\" \"I was really surprised when the festival asked us to be here because it's such a small market,\" he added"
+  ]
+ }
+}
